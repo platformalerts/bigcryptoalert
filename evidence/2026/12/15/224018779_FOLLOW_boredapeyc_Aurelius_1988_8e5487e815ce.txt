@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 224018779_FOLLOW_boredapeyc_Aurelius_1988_8e5487e815ce
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @boredapeyc (ID 1381699264011771906) https://x.com/boredapeyc
+Target: @Aurelius_1988 (ID 1488991552768724998) https://x.com/Aurelius_1988
+X account fields (JSON extract): {"id":"1488991552768724998","name":"Aurelius 🐐","username":"Aurelius_1988"}
+Observed at (UTC): 2026-12-15T22:40:18.779Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 7503
+Legacy username list only. File modification time (UTC): 2026-12-15T08:18:12Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): f1a047811d62e76d2dde7deb915e43c08de110892f47c9d8aa173c8283393988
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 7506
+GET https://api.twitter.com/2/users/1381699264011771906/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-15T22:40:15.536Z to 2026-12-15T22:40:15.957Z, HTTP 200, SHA-256 2cc061d2ee1652fe30638f25a9e856d2ddfe3f0db749674bc48eaf1b88f728d7
+Page 2: 2026-12-15T22:40:15.960Z to 2026-12-15T22:40:16.356Z, HTTP 200, SHA-256 f4be46338447c62e83eea8372d3dbe9d612c1a720bf9308e275bc91beeb7ecdd
+Page 3: 2026-12-15T22:40:16.366Z to 2026-12-15T22:40:16.756Z, HTTP 200, SHA-256 4dd72006f7180dcaa71ad0b0bb4acafc146f404de718677e309a5fad51394e9d
+Page 4: 2026-12-15T22:40:16.760Z to 2026-12-15T22:40:17.184Z, HTTP 200, SHA-256 75fefbef61b38a0afe40ca994785f3206d23dc778cf605cbf950e4545d3687f9
+Page 5: 2026-12-15T22:40:17.191Z to 2026-12-15T22:40:17.732Z, HTTP 200, SHA-256 ec742b1d95f150aef78387137acf2918232853d8441a426477fe9ffaf9fdabe5
+Page 6: 2026-12-15T22:40:17.737Z to 2026-12-15T22:40:18.118Z, HTTP 200, SHA-256 0d274f427118e69d8c98b898a029138a9d4965e39b906c2617bdc9da37af81e8
+Page 7: 2026-12-15T22:40:18.123Z to 2026-12-15T22:40:18.472Z, HTTP 200, SHA-256 d76507f86e313e44cb0329d17a036050e25943c550aae880a588d729f7411b40
+Page 8: 2026-12-15T22:40:18.478Z to 2026-12-15T22:40:18.779Z, HTTP 200, SHA-256 f9a381a7ce3638448edebf91cdf1c97b47680dccc59e2b98a60f1fffa89d7ecd
+Private snapshot SHA-256 (uncompressed): 2e5d435b3444d7010bed8937f42b0ccacd6921534cf1bdba50a1e9f9d02611ef
