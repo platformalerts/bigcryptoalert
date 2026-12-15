@@ -1,0 +1,27 @@
+Platform Alerts | X following list observation
+Evidence ID: 171026227_FOLLOW_bremadigan_lizziepresser_dce20dead835
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @bremadigan (ID 300662719) https://x.com/bremadigan
+Target: @lizziepresser (ID 626788572) https://x.com/lizziepresser
+X account fields (JSON extract): {"id":"626788572","name":"Lizzie Presser","username":"lizziepresser"}
+Observed at (UTC): 2026-12-15T17:10:26.227Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4656
+Legacy username list only. File modification time (UTC): 2026-12-15T04:51:09Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 5fb0a242caa59da3f8e2a29c5a331c61eb90a8d184844b049f8e7f11fc35a2dd
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4657
+GET https://api.twitter.com/2/users/300662719/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-15T17:10:24.202Z to 2026-12-15T17:10:24.549Z, HTTP 200, SHA-256 4b346be272c91d1f7b52aff449a49c8504ffb719fba7a238ccd158058664f636
+Page 2: 2026-12-15T17:10:24.554Z to 2026-12-15T17:10:24.933Z, HTTP 200, SHA-256 0d1b11151031e68532d51dea4f48a7d820761de08c6b33b468f4835a1f8e494d
+Page 3: 2026-12-15T17:10:24.939Z to 2026-12-15T17:10:25.405Z, HTTP 200, SHA-256 241c5d14e892d69b23af15290e56eb3ec515b5c0b3688d6123ac156474310177
+Page 4: 2026-12-15T17:10:25.410Z to 2026-12-15T17:10:25.873Z, HTTP 200, SHA-256 84f9650c11bda59d089ecf5ca05325756cf8bf71f23a8b59d19e9ae41facef9b
+Page 5: 2026-12-15T17:10:25.878Z to 2026-12-15T17:10:26.227Z, HTTP 200, SHA-256 4f5123185c6b4573fe60d9d86678fb9b85f72f634cb27288998cf7d26b54ab51
+Private snapshot SHA-256 (uncompressed): 363c3921468e318449c94a3cdb0c5706a2a287cb5a5200711a5b329115b7e1ec
