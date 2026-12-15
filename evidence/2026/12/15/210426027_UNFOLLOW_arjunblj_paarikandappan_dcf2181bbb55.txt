@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 210426027_UNFOLLOW_arjunblj_paarikandappan_dcf2181bbb55
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @arjunblj (ID 25552514) https://x.com/arjunblj
+Target: @paarikandappan (ID unknown) https://x.com/paarikandappan
+Observed at (UTC): 2026-12-15T21:04:26.027Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4319
+Legacy username list only. File modification time (UTC): 2026-12-15T10:30:29Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 489fc6bffd26f1e7e0f552674bee58039281dea99f7695109cba22526a2c78bb
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4319
+GET https://api.twitter.com/2/users/25552514/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-15T21:04:23.918Z to 2026-12-15T21:04:24.345Z, HTTP 200, SHA-256 17eb08da7bc81b75b3fcb58bf447c040a46a47a0723e53a51db97c08cab0b41c
+Page 2: 2026-12-15T21:04:24.350Z to 2026-12-15T21:04:24.747Z, HTTP 200, SHA-256 9727f42be0af027f72c1e6b0cc2d0c216ba310b12b6f439b15d264298fb62326
+Page 3: 2026-12-15T21:04:24.755Z to 2026-12-15T21:04:25.276Z, HTTP 200, SHA-256 c4697a9c4e5c3807d116f7089aa137514011c91f3adb6156da59e775d5857c1a
+Page 4: 2026-12-15T21:04:25.285Z to 2026-12-15T21:04:25.709Z, HTTP 200, SHA-256 4fae3731c3084ec54242e7ab73aa54003ebcc79917c7a20bb8d1dcc9f8dc2470
+Page 5: 2026-12-15T21:04:25.717Z to 2026-12-15T21:04:26.027Z, HTTP 200, SHA-256 f50b332da9d9338e8e6f1e840ed492a26e3f676d9342aad9fc819cf6291c9376
+Private snapshot SHA-256 (uncompressed): e012ff29d6d460351aabbb4ad2bebbb66b45cf44df7cf6eadcc9945a3fa7762d
