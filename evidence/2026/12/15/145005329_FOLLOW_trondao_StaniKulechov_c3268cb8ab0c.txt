@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 145005329_FOLLOW_trondao_StaniKulechov_c3268cb8ab0c
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @trondao (ID 894231710065446912) https://x.com/trondao
+Target: @StaniKulechov (ID 952921795316912133) https://x.com/StaniKulechov
+X account fields (JSON extract): {"id":"952921795316912133","name":"Stani","username":"StaniKulechov"}
+Observed at (UTC): 2026-12-15T14:50:05.329Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 427
+Legacy username list only. File modification time (UTC): 2026-12-14T23:17:15Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 50da84ba3fc624abd7af74709deaf2141d5d2d4697a385b125670efc0943fd3a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 428
+GET https://api.twitter.com/2/users/894231710065446912/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T14:50:04.946Z to 2026-12-15T14:50:05.329Z, HTTP 200, SHA-256 42b46b67917799123e33448c26be59ce013e69267c859d3fa1e3e47ea5e33e4e
+Private snapshot SHA-256 (uncompressed): c5877e8331159017dcbf092fd41abcd7eb78207d575009d6effde81ee6f3c4f8
