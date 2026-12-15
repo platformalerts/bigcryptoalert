@@ -1,0 +1,22 @@
+Platform Alerts | X following list observation
+Evidence ID: 123435056_UNFOLLOW_bitmex_BitMEX_FR_16e5aedbb2c6
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @bitmex (ID 2439495535) https://x.com/bitmex
+Target: @BitMEX_FR (ID unknown) https://x.com/BitMEX_FR
+Observed at (UTC): 2026-12-15T12:34:35.056Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 182
+Legacy username list only. File modification time (UTC): 2026-12-15T06:50:06Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): faaf3988365848b69c3563557f558d3524bc8296928818e4c206a046f6539656
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 181
+GET https://api.twitter.com/2/users/2439495535/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T12:34:34.751Z to 2026-12-15T12:34:35.056Z, HTTP 200, SHA-256 463cd9115de826758bab97134997e6081793fdbe50d1c22d7f43ce50f80b0659
+Private snapshot SHA-256 (uncompressed): c1bdd5903c1544c18f7ebb34443d43fa0b17ed0502f2e07f10668e35d26c6f48
