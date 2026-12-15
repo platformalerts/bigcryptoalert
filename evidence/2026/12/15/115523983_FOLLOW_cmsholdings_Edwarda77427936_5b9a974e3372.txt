@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 115523983_FOLLOW_cmsholdings_Edwarda77427936_5b9a974e3372
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @cmsholdings (ID 1196542741871771648) https://x.com/cmsholdings
+Target: @Edwarda77427936 (ID 1326193279365472256) https://x.com/Edwarda77427936
+X account fields (JSON extract): {"id":"1326193279365472256","name":"Edwardacosta","username":"Edwarda77427936"}
+Observed at (UTC): 2026-12-15T11:55:23.983Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1240
+Legacy username list only. File modification time (UTC): 2026-12-15T05:52:19Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): c5756160ff17fe73c382e762ca146c48960b9c41b427d2b725fcf9fda4cbfb56
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1241
+GET https://api.twitter.com/2/users/1196542741871771648/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T11:55:23.187Z to 2026-12-15T11:55:23.726Z, HTTP 200, SHA-256 7a80bbbd1c46674a5180d7be4d30c237942dedf4f5d4579ac8c04040e26f265f
+Page 2: 2026-12-15T11:55:23.731Z to 2026-12-15T11:55:23.983Z, HTTP 200, SHA-256 e0d48472a4fc797b6ccd0e71dc7afeb3362b0b82ce1a2e82b1a2a7b410d4a538
+Private snapshot SHA-256 (uncompressed): 8f5cfc67bf671d714a53043b7fffd2bdd64908cc63d07ba2510e9dd2099ca693
