@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 180411829_UNFOLLOW_cryptokitties_buidl_conf_2b4460159c1e
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @cryptokitties (ID 907638040377491457) https://x.com/cryptokitties
+Target: @buidl_conf (ID unknown) https://x.com/buidl_conf
+Observed at (UTC): 2026-12-15T18:04:11.829Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2980
+Legacy username list only. File modification time (UTC): 2026-12-14T18:32:13Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 1a754a00495c72fd067340b3cce2cc8155200ad80faf6beaef3e7833a4b050a7
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2980
+GET https://api.twitter.com/2/users/907638040377491457/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-15T18:04:07.277Z to 2026-12-15T18:04:10.557Z, HTTP 200, SHA-256 756520f326a1a35318215229a5d30d366895ce07dd2dad814e961401121b36d0
+Page 2: 2026-12-15T18:04:10.564Z to 2026-12-15T18:04:10.933Z, HTTP 200, SHA-256 977bf8001c1d37310a601ce6305d082d637d3d0b83263e6796eae22bbd26668b
+Page 3: 2026-12-15T18:04:10.937Z to 2026-12-15T18:04:11.829Z, HTTP 200, SHA-256 87ab9b338c99f4f09efd61a730599861110ba78e3faf84f844197e4843e296df
+Private snapshot SHA-256 (uncompressed): cf6c6f0472253c91e65c573fd562b6312448093d00c026c8f379496393b99521
