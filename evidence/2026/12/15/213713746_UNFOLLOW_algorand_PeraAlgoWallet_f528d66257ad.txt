@@ -1,0 +1,22 @@
+Platform Alerts | X following list observation
+Evidence ID: 213713746_UNFOLLOW_algorand_PeraAlgoWallet_f528d66257ad
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @algorand (ID 927909832002277376) https://x.com/algorand
+Target: @PeraAlgoWallet (ID unknown) https://x.com/PeraAlgoWallet
+Observed at (UTC): 2026-12-15T21:37:13.746Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 756
+Legacy username list only. File modification time (UTC): 2026-12-15T10:19:04Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): ec089919046bf2e1cb537da25e9fec477914c05fd14b59d963c78426a8f17c8d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 757
+GET https://api.twitter.com/2/users/927909832002277376/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T21:37:13.117Z to 2026-12-15T21:37:13.746Z, HTTP 200, SHA-256 3486d2e23d62bc4e175fdf3bd3c05b70f97a50179141e382520372efe06603b9
+Private snapshot SHA-256 (uncompressed): fbdde73ed19700471b5116dfdb7d2908b783260fecec4d55b3dd0d3a79a97ef4
