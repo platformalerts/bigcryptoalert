@@ -1,0 +1,27 @@
+Platform Alerts | X following list observation
+Evidence ID: 200529614_UNFOLLOW_polymarket_0xmeck_3c09813ea495
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @polymarket (ID 1261335549215989760) https://x.com/polymarket
+Target: @0xmeck (ID unknown) https://x.com/0xmeck
+Observed at (UTC): 2026-12-15T20:05:29.614Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 5635
+Legacy username list only. File modification time (UTC): 2026-12-15T08:15:08Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 33261acf0ac893911f324658b5c50baab20421a541843d48318da6569ffd134b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 5632
+GET https://api.twitter.com/2/users/1261335549215989760/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-15T20:05:27.263Z to 2026-12-15T20:05:27.617Z, HTTP 200, SHA-256 966846668146c98b84ae25421e710161d8b0dc1ca60194fed265d74c6e0dda48
+Page 2: 2026-12-15T20:05:27.622Z to 2026-12-15T20:05:28.122Z, HTTP 200, SHA-256 bb78816846e3231303cf14f0eedf6cd61bdedccde3d1ac47170d22e67916c0b3
+Page 3: 2026-12-15T20:05:28.132Z to 2026-12-15T20:05:28.502Z, HTTP 200, SHA-256 506e5b4007151bdcfcdd37f13bf8f6dda4cff04e424b6d955096b785b05e2de5
+Page 4: 2026-12-15T20:05:28.510Z to 2026-12-15T20:05:28.862Z, HTTP 200, SHA-256 5580a5e0cdf761907dca66c01e7a7d4b2844bfe6432a358a03a55aa0d1aa8458
+Page 5: 2026-12-15T20:05:28.872Z to 2026-12-15T20:05:29.284Z, HTTP 200, SHA-256 e1b2fe567ac6484a7e7ae49ca64619370cdd24f892d265cf31942b22b1663ba4
+Page 6: 2026-12-15T20:05:29.291Z to 2026-12-15T20:05:29.614Z, HTTP 200, SHA-256 69b80a838057e5b3f102434198deb9720e2ee69b60a1a0b6358bd098374f65ab
+Private snapshot SHA-256 (uncompressed): 3d82b102fa4c4c80b495951817920ffcc610eb684f67608d0769cf3ef851b5b8
