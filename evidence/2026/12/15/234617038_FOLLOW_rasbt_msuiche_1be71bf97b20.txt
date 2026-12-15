@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 234617038_FOLLOW_rasbt_msuiche_1be71bf97b20
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @rasbt (ID 865622395) https://x.com/rasbt
+Target: @msuiche (ID 1795324854293438464) https://x.com/msuiche
+X account fields (JSON extract): {"id":"1795324854293438464","name":"Matt Suiche","username":"msuiche"}
+Observed at (UTC): 2026-12-15T23:46:17.038Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1282
+Legacy username list only. File modification time (UTC): 2026-12-14T16:08:20Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): c45d304e58c3405c21a92612d10b2f0555f72c6668690eebd6848401311fd141
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1283
+GET https://api.twitter.com/2/users/865622395/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T23:46:16.347Z to 2026-12-15T23:46:16.754Z, HTTP 200, SHA-256 341deee837568d542defb1f3969468dd955ddb4b7ea2e2fb3a479da62f7828fb
+Page 2: 2026-12-15T23:46:16.757Z to 2026-12-15T23:46:17.038Z, HTTP 200, SHA-256 e01e37263cb859abe22ab586014a68eae034dec3bf5b93456a02f98622238661
+Private snapshot SHA-256 (uncompressed): 073eeafc07f6296b10ed3d6e15509c01f0d9df6a0ef1371745135d531d1f8a7f
