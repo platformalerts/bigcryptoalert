@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 121635727_FOLLOW_raoulgmi_tobiascarlisle_205e8a8cb186
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @raoulgmi (ID 2453385626) https://x.com/raoulgmi
+Target: @tobiascarlisle (ID 20119344) https://x.com/tobiascarlisle
+X account fields (JSON extract): {"id":"20119344","name":"Tobias Carlisle","username":"tobiascarlisle"}
+Observed at (UTC): 2026-12-15T12:16:35.727Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1795
+Legacy username list only. File modification time (UTC): 2026-12-14T17:34:13Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 4391fab0ca4de7420e0eaa115e525047c47bc384e4225f1192404f6bf0d29b65
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1796
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T12:16:35.004Z to 2026-12-15T12:16:35.354Z, HTTP 200, SHA-256 e4d0cbead9b2258266d6a7766a846c2f3a2cd60c518a7e4bf98d16cf2b07ed15
+Page 2: 2026-12-15T12:16:35.359Z to 2026-12-15T12:16:35.727Z, HTTP 200, SHA-256 f1dd330c741133255705cab793675e4b5298c31611422b9db15ea104009da405
+Private snapshot SHA-256 (uncompressed): 5ed9851c217a26d83f7fbcfc81454b587066a506a97ba4d53cebfaf888e1322a
