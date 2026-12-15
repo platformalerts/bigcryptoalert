@@ -1,0 +1,22 @@
+Platform Alerts | X following list observation
+Evidence ID: 153634146_UNFOLLOW_kaitoai_0xbigm7_9985429100a9
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @kaitoai (ID 1522696492791869445) https://x.com/kaitoai
+Target: @0xbigm7 (ID unknown) https://x.com/0xbigm7
+Observed at (UTC): 2026-12-15T15:36:34.146Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 406
+Legacy username list only. File modification time (UTC): 2026-12-15T00:47:05Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 9203d8989be76fb4be0cc185aab5e31ad9f3f464c15ab4f30a63daeff574a04f
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 405
+GET https://api.twitter.com/2/users/1522696492791869445/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T15:36:33.847Z to 2026-12-15T15:36:34.146Z, HTTP 200, SHA-256 46cc9f525c6c8f54cd3ba230e7390795ef34a61676891d87fed6911413b3fdbe
+Private snapshot SHA-256 (uncompressed): 1d41349b5d54183cd8261e941773ce3fdf8c9e41ebf58c411ec47968f71d3b43
