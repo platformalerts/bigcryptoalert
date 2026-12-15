@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 201215238_UNFOLLOW_aravsrinivas_masayoshisson_33f63dd5eff3
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @aravsrinivas (ID 759894532649545732) https://x.com/aravsrinivas
+Target: @masayoshisson (ID unknown) https://x.com/masayoshisson
+Observed at (UTC): 2026-12-15T20:12:15.238Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1669
+Legacy username list only. File modification time (UTC): 2026-12-15T08:31:19Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 720d59307c8b63792fa52e51e204161d38139a0f82c6b0a52d48a0a47deaf788
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1669
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T20:12:14.399Z to 2026-12-15T20:12:14.863Z, HTTP 200, SHA-256 d07dab53df9120eac679b7aeda9cac6e79f79663c51d9c0a6f2c937874f8a144
+Page 2: 2026-12-15T20:12:14.865Z to 2026-12-15T20:12:15.238Z, HTTP 200, SHA-256 2a3b717704b93c366732ce16a81e4c0bad6c90311b491a4d28e6899c26f3f789
+Private snapshot SHA-256 (uncompressed): 29d4da5b881968f4d2590aa477ac10ac91d0ef3f5b22893dd22befe3cb73143b
