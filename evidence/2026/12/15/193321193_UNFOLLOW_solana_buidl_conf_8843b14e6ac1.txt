@@ -1,0 +1,25 @@
+Platform Alerts | X following list observation
+Evidence ID: 193321193_UNFOLLOW_solana_buidl_conf_8843b14e6ac1
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @solana (ID 951329744804392960) https://x.com/solana
+Target: @buidl_conf (ID unknown) https://x.com/buidl_conf
+Observed at (UTC): 2026-12-15T19:33:21.193Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3783
+Legacy username list only. File modification time (UTC): 2026-12-15T03:09:10Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 0860df21be7778c1220a33c133cdf7cdae64d331abebf405c91bd2c2b1d47614
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3784
+GET https://api.twitter.com/2/users/951329744804392960/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-15T19:33:19.124Z to 2026-12-15T19:33:19.754Z, HTTP 200, SHA-256 44361228b676623c9c439705120ddb40341d58998b9c56cc1ac7f3c9c7f02505
+Page 2: 2026-12-15T19:33:19.757Z to 2026-12-15T19:33:20.271Z, HTTP 200, SHA-256 6246f3c1ffc5f47c944b64d34a6bcd7feb41c79ba308d237c878962bc9d95ced
+Page 3: 2026-12-15T19:33:20.285Z to 2026-12-15T19:33:20.703Z, HTTP 200, SHA-256 299ba981d49718829d5c248228401fb24ac853539d1c6cc34ed1ddb95b485ba4
+Page 4: 2026-12-15T19:33:20.707Z to 2026-12-15T19:33:21.193Z, HTTP 200, SHA-256 52d1d911748489b877f8ec4812b701d57da2d4b040e132e2ad7a9d8366239fbd
+Private snapshot SHA-256 (uncompressed): b3698d86a7e94416a510b544918a55c79d8398cbedfdd65cde56f1fcd7dbdaa8
