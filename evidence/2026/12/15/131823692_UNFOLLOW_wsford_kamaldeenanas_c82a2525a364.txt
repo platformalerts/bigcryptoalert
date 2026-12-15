@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 131823692_UNFOLLOW_wsford_kamaldeenanas_c82a2525a364
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @wsford (ID 143489027) https://x.com/wsford
+Target: @kamaldeenanas (ID unknown) https://x.com/kamaldeenanas
+Observed at (UTC): 2026-12-15T13:18:23.692Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1724
+Legacy username list only. File modification time (UTC): 2026-12-15T07:42:05Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 06c72fa919b301a056c8e26d9b664a2db08e26101d97f989d062cbbf62fe63d2
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1724
+GET https://api.twitter.com/2/users/143489027/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T13:18:22.865Z to 2026-12-15T13:18:23.347Z, HTTP 200, SHA-256 113376f36713b54770eb573dc49a5e11f48287b1fe6bc2dd715ba99aafa5ed08
+Page 2: 2026-12-15T13:18:23.352Z to 2026-12-15T13:18:23.692Z, HTTP 200, SHA-256 7aed87f00cb26afed7300c44a8a3cd2d1b40d36fdc15523f4e2c0b9c313fbe6b
+Private snapshot SHA-256 (uncompressed): c7a58f9a86d2076ccb7951db70fe333f0cb7148741a978e0b57ca9651ef8bb2b
