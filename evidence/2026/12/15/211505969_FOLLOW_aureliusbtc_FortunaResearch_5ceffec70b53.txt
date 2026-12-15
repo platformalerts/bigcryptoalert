@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 211505969_FOLLOW_aureliusbtc_FortunaResearch_5ceffec70b53
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @aureliusbtc (ID 998302896620953600) https://x.com/aureliusbtc
+Target: @FortunaResearch (ID 1432956125930983430) https://x.com/FortunaResearch
+X account fields (JSON extract): {"id":"1432956125930983430","name":"Fortuna","username":"FortunaResearch"}
+Observed at (UTC): 2026-12-15T21:15:05.969Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1983
+Legacy username list only. File modification time (UTC): 2026-12-14T21:55:25Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 8f571cbea7c04d3538128e93b2d61bae546ef3c193c95505172e6a95cdf342cb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1983
+GET https://api.twitter.com/2/users/998302896620953600/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T21:15:04.961Z to 2026-12-15T21:15:05.521Z, HTTP 200, SHA-256 ac8fe548649d3425990262eca8f861375ff0e2db53ae5b4666f881cb007e4cda
+Page 2: 2026-12-15T21:15:05.524Z to 2026-12-15T21:15:05.969Z, HTTP 200, SHA-256 54797fcd30514037f6b8473add6cd5319028d0c14d39cd3702f74f2a0c70732c
+Private snapshot SHA-256 (uncompressed): 6ccf72b1f24231e803baf7f7b493681ea403ee3038a8015655940c563bdf97a0
