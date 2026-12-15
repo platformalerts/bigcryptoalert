@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 151828765_UNFOLLOW_0xpolygon_0xbigm7_e8c0f523ba6b
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @0xpolygon (ID 914738730740715521) https://x.com/0xpolygon
+Target: @0xbigm7 (ID unknown) https://x.com/0xbigm7
+Observed at (UTC): 2026-12-15T15:18:28.765Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2191
+Legacy username list only. File modification time (UTC): 2026-12-15T06:14:36Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 9b659b1d7493a2abc83cf6a6c59f840c2920c2d672598c94fa096223b8237a0b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2190
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-15T15:18:27.585Z to 2026-12-15T15:18:28.084Z, HTTP 200, SHA-256 fce4a85cb5dd714eaaa243754f7e09943d03c512c1210a45ddbec1dcc335c94d
+Page 2: 2026-12-15T15:18:28.090Z to 2026-12-15T15:18:28.466Z, HTTP 200, SHA-256 a1b46797842dbccf02dc822939378f121339853dbbd49a6735783b32ca3f6168
+Page 3: 2026-12-15T15:18:28.481Z to 2026-12-15T15:18:28.765Z, HTTP 200, SHA-256 cc5c891203861394d18cd03d120b01cde9a802dab98254c99c43441393ed8097
+Private snapshot SHA-256 (uncompressed): 2f0c6eea502bde343002ff48c84fd80a61b55e4e32df6dacd8e35fa475a40e9c
