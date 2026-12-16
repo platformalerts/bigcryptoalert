@@ -1,0 +1,23 @@
+Platform Alerts | X following list observation
+Evidence ID: 210311279_FOLLOW_coinmarketcap_microbombastic_a7829d61cf5c
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @coinmarketcap (ID 2260491445) https://x.com/coinmarketcap
+Target: @microbombastic (ID 1684649925303308288) https://x.com/microbombastic
+X account fields (JSON extract): {"id":"1684649925303308288","name":"Micro Bombastic","username":"microbombastic"}
+Observed at (UTC): 2026-12-16T21:03:11.279Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 601
+Legacy username list only. File modification time (UTC): 2026-12-15T10:20:11Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): f2ded290bdbb321ead8acb35efade1c659148721723bf25a3aa14efdd784141d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 602
+GET https://api.twitter.com/2/users/2260491445/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T21:03:10.955Z to 2026-12-16T21:03:11.279Z, HTTP 200, SHA-256 ff25a2645c157f1fdc97eeaa7bf16402fa3b6248b01549db03a5616e2d625299
+Private snapshot SHA-256 (uncompressed): ae37fec47bca8792f73fec719378ed8d9163975718d91ac5fa0761991544661e
