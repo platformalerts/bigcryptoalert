@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 155010457_FOLLOW_horizenlabs_davidwachsman_d539220c3585
+Change: FOLLOW (inferred from account IDs)
+Source: @horizenlabs (ID 1056118211543031808) https://x.com/horizenlabs
+Target: @davidwachsman (ID 169143907) https://x.com/davidwachsman
+X account fields (JSON extract): {"id":"169143907","name":"David Wachsman","username":"davidwachsman"}
+Observed at (UTC): 2026-12-16T15:50:10.457Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 80
+GET https://api.twitter.com/2/users/1056118211543031808/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T13:18:13.605Z to 2026-12-15T13:18:13.859Z, HTTP 200, SHA-256 e8087f9d3b69d1532e1139a33e3a93cc431eb76947fdb4e4c07ffea3e9a71418
+Private snapshot SHA-256 (uncompressed): 971725ada397cf0de1f1fa6bbb1e85dd8356e6cbb6c744037e90e96d61d767ab
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 81
+GET https://api.twitter.com/2/users/1056118211543031808/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T15:50:10.211Z to 2026-12-16T15:50:10.457Z, HTTP 200, SHA-256 83003b718e056f8fbe5cf0a2278fd84d3d08aaa4c2816e6bd03b6f92b13c250e
+Private snapshot SHA-256 (uncompressed): a3bf8dd2e3f193f4b864bdb392a790ceaf6d7b3fcd5df9f524f984337fc79928
