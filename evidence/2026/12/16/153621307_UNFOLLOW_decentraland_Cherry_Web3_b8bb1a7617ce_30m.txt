@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 153621307_UNFOLLOW_decentraland_Cherry_Web3_b8bb1a7617ce.txt
+Original SHA-256: ff156020dc5f199c71bf668ad335e6bd3cf7f5f8c648066cc0fe5c9c7410e3a4
+Change: UNFOLLOW @decentraland (ID 3291830170) -> @Cherry_Web3 (ID 1594083792607551489)
+Original observation (UTC): 2026-12-16T15:36:21.307Z
+Verified at (UTC): 2026-12-16T16:06:30.389Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-16T15:36:26.697Z
+Profile response SHA-256: eefd8f71b1b7bfee02d6435053931002547c059988ecfece3fcadf02120a25d9
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3588
+GET https://api.twitter.com/2/users/3291830170/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T16:06:28.831Z to 2026-12-16T16:06:29.259Z, HTTP 200, SHA-256 2bae30cfafdf3ff13160b89245acaefb3d531cf0ed793b0212513bfb6746f794
+Page 2: 2026-12-16T16:06:29.265Z to 2026-12-16T16:06:29.650Z, HTTP 200, SHA-256 89d36c62ab29c1f70772793dab738b784fad29e5634d14c948b08dc86016b7e3
+Page 3: 2026-12-16T16:06:29.660Z to 2026-12-16T16:06:30.069Z, HTTP 200, SHA-256 81d1fd9a50a7a463b974ab7e89aa73c108546465c3f86890c403389f03488828
+Page 4: 2026-12-16T16:06:30.074Z to 2026-12-16T16:06:30.389Z, HTTP 200, SHA-256 3abd78a1906e56e17600684eef92e38358e37adc8ff82432fd6a4143ecaef800
+Private snapshot SHA-256 (uncompressed): 00c98ae27824c4a0072e712d12327fb6d598430ae7d156079df9916c09165894
