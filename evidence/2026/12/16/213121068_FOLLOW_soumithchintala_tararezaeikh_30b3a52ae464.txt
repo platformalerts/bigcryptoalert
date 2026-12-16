@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 213121068_FOLLOW_soumithchintala_tararezaeikh_30b3a52ae464
+Change: FOLLOW (inferred from account IDs)
+Source: @soumithchintala (ID 70831441) https://x.com/soumithchintala
+Target: @tararezaeikh (ID 1668456802998943745) https://x.com/tararezaeikh
+X account fields (JSON extract): {"id":"1668456802998943745","name":"Tara Rezaei","username":"tararezaeikh"}
+Observed at (UTC): 2026-12-16T21:31:21.068Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1408
+GET https://api.twitter.com/2/users/70831441/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T15:12:09.849Z to 2026-12-16T15:12:10.327Z, HTTP 200, SHA-256 e8df9ad4bf3602eb4cc9afbb2fec02109587df42c9dd03b7b5d7415ace87a7ef
+Page 2: 2026-12-16T15:12:10.333Z to 2026-12-16T15:12:10.619Z, HTTP 200, SHA-256 c1209a4031b719549b4c065d3ef5d1fd4c183154e7caaf2b50dc5292d783f56a
+Private snapshot SHA-256 (uncompressed): 9600f348ceb51800d97685017457032f160d604da16a84bbc20bb5f323299419
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1409
+GET https://api.twitter.com/2/users/70831441/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T21:31:20.298Z to 2026-12-16T21:31:20.775Z, HTTP 200, SHA-256 e89374d4665a892e98035d1c2fced824327b59fa58c1c1d54f1fc7450359f094
+Page 2: 2026-12-16T21:31:20.777Z to 2026-12-16T21:31:21.068Z, HTTP 200, SHA-256 9b2b974c2df6bb3a453c95f2cbdb86ee7e9c80a753bd1fbd12818048e2ccb19a
+Private snapshot SHA-256 (uncompressed): ad02b0ecc05bcda5f5d65fee40de97ddb4ff501cfc7a60d0fe7c4e0665b17d11
