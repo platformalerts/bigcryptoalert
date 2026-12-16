@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 224715686_FOLLOW_ltcfoundation_cantontools_4c6602699b5b
+Change: FOLLOW (inferred from account IDs)
+Source: @ltcfoundation (ID 1656328279) https://x.com/ltcfoundation
+Target: @cantontools (ID 2035021133121298432) https://x.com/cantontools
+X account fields (JSON extract): {"id":"2035021133121298432","name":"CCTools","username":"cantontools"}
+Observed at (UTC): 2026-12-16T22:47:15.686Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 367
+GET https://api.twitter.com/2/users/1656328279/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T04:06:04.758Z to 2026-12-16T04:06:05.169Z, HTTP 200, SHA-256 8135247d667da17df6e45600c2689c95c1534a9c5de5b427d0890732e956978c
+Private snapshot SHA-256 (uncompressed): 54d3a7741f3a92d1321ce87ad156eeff1ccbf01b8fac2519b9a3c2a4709e523c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 370
+GET https://api.twitter.com/2/users/1656328279/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T22:47:15.399Z to 2026-12-16T22:47:15.686Z, HTTP 200, SHA-256 ccacb69feb19a26dd38d637f5dd26048cd2c1c58557bec2d2b4b032e28d2bc03
+Private snapshot SHA-256 (uncompressed): bce87c863d69eceaa3239af93cba0873bc6000be11fd28e5c1b93693d0dd4f7e
