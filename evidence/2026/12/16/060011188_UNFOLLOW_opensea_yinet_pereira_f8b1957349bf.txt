@@ -1,0 +1,25 @@
+Platform Alerts | X following list observation
+Evidence ID: 060011188_UNFOLLOW_opensea_yinet_pereira_f8b1957349bf
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @opensea (ID 946213559213555712) https://x.com/opensea
+Target: @yinet_pereira (ID unknown) https://x.com/yinet_pereira
+Observed at (UTC): 2026-12-16T06:00:11.188Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3993
+Legacy username list only. File modification time (UTC): 2026-12-15T11:35:20Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 12617b0595d6b27fbc57631c34e67eba37b5e785b5ad2bba6b44e4e59fa714f5
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3991
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T06:00:09.128Z to 2026-12-16T06:00:09.576Z, HTTP 200, SHA-256 555fe4d60f0f416e0e9a53e08b74f6b2e21183715c27dcec7d5cca7ff1c36654
+Page 2: 2026-12-16T06:00:09.584Z to 2026-12-16T06:00:10.003Z, HTTP 200, SHA-256 d4b6f1ec663f90387e1fdbbb5c493641751d4fb10887e2dde7802da4e49648ba
+Page 3: 2026-12-16T06:00:10.011Z to 2026-12-16T06:00:10.825Z, HTTP 200, SHA-256 0ac18a4372787e866ac66edb97abc2ff0e748553beee2855d9ade5d0ce1be0ca
+Page 4: 2026-12-16T06:00:10.833Z to 2026-12-16T06:00:11.188Z, HTTP 200, SHA-256 d6537ca929491499bfd754cd2a2281419239f8012e3f27a7fa41c836fe7b7320
+Private snapshot SHA-256 (uncompressed): 8bebe3dd7f7cf65ffe17cee5ec35183a26fdc729cfa7fb65863d04174a2fdafd
