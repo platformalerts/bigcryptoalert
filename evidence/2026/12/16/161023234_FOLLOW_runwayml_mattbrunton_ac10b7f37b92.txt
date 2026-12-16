@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 161023234_FOLLOW_runwayml_mattbrunton_ac10b7f37b92
+Change: FOLLOW (inferred from account IDs)
+Source: @runwayml (ID 1001114465692200960) https://x.com/runwayml
+Target: @mattbrunton (ID 14744658) https://x.com/mattbrunton
+X account fields (JSON extract): {"id":"14744658","name":"Matt Brunton","username":"mattbrunton"}
+Observed at (UTC): 2026-12-16T16:10:23.234Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 362
+GET https://api.twitter.com/2/users/1001114465692200960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T10:20:12.362Z to 2026-12-16T10:20:12.612Z, HTTP 200, SHA-256 21f83ea359a52ea973324ad5926edfb6bac89a885a34b3882017e1fd6b4771fd
+Private snapshot SHA-256 (uncompressed): a3d226dce4dd7ebc05d5257d50c7f8eb215a79545c20578e1968c71674f173d0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 363
+GET https://api.twitter.com/2/users/1001114465692200960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T16:10:22.936Z to 2026-12-16T16:10:23.234Z, HTTP 200, SHA-256 5d03a2cecf359897a7b4c5ac7f7862fa7166e79d6b37031d65abbbc60466cbf8
+Private snapshot SHA-256 (uncompressed): 3c25ce4efd7b8e6a494a123ceecfe9ed1003c9c3026e31360805f100289ade87
