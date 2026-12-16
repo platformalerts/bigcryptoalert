@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090916822_FOLLOW_julien_c_matthew_d_white_523328c6d6e4.txt
+Original SHA-256: a52f005307038af22dc3168dfec5d75a85232bec9a3fb0c879b62a864e7cd7a9
+Change: FOLLOW @julien_c (ID 16141659) -> @matthew_d_white (ID 2375883943)
+Original observation (UTC): 2026-12-16T09:09:16.822Z
+Verified at (UTC): 2026-12-16T09:39:23.460Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T09:32:49.810Z
+Profile response SHA-256: 6b305cc9a80d9aa5326ac461911257f29feee0df018725dc1f4d8add0433a1cf
+Latest visible post (UTC): 2026-12-16T07:27:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1270
+GET https://api.twitter.com/2/users/16141659/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T09:39:22.854Z to 2026-12-16T09:39:23.205Z, HTTP 200, SHA-256 bcb1dd29e19c0aab64bd33fcbd795cceb11569d57b6e6185b130c6012ff26129
+Page 2: 2026-12-16T09:39:23.209Z to 2026-12-16T09:39:23.460Z, HTTP 200, SHA-256 d0ec92996a1044497ffb497aa627fcdf62f5449207a62bf8ce97bf9167bc93bb
+Private snapshot SHA-256 (uncompressed): 300e52f16b4d9f227073ab08ec833ff868a6cffec912b1590f7fd7f6d0bc6bc2
