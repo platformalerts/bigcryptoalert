@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 103913151_FOLLOW_metamask_DarkoMatrix_05f7fc646a29.txt
+Original SHA-256: d018567886c7631fdb752261cb56e63ac27723aa21ebcadf29788ce89d65c4eb
+Change: FOLLOW @metamask (ID 3278906401) -> @DarkoMatrix (ID 1727041639343157248)
+Original observation (UTC): 2026-12-16T10:39:13.151Z
+Verified at (UTC): 2026-12-16T11:09:16.266Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T10:39:21.041Z
+Profile response SHA-256: 2b3c48cbf638a0555d021aa2fca5f3d8f65686908c7ec3a2961fed336e2a9106
+Latest visible post (UTC): 2026-12-16T10:31:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 617
+GET https://api.twitter.com/2/users/3278906401/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T11:09:15.866Z to 2026-12-16T11:09:16.266Z, HTTP 200, SHA-256 dfe85d7bd87cf7ee32adcd90ebc804cbbff74edc9ac98561ad327e5f9eb79502
+Private snapshot SHA-256 (uncompressed): e8d5bd30048813f20e2f9dd833296bace34094cbee2e9715f70ac5171e98520c
