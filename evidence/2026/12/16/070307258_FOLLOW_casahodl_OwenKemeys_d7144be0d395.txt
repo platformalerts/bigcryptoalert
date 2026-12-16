@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 070307258_FOLLOW_casahodl_OwenKemeys_d7144be0d395
+Change: FOLLOW (inferred from account IDs)
+Source: @casahodl (ID 789180648472797188) https://x.com/casahodl
+Target: @OwenKemeys (ID 2170977474) https://x.com/OwenKemeys
+X account fields (JSON extract): {"id":"2170977474","name":"Owen Kemeys","username":"OwenKemeys"}
+Observed at (UTC): 2026-12-16T07:03:07.258Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 474
+GET https://api.twitter.com/2/users/789180648472797188/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T16:09:15.177Z to 2026-12-15T16:09:15.478Z, HTTP 200, SHA-256 ade1d4c345e4fe82e45218eeef726defa02201a866cd2bb5ea254a1f2576e69a
+Private snapshot SHA-256 (uncompressed): 6b512212cd73ab2a67093c404f823ea3ea0e5816c7ac641c83e2e8d6a2c83b1c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 476
+GET https://api.twitter.com/2/users/789180648472797188/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T07:03:06.956Z to 2026-12-16T07:03:07.258Z, HTTP 200, SHA-256 fda34f287f5ebd7c44a968926cf3816b09d3b023d2508053cdd9ce1c97919f2f
+Private snapshot SHA-256 (uncompressed): 93a2c94a8786c0c4f85442cc2ddd91b90b3e92f642922e06091860d8c418e845
