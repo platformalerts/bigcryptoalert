@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 205618936_FOLLOW_apecoin_ApeNames_d62de9d35910.txt
+Original SHA-256: fa6db39f22ab1f40bb8a9193128abf273039fa99eb988854d232e202e58b7598
+Change: FOLLOW @apecoin (ID 1489018530511175681) -> @ApeNames (ID 1807173961207431168)
+Original observation (UTC): 2026-12-16T20:56:18.936Z
+Verified at (UTC): 2026-12-16T21:26:20.325Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T20:56:24.523Z
+Profile response SHA-256: 9927fd72a8692a18fff9bd1f82424b56ed34fd77b4e9603c51c467654359dc73
+Latest visible post (UTC): 2026-12-16T17:01:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 108
+GET https://api.twitter.com/2/users/1489018530511175681/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T21:26:20.085Z to 2026-12-16T21:26:20.325Z, HTTP 200, SHA-256 a6e2b62184c40cf66363e7c46d731a20b50684c0eb2b5d8de2e60d0cd95f0a15
+Private snapshot SHA-256 (uncompressed): 8bc72a240541c6097914492b862f58f2f20cfeceadac455f61140f5e9721a954
