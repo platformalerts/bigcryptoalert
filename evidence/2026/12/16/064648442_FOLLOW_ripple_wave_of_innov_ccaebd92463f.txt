@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 064648442_FOLLOW_ripple_wave_of_innov_ccaebd92463f
+Change: FOLLOW (inferred from account IDs)
+Source: @ripple (ID 1051053836) https://x.com/ripple
+Target: @wave_of_innov (ID 1681636178095902721) https://x.com/wave_of_innov
+X account fields (JSON extract): {"id":"1681636178095902721","name":"Wave of Innovation","username":"wave_of_innov"}
+Observed at (UTC): 2026-12-16T06:46:48.442Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1019
+GET https://api.twitter.com/2/users/1051053836/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T19:00:22.700Z to 2026-12-15T19:00:23.120Z, HTTP 200, SHA-256 f3e2abeceafae515ec9c1d8ee20b41fb84d5db8cf19fa2713f93df959aeb4363
+Page 2: 2026-12-15T19:00:23.125Z to 2026-12-15T19:00:23.364Z, HTTP 200, SHA-256 e4b46f666b41dd56a709ad31bbda6c677f7ace0014a3304957ef400e092328ca
+Private snapshot SHA-256 (uncompressed): 45e72a41f2b0840f286985c817583f1731d22f17193d72964eef231b466fcec6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1020
+GET https://api.twitter.com/2/users/1051053836/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T06:46:47.855Z to 2026-12-16T06:46:48.221Z, HTTP 200, SHA-256 a07998b2f04d09eac64072e2d45a86fb4e96c9755f770475cece44b370ac18c2
+Page 2: 2026-12-16T06:46:48.224Z to 2026-12-16T06:46:48.442Z, HTTP 200, SHA-256 730f59240a2fa9897114b5c4c5979a73088b3c8274adb2de3a3047e1b12fa4a7
+Private snapshot SHA-256 (uncompressed): 1cbb93a6e24a41ac5f1612c4355145de2f895b352a5472ecd0af0bd0df37acbb
