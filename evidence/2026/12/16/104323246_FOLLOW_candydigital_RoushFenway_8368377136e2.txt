@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 104323246_FOLLOW_candydigital_RoushFenway_8368377136e2
+Change: FOLLOW (inferred from usernames only, provisional)
+Source: @candydigital (ID 3752066973) https://x.com/candydigital
+Target: @RoushFenway (ID 47384430) https://x.com/RoushFenway
+X account fields (JSON extract): {"id":"47384430","name":"Roush Fenway Racing","username":"RoushFenway"}
+Observed at (UTC): 2026-12-16T10:43:23.246Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1044
+Legacy username list only. File modification time (UTC): 2026-12-15T09:58:13Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): a2a128d71d4d24005adfa10322eb959b714cbb4cd70b8bac89b52de5bd97b6fe
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1044
+GET https://api.twitter.com/2/users/3752066973/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T10:43:22.638Z to 2026-12-16T10:43:23.011Z, HTTP 200, SHA-256 d9a6155c0a2fd95a61ceecab76e3d2c1654e9849ea34e2fcddc55bb6fd6e08ed
+Page 2: 2026-12-16T10:43:23.015Z to 2026-12-16T10:43:23.246Z, HTTP 200, SHA-256 168277490e865009b7557c95adac9e9d4325f22c0f1593c4893a2f5631e0bf50
+Private snapshot SHA-256 (uncompressed): ddc740be55ac37acdb6ee095caa34cdf1c7097fafd8eeb4f0f212a8ac485c7ea
