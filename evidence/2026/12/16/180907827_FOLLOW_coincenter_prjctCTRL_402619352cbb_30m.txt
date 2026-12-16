@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 180907827_FOLLOW_coincenter_prjctCTRL_402619352cbb.txt
+Original SHA-256: 29bd39de02a26b2da3f8caeb8572818174bed86e98d0f9ba3d1aa3ab643df1f6
+Change: FOLLOW @coincenter (ID 2601630428) -> @prjctCTRL (ID 2118017465405911040)
+Original observation (UTC): 2026-12-16T18:09:07.827Z
+Verified at (UTC): 2026-12-16T18:39:16.045Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T18:09:17.400Z
+Profile response SHA-256: dd47a8f8f5ffe252fd03780ac0f3e5103f7d748b3cae910eb87c313589b00f88
+Latest visible post (UTC): 2026-12-16T17:32:42Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 11
+GET https://api.twitter.com/2/users/2601630428/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T18:39:15.845Z to 2026-12-16T18:39:16.045Z, HTTP 200, SHA-256 71483ca910e30d073d9696ff743e5a28c22f3b1c2895b74d930525a3e494e584
+Private snapshot SHA-256 (uncompressed): 7112cb595339412c7def310fbca4d1f909d6360693f08cbc8d76f610c133e95e
