@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 153906534_UNFOLLOW_mansourtarek__picklerick_69_c3942aa0cefb.txt
+Original SHA-256: 5eef4492683141e120fcabac492fc10ab9c8488d263b0db4e7c7bb2b0deffaed
+Change: UNFOLLOW @mansourtarek_ (ID 1362103982089531392) -> @picklerick_69 (ID unknown)
+Original observation (UTC): 2026-12-16T15:39:06.534Z
+Verified at (UTC): 2026-12-16T16:09:13.223Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+Provisional comparison by username only. A rename may change the result.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T15:39:09.358Z
+Profile response SHA-256: f550578bfc9aee7e67066400d8ab48b64cc8a8791f2547a9da494f8ead7b2da1
+X profile lookup: resource-not-found. Permanent deletion is not established.
+Only the previous username was available. A handle change is possible.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2457
+GET https://api.twitter.com/2/users/1362103982089531392/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T16:09:11.845Z to 2026-12-16T16:09:12.343Z, HTTP 200, SHA-256 c355d7a5da49c77289bd67f7fc24924c5fc91b67f49a07beabd3a07302dd0d56
+Page 2: 2026-12-16T16:09:12.347Z to 2026-12-16T16:09:12.916Z, HTTP 200, SHA-256 86c9888d1c729cfc70fe0cb2f30e1d3538d116f40db542d51c1b70d50f50e74a
+Page 3: 2026-12-16T16:09:12.921Z to 2026-12-16T16:09:13.223Z, HTTP 200, SHA-256 665ec6fc76b9948de7ecde01b7f21b7a603d128694ca49aa4c92d481eedff1b4
+Private snapshot SHA-256 (uncompressed): f69a62f3470815240c9424b29456e7a50c9ca5c00696ae2b16a27be71a11f919
