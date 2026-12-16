@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 213121068_FOLLOW_soumithchintala_tararezaeikh_30b3a52ae464.txt
+Original SHA-256: 525c6f7f518a2beae812cc2aa1dcb8ac445723a3044373e2c500044232b612b5
+Change: FOLLOW @soumithchintala (ID 70831441) -> @tararezaeikh (ID 1668456802998943745)
+Original observation (UTC): 2026-12-16T21:31:21.068Z
+Verified at (UTC): 2026-12-16T22:01:25.750Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T21:31:22.062Z
+Profile response SHA-256: cc9862374c4c7ba0c091f7ccbfd989ce14e9e8d07eda1749543ce43f828834f5
+Latest visible post (UTC): 2026-12-16T09:55:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1409
+GET https://api.twitter.com/2/users/70831441/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T22:01:24.853Z to 2026-12-16T22:01:25.462Z, HTTP 200, SHA-256 e89374d4665a892e98035d1c2fced824327b59fa58c1c1d54f1fc7450359f094
+Page 2: 2026-12-16T22:01:25.465Z to 2026-12-16T22:01:25.750Z, HTTP 200, SHA-256 9b2b974c2df6bb3a453c95f2cbdb86ee7e9c80a753bd1fbd12818048e2ccb19a
+Private snapshot SHA-256 (uncompressed): 41b38335e91cad21ec2d92537b4e3c73edb0c63470fb712646a8dc6e553fc2ff
