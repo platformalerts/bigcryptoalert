@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 222514522_FOLLOW_emostaque_azakhary_5462613bb2c7
+Change: FOLLOW (inferred from account IDs)
+Source: @emostaque (ID 407800233) https://x.com/emostaque
+Target: @azakhary (ID 16789314) https://x.com/azakhary
+X account fields (JSON extract): {"id":"16789314","name":"Avetis","username":"azakhary"}
+Observed at (UTC): 2026-12-16T22:25:14.522Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 558
+GET https://api.twitter.com/2/users/407800233/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T12:36:10.969Z to 2026-12-16T12:36:11.272Z, HTTP 200, SHA-256 74ad90d7d884eef27ee00f0ae25ed3b7da8b36a03a233c0e306bea8b62d7dac1
+Private snapshot SHA-256 (uncompressed): e445f7af7f5af1bb3d317f4b22f19c6ad7dd4f17b603d7f75a6714f55538ef31
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 560
+GET https://api.twitter.com/2/users/407800233/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T22:25:14.228Z to 2026-12-16T22:25:14.522Z, HTTP 200, SHA-256 e3bbabedb9c5497f526705551e79367f7f557613e1986802dbde3215d908aa93
+Private snapshot SHA-256 (uncompressed): 319243f51a969961451664bfae989ce008dcb04ec385fcb22433c75074725669
