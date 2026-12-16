@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 224715686_FOLLOW_ltcfoundation_montymetzger_a780b98acb6a.txt
+Original SHA-256: 4ead01e5d69f39f6e274100b8f053dacdd9ee89fbd7e0e9b93c104df2b759df8
+Change: FOLLOW @ltcfoundation (ID 1656328279) -> @montymetzger (ID 10866802)
+Original observation (UTC): 2026-12-16T22:47:15.686Z
+Verified at (UTC): 2026-12-16T23:17:18.100Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T22:47:23.820Z
+Profile response SHA-256: 0f4fe68c91d26e26139e648a876bea6f685b17e13327bafeb3d58de9ca582cd6
+Latest visible post (UTC): 2026-12-16T21:50:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 370
+GET https://api.twitter.com/2/users/1656328279/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T23:17:17.850Z to 2026-12-16T23:17:18.100Z, HTTP 200, SHA-256 ccacb69feb19a26dd38d637f5dd26048cd2c1c58557bec2d2b4b032e28d2bc03
+Private snapshot SHA-256 (uncompressed): a32f232700f237e2464b8ea93a26b1ff5fcfde8817732eb8375f940e8b092177
