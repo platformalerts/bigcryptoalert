@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 025547829_FOLLOW_raoulgmi_theapplianceg_cf3c1328fc03
+Change: FOLLOW (inferred from account IDs)
+Source: @raoulgmi (ID 2453385626) https://x.com/raoulgmi
+Target: @theapplianceg (ID 2125942246205804544) https://x.com/theapplianceg
+X account fields (JSON extract): {"id":"2125942246205804544","name":"The Appliance Guy","username":"theapplianceg"}
+Observed at (UTC): 2026-12-16T02:55:47.829Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1796
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T21:38:11.899Z to 2026-12-15T21:38:12.334Z, HTTP 200, SHA-256 e4d0cbead9b2258266d6a7766a846c2f3a2cd60c518a7e4bf98d16cf2b07ed15
+Page 2: 2026-12-15T21:38:12.340Z to 2026-12-15T21:38:12.824Z, HTTP 200, SHA-256 f1dd330c741133255705cab793675e4b5298c31611422b9db15ea104009da405
+Private snapshot SHA-256 (uncompressed): 9adc6c04098ab371b23821a3640111e464769ffc86d7b4f6335d0b8e39d18078
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1797
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T02:55:47.017Z to 2026-12-16T02:55:47.468Z, HTTP 200, SHA-256 a2d623e9704b22ec29a8253c24f549b7d091fc09fd30edf23acf00194cc1db85
+Page 2: 2026-12-16T02:55:47.473Z to 2026-12-16T02:55:47.829Z, HTTP 200, SHA-256 07694916aa96f8bf2682d3fc927b9eb4c8d7e978117a394965092ef22a25ef26
+Private snapshot SHA-256 (uncompressed): 7f3870e3be702330659b4c5bf316a16e5baffe9f885ab7814584a24597294c19
