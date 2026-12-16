@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 123916315_FOLLOW_jerrybrito_theapplianceg_a59ee75afdb5
+Change: FOLLOW (inferred from account IDs)
+Source: @jerrybrito (ID 794532) https://x.com/jerrybrito
+Target: @theapplianceg (ID 2125942246205804544) https://x.com/theapplianceg
+X account fields (JSON extract): {"id":"2125942246205804544","name":"The Appliance Guy","username":"theapplianceg"}
+Observed at (UTC): 2026-12-16T12:39:16.315Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 794
+GET https://api.twitter.com/2/users/794532/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T21:33:16.861Z to 2026-12-15T21:33:17.244Z, HTTP 200, SHA-256 2b5dde6d04e3988120f6f1962b4586ff14bed45e6cd87eb54d8b42fdfe759eba
+Private snapshot SHA-256 (uncompressed): 7d53a7d15ee26d8be15250aac9ffad4894f53534fafd7e7d59c1293808218fd0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 795
+GET https://api.twitter.com/2/users/794532/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T12:39:15.953Z to 2026-12-16T12:39:16.315Z, HTTP 200, SHA-256 b96b74cf9660d27dee826f5b8f3ea60d1ed2ee2899aadb7d2777f95e39c840fd
+Private snapshot SHA-256 (uncompressed): 9b9e298753f849c962ed6e035c0feb7f3cdb76ac4c96506cc81d76db657af461
