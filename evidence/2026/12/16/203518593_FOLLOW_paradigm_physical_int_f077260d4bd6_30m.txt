@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 203518593_FOLLOW_paradigm_physical_int_f077260d4bd6.txt
+Original SHA-256: 580c957893c9b4decb080b3043f22b9c4b6fa3ac33ac68dbf6fe9b0a63e36ed1
+Change: FOLLOW @paradigm (ID 166765173) -> @physical_int (ID 1767285662087348224)
+Original observation (UTC): 2026-12-16T20:35:18.593Z
+Verified at (UTC): 2026-12-16T21:05:28.197Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T20:35:22.805Z
+Profile response SHA-256: 31797d3a5bf5da6f046fd7f49d9219d971ac5ab2a877ecb987269aa017ef818f
+Latest visible post (UTC): 2026-12-16T20:14:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 158
+GET https://api.twitter.com/2/users/166765173/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T21:05:27.951Z to 2026-12-16T21:05:28.197Z, HTTP 200, SHA-256 1990f57ebdfc35fb3b05800eccd7fb79118372074007832d4ba261a813980a26
+Private snapshot SHA-256 (uncompressed): e186eaa8aa6925645ee1e58f0ca2fe75abe7a84099d71e636069e8f426452384
