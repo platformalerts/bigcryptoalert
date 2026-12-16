@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 203518593_FOLLOW_paradigm_lachygroom_632cc939f3f8.txt
+Original SHA-256: 28ba395745d384aaa897d4485a9f4d6045fdfaa9cf8f5cd51a32f5f88919b1e6
+Change: FOLLOW @paradigm (ID 166765173) -> @lachygroom (ID 14647871)
+Original observation (UTC): 2026-12-16T20:35:18.593Z
+Verified at (UTC): 2026-12-16T21:05:28.197Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T20:35:22.514Z
+Profile response SHA-256: ce1559c3a8d233a3eac90f2ebd33cf534ff0c771b20f0ff96b2964575fbf8c08
+Latest visible post (UTC): 2026-12-16T16:49:54Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 158
+GET https://api.twitter.com/2/users/166765173/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T21:05:27.951Z to 2026-12-16T21:05:28.197Z, HTTP 200, SHA-256 1990f57ebdfc35fb3b05800eccd7fb79118372074007832d4ba261a813980a26
+Private snapshot SHA-256 (uncompressed): e186eaa8aa6925645ee1e58f0ca2fe75abe7a84099d71e636069e8f426452384
