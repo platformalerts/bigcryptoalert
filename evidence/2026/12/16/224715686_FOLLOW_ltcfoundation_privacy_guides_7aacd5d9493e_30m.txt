@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 224715686_FOLLOW_ltcfoundation_privacy_guides_7aacd5d9493e.txt
+Original SHA-256: 85206c7f878b653187a7252d947af7401ae8333b1f9c137495d9c371839bd312
+Change: FOLLOW @ltcfoundation (ID 1656328279) -> @privacy_guides (ID 1389405287140843522)
+Original observation (UTC): 2026-12-16T22:47:15.686Z
+Verified at (UTC): 2026-12-16T23:17:18.100Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T22:47:24.026Z
+Profile response SHA-256: ceb31d74cafc6154698161755d83c3ae48c0dae5bffef869b3de2676c2c94ea4
+Latest visible post (UTC): 2026-12-16T18:56:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 370
+GET https://api.twitter.com/2/users/1656328279/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T23:17:17.850Z to 2026-12-16T23:17:18.100Z, HTTP 200, SHA-256 ccacb69feb19a26dd38d637f5dd26048cd2c1c58557bec2d2b4b032e28d2bc03
+Private snapshot SHA-256 (uncompressed): a32f232700f237e2464b8ea93a26b1ff5fcfde8817732eb8375f940e8b092177
