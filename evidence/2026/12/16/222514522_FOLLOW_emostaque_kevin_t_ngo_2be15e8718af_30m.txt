@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222514522_FOLLOW_emostaque_kevin_t_ngo_2be15e8718af.txt
+Original SHA-256: 529e3788ad9e34905541f935c168f1403f0ae19daa2bd401097a99b3bb9a690c
+Change: FOLLOW @emostaque (ID 407800233) -> @kevin_t_ngo (ID 2015189315492478976)
+Original observation (UTC): 2026-12-16T22:25:14.522Z
+Verified at (UTC): 2026-12-16T22:55:19.462Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T22:25:26.644Z
+Profile response SHA-256: e8be539e759ef9dd5eb3cb41c6dafdc56ac9a6d2b0364639d6d926e671e27779
+Latest visible post (UTC): 2026-12-16T22:08:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 560
+GET https://api.twitter.com/2/users/407800233/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T22:55:19.161Z to 2026-12-16T22:55:19.462Z, HTTP 200, SHA-256 e3bbabedb9c5497f526705551e79367f7f557613e1986802dbde3215d908aa93
+Private snapshot SHA-256 (uncompressed): 9967b3a962ebdd0c26b8308de6349fa5535f3d3535078d3398d4be77217eed81
