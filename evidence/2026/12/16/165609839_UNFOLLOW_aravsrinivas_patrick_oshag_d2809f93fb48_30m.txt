@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 165609839_UNFOLLOW_aravsrinivas_patrick_oshag_d2809f93fb48.txt
+Original SHA-256: 3082557051123e78cfb4cf1be8ed23fdf70710cc44899ec4115c0f42154ac43e
+Change: UNFOLLOW @aravsrinivas (ID 759894532649545732) -> @patrick_oshag (ID 1528558014)
+Original observation (UTC): 2026-12-16T16:56:09.839Z
+Verified at (UTC): 2026-12-16T17:26:18.554Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T16:56:20.600Z
+Profile response SHA-256: be312de3124ed666b930f48b9f2ffcd78ba3b83e8387ab39f78500947de4e557
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1669
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T17:26:17.854Z to 2026-12-16T17:26:18.228Z, HTTP 200, SHA-256 7652d7e14f7611b5ae094043af634a6177f586de91523e6e22c726417947ed67
+Page 2: 2026-12-16T17:26:18.231Z to 2026-12-16T17:26:18.554Z, HTTP 200, SHA-256 2a3b717704b93c366732ce16a81e4c0bad6c90311b491a4d28e6899c26f3f789
+Private snapshot SHA-256 (uncompressed): 8e819e915d9b2b291aac168885f609dc44310dbe64423439b20f1e034d5046b8
