@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 054821020_FOLLOW_fehrsam_App0zai_c119c337f7b4
+Change: FOLLOW (inferred from account IDs)
+Source: @fehrsam (ID 315991624) https://x.com/fehrsam
+Target: @App0zai (ID 2093041387793240064) https://x.com/App0zai
+X account fields (JSON extract): {"id":"2093041387793240064","name":"Appozai","username":"App0zai"}
+Observed at (UTC): 2026-12-16T05:48:21.020Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2876
+GET https://api.twitter.com/2/users/315991624/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-15T21:57:04.357Z to 2026-12-15T21:57:05.021Z, HTTP 200, SHA-256 ef3b51005a83fe2e4587b281bf05e837eba7384e1395a6a97303623b262590d6
+Page 2: 2026-12-15T21:57:05.028Z to 2026-12-15T21:57:05.452Z, HTTP 200, SHA-256 49a945fd3731f0d2ec8d42cc7e482cc9315990bf42e6111e88dfdbb5f6261a47
+Page 3: 2026-12-15T21:57:05.455Z to 2026-12-15T21:57:05.854Z, HTTP 200, SHA-256 1bd924d19eaf0f63cd921ed4e7f1d11848c2ee21795d0d2afa7c24651792bc65
+Private snapshot SHA-256 (uncompressed): ca6809c0b1656218ace283f9e95caf2e650c9115008094e3402edd328c0f7129
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2877
+GET https://api.twitter.com/2/users/315991624/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T05:48:19.734Z to 2026-12-16T05:48:20.103Z, HTTP 200, SHA-256 d87c5043d433d4ca072a3453c42813ef416624cd5023469e4ce2c4c3f61331d3
+Page 2: 2026-12-16T05:48:20.109Z to 2026-12-16T05:48:20.480Z, HTTP 200, SHA-256 0e9dc065a538ff4368126c000e2e9c1e4a0fa86ad0eb1a63f0c37859f0038eeb
+Page 3: 2026-12-16T05:48:20.484Z to 2026-12-16T05:48:21.020Z, HTTP 200, SHA-256 7865f57f456837947f30db17b594a6d78c92f122201612ba5d7c39a33d1bf611
+Private snapshot SHA-256 (uncompressed): 0cd20d0bcf0b3e5a77896848490098c81fa537a9dff29aa9e34315eff1e524eb
