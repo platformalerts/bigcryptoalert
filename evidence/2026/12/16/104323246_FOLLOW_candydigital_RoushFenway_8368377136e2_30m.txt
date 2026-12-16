@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 104323246_FOLLOW_candydigital_RoushFenway_8368377136e2.txt
+Original SHA-256: c2076c9679474321ebefe9d4fa33377741376dad45d1c003c7d4c3d66b4aab03
+Change: FOLLOW @candydigital (ID 3752066973) -> @RoushFenway (ID 47384430)
+Original observation (UTC): 2026-12-16T10:43:23.246Z
+Verified at (UTC): 2026-12-16T11:13:33.619Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T10:43:30.302Z
+Profile response SHA-256: c91bd20f55716d765d9678643bb76c2701d59216dd2bf6c9a34279f88e14ccfd
+Latest visible post (UTC): 2026-12-15T19:00:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1044
+GET https://api.twitter.com/2/users/3752066973/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T11:13:32.951Z to 2026-12-16T11:13:33.384Z, HTTP 200, SHA-256 d9a6155c0a2fd95a61ceecab76e3d2c1654e9849ea34e2fcddc55bb6fd6e08ed
+Page 2: 2026-12-16T11:13:33.386Z to 2026-12-16T11:13:33.619Z, HTTP 200, SHA-256 168277490e865009b7557c95adac9e9d4325f22c0f1593c4893a2f5631e0bf50
+Private snapshot SHA-256 (uncompressed): 0edae90c73858c31666b7943820ccf35feb5b9b3d08efc0bd340411ce3bec69c
