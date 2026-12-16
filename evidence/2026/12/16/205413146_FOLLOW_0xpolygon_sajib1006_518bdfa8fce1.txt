@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 205413146_FOLLOW_0xpolygon_sajib1006_518bdfa8fce1
+Change: FOLLOW (inferred from account IDs)
+Source: @0xpolygon (ID 914738730740715521) https://x.com/0xpolygon
+Target: @sajib1006 (ID 1836788087076311040) https://x.com/sajib1006
+X account fields (JSON extract): {"id":"1836788087076311040","name":"SAJIB","username":"sajib1006"}
+Observed at (UTC): 2026-12-16T20:54:13.146Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2190
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T13:09:08.811Z to 2026-12-16T13:09:09.174Z, HTTP 200, SHA-256 c4b4ab38abb3d74ff73d35126329e159839dabaa1c17f63969a2fbff4d16a19a
+Page 2: 2026-12-16T13:09:09.181Z to 2026-12-16T13:09:09.636Z, HTTP 200, SHA-256 a1b46797842dbccf02dc822939378f121339853dbbd49a6735783b32ca3f6168
+Page 3: 2026-12-16T13:09:09.647Z to 2026-12-16T13:09:09.897Z, HTTP 200, SHA-256 cc5c891203861394d18cd03d120b01cde9a802dab98254c99c43441393ed8097
+Private snapshot SHA-256 (uncompressed): 4b425bdfd7c7869b4c53f7805a5c74b6af6b00316d5ddc4e5cd5e8b51e2c5049
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2194
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T20:54:12.007Z to 2026-12-16T20:54:12.421Z, HTTP 200, SHA-256 8474f12722bcce82747ef69f4fcd27ff4ec7fcd33e95584ff01392ed84bcb2dd
+Page 2: 2026-12-16T20:54:12.425Z to 2026-12-16T20:54:12.862Z, HTTP 200, SHA-256 aee49970ae5a560392fe0660ec77551301137b86f055667475f4404506a287ae
+Page 3: 2026-12-16T20:54:12.871Z to 2026-12-16T20:54:13.146Z, HTTP 200, SHA-256 6c39827ac39a677ad17770cf72fbb4e426fd8769b9999d7bc457493e7ec86fc0
+Private snapshot SHA-256 (uncompressed): 449b3e9c03912c55cff97ca04c693ae4fce0dceb16b223929f2a32e301945b8c
