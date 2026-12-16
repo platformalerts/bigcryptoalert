@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 060333966_FOLLOW_joshwoodward_sethforsgren_c24e5f187289
+Change: FOLLOW (inferred from account IDs)
+Source: @joshwoodward (ID 206546319) https://x.com/joshwoodward
+Target: @sethforsgren (ID 229359419) https://x.com/sethforsgren
+X account fields (JSON extract): {"id":"229359419","name":"Seth Forsgren","username":"sethforsgren"}
+Observed at (UTC): 2026-12-16T06:03:33.966Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 794
+GET https://api.twitter.com/2/users/206546319/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T01:16:33.099Z to 2026-12-16T01:16:33.405Z, HTTP 200, SHA-256 2ec674dfa14b4a2817709e3aca356dd06e17bf163cb6c1d31b42f9976f4c3137
+Private snapshot SHA-256 (uncompressed): 82576c9ecdb1fe70d588fd889a61d47933ebe220c0db136b6adc866c38225b5f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 796
+GET https://api.twitter.com/2/users/206546319/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T06:03:33.237Z to 2026-12-16T06:03:33.966Z, HTTP 200, SHA-256 60a8d90e64da823ff5e0bdbdfe64484477f77e84a7b61cdc4ddd532638625120
+Private snapshot SHA-256 (uncompressed): b9bd79b5a190f59d11cb95308c42b0a650e0cd0b2ce169859c4fe6e207b4c220
