@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 153906534_FOLLOW_mansourtarek__picklerick_98_424a94d1a597.txt
+Original SHA-256: e1e40e44260ba32f7d45dbb75afba82a98926a67507e23f8963bd4ac84dbf78c
+Change: FOLLOW @mansourtarek_ (ID 1362103982089531392) -> @picklerick_98 (ID 1257306961646809088)
+Original observation (UTC): 2026-12-16T15:39:06.534Z
+Verified at (UTC): 2026-12-16T16:09:13.223Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T15:39:09.097Z
+Profile response SHA-256: 272585a960f961a66d205f707ba78ec6fb9844baf227283d5f41d6aa271f76c6
+Latest visible post (UTC): 2026-12-16T00:38:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2457
+GET https://api.twitter.com/2/users/1362103982089531392/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T16:09:11.845Z to 2026-12-16T16:09:12.343Z, HTTP 200, SHA-256 c355d7a5da49c77289bd67f7fc24924c5fc91b67f49a07beabd3a07302dd0d56
+Page 2: 2026-12-16T16:09:12.347Z to 2026-12-16T16:09:12.916Z, HTTP 200, SHA-256 86c9888d1c729cfc70fe0cb2f30e1d3538d116f40db542d51c1b70d50f50e74a
+Page 3: 2026-12-16T16:09:12.921Z to 2026-12-16T16:09:13.223Z, HTTP 200, SHA-256 665ec6fc76b9948de7ecde01b7f21b7a603d128694ca49aa4c92d481eedff1b4
+Private snapshot SHA-256 (uncompressed): f69a62f3470815240c9424b29456e7a50c9ca5c00696ae2b16a27be71a11f919
