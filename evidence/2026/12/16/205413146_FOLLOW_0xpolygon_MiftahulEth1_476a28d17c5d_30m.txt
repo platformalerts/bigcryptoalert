@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 205413146_FOLLOW_0xpolygon_MiftahulEth1_476a28d17c5d.txt
+Original SHA-256: cd5812dd97b47396c1fc64d375100ec04fc71906e965de5ea5c690d39efd6849
+Change: FOLLOW @0xpolygon (ID 914738730740715521) -> @MiftahulEth1 (ID 1884914576149696512)
+Original observation (UTC): 2026-12-16T20:54:13.146Z
+Verified at (UTC): 2026-12-16T21:24:22.082Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T20:54:22.809Z
+Profile response SHA-256: 586ab6cf2b16c5fc68973ec085c54624d6664afb59685f81c4fd95090908486a
+Latest visible post (UTC): 2026-12-16T19:59:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2194
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T21:24:20.859Z to 2026-12-16T21:24:21.389Z, HTTP 200, SHA-256 8474f12722bcce82747ef69f4fcd27ff4ec7fcd33e95584ff01392ed84bcb2dd
+Page 2: 2026-12-16T21:24:21.392Z to 2026-12-16T21:24:21.818Z, HTTP 200, SHA-256 aee49970ae5a560392fe0660ec77551301137b86f055667475f4404506a287ae
+Page 3: 2026-12-16T21:24:21.827Z to 2026-12-16T21:24:22.082Z, HTTP 200, SHA-256 6c39827ac39a677ad17770cf72fbb4e426fd8769b9999d7bc457493e7ec86fc0
+Private snapshot SHA-256 (uncompressed): f59d09ac4458a1a5e0ec1a54548618e4bcbc1a51b8448e6888c16b50d19f5716
