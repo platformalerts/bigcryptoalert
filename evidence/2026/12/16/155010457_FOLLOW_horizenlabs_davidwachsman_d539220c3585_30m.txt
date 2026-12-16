@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 155010457_FOLLOW_horizenlabs_davidwachsman_d539220c3585.txt
+Original SHA-256: 607bf471243404f677e53b2e3ad902936fd1852e6671996b76681c1578a0d687
+Change: FOLLOW @horizenlabs (ID 1056118211543031808) -> @davidwachsman (ID 169143907)
+Original observation (UTC): 2026-12-16T15:50:10.457Z
+Verified at (UTC): 2026-12-16T16:20:16.115Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T15:50:20.008Z
+Profile response SHA-256: 4bf167cf25600d85a18432c5cc32b3b6f39208834a8910ada882fb38718e13f7
+Latest visible post (UTC): 2026-11-06T16:32:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 81
+GET https://api.twitter.com/2/users/1056118211543031808/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T16:20:15.885Z to 2026-12-16T16:20:16.115Z, HTTP 200, SHA-256 83003b718e056f8fbe5cf0a2278fd84d3d08aaa4c2816e6bd03b6f92b13c250e
+Private snapshot SHA-256 (uncompressed): 50771eb445a7e0ec75dd31e5a1ba8b757c3158a6c006a578f255dda80b932888
