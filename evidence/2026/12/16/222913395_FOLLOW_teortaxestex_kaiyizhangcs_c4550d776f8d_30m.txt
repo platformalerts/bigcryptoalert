@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222913395_FOLLOW_teortaxestex_kaiyizhangcs_c4550d776f8d.txt
+Original SHA-256: f48d7c7a14c82cc6c6fa6ffc86c8efe44eff05395c11a8540bf0bfaa7f6046d7
+Change: FOLLOW @teortaxestex (ID 192201556) -> @kaiyizhangcs (ID 2085560606166577152)
+Original observation (UTC): 2026-12-16T22:29:13.395Z
+Verified at (UTC): 2026-12-16T22:59:18.443Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T22:29:24.021Z
+Profile response SHA-256: a92d041803567223838ae7006f6baaebc10f2986cff660092e0f1c33600a9fc8
+Latest visible post (UTC): 2026-12-16T13:08:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3527
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T22:59:16.852Z to 2026-12-16T22:59:17.281Z, HTTP 200, SHA-256 b61c99cfc4e68e8ecaa921ae0fecf44fde9847ca138421b03a04a734fd9d68b7
+Page 2: 2026-12-16T22:59:17.287Z to 2026-12-16T22:59:17.715Z, HTTP 200, SHA-256 8a98a5e3acf0bbdbf2cca9acec0f2b3784c738c3b6aad9e6d8f7a9884241718f
+Page 3: 2026-12-16T22:59:17.730Z to 2026-12-16T22:59:18.137Z, HTTP 200, SHA-256 0fd2dfdc12405500d07650e5cb5050b73a603f57eea1829262754960abaa3c78
+Page 4: 2026-12-16T22:59:18.149Z to 2026-12-16T22:59:18.443Z, HTTP 200, SHA-256 31a4823e4a289911b80cf7b035aea5bda326c45d49202b7bb2e9f50a0d697c6d
+Private snapshot SHA-256 (uncompressed): cd9bc6dd046933ee37915c0f0ba25625ea4b2da26625d69acb4bf240f7b393a2
