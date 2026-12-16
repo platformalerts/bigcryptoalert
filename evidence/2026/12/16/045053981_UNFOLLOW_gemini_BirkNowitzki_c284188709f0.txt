@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 045053981_UNFOLLOW_gemini_BirkNowitzki_c284188709f0
+Change: UNFOLLOW (inferred from account IDs)
+Source: @gemini (ID 2815661158) https://x.com/gemini
+Target: @BirkNowitzki (ID 30121897) https://x.com/BirkNowitzki
+X account fields (JSON extract): {"id":"30121897","name":"Pauly B","username":"BirkNowitzki"}
+Observed at (UTC): 2026-12-16T04:50:53.981Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1726
+GET https://api.twitter.com/2/users/2815661158/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T15:20:14.419Z to 2026-12-15T15:20:14.844Z, HTTP 200, SHA-256 44d9dc96a081ab868407305a74393b83d8b53bd4932e9e27b7fb01fdf2f139eb
+Page 2: 2026-12-15T15:20:14.850Z to 2026-12-15T15:20:15.332Z, HTTP 200, SHA-256 302bc05583b15442717f5c7dfa6dada845946aecb74bb920ac1ab6db64b9e0be
+Private snapshot SHA-256 (uncompressed): d6d8a992cb2776ed60f434bc9a243b2fef3c068d6fa19942c6ea1030b7e70da5
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1725
+GET https://api.twitter.com/2/users/2815661158/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T04:50:53.192Z to 2026-12-16T04:50:53.602Z, HTTP 200, SHA-256 916a162a9c87fa179ef719c3776bcfecaf5519fd62aa7b4392a42c14f12cbd68
+Page 2: 2026-12-16T04:50:53.606Z to 2026-12-16T04:50:53.981Z, HTTP 200, SHA-256 3c095baf2c67ce0f0c69630b884cab9ac978df9ee57b30668734c7123e8162a7
+Private snapshot SHA-256 (uncompressed): 32b9b8e39f024f3fa37f8819707a4a4cdfe4471b42ac8451a8a35f0365bfb522
