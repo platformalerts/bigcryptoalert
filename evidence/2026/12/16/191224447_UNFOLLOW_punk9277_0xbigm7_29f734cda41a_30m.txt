@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 191224447_UNFOLLOW_punk9277_0xbigm7_29f734cda41a.txt
+Original SHA-256: 65077b16be67138de1453b74b0850f7905b28acc17fbe22b5d02ad9f1c0e0954
+Change: UNFOLLOW @punk9277 (ID 950486928784228352) -> @0xbigm7 (ID 1474855083988955138)
+Original observation (UTC): 2026-12-16T19:12:24.447Z
+Verified at (UTC): 2026-12-16T19:42:28.119Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-16T19:12:30.027Z
+Profile response SHA-256: 5d84c92f05b278014b111844009ae5a68b2259e90c5078654c04cbe28a97253a
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5230
+GET https://api.twitter.com/2/users/950486928784228352/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-16T19:42:25.850Z to 2026-12-16T19:42:26.199Z, HTTP 200, SHA-256 5845b1b084cb9b7c910e683ea70a1c55721f205fc4895bb964f197a49143c639
+Page 2: 2026-12-16T19:42:26.204Z to 2026-12-16T19:42:26.615Z, HTTP 200, SHA-256 e2336e136996844b75e33f60e9ce6fd0aaa1fc1c3061e7d32967f38aab961677
+Page 3: 2026-12-16T19:42:26.625Z to 2026-12-16T19:42:26.981Z, HTTP 200, SHA-256 21a32fc73748245b5bba417a1a21e3f205c6b81e3156875530713a1fd8f583c9
+Page 4: 2026-12-16T19:42:26.994Z to 2026-12-16T19:42:27.425Z, HTTP 200, SHA-256 f075659aa989a4a4f7571d8ac281a74698f307650766126e73d6569816e92d3e
+Page 5: 2026-12-16T19:42:27.436Z to 2026-12-16T19:42:27.845Z, HTTP 200, SHA-256 5d458bbea7f5541280d429580d4ae8bfd3167d7ddb5173b00c015de6c82bb1dc
+Page 6: 2026-12-16T19:42:27.857Z to 2026-12-16T19:42:28.119Z, HTTP 200, SHA-256 f9639eeffb9a7e54bbb99bc66dbf75d1b567efbd64c97bbd86f4becf50b42245
+Private snapshot SHA-256 (uncompressed): 966b28905a6a6858a6aa62275fea340cc1aa7f8ff92e45e9fd94dd6c625a0ea0
