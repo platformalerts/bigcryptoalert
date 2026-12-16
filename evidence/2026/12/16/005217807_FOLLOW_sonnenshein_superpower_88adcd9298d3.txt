@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 005217807_FOLLOW_sonnenshein_superpower_88adcd9298d3
+Change: FOLLOW (inferred from account IDs)
+Source: @sonnenshein (ID 19773268) https://x.com/sonnenshein
+Target: @superpower (ID 1113068103813005312) https://x.com/superpower
+X account fields (JSON extract): {"id":"1113068103813005312","name":"Superpower","username":"superpower"}
+Observed at (UTC): 2026-12-16T00:52:17.807Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1479
+GET https://api.twitter.com/2/users/19773268/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-15T13:15:06.434Z to 2026-12-15T13:15:06.858Z, HTTP 200, SHA-256 6237e9ef0cb09431a39761aa54081f23dd40d121f2cb1c152c80c28e3e0d0045
+Page 2: 2026-12-15T13:15:06.863Z to 2026-12-15T13:15:07.158Z, HTTP 200, SHA-256 9c3afb70ded1d756fdfad85163bfb322429adf1bd8ca6c1cb46c5ab0887bd80f
+Private snapshot SHA-256 (uncompressed): 6e676f32e2181a7c8ab7043ad4a916ddf7237f4f72ae015a29c65654e337f0ec
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1480
+GET https://api.twitter.com/2/users/19773268/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T00:52:17.142Z to 2026-12-16T00:52:17.530Z, HTTP 200, SHA-256 c02ce1ad1e10025dc3e0fcc31dc7dbb90085c4407387f567cbe06497bfac2608
+Page 2: 2026-12-16T00:52:17.535Z to 2026-12-16T00:52:17.807Z, HTTP 200, SHA-256 84500d7162f666e14db61c09dd02ff962e74c1f4c1128bcf51cfff8e39bfed5b
+Private snapshot SHA-256 (uncompressed): b3767f4098ec5072691a9436a52afa5784bba9f7e1caa354f9c9593324d15b0b
