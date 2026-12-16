@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175319612_FOLLOW_sandeepnailwal_neerajarora_f21465ec34df.txt
+Original SHA-256: baa3f55b9b32c03e004687ab144f58271f5b15897486c089abe566a9f43f1437
+Change: FOLLOW @sandeepnailwal (ID 100798845) -> @neerajarora (ID 6989452)
+Original observation (UTC): 2026-12-16T17:53:19.612Z
+Verified at (UTC): 2026-12-16T18:23:26.100Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T17:53:23.074Z
+Profile response SHA-256: 701ac3ac2725034a8501cda043654f745e099bb3df602432ba6beed8176df1f8
+Latest visible post (UTC): 2026-12-15T06:23:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4853
+GET https://api.twitter.com/2/users/100798845/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-16T18:23:24.073Z to 2026-12-16T18:23:24.525Z, HTTP 200, SHA-256 c69d66fd7775cc213c5b7c7a811de9b6726a889c020b23c55129bb62abbf86fe
+Page 2: 2026-12-16T18:23:24.527Z to 2026-12-16T18:23:24.954Z, HTTP 200, SHA-256 cda18526b78a95eb7c775b1326ae9a50ceb9ccc03b45742a8d1b5cdc7f4a34d0
+Page 3: 2026-12-16T18:23:24.958Z to 2026-12-16T18:23:25.394Z, HTTP 200, SHA-256 98ee25553f5370fa567905ff894a0358c2e1ca1da357ba5ffe9e14e8aaeee3e9
+Page 4: 2026-12-16T18:23:25.403Z to 2026-12-16T18:23:25.757Z, HTTP 200, SHA-256 aed0da799e3383d8fe5ecef8cd5712d93a34660b843aed8b569e97043e38eccb
+Page 5: 2026-12-16T18:23:25.768Z to 2026-12-16T18:23:26.100Z, HTTP 200, SHA-256 28c23656bd57a427c146c6dd83326d693974b43735700dc4024129cf9d7c572b
+Private snapshot SHA-256 (uncompressed): b676e104a803b18dde2d53012f78a718b409d1a297a2e4eb92091397c41b177c
