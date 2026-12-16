@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 180907827_FOLLOW_coincenter_prjctCTRL_402619352cbb
+Change: FOLLOW (inferred from account IDs)
+Source: @coincenter (ID 2601630428) https://x.com/coincenter
+Target: @prjctCTRL (ID 2118017465405911040) https://x.com/prjctCTRL
+X account fields (JSON extract): {"id":"2118017465405911040","name":"Project Ctrl","username":"prjctCTRL"}
+Observed at (UTC): 2026-12-16T18:09:07.827Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 10
+GET https://api.twitter.com/2/users/2601630428/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T11:46:12.531Z to 2026-12-16T11:46:12.747Z, HTTP 200, SHA-256 c04ea483abb843aff6214bb06d23fb5c2af08ff88f2db9bed4f39feb5de75953
+Private snapshot SHA-256 (uncompressed): 306548e08cdfc70ea760aeeb1877e1128f3d22fb830298a35ea552f0a00d0361
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 11
+GET https://api.twitter.com/2/users/2601630428/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T18:09:07.614Z to 2026-12-16T18:09:07.827Z, HTTP 200, SHA-256 71483ca910e30d073d9696ff743e5a28c22f3b1c2895b74d930525a3e494e584
+Private snapshot SHA-256 (uncompressed): e28550381dea3365a4078e4e88a21709ecdf976e889375631145a8d04a0c7538
