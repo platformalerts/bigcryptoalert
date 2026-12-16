@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222514522_FOLLOW_emostaque_azakhary_5462613bb2c7.txt
+Original SHA-256: 3c3ae23584839597db3307fc30f74bbb89b0ed18e75b56a8d614b22447bcd1fd
+Change: FOLLOW @emostaque (ID 407800233) -> @azakhary (ID 16789314)
+Original observation (UTC): 2026-12-16T22:25:14.522Z
+Verified at (UTC): 2026-12-16T22:55:19.462Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T22:25:26.449Z
+Profile response SHA-256: c4fa7b364ec8c8fbd84469528e9a0a35d6ecc10aaa98c64ed712fc74be7443c3
+Latest visible post (UTC): 2026-12-16T21:20:54Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 560
+GET https://api.twitter.com/2/users/407800233/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T22:55:19.161Z to 2026-12-16T22:55:19.462Z, HTTP 200, SHA-256 e3bbabedb9c5497f526705551e79367f7f557613e1986802dbde3215d908aa93
+Private snapshot SHA-256 (uncompressed): 9967b3a962ebdd0c26b8308de6349fa5535f3d3535078d3398d4be77217eed81
