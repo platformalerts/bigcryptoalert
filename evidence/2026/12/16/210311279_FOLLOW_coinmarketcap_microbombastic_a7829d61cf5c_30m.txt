@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210311279_FOLLOW_coinmarketcap_microbombastic_a7829d61cf5c.txt
+Original SHA-256: a9c198b698e2ac0b2e90b7bc2c891534b35d8cb2619832b6aa94eb93a5ba7f67
+Change: FOLLOW @coinmarketcap (ID 2260491445) -> @microbombastic (ID 1684649925303308288)
+Original observation (UTC): 2026-12-16T21:03:11.279Z
+Verified at (UTC): 2026-12-16T21:33:20.166Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T21:03:21.047Z
+Profile response SHA-256: 3b1cfbb82946fdc20f33cbce35cd9ef764bd610ecbd949780f01cf1a574149d1
+Latest visible post (UTC): 2026-12-16T14:29:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 602
+GET https://api.twitter.com/2/users/2260491445/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T21:33:19.848Z to 2026-12-16T21:33:20.166Z, HTTP 200, SHA-256 ff25a2645c157f1fdc97eeaa7bf16402fa3b6248b01549db03a5616e2d625299
+Private snapshot SHA-256 (uncompressed): 3011637d7ea83849afea1b331d015f7ca3bbbdce02e225f6d6ad6c5bb0576474
