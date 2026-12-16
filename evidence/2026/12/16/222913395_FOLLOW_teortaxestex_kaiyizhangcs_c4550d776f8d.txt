@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 222913395_FOLLOW_teortaxestex_kaiyizhangcs_c4550d776f8d
+Change: FOLLOW (inferred from account IDs)
+Source: @teortaxestex (ID 192201556) https://x.com/teortaxestex
+Target: @kaiyizhangcs (ID 2085560606166577152) https://x.com/kaiyizhangcs
+X account fields (JSON extract): {"id":"2085560606166577152","name":"Kaiyi Zhang","username":"kaiyizhangcs"}
+Observed at (UTC): 2026-12-16T22:29:13.395Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3525
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T20:45:24.390Z to 2026-12-16T20:45:24.794Z, HTTP 200, SHA-256 2da4c797294c99aecfe71416683c05ad7d03378bdbec9640e3259e1a7c5d4eac
+Page 2: 2026-12-16T20:45:24.800Z to 2026-12-16T20:45:25.190Z, HTTP 200, SHA-256 625459af7edf470f3c464727e7e2df2395d43c234de29fcfb4bf06e18bb32c11
+Page 3: 2026-12-16T20:45:25.205Z to 2026-12-16T20:45:25.576Z, HTTP 200, SHA-256 6918e926a7c949355104d9b2a788f9e6acbdfe64087434e704de082aeda8f7c6
+Page 4: 2026-12-16T20:45:25.584Z to 2026-12-16T20:45:25.877Z, HTTP 200, SHA-256 fc2935efce4d56a65ceb1f72979a71116c989fa90ebe8223a4c4185bef277a31
+Private snapshot SHA-256 (uncompressed): 2cab6be8314b28787c5cb2435d51d5b4faed38814a815f680b4a8ff6046c5b8d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3528
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T22:29:11.900Z to 2026-12-16T22:29:12.288Z, HTTP 200, SHA-256 2270422570dc0fca404fb2be62dcdf87dc52cf2ee69e060aed1da3cf89951783
+Page 2: 2026-12-16T22:29:12.295Z to 2026-12-16T22:29:12.672Z, HTTP 200, SHA-256 cdd138187a2917ea6f1f11643094ca5e03fd668a25b20772888da3d4b9f00c94
+Page 3: 2026-12-16T22:29:12.688Z to 2026-12-16T22:29:13.098Z, HTTP 200, SHA-256 ba95f6e5a866cbf2d57fa2d0de5b676d90f311a2d50aff4255b19f3a8dfe1c08
+Page 4: 2026-12-16T22:29:13.110Z to 2026-12-16T22:29:13.395Z, HTTP 200, SHA-256 5c9231ef38d6d62f7d12e435fe38b93b3d623e89e6443a3f1b02f9c7955b39bf
+Private snapshot SHA-256 (uncompressed): 435ff508eb79095935676ca3657d26a172f8e614f983005dcbf0637073aff107
