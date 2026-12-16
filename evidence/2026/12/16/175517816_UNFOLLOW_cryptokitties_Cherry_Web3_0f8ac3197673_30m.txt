@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175517816_UNFOLLOW_cryptokitties_Cherry_Web3_0f8ac3197673.txt
+Original SHA-256: 1ea8f8efb696f9c027edb8b7a8df67bf6f1ab8da862996fe0171d262f8f282f8
+Change: UNFOLLOW @cryptokitties (ID 907638040377491457) -> @Cherry_Web3 (ID 1594083792607551489)
+Original observation (UTC): 2026-12-16T17:55:17.816Z
+Verified at (UTC): 2026-12-16T18:25:24.394Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-16T17:55:20.123Z
+Profile response SHA-256: eefd8f71b1b7bfee02d6435053931002547c059988ecfece3fcadf02120a25d9
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2979
+GET https://api.twitter.com/2/users/907638040377491457/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T18:25:23.037Z to 2026-12-16T18:25:23.397Z, HTTP 200, SHA-256 a7ff534ecc7af1569bb73ba59c2b8c70a25a0e7e5ad01734409229d4f703d06f
+Page 2: 2026-12-16T18:25:23.400Z to 2026-12-16T18:25:23.937Z, HTTP 200, SHA-256 7feeb360d96f4886edede3c21f24675bb04f990dd80aef246c6c4e850e95746f
+Page 3: 2026-12-16T18:25:23.942Z to 2026-12-16T18:25:24.394Z, HTTP 200, SHA-256 fbd83d83e3334111e12f49fbe9f5b1e4230bbed55602d379b7f366a0075359ca
+Private snapshot SHA-256 (uncompressed): 943df8efa20eb2b23d19d2d0b1f715d6d6ce49da6ab0cf68fbfd0ddbc3c38146
