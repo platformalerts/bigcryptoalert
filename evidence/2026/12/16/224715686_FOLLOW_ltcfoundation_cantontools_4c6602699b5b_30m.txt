@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 224715686_FOLLOW_ltcfoundation_cantontools_4c6602699b5b.txt
+Original SHA-256: c17dbfb1bb3689c05b466632319f217b37a5e1117b549c8629f9a4980ddebc72
+Change: FOLLOW @ltcfoundation (ID 1656328279) -> @cantontools (ID 2035021133121298432)
+Original observation (UTC): 2026-12-16T22:47:15.686Z
+Verified at (UTC): 2026-12-16T23:17:18.100Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T22:47:23.622Z
+Profile response SHA-256: b521c41b05d8ab9966017fcc922ab15e3341f2952e6537da35b257fd43416ab4
+Latest visible post (UTC): 2026-12-16T11:52:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 370
+GET https://api.twitter.com/2/users/1656328279/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T23:17:17.850Z to 2026-12-16T23:17:18.100Z, HTTP 200, SHA-256 ccacb69feb19a26dd38d637f5dd26048cd2c1c58557bec2d2b4b032e28d2bc03
+Private snapshot SHA-256 (uncompressed): a32f232700f237e2464b8ea93a26b1ff5fcfde8817732eb8375f940e8b092177
