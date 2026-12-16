@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 153906534_UNFOLLOW_mansourtarek__picklerick_69_c3942aa0cefb
+Change: UNFOLLOW (inferred from usernames only, provisional)
+Source: @mansourtarek_ (ID 1362103982089531392) https://x.com/mansourtarek_
+Target: @picklerick_69 (ID unknown) https://x.com/picklerick_69
+Observed at (UTC): 2026-12-16T15:39:06.534Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2457
+Legacy username list only. File modification time (UTC): 2026-12-15T11:47:17Z
+Original response and exact check time unavailable.
+Private snapshot SHA-256 (uncompressed): 46b3a51c3035b70a9fc9e5389e42ba702dcf1b61ae1a4577f766c3bf88911761
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2457
+GET https://api.twitter.com/2/users/1362103982089531392/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T15:39:04.943Z to 2026-12-16T15:39:05.493Z, HTTP 200, SHA-256 c355d7a5da49c77289bd67f7fc24924c5fc91b67f49a07beabd3a07302dd0d56
+Page 2: 2026-12-16T15:39:05.498Z to 2026-12-16T15:39:06.178Z, HTTP 200, SHA-256 86c9888d1c729cfc70fe0cb2f30e1d3538d116f40db542d51c1b70d50f50e74a
+Page 3: 2026-12-16T15:39:06.186Z to 2026-12-16T15:39:06.534Z, HTTP 200, SHA-256 665ec6fc76b9948de7ecde01b7f21b7a603d128694ca49aa4c92d481eedff1b4
+Private snapshot SHA-256 (uncompressed): 554e6fa8c9e727c8f81acd1ef4384d1a3c64c5a703d443557f827c8e94e1dd2e
