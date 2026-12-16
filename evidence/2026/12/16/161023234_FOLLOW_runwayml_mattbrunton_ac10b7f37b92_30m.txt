@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 161023234_FOLLOW_runwayml_mattbrunton_ac10b7f37b92.txt
+Original SHA-256: 28e5029868cbbcfcd3198560a3fa0777e69fefd18b0259e349098363b0265f96
+Change: FOLLOW @runwayml (ID 1001114465692200960) -> @mattbrunton (ID 14744658)
+Original observation (UTC): 2026-12-16T16:10:23.234Z
+Verified at (UTC): 2026-12-16T16:40:27.916Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T16:10:31.424Z
+Profile response SHA-256: 081d71ab1b970c7bac40a3e636cd62dfdda75928d88202bbed6beea8317133d2
+Latest visible post (UTC): 2026-12-16T14:19:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 363
+GET https://api.twitter.com/2/users/1001114465692200960/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T16:40:27.604Z to 2026-12-16T16:40:27.916Z, HTTP 200, SHA-256 5d03a2cecf359897a7b4c5ac7f7862fa7166e79d6b37031d65abbbc60466cbf8
+Private snapshot SHA-256 (uncompressed): ec92b629c0b50e5e88484fe3f4a0252ea0dc66be98214f876dba7360636f6ee7
