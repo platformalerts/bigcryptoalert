@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 203518593_FOLLOW_paradigm_physical_int_f077260d4bd6
+Change: FOLLOW (inferred from account IDs)
+Source: @paradigm (ID 166765173) https://x.com/paradigm
+Target: @physical_int (ID 1767285662087348224) https://x.com/physical_int
+X account fields (JSON extract): {"id":"1767285662087348224","name":"Physical Intelligence","username":"physical_int"}
+Observed at (UTC): 2026-12-16T20:35:18.593Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 156
+GET https://api.twitter.com/2/users/166765173/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T15:00:16.514Z to 2026-12-16T15:00:16.858Z, HTTP 200, SHA-256 25d3f111e28179100899b2f44d10e7a85214c8786f438a2cc6350b132d0d9010
+Private snapshot SHA-256 (uncompressed): b3eaa6f55ef76c818f3ce2f0bbaf942a085da573cc9bb8341d7d77ef273e6048
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 158
+GET https://api.twitter.com/2/users/166765173/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T20:35:18.344Z to 2026-12-16T20:35:18.593Z, HTTP 200, SHA-256 1990f57ebdfc35fb3b05800eccd7fb79118372074007832d4ba261a813980a26
+Private snapshot SHA-256 (uncompressed): 9e5543f6c094413626b1c34848c6004ec2ab27b674fcd7c02636f05568c33899
