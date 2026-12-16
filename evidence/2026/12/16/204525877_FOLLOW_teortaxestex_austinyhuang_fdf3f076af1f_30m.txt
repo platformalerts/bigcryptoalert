@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 204525877_FOLLOW_teortaxestex_austinyhuang_fdf3f076af1f.txt
+Original SHA-256: b545c4319f83c547283940f3ece35c25b5a55284b946e6aa77c2c9555db670e4
+Change: FOLLOW @teortaxestex (ID 192201556) -> @austinyhuang (ID 1280931816547987461)
+Original observation (UTC): 2026-12-16T20:45:25.877Z
+Verified at (UTC): 2026-12-16T21:15:29.294Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T20:45:29.750Z
+Profile response SHA-256: 16fefb32b153f45da7b995bd141ce52cc52bac0261ef4cc94927ec779459ba49
+Latest visible post (UTC): 2026-12-16T20:32:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3525
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-16T21:15:27.844Z to 2026-12-16T21:15:28.228Z, HTTP 200, SHA-256 2da4c797294c99aecfe71416683c05ad7d03378bdbec9640e3259e1a7c5d4eac
+Page 2: 2026-12-16T21:15:28.232Z to 2026-12-16T21:15:28.579Z, HTTP 200, SHA-256 625459af7edf470f3c464727e7e2df2395d43c234de29fcfb4bf06e18bb32c11
+Page 3: 2026-12-16T21:15:28.594Z to 2026-12-16T21:15:29.013Z, HTTP 200, SHA-256 6918e926a7c949355104d9b2a788f9e6acbdfe64087434e704de082aeda8f7c6
+Page 4: 2026-12-16T21:15:29.024Z to 2026-12-16T21:15:29.294Z, HTTP 200, SHA-256 fc2935efce4d56a65ceb1f72979a71116c989fa90ebe8223a4c4185bef277a31
+Private snapshot SHA-256 (uncompressed): 164044ccf4760cfdabe02e39bb4cb25f4e1ba4b103277c36b14adf39f76bcea6
