@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 123916315_FOLLOW_jerrybrito_theapplianceg_a59ee75afdb5.txt
+Original SHA-256: 8cee3775c23080b556fdb23b79729cb32222df5c0eb5815bedfc6f6337ca816a
+Change: FOLLOW @jerrybrito (ID 794532) -> @theapplianceg (ID 2125942246205804544)
+Original observation (UTC): 2026-12-16T12:39:16.315Z
+Verified at (UTC): 2026-12-16T13:09:25.634Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-16T12:39:23.303Z
+Profile response SHA-256: e224a931ba82e95eb2f74bbbed91b7bba558922b01338fb6acfedefd436fa5f6
+Latest visible post (UTC): 2026-12-16T12:08:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 795
+GET https://api.twitter.com/2/users/794532/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T13:09:25.253Z to 2026-12-16T13:09:25.634Z, HTTP 200, SHA-256 b96b74cf9660d27dee826f5b8f3ea60d1ed2ee2899aadb7d2777f95e39c840fd
+Private snapshot SHA-256 (uncompressed): ff8c08a6ed4fc2ab12ac31583c8705bafb1db1705a52e41e5976441924be5099
