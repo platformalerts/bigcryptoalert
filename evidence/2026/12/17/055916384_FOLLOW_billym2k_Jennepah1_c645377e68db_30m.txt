@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 055916384_FOLLOW_billym2k_Jennepah1_c645377e68db.txt
+Original SHA-256: 36af1ced194afddc68c63446fd59422c7abca0d57146756ab2d0437bdb2bffb8
+Change: FOLLOW @billym2k (ID 30699048) -> @Jennepah1 (ID 1729566675102531584)
+Original observation (UTC): 2026-12-17T05:59:16.384Z
+Verified at (UTC): 2026-12-17T06:29:24.910Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T05:59:23.791Z
+Profile response SHA-256: 131d2ff862b886d4757e0a3db0a0e7402d22a0d1039a1f2f06a03693fb251c3c
+Latest visible post (UTC): 2026-12-17T05:57:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T06:29:24.594Z to 2026-12-17T06:29:24.910Z, HTTP 200, SHA-256 366767461ec1f543404754d060fd96bd7f9a524413d5ffed51b0bfd9c41fc514
+Private snapshot SHA-256 (uncompressed): 5e083ef068702f56da7344111941b0abee1b37011e59bbc9a5918d03f7e77ee3
