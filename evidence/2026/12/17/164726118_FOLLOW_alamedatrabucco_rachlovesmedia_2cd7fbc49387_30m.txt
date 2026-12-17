@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164726118_FOLLOW_alamedatrabucco_rachlovesmedia_2cd7fbc49387.txt
+Original SHA-256: 5092648890f3268160bd3c45e6268d676ebb50b73c87ee1a376880ec5d5fdc6c
+Change: FOLLOW @alamedatrabucco (ID 1260642356753129472) -> @rachlovesmedia (ID 320531401)
+Original observation (UTC): 2026-12-17T16:47:26.118Z
+Verified at (UTC): 2026-12-17T17:17:27.376Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T16:47:36.319Z
+Profile response SHA-256: 727b0313ff55f34c4b822c837abbd07f81284bcffb9ada9190b0a59ead741901
+Latest visible post (UTC): 2026-12-17T03:43:54Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 163
+GET https://api.twitter.com/2/users/1260642356753129472/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T17:17:26.887Z to 2026-12-17T17:17:27.376Z, HTTP 200, SHA-256 7bbc30bd40a4ad9e31d6bc057c8fb2a3a7d3a379ed098d1a4eb4fde459af00db
+Private snapshot SHA-256 (uncompressed): c60ac66aca1aac02170d7b439fd2c91ffcc884fa6d1b88c9eede39c0240dea0f
