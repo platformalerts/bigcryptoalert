@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 171526145_UNFOLLOW_mansourtarek__leapdex_22cc6c2fdebd.txt
+Original SHA-256: df2c9a7cb21e73c63e8ab75e12ea3dc3a04d256815b7bcd24192b76aca421cbb
+Change: UNFOLLOW @mansourtarek_ (ID 1362103982089531392) -> @leapdex (ID 964588017460498432)
+Original observation (UTC): 2026-12-17T17:15:26.145Z
+Verified at (UTC): 2026-12-17T17:45:31.975Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T17:15:27.305Z
+Profile response SHA-256: dfc1f7976644adca6d7e880a363300c7dd0060a03c86f2f57e6ce34296e01182
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2457
+GET https://api.twitter.com/2/users/1362103982089531392/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T17:45:30.840Z to 2026-12-17T17:45:31.291Z, HTTP 200, SHA-256 581285aae50a5d99ee9ccf35e051612111455ea12fdc67645979d9fb7bd31434
+Page 2: 2026-12-17T17:45:31.293Z to 2026-12-17T17:45:31.667Z, HTTP 200, SHA-256 a4712611c2034e44ab973b590bad3419374fa68addc972a05f1953987a2754a0
+Page 3: 2026-12-17T17:45:31.674Z to 2026-12-17T17:45:31.975Z, HTTP 200, SHA-256 665ec6fc76b9948de7ecde01b7f21b7a603d128694ca49aa4c92d481eedff1b4
+Private snapshot SHA-256 (uncompressed): b4476f8beea1c52d7d3eed67befc6559bfa5a088e7303f34169adeafda44bbcc
