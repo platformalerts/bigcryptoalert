@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 154637064_FOLLOW_dcgco_prjctCTRL_7d83fd984538
+Change: FOLLOW (inferred from account IDs)
+Source: @dcgco (ID 2803852087) https://x.com/dcgco
+Target: @prjctCTRL (ID 2118017465405911040) https://x.com/prjctCTRL
+X account fields (JSON extract): {"id":"2118017465405911040","name":"Project Ctrl","username":"prjctCTRL"}
+Observed at (UTC): 2026-12-17T15:46:37.064Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 655
+GET https://api.twitter.com/2/users/2803852087/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T05:20:51.505Z to 2026-12-17T05:20:51.877Z, HTTP 200, SHA-256 d25e6ffe15ce9ae75bdb4bb185856ede65e6fe63bca408a60fe9025efde7c3a0
+Private snapshot SHA-256 (uncompressed): f751a46a92ef10629108733b6adbd367b51d68210a20b0e9961b3e300693d177
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 656
+GET https://api.twitter.com/2/users/2803852087/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T15:46:36.695Z to 2026-12-17T15:46:37.064Z, HTTP 200, SHA-256 07c640fdacb8735120a988dce87ae310b10e1e0a7e9b7d7d938cd10a8d2e3680
+Private snapshot SHA-256 (uncompressed): fccf510e40d66e62e7e95af3a0a3f885650505918905e67ef59d09ac65f70fb7
