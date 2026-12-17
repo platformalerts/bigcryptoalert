@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 215116792_FOLLOW_litecoin_totofinance_5640c3736822
+Change: FOLLOW (inferred from account IDs)
+Source: @litecoin (ID 385562752) https://x.com/litecoin
+Target: @totofinance (ID 1385644529940930563) https://x.com/totofinance
+X account fields (JSON extract): {"id":"1385644529940930563","name":"Toto Finance - Total Tokenization","username":"totofinance"}
+Observed at (UTC): 2026-12-17T21:51:16.792Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1075
+GET https://api.twitter.com/2/users/385562752/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T14:09:30.531Z to 2026-12-17T14:09:31.207Z, HTTP 200, SHA-256 b3425e5d3858bfdb204e679ec4ac550d0376e2bf12fab84ebade3486ddcaa617
+Page 2: 2026-12-17T14:09:31.211Z to 2026-12-17T14:09:31.466Z, HTTP 200, SHA-256 3d52e4462b9acfd49aac61f507cf86f94067c52fcf7d56547cea0dee96a0526e
+Private snapshot SHA-256 (uncompressed): 1c0748c4a18e085f60bd255bad4d434118456388dcaac5751fc60239221aefc3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1077
+GET https://api.twitter.com/2/users/385562752/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T21:51:16.106Z to 2026-12-17T21:51:16.506Z, HTTP 200, SHA-256 930c8ebbd7ca597e47ead7e7c305c66f0249b1d4953f765d88f5a5e2ad99e51f
+Page 2: 2026-12-17T21:51:16.512Z to 2026-12-17T21:51:16.792Z, HTTP 200, SHA-256 941148efe72a28cc363e513d8b25590bc1654af9947f647639830f2dee17d679
+Private snapshot SHA-256 (uncompressed): b9229f84a8a6284624451bdf44291b4ddb5efa4c71b3bf98081c32a9fa5dbe2d
