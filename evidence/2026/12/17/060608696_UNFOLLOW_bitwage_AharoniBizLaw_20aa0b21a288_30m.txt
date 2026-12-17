@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 060608696_UNFOLLOW_bitwage_AharoniBizLaw_20aa0b21a288.txt
+Original SHA-256: 21d89ade1abf285d695f0fb3e5ee397fdd4695915f72ef59e5d11fb63acc3abe
+Change: UNFOLLOW @bitwage (ID 2368346192) -> @AharoniBizLaw (ID 1446942481)
+Original observation (UTC): 2026-12-17T06:06:08.696Z
+Verified at (UTC): 2026-12-17T06:36:13.898Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T06:06:15.510Z
+Profile response SHA-256: 7a518b42fb6f15ebdc0d31894aad196e4863560e2932803067f79d5665f11829
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2249
+GET https://api.twitter.com/2/users/2368346192/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T06:36:12.858Z to 2026-12-17T06:36:13.232Z, HTTP 200, SHA-256 d99184258068e3182628e5f58cf4c0a2be518ca881e66c799019a29dae23527a
+Page 2: 2026-12-17T06:36:13.235Z to 2026-12-17T06:36:13.642Z, HTTP 200, SHA-256 bc1a523e38b9161037e72bc477f9942c3ecfbc7d1af427f9cec2ed40b5a3506d
+Page 3: 2026-12-17T06:36:13.647Z to 2026-12-17T06:36:13.898Z, HTTP 200, SHA-256 fdffe11335bb1c471a5b755d3869820552e821f1e0d9adb01b4b690c741e0767
+Private snapshot SHA-256 (uncompressed): bd2a109b5efc1133b7430febda9e6eb98c33b82c8ee903441ef019b04bb672fe
