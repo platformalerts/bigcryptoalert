@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 054218600_FOLLOW_mikebelshe_GAndrewStone_d60c66e69f18.txt
+Original SHA-256: 870c0dc713e74150c0b1accae68fdf32c2fbfc8f4f713bac78e385e4e83fe462
+Change: FOLLOW @mikebelshe (ID 141145166) -> @GAndrewStone (ID 2326096045)
+Original observation (UTC): 2026-12-17T05:42:18.600Z
+Verified at (UTC): 2026-12-17T06:12:23.498Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T05:42:27.708Z
+Profile response SHA-256: dd64133fba290df1482ccaa09741cbadcb1296462be7ceb069cc7c49cc00b312
+Latest visible post (UTC): 2026-12-17T02:40:31Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1412
+GET https://api.twitter.com/2/users/141145166/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T06:12:22.845Z to 2026-12-17T06:12:23.243Z, HTTP 200, SHA-256 2afdb362c7373883008eed3199e8444dc26475f9e082cdd621dee74a22f1a57c
+Page 2: 2026-12-17T06:12:23.246Z to 2026-12-17T06:12:23.498Z, HTTP 200, SHA-256 c044afd8ed6f25a7bac093a03af4266ea46fd2684f99c12f5b4a5301fca959cc
+Private snapshot SHA-256 (uncompressed): 4e6b67a569697f6844e220731d6a3332c141f1afd3f29f209691260939977fa3
