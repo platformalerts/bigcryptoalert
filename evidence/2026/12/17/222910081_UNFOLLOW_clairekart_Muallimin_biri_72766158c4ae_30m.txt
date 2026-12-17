@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222910081_UNFOLLOW_clairekart_Muallimin_biri_72766158c4ae.txt
+Original SHA-256: 17619605c4652df1ee60f8cf7e96e1a5dc49749ff5491dc46be43f3bca04b118
+Change: UNFOLLOW @clairekart (ID 21838196) -> @Muallimin_biri (ID 1158267599395983361)
+Original observation (UTC): 2026-12-17T22:29:10.081Z
+Verified at (UTC): 2026-12-17T22:59:17.179Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T22:29:12.068Z
+Profile response SHA-256: 940c81a2ef22436946f527417aabd1abb1d72a2f03cb7310571c251c9b592786
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4990
+GET https://api.twitter.com/2/users/21838196/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T22:59:14.852Z to 2026-12-17T22:59:15.420Z, HTTP 200, SHA-256 52dd60f9ad67930c83690323331e5aa205b392302d944099150c228a726c18b4
+Page 2: 2026-12-17T22:59:15.423Z to 2026-12-17T22:59:15.832Z, HTTP 200, SHA-256 4a0d71f978d61b1647b6fbb20642c459c9340fdb50e956d5d2d34cd6a3132244
+Page 3: 2026-12-17T22:59:15.841Z to 2026-12-17T22:59:16.168Z, HTTP 200, SHA-256 f07e1472332807309f57d40da0d1ce90871240d397c8d242bbf0031188ed32cf
+Page 4: 2026-12-17T22:59:16.179Z to 2026-12-17T22:59:16.588Z, HTTP 200, SHA-256 2ce6c75a098ffc4a558502dc7aa0f272831773665d3ced7dbcc937addbf1a7c4
+Page 5: 2026-12-17T22:59:16.596Z to 2026-12-17T22:59:17.179Z, HTTP 200, SHA-256 bc0fbd88dd9f8b73b0d5549ad1e9974f23982e661cc1baadade22e172a0f9f12
+Private snapshot SHA-256 (uncompressed): ae6692136744741d1bb343fa7f1bd770cfc6ae4a4807eebc989a12b69d1e48b5
