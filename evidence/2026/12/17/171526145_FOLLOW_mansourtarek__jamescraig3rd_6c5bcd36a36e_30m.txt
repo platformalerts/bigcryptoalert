@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 171526145_FOLLOW_mansourtarek__jamescraig3rd_6c5bcd36a36e.txt
+Original SHA-256: c769f732de9094a96a1a00de801900d728367e7adc2a4c92daa72d03e18bc96c
+Change: FOLLOW @mansourtarek_ (ID 1362103982089531392) -> @jamescraig3rd (ID 1489008948606902281)
+Original observation (UTC): 2026-12-17T17:15:26.145Z
+Verified at (UTC): 2026-12-17T17:45:31.975Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-17T17:15:27.045Z
+Profile response SHA-256: 7caf30acdf39c3e2d2aeeda2a1b7f60e6ef18d0bea56a43acafe29a0842fc7b7
+Latest visible post (UTC): 2023-04-20T00:09:39Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2457
+GET https://api.twitter.com/2/users/1362103982089531392/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T17:45:30.840Z to 2026-12-17T17:45:31.291Z, HTTP 200, SHA-256 581285aae50a5d99ee9ccf35e051612111455ea12fdc67645979d9fb7bd31434
+Page 2: 2026-12-17T17:45:31.293Z to 2026-12-17T17:45:31.667Z, HTTP 200, SHA-256 a4712611c2034e44ab973b590bad3419374fa68addc972a05f1953987a2754a0
+Page 3: 2026-12-17T17:45:31.674Z to 2026-12-17T17:45:31.975Z, HTTP 200, SHA-256 665ec6fc76b9948de7ecde01b7f21b7a603d128694ca49aa4c92d481eedff1b4
+Private snapshot SHA-256 (uncompressed): b4476f8beea1c52d7d3eed67befc6559bfa5a088e7303f34169adeafda44bbcc
