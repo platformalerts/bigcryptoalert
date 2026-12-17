@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 010435605_UNFOLLOW_consensys_davidzmorris_499113f2e408
+Change: UNFOLLOW (inferred from account IDs)
+Source: @consensys (ID 3129477561) https://x.com/consensys
+Target: @davidzmorris (ID 31701010) https://x.com/davidzmorris
+X account fields (JSON extract): {"id":"31701010","name":"David Z. Morris","username":"davidzmorris"}
+Observed at (UTC): 2026-12-17T01:04:35.605Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2359
+GET https://api.twitter.com/2/users/3129477561/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T09:07:28.902Z to 2026-12-16T09:07:29.286Z, HTTP 200, SHA-256 afa4ef700cfc3b4b78d5f4611e0345916a2530b13e19324706fab1011f47800e
+Page 2: 2026-12-16T09:07:29.288Z to 2026-12-16T09:07:29.792Z, HTTP 200, SHA-256 1242d3637412536253aabc36c0e591205e19ab25997006f7084c283fd14dc698
+Page 3: 2026-12-16T09:07:29.795Z to 2026-12-16T09:07:30.138Z, HTTP 200, SHA-256 a28c247938e128674d236c5e4878e7fce9472b54e95fad238b7d72b5c06212fc
+Private snapshot SHA-256 (uncompressed): 5458b6f1196863add354c6d9170eec5af718887229023ef6595f30aabd95e1f6
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2358
+GET https://api.twitter.com/2/users/3129477561/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T01:04:34.594Z to 2026-12-17T01:04:34.964Z, HTTP 200, SHA-256 ddefd9146d76af1017941d726600d0ad3e9ee7132de0bbaf9501f1bcf0329e56
+Page 2: 2026-12-17T01:04:34.969Z to 2026-12-17T01:04:35.326Z, HTTP 200, SHA-256 37f73cf3e5ee8e79d9ad2851386ef2aad8d24ad33fa267e7f19826508c163097
+Page 3: 2026-12-17T01:04:35.329Z to 2026-12-17T01:04:35.605Z, HTTP 200, SHA-256 c9745411b8ecc2e9eeb5e0cd54aa6b58757800d3a2ebc3670f379e78f9b9b341
+Private snapshot SHA-256 (uncompressed): 715539d13bca2bda1fab8163aef8683a435e69fc47e56f0a12d4a2b11308897d
