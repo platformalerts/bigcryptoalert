@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195417154_UNFOLLOW_solana_OasisLabs_6aae5c660c6c.txt
+Original SHA-256: 90988efda3d90090c2f97be062585cd69b25f4fd31d1d3faf6eadd30677c25af
+Change: UNFOLLOW @solana (ID 951329744804392960) -> @OasisLabs (ID 977276604811427840)
+Original observation (UTC): 2026-12-17T19:54:17.154Z
+Verified at (UTC): 2026-12-17T20:24:28.522Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T19:54:26.072Z
+Profile response SHA-256: 414c1c0bb061d04745a1aee1f730641e22bef6144c7e6e694e8e1f0a76f5ffe7
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3784
+GET https://api.twitter.com/2/users/951329744804392960/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T20:24:26.849Z to 2026-12-17T20:24:27.312Z, HTTP 200, SHA-256 9e89dd28d44216ee1418145a0ed3e91e8f30e5d6919d6c4dc0e90732f027344b
+Page 2: 2026-12-17T20:24:27.318Z to 2026-12-17T20:24:27.675Z, HTTP 200, SHA-256 013408b98ddf45c52bbc911690599ea9dd4f35551a0df69576e7bdedc3b6689a
+Page 3: 2026-12-17T20:24:27.690Z to 2026-12-17T20:24:28.121Z, HTTP 200, SHA-256 64ebfce537691930f4dfff11bd9c7b9492199e89ecfe5cb69cdf452024ef6a90
+Page 4: 2026-12-17T20:24:28.133Z to 2026-12-17T20:24:28.522Z, HTTP 200, SHA-256 369d638735144b989ffc628e96ef2b231d07b008361df4d3ca80baddb68178b7
+Private snapshot SHA-256 (uncompressed): 67eb2d9cb89293a74f0853b97cdc2fcb7a21e9c8b720e6127f8183cc151aeaca
