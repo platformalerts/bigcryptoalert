@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 050111486_UNFOLLOW_candydigital_TheJoc26_35a6c83adb85
+Change: UNFOLLOW (inferred from account IDs)
+Source: @candydigital (ID 3752066973) https://x.com/candydigital
+Target: @TheJoc26 (ID 3290627908) https://x.com/TheJoc26
+X account fields (JSON extract): {"id":"3290627908","name":"Anthony Jacques ","username":"TheJoc26"}
+Observed at (UTC): 2026-12-17T05:01:11.486Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1044
+GET https://api.twitter.com/2/users/3752066973/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T11:58:07.885Z to 2026-12-16T11:58:08.358Z, HTTP 200, SHA-256 d9a6155c0a2fd95a61ceecab76e3d2c1654e9849ea34e2fcddc55bb6fd6e08ed
+Page 2: 2026-12-16T11:58:08.365Z to 2026-12-16T11:58:08.625Z, HTTP 200, SHA-256 168277490e865009b7557c95adac9e9d4325f22c0f1593c4893a2f5631e0bf50
+Private snapshot SHA-256 (uncompressed): 2cec952b4b996e820470252e3e464039c6e73d4eaa60a2dfedb1fb1d7b95d784
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1043
+GET https://api.twitter.com/2/users/3752066973/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T05:01:10.864Z to 2026-12-17T05:01:11.222Z, HTTP 200, SHA-256 35a18ad7e2449b1c6b7c55e21cacac87c6798887786916d49d36fd8fc1c70796
+Page 2: 2026-12-17T05:01:11.229Z to 2026-12-17T05:01:11.486Z, HTTP 200, SHA-256 072aec0f06916688d5ce3c458c15c5b2dc176e16721736700cf68c97fd8bb859
+Private snapshot SHA-256 (uncompressed): d9efced5a38a5d183da0833210cac8d799d14e40e0b4173a2b0f662cf6b1a293
