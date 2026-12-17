@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 162724497_UNFOLLOW_solana_arjunsethi_5c52a0716cd9.txt
+Original SHA-256: e086a5517d4dc915c6429dcf446ae4fbc508d16ebb2b62698e1fb1da3d1728b1
+Change: UNFOLLOW @solana (ID 951329744804392960) -> @arjunsethi (ID 18031093)
+Original observation (UTC): 2026-12-17T16:27:24.497Z
+Verified at (UTC): 2026-12-17T16:57:30.536Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T16:27:30.522Z
+Profile response SHA-256: 94b44441392b01103d146ccd88ea17db93567e735bb34e1de7a77c3a6e7679dd
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3785
+GET https://api.twitter.com/2/users/951329744804392960/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T16:57:28.864Z to 2026-12-17T16:57:29.227Z, HTTP 200, SHA-256 9e89dd28d44216ee1418145a0ed3e91e8f30e5d6919d6c4dc0e90732f027344b
+Page 2: 2026-12-17T16:57:29.231Z to 2026-12-17T16:57:29.617Z, HTTP 200, SHA-256 013408b98ddf45c52bbc911690599ea9dd4f35551a0df69576e7bdedc3b6689a
+Page 3: 2026-12-17T16:57:29.633Z to 2026-12-17T16:57:30.037Z, HTTP 200, SHA-256 64ebfce537691930f4dfff11bd9c7b9492199e89ecfe5cb69cdf452024ef6a90
+Page 4: 2026-12-17T16:57:30.049Z to 2026-12-17T16:57:30.536Z, HTTP 200, SHA-256 57d739773a77f23b7001d34acfe80bc491e0c23ae8673a501885d2eb7793bd67
+Private snapshot SHA-256 (uncompressed): 81bd37197c2b243cc49842cccbbce46998a932b2ba02e34408f1e1c316130eae
