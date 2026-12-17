@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 055916384_UNFOLLOW_billym2k_alxfal_04964849e084
+Change: UNFOLLOW (inferred from account IDs)
+Source: @billym2k (ID 30699048) https://x.com/billym2k
+Target: @alxfal (ID 1214896670774890499) https://x.com/alxfal
+X account fields (JSON extract): {"id":"1214896670774890499","name":"Alexei Falin","username":"alxfal"}
+Observed at (UTC): 2026-12-17T05:59:16.384Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T21:27:07.409Z to 2026-12-16T21:27:07.691Z, HTTP 200, SHA-256 53169a38b4aad98df5eac67aebe8c49b3063f63a273df093fbd3742849e5877d
+Private snapshot SHA-256 (uncompressed): 4c50060803c6548504fb4b22e45d0fbec2985c19afd3dcb29d18814dd6bebf06
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T05:59:16.083Z to 2026-12-17T05:59:16.384Z, HTTP 200, SHA-256 366767461ec1f543404754d060fd96bd7f9a524413d5ffed51b0bfd9c41fc514
+Private snapshot SHA-256 (uncompressed): 295e900379d785c1e3957c7d76f4e4b3fe1593614e1c90453de4b10a1f9e5630
