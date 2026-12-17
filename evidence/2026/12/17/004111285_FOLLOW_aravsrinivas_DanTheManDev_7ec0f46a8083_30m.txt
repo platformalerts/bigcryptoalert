@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004111285_FOLLOW_aravsrinivas_DanTheManDev_7ec0f46a8083.txt
+Original SHA-256: 65813ac458dfe3d2a60c02fa9e0c16dec9e7cb56281edcb5e34e068956363250
+Change: FOLLOW @aravsrinivas (ID 759894532649545732) -> @DanTheManDev (ID 1290501496727941120)
+Original observation (UTC): 2026-12-17T00:41:11.285Z
+Verified at (UTC): 2026-12-17T01:11:21.592Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T00:41:22.608Z
+Profile response SHA-256: e1a4597603420d764b6735ea9172278bcad578cbef0e35c0eed87fe311ed57ab
+Latest visible post (UTC): 2026-12-16T19:33:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1671
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T01:11:20.861Z to 2026-12-17T01:11:21.278Z, HTTP 200, SHA-256 3200f196400c5cda1c73efe49cab3d1e19c22cd3d4ceed3a9e3e4492ce1e00f4
+Page 2: 2026-12-17T01:11:21.281Z to 2026-12-17T01:11:21.592Z, HTTP 200, SHA-256 c8c1d55fd71e127242e5fdb3cfe09d49f920feac6bca5b03b3897dc3b9c46ba4
+Private snapshot SHA-256 (uncompressed): b8099a95ad0bf36c6d2b66ee55437df0056575305513eda9d0e86a0c80a92f02
