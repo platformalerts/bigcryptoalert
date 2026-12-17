@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 054218600_FOLLOW_mikebelshe_GAndrewStone_d60c66e69f18
+Change: FOLLOW (inferred from account IDs)
+Source: @mikebelshe (ID 141145166) https://x.com/mikebelshe
+Target: @GAndrewStone (ID 2326096045) https://x.com/GAndrewStone
+X account fields (JSON extract): {"id":"2326096045","name":"Andrew Stone","username":"GAndrewStone"}
+Observed at (UTC): 2026-12-17T05:42:18.600Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1411
+GET https://api.twitter.com/2/users/141145166/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T00:20:51.384Z to 2026-12-17T00:20:51.920Z, HTTP 200, SHA-256 4d4662cc7ea0f2c1e0daa1e94d8bd2d15e1395626fda85979a680a41f28a5cd4
+Page 2: 2026-12-17T00:20:51.924Z to 2026-12-17T00:20:52.205Z, HTTP 200, SHA-256 951d999a08fa0a16226427c5bb32b02e7ad77ffedbb91046d40c465aef1a88e4
+Private snapshot SHA-256 (uncompressed): bbf146723f2a646d23301258c0957742b06fded5e12fb11cf245fd0fd03c3e15
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1412
+GET https://api.twitter.com/2/users/141145166/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T05:42:17.951Z to 2026-12-17T05:42:18.318Z, HTTP 200, SHA-256 2afdb362c7373883008eed3199e8444dc26475f9e082cdd621dee74a22f1a57c
+Page 2: 2026-12-17T05:42:18.323Z to 2026-12-17T05:42:18.600Z, HTTP 200, SHA-256 c044afd8ed6f25a7bac093a03af4266ea46fd2684f99c12f5b4a5301fca959cc
+Private snapshot SHA-256 (uncompressed): 4f56a17f0fc11e51a72c6dbc1d2bc423c14e16ae5dbc172bfe91d08ec36befc8
