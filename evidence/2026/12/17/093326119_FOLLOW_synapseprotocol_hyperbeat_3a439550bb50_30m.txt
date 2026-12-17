@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 093326119_FOLLOW_synapseprotocol_hyperbeat_3a439550bb50.txt
+Original SHA-256: 9bf220dbdea6d5463c9e98942ca150745750702c6e45f70289374e68c62a6dd0
+Change: FOLLOW @synapseprotocol (ID 1363885953929142278) -> @hyperbeat (ID 1862879514629402624)
+Original observation (UTC): 2026-12-17T09:33:26.119Z
+Verified at (UTC): 2026-12-17T10:03:28.135Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T09:33:35.967Z
+Profile response SHA-256: c19a87ade7821e43f9f62bf05201c398606db3f9c959415698f0af3a7ee04491
+Latest visible post (UTC): 2026-11-24T17:01:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 274
+GET https://api.twitter.com/2/users/1363885953929142278/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T10:03:27.873Z to 2026-12-17T10:03:28.135Z, HTTP 200, SHA-256 07edb1b6c958bc2aa3427c85e0cd2ff52ae74226347b64f25e71cd4df80013e1
+Private snapshot SHA-256 (uncompressed): 7907671f36d64b2bf28cb24f8efbfcac98bb43f7b50edf9dc5de253a18b89a63
