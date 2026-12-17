@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 050111486_UNFOLLOW_candydigital_TheJoc26_35a6c83adb85.txt
+Original SHA-256: fbea56d9a063329baa15a077b045d25976cd3a7986dde39e987a9a7c270810f9
+Change: UNFOLLOW @candydigital (ID 3752066973) -> @TheJoc26 (ID 3290627908)
+Original observation (UTC): 2026-12-17T05:01:11.486Z
+Verified at (UTC): 2026-12-17T05:31:12.422Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T05:01:15.372Z
+Profile response SHA-256: ec1bc403b08f7c0dcf0ea0fc9bd9fcce1cccc305e6c149c99a7fc379592f0ae6
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1043
+GET https://api.twitter.com/2/users/3752066973/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T05:31:11.842Z to 2026-12-17T05:31:12.213Z, HTTP 200, SHA-256 35a18ad7e2449b1c6b7c55e21cacac87c6798887786916d49d36fd8fc1c70796
+Page 2: 2026-12-17T05:31:12.216Z to 2026-12-17T05:31:12.422Z, HTTP 200, SHA-256 072aec0f06916688d5ce3c458c15c5b2dc176e16721736700cf68c97fd8bb859
+Private snapshot SHA-256 (uncompressed): 542c8e44bf85a5c6e6bad458815e3b0f390caca6d66a3c475ae7dfde1f4a2a14
