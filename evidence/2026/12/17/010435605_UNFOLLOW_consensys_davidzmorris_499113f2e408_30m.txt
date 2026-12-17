@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010435605_UNFOLLOW_consensys_davidzmorris_499113f2e408.txt
+Original SHA-256: a7cbb4ad60c66a597098e170fcb8e44610e52a49bf6b6f5329578f211222376c
+Change: UNFOLLOW @consensys (ID 3129477561) -> @davidzmorris (ID 31701010)
+Original observation (UTC): 2026-12-17T01:04:35.605Z
+Verified at (UTC): 2026-12-17T01:34:39.290Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T01:04:40.061Z
+Profile response SHA-256: c98aa836b64a2fa7890c458f65b8d1a4982b63e4a4523c79f78a647ebfa4b2d4
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2358
+GET https://api.twitter.com/2/users/3129477561/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T01:34:37.995Z to 2026-12-17T01:34:38.528Z, HTTP 200, SHA-256 ddefd9146d76af1017941d726600d0ad3e9ee7132de0bbaf9501f1bcf0329e56
+Page 2: 2026-12-17T01:34:38.531Z to 2026-12-17T01:34:39.014Z, HTTP 200, SHA-256 37f73cf3e5ee8e79d9ad2851386ef2aad8d24ad33fa267e7f19826508c163097
+Page 3: 2026-12-17T01:34:39.019Z to 2026-12-17T01:34:39.290Z, HTTP 200, SHA-256 c9745411b8ecc2e9eeb5e0cd54aa6b58757800d3a2ebc3670f379e78f9b9b341
+Private snapshot SHA-256 (uncompressed): 86d458631e70394abde9ad902a0895fd1c53d5cf2cbe41aac22687b1cea7bef5
