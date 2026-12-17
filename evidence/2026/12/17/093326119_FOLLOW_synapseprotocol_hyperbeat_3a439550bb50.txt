@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 093326119_FOLLOW_synapseprotocol_hyperbeat_3a439550bb50
+Change: FOLLOW (inferred from account IDs)
+Source: @synapseprotocol (ID 1363885953929142278) https://x.com/synapseprotocol
+Target: @hyperbeat (ID 1862879514629402624) https://x.com/hyperbeat
+X account fields (JSON extract): {"id":"1862879514629402624","name":"Hyperbeat","username":"hyperbeat"}
+Observed at (UTC): 2026-12-17T09:33:26.119Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 273
+GET https://api.twitter.com/2/users/1363885953929142278/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T05:32:11.270Z to 2026-12-17T05:32:11.537Z, HTTP 200, SHA-256 fc001a29718bddc0f9001787171212d3f6b61bf9a1b4eac836b43a9164f2c969
+Private snapshot SHA-256 (uncompressed): d12ba595df49bbd4a7da888961c0360f95237c16b0067857a42baa6d90446b38
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 274
+GET https://api.twitter.com/2/users/1363885953929142278/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T09:33:25.844Z to 2026-12-17T09:33:26.119Z, HTTP 200, SHA-256 07edb1b6c958bc2aa3427c85e0cd2ff52ae74226347b64f25e71cd4df80013e1
+Private snapshot SHA-256 (uncompressed): dc724a33f20ce1321758782168d94010875eb68173e08fe70d657a23251e52ed
