@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195607059_UNFOLLOW_polymarket_TokenWaifu_16c38f0bd3a8.txt
+Original SHA-256: 983d54904125ded8da1c875e27aa78e40434d3acc9072586be343f2d51233361
+Change: UNFOLLOW @polymarket (ID 1261335549215989760) -> @TokenWaifu (ID 1307222759928401921)
+Original observation (UTC): 2026-12-17T19:56:07.059Z
+Verified at (UTC): 2026-12-17T20:26:20.187Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-17T19:56:15.435Z
+Profile response SHA-256: f64ba018186e62041d8d68a3e9981bc9725df6726ee92f0e656d31aebf807099
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5629
+GET https://api.twitter.com/2/users/1261335549215989760/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-17T20:26:17.766Z to 2026-12-17T20:26:18.196Z, HTTP 200, SHA-256 c4ed6dc7b9addf4ae8b0514dde85a3d2e613832a2739fd38342277d56a241674
+Page 2: 2026-12-17T20:26:18.198Z to 2026-12-17T20:26:18.779Z, HTTP 200, SHA-256 ffd26e30bc03537a6ebbd19f39ef10d94e6f2ad9d79f42ab794e78c6f2967def
+Page 3: 2026-12-17T20:26:18.784Z to 2026-12-17T20:26:19.165Z, HTTP 200, SHA-256 69f8ad512816daebf9234b268a179f3d6f233d1b59882201f50a24cab79274f2
+Page 4: 2026-12-17T20:26:19.171Z to 2026-12-17T20:26:19.541Z, HTTP 200, SHA-256 e86250e573317db56d41ee07f0cdd7354b4a3be76b2b313dcdf86a2ce4df0051
+Page 5: 2026-12-17T20:26:19.545Z to 2026-12-17T20:26:19.890Z, HTTP 200, SHA-256 895418de0fec16a7c7207053c665a6b1e9b383799fb902dcd0ade5aa35c74508
+Page 6: 2026-12-17T20:26:19.895Z to 2026-12-17T20:26:20.187Z, HTTP 200, SHA-256 9c489ecb5939b0812a4289521ce6c9197a2d0d3685ed509708a38ccd3f8bfca3
+Private snapshot SHA-256 (uncompressed): dc72e57fc4d8474ccba5e81b499cd00e65273ba8b80cbad7826fb8fa8b5f32b8
