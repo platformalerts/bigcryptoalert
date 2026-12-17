@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 204813944_UNFOLLOW_magiceden_Bangers_7410bae22c2c.txt
+Original SHA-256: f67a9e650a9b1089f544be9fdc30837063048a04ad1e92748ec128b85b7466b6
+Change: UNFOLLOW @magiceden (ID 1433121559057559555) -> @Bangers (ID 1982879428268232704)
+Original observation (UTC): 2026-12-17T20:48:13.944Z
+Verified at (UTC): 2026-12-17T21:18:22.427Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T20:48:16.030Z
+Profile response SHA-256: a799b160019459c642559d1c3206ab99802e908318e437f8659999896adf5135
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3344
+GET https://api.twitter.com/2/users/1433121559057559555/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T21:18:20.864Z to 2026-12-17T21:18:21.218Z, HTTP 200, SHA-256 16fed36f3b6c1ab120dc1841afbfd1b2bfe935330cad92ca6db425ce94536f6b
+Page 2: 2026-12-17T21:18:21.221Z to 2026-12-17T21:18:21.745Z, HTTP 200, SHA-256 ca9f0b544b7ea39c0f98df2be93db9baaa0b726dc7dde4fa9a011d088bad53ad
+Page 3: 2026-12-17T21:18:21.759Z to 2026-12-17T21:18:22.144Z, HTTP 200, SHA-256 69a282440c0e4673cc90a203e7c4e55989e490dbb2ea58dc6baeda2946b1402b
+Page 4: 2026-12-17T21:18:22.154Z to 2026-12-17T21:18:22.427Z, HTTP 200, SHA-256 6da319475744f13702937cb52b3e54aeb27b55b4eec8bbadebf3a12d26f9ab71
+Private snapshot SHA-256 (uncompressed): 826e4fb4c465ba3362056432aa4022c3d6112a3c2abec97173c8f09238350e21
