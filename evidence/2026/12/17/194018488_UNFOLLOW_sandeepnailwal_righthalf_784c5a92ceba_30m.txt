@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 194018488_UNFOLLOW_sandeepnailwal_righthalf_784c5a92ceba.txt
+Original SHA-256: 92d79f9a4eb7f67b48d695492525ff1cf8521e3ba7879499b53bbe723d176469
+Change: UNFOLLOW @sandeepnailwal (ID 100798845) -> @righthalf (ID 41541638)
+Original observation (UTC): 2026-12-17T19:40:18.488Z
+Verified at (UTC): 2026-12-17T20:10:24.222Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T19:40:23.103Z
+Profile response SHA-256: 4252e9bed8570c72f6e2dbac10e59d29c86a368b19648bcdbf973cf729a23105
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4858
+GET https://api.twitter.com/2/users/100798845/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T20:10:22.096Z to 2026-12-17T20:10:22.539Z, HTTP 200, SHA-256 0ba6b4edd1ac1f157ebba0dd077aef39b6dd7ceaa5165e9c8ab7359654c31d3f
+Page 2: 2026-12-17T20:10:22.541Z to 2026-12-17T20:10:22.975Z, HTTP 200, SHA-256 ca5f58487adc97a39d6d88835a510731314b3051766c5e997e04e6a648370a06
+Page 3: 2026-12-17T20:10:22.983Z to 2026-12-17T20:10:23.350Z, HTTP 200, SHA-256 09df5f1335c9766d6428a188daadb194242a01eced582a69b7481c25d1df4c26
+Page 4: 2026-12-17T20:10:23.359Z to 2026-12-17T20:10:23.847Z, HTTP 200, SHA-256 7c3c53008359f39da6583c14cfdf0011caa7a23a3f08a98a9db467bfc3ef35a2
+Page 5: 2026-12-17T20:10:23.859Z to 2026-12-17T20:10:24.222Z, HTTP 200, SHA-256 ef37c2bd38b3da5ff6f55bfd7b81f6c16bdabd5663518cad14392f24a292b726
+Private snapshot SHA-256 (uncompressed): dda677591ea9843e59e5e7ae535f52a38abe64ab7b92fbf6eb2c27e9ffd780b8
