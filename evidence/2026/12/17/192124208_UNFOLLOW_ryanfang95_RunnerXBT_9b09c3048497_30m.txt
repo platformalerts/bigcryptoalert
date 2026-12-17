@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 192124208_UNFOLLOW_ryanfang95_RunnerXBT_9b09c3048497.txt
+Original SHA-256: d4a4e6ab094ded759a4878bae79e3ded247809e4cfb3c6d4265fc23897e778eb
+Change: UNFOLLOW @ryanfang95 (ID 1355618043976589312) -> @RunnerXBT (ID 5705402)
+Original observation (UTC): 2026-12-17T19:21:24.208Z
+Verified at (UTC): 2026-12-17T19:51:32.943Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-17T19:21:35.312Z
+Profile response SHA-256: 2bcc2a56436a54554581e9e1c30d881a7329f1424240fca084d345fbfd926ecb
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4971
+GET https://api.twitter.com/2/users/1355618043976589312/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T19:51:30.852Z to 2026-12-17T19:51:31.322Z, HTTP 200, SHA-256 8892c566b5b1511a0817704c3e09b154a5929458a0b00fa477c2501d2c8821ce
+Page 2: 2026-12-17T19:51:31.326Z to 2026-12-17T19:51:31.724Z, HTTP 200, SHA-256 9102398fd7d3d1a28f294743b4e73c4f88fe619e48ea5a045facf8aaa8565874
+Page 3: 2026-12-17T19:51:31.735Z to 2026-12-17T19:51:32.209Z, HTTP 200, SHA-256 d37afa169d7e248351198e282dc7a0aadb9d55ff734b0deafa342b866af4714d
+Page 4: 2026-12-17T19:51:32.219Z to 2026-12-17T19:51:32.580Z, HTTP 200, SHA-256 d036c9826364c20507b4e26c9b9d74ca9e1a935180f2a9fb54b16fed19f12ad2
+Page 5: 2026-12-17T19:51:32.585Z to 2026-12-17T19:51:32.943Z, HTTP 200, SHA-256 22ecfb80b7a251076615369b084ee597a2edabb9dff6d9229186644d0368b76b
+Private snapshot SHA-256 (uncompressed): cb502a4e786eb762cfdad5249b940d5c144cffe678faeea75f8144423389952f
