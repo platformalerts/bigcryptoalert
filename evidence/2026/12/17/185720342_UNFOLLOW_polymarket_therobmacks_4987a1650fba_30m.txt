@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185720342_UNFOLLOW_polymarket_therobmacks_4987a1650fba.txt
+Original SHA-256: 1364f826bccdf457e989afa301b8b722feebe3ce0996940f0080d24c4a4c5806
+Change: UNFOLLOW @polymarket (ID 1261335549215989760) -> @therobmacks (ID 1631118773326344194)
+Original observation (UTC): 2026-12-17T18:57:20.342Z
+Verified at (UTC): 2026-12-17T19:27:31.381Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T18:57:24.509Z
+Profile response SHA-256: 3fcb263d66bdacf90c51c0fd06647eccb5bfc125230337b4e8f66465f1e24a13
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5631
+GET https://api.twitter.com/2/users/1261335549215989760/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-17T19:27:28.891Z to 2026-12-17T19:27:29.266Z, HTTP 200, SHA-256 4725668986a904674367bb301cd44fcc31554596c71435f9170dc279840ec953
+Page 2: 2026-12-17T19:27:29.268Z to 2026-12-17T19:27:29.654Z, HTTP 200, SHA-256 e2e68afdf29bb05bc30b1d50c940fa44dd17938bf5f97f8aff313ef79a25d4e4
+Page 3: 2026-12-17T19:27:29.664Z to 2026-12-17T19:27:30.101Z, HTTP 200, SHA-256 93a256ec8510863af6e66927ab529c2cbe79370e0db523e07f054b121f785e4d
+Page 4: 2026-12-17T19:27:30.105Z to 2026-12-17T19:27:30.519Z, HTTP 200, SHA-256 c916749ad641622af6a8218df905e1ab6b874f4c5c96b81920610ac84aa6e895
+Page 5: 2026-12-17T19:27:30.524Z to 2026-12-17T19:27:30.983Z, HTTP 200, SHA-256 3b8f5b6f1e4277be64251a65ab4e1b2a10936f5a168dca7b5ee53f2acd48481d
+Page 6: 2026-12-17T19:27:30.988Z to 2026-12-17T19:27:31.381Z, HTTP 200, SHA-256 2c6f2d5173c2bdc3ee29f96a86efc93346139dd8666a3688607bcacbb19d6b3b
+Private snapshot SHA-256 (uncompressed): b884ae0389302ee6c4198717057ece64b1877fef6a8bc9df91730f25812e789e
