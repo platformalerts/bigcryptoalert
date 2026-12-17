@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 204813944_UNFOLLOW_magiceden_Bangers_7410bae22c2c
+Change: UNFOLLOW (inferred from account IDs)
+Source: @magiceden (ID 1433121559057559555) https://x.com/magiceden
+Target: @Bangers (ID 1982879428268232704) https://x.com/Bangers
+X account fields (JSON extract): {"id":"1982879428268232704","name":"Bangers","username":"Bangers"}
+Observed at (UTC): 2026-12-17T20:48:13.944Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3345
+GET https://api.twitter.com/2/users/1433121559057559555/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T06:43:05.110Z to 2026-12-17T06:43:05.484Z, HTTP 200, SHA-256 f44c7efc67f318b10249bffbf764dfdea132f677e298b9c4129887f9ee685895
+Page 2: 2026-12-17T06:43:05.491Z to 2026-12-17T06:43:05.930Z, HTTP 200, SHA-256 a1132412a4513a75973557793d055a118b2e2893a660b94559d2ade3a8dbce4c
+Page 3: 2026-12-17T06:43:05.941Z to 2026-12-17T06:43:06.317Z, HTTP 200, SHA-256 1acb55ce0aed3dd27187b42a1c6d1c1ef970c7f7091d7410a94ccd1e44cc0604
+Page 4: 2026-12-17T06:43:06.327Z to 2026-12-17T06:43:06.620Z, HTTP 200, SHA-256 a89bf906f11eab9064044afba764aebd9d3607f213993bdb1acfc301f53d46b8
+Private snapshot SHA-256 (uncompressed): 2bd9f0cdbe21cd0d114addc8b2048f7b557655d76090835827a263c7c56620ff
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3344
+GET https://api.twitter.com/2/users/1433121559057559555/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T20:48:12.381Z to 2026-12-17T20:48:12.754Z, HTTP 200, SHA-256 16fed36f3b6c1ab120dc1841afbfd1b2bfe935330cad92ca6db425ce94536f6b
+Page 2: 2026-12-17T20:48:12.760Z to 2026-12-17T20:48:13.282Z, HTTP 200, SHA-256 ca9f0b544b7ea39c0f98df2be93db9baaa0b726dc7dde4fa9a011d088bad53ad
+Page 3: 2026-12-17T20:48:13.294Z to 2026-12-17T20:48:13.677Z, HTTP 200, SHA-256 69a282440c0e4673cc90a203e7c4e55989e490dbb2ea58dc6baeda2946b1402b
+Page 4: 2026-12-17T20:48:13.681Z to 2026-12-17T20:48:13.944Z, HTTP 200, SHA-256 6da319475744f13702937cb52b3e54aeb27b55b4eec8bbadebf3a12d26f9ab71
+Private snapshot SHA-256 (uncompressed): 0d58e70279cc828273b7ae34a392676b17924971474a556ae968c453ae678194
