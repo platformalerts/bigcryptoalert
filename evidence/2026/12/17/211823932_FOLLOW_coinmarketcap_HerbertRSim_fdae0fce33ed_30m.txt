@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 211823932_FOLLOW_coinmarketcap_HerbertRSim_fdae0fce33ed.txt
+Original SHA-256: b7bc466518bdd4fc074b6baa0917df72fd89b17aa3172ad45b8928f4aab31c27
+Change: FOLLOW @coinmarketcap (ID 2260491445) -> @HerbertRSim (ID 65563900)
+Original observation (UTC): 2026-12-17T21:18:23.932Z
+Verified at (UTC): 2026-12-17T21:48:33.185Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T21:18:33.038Z
+Profile response SHA-256: 583f7570f03d29cfe40c49fa77aaeb914b8b039c65788df70262df8d5808296e
+Latest visible post (UTC): 2026-12-17T16:23:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 603
+GET https://api.twitter.com/2/users/2260491445/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T21:48:32.843Z to 2026-12-17T21:48:33.185Z, HTTP 200, SHA-256 2f097513510fd8c3b300a1214307493285424be1564939ace56f4438b5e4c027
+Private snapshot SHA-256 (uncompressed): edb01a3dd4c58429447ab1e5ffa89e6736bc9b419182e6dc3fc0aacce94b5d8e
