@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 082421629_FOLLOW_solana_Valiron_grade_82681ebc381a
+Change: FOLLOW (inferred from account IDs)
+Source: @solana (ID 951329744804392960) https://x.com/solana
+Target: @Valiron_grade (ID 2003920797249990656) https://x.com/Valiron_grade
+X account fields (JSON extract): {"id":"2003920797249990656","name":"Valiron","username":"Valiron_grade"}
+Observed at (UTC): 2026-12-17T08:24:21.629Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3784
+GET https://api.twitter.com/2/users/951329744804392960/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-15T19:49:24.411Z to 2026-12-15T19:49:24.909Z, HTTP 200, SHA-256 44361228b676623c9c439705120ddb40341d58998b9c56cc1ac7f3c9c7f02505
+Page 2: 2026-12-15T19:49:24.921Z to 2026-12-15T19:49:25.354Z, HTTP 200, SHA-256 6246f3c1ffc5f47c944b64d34a6bcd7feb41c79ba308d237c878962bc9d95ced
+Page 3: 2026-12-15T19:49:25.370Z to 2026-12-15T19:49:25.782Z, HTTP 200, SHA-256 299ba981d49718829d5c248228401fb24ac853539d1c6cc34ed1ddb95b485ba4
+Page 4: 2026-12-15T19:49:25.796Z to 2026-12-15T19:49:26.223Z, HTTP 200, SHA-256 52d1d911748489b877f8ec4812b701d57da2d4b040e132e2ad7a9d8366239fbd
+Private snapshot SHA-256 (uncompressed): 726c6638ab13badb92892b1b4503fa8d1c82149897cc6928ed69e9cd5feeeed9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3785
+GET https://api.twitter.com/2/users/951329744804392960/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T08:24:19.969Z to 2026-12-17T08:24:20.482Z, HTTP 200, SHA-256 1cb02ade90d90c3ff15fd38672dbd649377398c2397ae6229d4e6c8aec509dc5
+Page 2: 2026-12-17T08:24:20.486Z to 2026-12-17T08:24:20.855Z, HTTP 200, SHA-256 6cac37d6a48ce499416531e0d09a5b96e6605cbf67e35ab4ee877ea20dba3c6e
+Page 3: 2026-12-17T08:24:20.863Z to 2026-12-17T08:24:21.262Z, HTTP 200, SHA-256 64ebfce537691930f4dfff11bd9c7b9492199e89ecfe5cb69cdf452024ef6a90
+Page 4: 2026-12-17T08:24:21.270Z to 2026-12-17T08:24:21.629Z, HTTP 200, SHA-256 57d739773a77f23b7001d34acfe80bc491e0c23ae8673a501885d2eb7793bd67
+Private snapshot SHA-256 (uncompressed): 84f7159131681b6c6d85f74c67344cb7e09fb01e8e726089f707f7c54e18d1e8
