@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 081017740_FOLLOW_cdixon_MichelleLazzar_e1f2ec53c1ae.txt
+Original SHA-256: b4cdd4557730a6d995406cbf2e0524c96decac97973c17293c81d9795099fca6
+Change: FOLLOW @cdixon (ID 2529971) -> @MichelleLazzar (ID 59298901)
+Original observation (UTC): 2026-12-17T08:10:17.740Z
+Verified at (UTC): 2026-12-17T08:40:20.856Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T08:10:23.100Z
+Profile response SHA-256: 2090dc9d063e727f89529632a1ed6dc6a3236668d2ddda05440a1e84ad558533
+Latest visible post (UTC): 2026-12-17T04:40:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4757
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T08:40:18.958Z to 2026-12-17T08:40:19.337Z, HTTP 200, SHA-256 e5868ad041c07cb48f45305006556af22343f92cfd0c899a95ef6e57a5ae0018
+Page 2: 2026-12-17T08:40:19.340Z to 2026-12-17T08:40:19.713Z, HTTP 200, SHA-256 5130087d96636ac96afcd93d5860cf2b9582493f4f072c2ee1bdc926628c75de
+Page 3: 2026-12-17T08:40:19.719Z to 2026-12-17T08:40:20.066Z, HTTP 200, SHA-256 e4e6c435d6ec24316298d1cbf29a2400ebb55b11bd8c1ab154ebe2d6fc394a89
+Page 4: 2026-12-17T08:40:20.076Z to 2026-12-17T08:40:20.532Z, HTTP 200, SHA-256 196c141a90673d58b6d5e54dfbf3a3f7e8c5bb4744343a953ae742ba5ee87eae
+Page 5: 2026-12-17T08:40:20.535Z to 2026-12-17T08:40:20.856Z, HTTP 200, SHA-256 62d950853b90ec1c26e3f404481f8b6bc076770d644f78ff494249994427d47e
+Private snapshot SHA-256 (uncompressed): cbc359dc0cc8e5f4d143ec63c8c5ee63873303002251501118ef3c337da4fd64
