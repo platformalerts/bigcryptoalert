@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 055916384_UNFOLLOW_billym2k_alxfal_04964849e084.txt
+Original SHA-256: f30671b8dd9fa147393e338b9807a84ae2a6937713e35894874077f640ffb18a
+Change: UNFOLLOW @billym2k (ID 30699048) -> @alxfal (ID 1214896670774890499)
+Original observation (UTC): 2026-12-17T05:59:16.384Z
+Verified at (UTC): 2026-12-17T06:29:24.910Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T05:59:23.969Z
+Profile response SHA-256: 01c88667aef644fcae2ba0e55b5e33ffd52914f1ba0e4cda9e89eda29f5a84ad
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T06:29:24.594Z to 2026-12-17T06:29:24.910Z, HTTP 200, SHA-256 366767461ec1f543404754d060fd96bd7f9a524413d5ffed51b0bfd9c41fc514
+Private snapshot SHA-256 (uncompressed): 5e083ef068702f56da7344111941b0abee1b37011e59bbc9a5918d03f7e77ee3
