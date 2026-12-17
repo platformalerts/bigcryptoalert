@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200117426_FOLLOW_decentraland_enschile_a98f5bde5da5.txt
+Original SHA-256: acc11b7a035c8cfbbfe6d5f86582be78217d8cdee3c781ded718e0e0f7666bfb
+Change: FOLLOW @decentraland (ID 3291830170) -> @enschile (ID 1186044930000609281)
+Original observation (UTC): 2026-12-17T20:01:17.426Z
+Verified at (UTC): 2026-12-17T20:31:26.683Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T20:01:20.059Z
+Profile response SHA-256: ac28bd51b4e10b2ccdcc5ff478a6dd2d8220c4c000bb718eed0aeb4f02c98795
+Latest visible post (UTC): 2026-12-17T14:15:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3589
+GET https://api.twitter.com/2/users/3291830170/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T20:31:24.867Z to 2026-12-17T20:31:25.276Z, HTTP 200, SHA-256 3d450753868bef357606ee2a73ecf10364360ba3337f33207f1bd006a71a8bb7
+Page 2: 2026-12-17T20:31:25.280Z to 2026-12-17T20:31:25.677Z, HTTP 200, SHA-256 bd6182d7f1da5300a26f437ffc264349f1dd52b7a64a446fa7e9d7d7e5e02aa0
+Page 3: 2026-12-17T20:31:25.689Z to 2026-12-17T20:31:26.215Z, HTTP 200, SHA-256 ed90f13e34af3509c7ee3e3392b0a74884dbc4ec947e03693e7bec2c2a85efd4
+Page 4: 2026-12-17T20:31:26.224Z to 2026-12-17T20:31:26.683Z, HTTP 200, SHA-256 799f97827b6f8d1fc6694a8623422ae8d55d188ded989acd86204437618f0ba9
+Private snapshot SHA-256 (uncompressed): e6824b8282baa81e0c118bb932fda0766b4fd4eadd913e0463b5d4d05cd1f560
