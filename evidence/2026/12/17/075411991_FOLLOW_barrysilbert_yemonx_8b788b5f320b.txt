@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 075411991_FOLLOW_barrysilbert_yemonx_8b788b5f320b
+Change: FOLLOW (inferred from account IDs)
+Source: @barrysilbert (ID 396045469) https://x.com/barrysilbert
+Target: @yemonx (ID 2105478773042802688) https://x.com/yemonx
+X account fields (JSON extract): {"id":"2105478773042802688","name":"Youssef El Moujahid","username":"yemonx"}
+Observed at (UTC): 2026-12-17T07:54:11.991Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 438
+GET https://api.twitter.com/2/users/396045469/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T02:10:05.556Z to 2026-12-17T02:10:05.826Z, HTTP 200, SHA-256 2bc4b9769c4c6940139eb88d220d5b63fd389dc3641e5b2a8d0c87801ee90c40
+Private snapshot SHA-256 (uncompressed): 89517662ece9a1a6c12dc51a758eab1fa803b2555056de4fe13fa0921e3d33f4
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 439
+GET https://api.twitter.com/2/users/396045469/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T07:54:11.698Z to 2026-12-17T07:54:11.991Z, HTTP 200, SHA-256 1546e3c075f2e0b2796d35d60eae842ce6de81ac20d6c858f1b2f627b0730663
+Private snapshot SHA-256 (uncompressed): 3b79c526931c61f5beb3fdbbb302fa9e8f9253cae4f16e89ca148b651d196eb4
