@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 171027258_FOLLOW_aravsrinivas_StunningMelani_7fa840cd0e28
+Change: FOLLOW (inferred from account IDs)
+Source: @aravsrinivas (ID 759894532649545732) https://x.com/aravsrinivas
+Target: @StunningMelani (ID 110518977) https://x.com/StunningMelani
+X account fields (JSON extract): {"id":"110518977","name":"STUNNING MELANIA","username":"StunningMelani"}
+Observed at (UTC): 2026-12-17T17:10:27.258Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1671
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T04:33:24.453Z to 2026-12-17T04:33:24.870Z, HTTP 200, SHA-256 3200f196400c5cda1c73efe49cab3d1e19c22cd3d4ceed3a9e3e4492ce1e00f4
+Page 2: 2026-12-17T04:33:24.877Z to 2026-12-17T04:33:25.206Z, HTTP 200, SHA-256 01505e58a3d71df83ec8a79771a12942c0ff9bd35f7a1847f406644481023205
+Private snapshot SHA-256 (uncompressed): 5cd32506490d2721fca645bd60a4a2fda9383cb992f38fbc8a53cd1a673f5eb7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1672
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T17:10:26.425Z to 2026-12-17T17:10:26.917Z, HTTP 200, SHA-256 dc57527e5f50cfd3a6af6ecc677bb362c8ec61270ae6bcbf0254a3bb855ef37f
+Page 2: 2026-12-17T17:10:26.919Z to 2026-12-17T17:10:27.258Z, HTTP 200, SHA-256 fd7981021992ea236f60a01a5fd2eeffc5eb028ae538993dcc36b352cd71cef4
+Private snapshot SHA-256 (uncompressed): 53e724ec2b76a2ad3a64491eba1f0da658b38bfb3ffdcc1261c1917413c588ee
