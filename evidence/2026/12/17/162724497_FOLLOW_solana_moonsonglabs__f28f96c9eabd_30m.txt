@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 162724497_FOLLOW_solana_moonsonglabs__f28f96c9eabd.txt
+Original SHA-256: b07baa13c41cbfeb3178f92e1645043583e6086eda5274d25fc724126fa9f49f
+Change: FOLLOW @solana (ID 951329744804392960) -> @moonsonglabs_ (ID 1702144015687208960)
+Original observation (UTC): 2026-12-17T16:27:24.497Z
+Verified at (UTC): 2026-12-17T16:57:30.536Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T16:27:30.301Z
+Profile response SHA-256: ac32ee7710c30d8cdcbab70edf740e6861627fd078894eeed69efc72e259a08b
+Latest visible post (UTC): 2026-12-17T15:10:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3785
+GET https://api.twitter.com/2/users/951329744804392960/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T16:57:28.864Z to 2026-12-17T16:57:29.227Z, HTTP 200, SHA-256 9e89dd28d44216ee1418145a0ed3e91e8f30e5d6919d6c4dc0e90732f027344b
+Page 2: 2026-12-17T16:57:29.231Z to 2026-12-17T16:57:29.617Z, HTTP 200, SHA-256 013408b98ddf45c52bbc911690599ea9dd4f35551a0df69576e7bdedc3b6689a
+Page 3: 2026-12-17T16:57:29.633Z to 2026-12-17T16:57:30.037Z, HTTP 200, SHA-256 64ebfce537691930f4dfff11bd9c7b9492199e89ecfe5cb69cdf452024ef6a90
+Page 4: 2026-12-17T16:57:30.049Z to 2026-12-17T16:57:30.536Z, HTTP 200, SHA-256 57d739773a77f23b7001d34acfe80bc491e0c23ae8673a501885d2eb7793bd67
+Private snapshot SHA-256 (uncompressed): 81bd37197c2b243cc49842cccbbce46998a932b2ba02e34408f1e1c316130eae
