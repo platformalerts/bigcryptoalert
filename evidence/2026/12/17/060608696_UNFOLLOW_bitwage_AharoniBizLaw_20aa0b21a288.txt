@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 060608696_UNFOLLOW_bitwage_AharoniBizLaw_20aa0b21a288
+Change: UNFOLLOW (inferred from account IDs)
+Source: @bitwage (ID 2368346192) https://x.com/bitwage
+Target: @AharoniBizLaw (ID 1446942481) https://x.com/AharoniBizLaw
+X account fields (JSON extract): {"id":"1446942481","name":"Aharoni Business Law","username":"AharoniBizLaw"}
+Observed at (UTC): 2026-12-17T06:06:08.696Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2250
+GET https://api.twitter.com/2/users/2368346192/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-16T11:16:11.896Z to 2026-12-16T11:16:12.410Z, HTTP 200, SHA-256 e1a4078a68b86f389fb0db841490efdb0a638f07fdf450a639fdc26e0ba868a1
+Page 2: 2026-12-16T11:16:12.415Z to 2026-12-16T11:16:12.851Z, HTTP 200, SHA-256 d21cf4033acb80ccc449caee7a73ed1ff84a4a051fb8b88b9d123680985bdced
+Page 3: 2026-12-16T11:16:12.854Z to 2026-12-16T11:16:13.118Z, HTTP 200, SHA-256 a6c3d2e6a0c6cbaa327b46aa7e0bbece04b9f5b1895365e74736dfe701b56743
+Private snapshot SHA-256 (uncompressed): 64f6420234f5c442a65857e876b1247eb90b7eb0b5ef4734ca8010a6db480b04
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2249
+GET https://api.twitter.com/2/users/2368346192/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T06:06:07.589Z to 2026-12-17T06:06:07.977Z, HTTP 200, SHA-256 d99184258068e3182628e5f58cf4c0a2be518ca881e66c799019a29dae23527a
+Page 2: 2026-12-17T06:06:07.981Z to 2026-12-17T06:06:08.436Z, HTTP 200, SHA-256 bc1a523e38b9161037e72bc477f9942c3ecfbc7d1af427f9cec2ed40b5a3506d
+Page 3: 2026-12-17T06:06:08.441Z to 2026-12-17T06:06:08.696Z, HTTP 200, SHA-256 fdffe11335bb1c471a5b755d3869820552e821f1e0d9adb01b4b690c741e0767
+Private snapshot SHA-256 (uncompressed): 566cc01843a57478024ebdd1a09ea997e96f26e05915cc6029e987b025c91f6f
