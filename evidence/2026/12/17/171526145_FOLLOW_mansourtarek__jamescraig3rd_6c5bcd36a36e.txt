@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 171526145_FOLLOW_mansourtarek__jamescraig3rd_6c5bcd36a36e
+Change: FOLLOW (inferred from account IDs)
+Source: @mansourtarek_ (ID 1362103982089531392) https://x.com/mansourtarek_
+Target: @jamescraig3rd (ID 1489008948606902281) https://x.com/jamescraig3rd
+X account fields (JSON extract): {"id":"1489008948606902281","name":"James Craig III","username":"jamescraig3rd"}
+Observed at (UTC): 2026-12-17T17:15:26.145Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2457
+GET https://api.twitter.com/2/users/1362103982089531392/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T13:26:06.618Z to 2026-12-17T13:26:07.002Z, HTTP 200, SHA-256 c355d7a5da49c77289bd67f7fc24924c5fc91b67f49a07beabd3a07302dd0d56
+Page 2: 2026-12-17T13:26:07.008Z to 2026-12-17T13:26:07.419Z, HTTP 200, SHA-256 aa039e41432a7d6ee6cf56d75ceb829e1253d6fc4cd790282c59df1e4404cca5
+Page 3: 2026-12-17T13:26:07.424Z to 2026-12-17T13:26:07.706Z, HTTP 200, SHA-256 665ec6fc76b9948de7ecde01b7f21b7a603d128694ca49aa4c92d481eedff1b4
+Private snapshot SHA-256 (uncompressed): d520a5dbf09bf7250965766ec5acee681445980e59716cd384558d5e61b9733e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2457
+GET https://api.twitter.com/2/users/1362103982089531392/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T17:15:25.055Z to 2026-12-17T17:15:25.406Z, HTTP 200, SHA-256 581285aae50a5d99ee9ccf35e051612111455ea12fdc67645979d9fb7bd31434
+Page 2: 2026-12-17T17:15:25.408Z to 2026-12-17T17:15:25.861Z, HTTP 200, SHA-256 a4712611c2034e44ab973b590bad3419374fa68addc972a05f1953987a2754a0
+Page 3: 2026-12-17T17:15:25.864Z to 2026-12-17T17:15:26.145Z, HTTP 200, SHA-256 665ec6fc76b9948de7ecde01b7f21b7a603d128694ca49aa4c92d481eedff1b4
+Private snapshot SHA-256 (uncompressed): 71501b06af37d33195756f4e0a22cc6d83e4b4aaea55bf4976f766add2df98c3
