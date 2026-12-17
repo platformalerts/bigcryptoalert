@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 174023636_UNFOLLOW_boredapeyc_rayminbi_d5c7d603a932.txt
+Original SHA-256: 115998af601a8a38de4bd510632c501bfc8d534afaa1c0b2bdfdf558de544ac6
+Change: UNFOLLOW @boredapeyc (ID 1381699264011771906) -> @rayminbi (ID 15702621)
+Original observation (UTC): 2026-12-17T17:40:23.636Z
+Verified at (UTC): 2026-12-17T18:10:34.080Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T17:40:27.251Z
+Profile response SHA-256: bdaed0dfb22de24658c16763f1d0a79fe3d25e6514f61fb7bbe41eee9fdcdd0f
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 7511
+GET https://api.twitter.com/2/users/1381699264011771906/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-17T18:10:30.835Z to 2026-12-17T18:10:31.365Z, HTTP 200, SHA-256 da8877507ae6ed68b5e83f890ca7dea945dc3f11df6fa47fa3d1d3e1140b3977
+Page 2: 2026-12-17T18:10:31.368Z to 2026-12-17T18:10:31.755Z, HTTP 200, SHA-256 068b924de967931b309c3f8868a1eaa76153d42391dcc8cbfba844a34754a276
+Page 3: 2026-12-17T18:10:31.767Z to 2026-12-17T18:10:32.164Z, HTTP 200, SHA-256 e4425e051e5b79a645d87226cd6b6aa64cd41f6c190a55327d7075629ef572a4
+Page 4: 2026-12-17T18:10:32.169Z to 2026-12-17T18:10:32.561Z, HTTP 200, SHA-256 04357bc96da51e50cc34ee9ebf83d623d7bb1b44fb2e374746d1e83152460507
+Page 5: 2026-12-17T18:10:32.565Z to 2026-12-17T18:10:32.994Z, HTTP 200, SHA-256 01761e97905914a74c4a90c511aaf25b4ce5bc6415748339b1a14414fe89edae
+Page 6: 2026-12-17T18:10:33.000Z to 2026-12-17T18:10:33.430Z, HTTP 200, SHA-256 9ba383098103fbdd0b5a3514a99b9dfc6e11c2f328cd143475f878e5aac85afe
+Page 7: 2026-12-17T18:10:33.434Z to 2026-12-17T18:10:33.777Z, HTTP 200, SHA-256 3944e474b72e7babd9d8301e43c8daf82629006584fbaaf2eb5e9f4e2f93a7f4
+Page 8: 2026-12-17T18:10:33.782Z to 2026-12-17T18:10:34.080Z, HTTP 200, SHA-256 da9e6340faf97a23420309e05f168f8ca239b780ff2e70e4bc2bdf90f604b3c7
+Private snapshot SHA-256 (uncompressed): 029a6d148df69ca37147f0242b995b1d3f53c7461e5cb2d068b50ca278d8ed77
