@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 224914974_FOLLOW_decentraland_yuki_kim073_7780e79e366b.txt
+Original SHA-256: 1ef3a3050ebafa7c594de0fa33e4f275834b96bd1ee7d5ea4ca71eae59bb25ec
+Change: FOLLOW @decentraland (ID 3291830170) -> @yuki_kim073 (ID 1625915278038036481)
+Original observation (UTC): 2026-12-17T22:49:14.974Z
+Verified at (UTC): 2026-12-17T23:19:25.004Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T22:49:26.303Z
+Profile response SHA-256: c54c895a927fdd15cd6679a2f4f91dda9aa61d31738d9adac69985284ff8329c
+Latest visible post (UTC): 2026-12-17T18:38:42Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3590
+GET https://api.twitter.com/2/users/3291830170/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T23:19:22.997Z to 2026-12-17T23:19:23.406Z, HTTP 200, SHA-256 7d83acf68ff3e8671a3114861b05d96d03d81800d129393664a03154a9c5d3cc
+Page 2: 2026-12-17T23:19:23.409Z to 2026-12-17T23:19:23.863Z, HTTP 200, SHA-256 c826e0a02e5b187d9f371a1090cb636d5e115641ce5ed45e7c4607f4cf3199ed
+Page 3: 2026-12-17T23:19:23.867Z to 2026-12-17T23:19:24.294Z, HTTP 200, SHA-256 be088258c85f8398922f1cd5c5dd152354e6affa34dbc128a2a26e5657f9b22e
+Page 4: 2026-12-17T23:19:24.304Z to 2026-12-17T23:19:25.004Z, HTTP 200, SHA-256 6b972f7657c227fc67097ce1707598dea688b6684c869b4771e153e718ae8e06
+Private snapshot SHA-256 (uncompressed): fbb2e20445d219faaa6300218d493f46e8245896d0d3a2298f4fa4777bb5e027
