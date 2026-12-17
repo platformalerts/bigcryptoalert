@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 220711929_UNFOLLOW_gemini_Bangers_523b23b2011f
+Change: UNFOLLOW (inferred from account IDs)
+Source: @gemini (ID 2815661158) https://x.com/gemini
+Target: @Bangers (ID 1982879428268232704) https://x.com/Bangers
+X account fields (JSON extract): {"id":"1982879428268232704","name":"Bangers","username":"Bangers"}
+Observed at (UTC): 2026-12-17T22:07:11.929Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1725
+GET https://api.twitter.com/2/users/2815661158/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T10:22:13.509Z to 2026-12-17T10:22:13.933Z, HTTP 200, SHA-256 916a162a9c87fa179ef719c3776bcfecaf5519fd62aa7b4392a42c14f12cbd68
+Page 2: 2026-12-17T10:22:13.941Z to 2026-12-17T10:22:14.384Z, HTTP 200, SHA-256 3c095baf2c67ce0f0c69630b884cab9ac978df9ee57b30668734c7123e8162a7
+Private snapshot SHA-256 (uncompressed): c75846e3945c0214d44e9bf21ca34e32b8a21b9aa893b2f6f281b36965430015
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1724
+GET https://api.twitter.com/2/users/2815661158/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T22:07:11.076Z to 2026-12-17T22:07:11.584Z, HTTP 200, SHA-256 abd17898cbf172680d867d895db904b8805433edee2084b5a5b62a515bf010fe
+Page 2: 2026-12-17T22:07:11.587Z to 2026-12-17T22:07:11.929Z, HTTP 200, SHA-256 f88136b4daa7c151b2eb720ef86b768abbeb76e3181dc853b9b92dc40cc526a6
+Private snapshot SHA-256 (uncompressed): 45056261137ef4345c83c6792a1d42b32e38fe0befc0ce60c7e83ee93e55f4cd
