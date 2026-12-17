@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190621754_UNFOLLOW_fehrsam_sashachapin_5cd475bf2e92.txt
+Original SHA-256: fb98b9e8a23b11507e52b43114006b2d1e73be54f630c761307e9871ab344d91
+Change: UNFOLLOW @fehrsam (ID 315991624) -> @sashachapin (ID 2568851817)
+Original observation (UTC): 2026-12-17T19:06:21.754Z
+Verified at (UTC): 2026-12-17T19:36:25.351Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T19:06:25.510Z
+Profile response SHA-256: 58085b8e948cd0c226476193818c1b48ec63d132d53bc04cfb4c0caba98c01f2
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2876
+GET https://api.twitter.com/2/users/315991624/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T19:36:24.252Z to 2026-12-17T19:36:24.614Z, HTTP 200, SHA-256 4a2ed1b1a776f70516f03d39cc40ac17454d564a2515b6ec1209ffb645277058
+Page 2: 2026-12-17T19:36:24.616Z to 2026-12-17T19:36:24.987Z, HTTP 200, SHA-256 79676ed8527ac9ec3f4080be22a5ff710adf21aae7e47c405493b89f2a89e750
+Page 3: 2026-12-17T19:36:24.992Z to 2026-12-17T19:36:25.351Z, HTTP 200, SHA-256 1bd924d19eaf0f63cd921ed4e7f1d11848c2ee21795d0d2afa7c24651792bc65
+Private snapshot SHA-256 (uncompressed): 262ee6f24af65b84383333f9c9e1dab4ebea9a9b702b21ef12c622d2902eafc8
