@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 182021516_FOLLOW_0xpolygon_Nafis_4v_43a40ae41839.txt
+Original SHA-256: 6b05c5bd77ecee35f6826ffc0ff7a74f07f0aec5a5857b51d7636c52f5df70c6
+Change: FOLLOW @0xpolygon (ID 914738730740715521) -> @Nafis_4v (ID 1917210318318571520)
+Original observation (UTC): 2026-12-17T18:20:21.516Z
+Verified at (UTC): 2026-12-17T18:50:27.908Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T18:20:27.312Z
+Profile response SHA-256: 92a6da8d550ad644a220771041071890a3723e3eb9bd98d2bddf798887a2df2f
+Latest visible post (UTC): 2026-12-17T18:20:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2198
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T18:50:26.842Z to 2026-12-17T18:50:27.234Z, HTTP 200, SHA-256 916b5b893ef3cd86f6b091689b665fd03d0aa32435f225bd547d948365513fe6
+Page 2: 2026-12-17T18:50:27.237Z to 2026-12-17T18:50:27.641Z, HTTP 200, SHA-256 e81425293e4d6828a6512b7999e238b5c09ff087b5afede072a1ed36f7ff1fbb
+Page 3: 2026-12-17T18:50:27.645Z to 2026-12-17T18:50:27.908Z, HTTP 200, SHA-256 43e4b03785c00dae0021bb0e5322857d9b36853f69987c8e22d61338ef64a454
+Private snapshot SHA-256 (uncompressed): 822e78c3ef4be56525608389028fbce488894dc2a96c35aa3ba16b0f0266dfbe
