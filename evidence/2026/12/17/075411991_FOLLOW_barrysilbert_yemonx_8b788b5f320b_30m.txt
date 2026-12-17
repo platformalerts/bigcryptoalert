@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 075411991_FOLLOW_barrysilbert_yemonx_8b788b5f320b.txt
+Original SHA-256: 8ec4f37e9d8489859d8acbde7fc688295f8804e13976b678c319f4ab0e05d1b3
+Change: FOLLOW @barrysilbert (ID 396045469) -> @yemonx (ID 2105478773042802688)
+Original observation (UTC): 2026-12-17T07:54:11.991Z
+Verified at (UTC): 2026-12-17T08:24:21.157Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T07:54:15.043Z
+Profile response SHA-256: 25208d44517067396650ffb1c0f558e9575e73761595e91c9e77375ed59ba2b3
+Latest visible post (UTC): 2026-12-17T00:38:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 439
+GET https://api.twitter.com/2/users/396045469/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T08:24:20.855Z to 2026-12-17T08:24:21.157Z, HTTP 200, SHA-256 1546e3c075f2e0b2796d35d60eae842ce6de81ac20d6c858f1b2f627b0730663
+Private snapshot SHA-256 (uncompressed): 2d0801140cff26d2c290da31e3e051036114d25b7b0c8758d41879ab5e08be7b
