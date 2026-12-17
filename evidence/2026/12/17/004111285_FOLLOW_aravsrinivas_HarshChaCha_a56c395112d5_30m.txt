@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004111285_FOLLOW_aravsrinivas_HarshChaCha_a56c395112d5.txt
+Original SHA-256: 11fb902c1d719048dd8bf5a3fdd1841427b0b3a684b63df75c604eab92c24500
+Change: FOLLOW @aravsrinivas (ID 759894532649545732) -> @HarshChaCha (ID 2114420689369501696)
+Original observation (UTC): 2026-12-17T00:41:11.285Z
+Verified at (UTC): 2026-12-17T01:11:21.592Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T00:41:22.825Z
+Profile response SHA-256: aa3b178c6c6ef6e131edc83ad1d6e193fca51893e674f7cc0cb7b5d2fadcf0a0
+Latest visible post (UTC): 2026-12-16T22:16:31Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1671
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T01:11:20.861Z to 2026-12-17T01:11:21.278Z, HTTP 200, SHA-256 3200f196400c5cda1c73efe49cab3d1e19c22cd3d4ceed3a9e3e4492ce1e00f4
+Page 2: 2026-12-17T01:11:21.281Z to 2026-12-17T01:11:21.592Z, HTTP 200, SHA-256 c8c1d55fd71e127242e5fdb3cfe09d49f920feac6bca5b03b3897dc3b9c46ba4
+Private snapshot SHA-256 (uncompressed): b8099a95ad0bf36c6d2b66ee55437df0056575305513eda9d0e86a0c80a92f02
