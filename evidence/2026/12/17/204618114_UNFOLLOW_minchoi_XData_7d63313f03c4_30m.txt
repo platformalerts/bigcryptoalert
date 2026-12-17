@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 204618114_UNFOLLOW_minchoi_XData_7d63313f03c4.txt
+Original SHA-256: de75f34a77b40f1ab50db86766696c48c146e262b0899f2469810842c820a4f2
+Change: UNFOLLOW @minchoi (ID 23113993) -> @XData (ID 1526228120)
+Original observation (UTC): 2026-12-17T20:46:18.114Z
+Verified at (UTC): 2026-12-17T21:16:21.712Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T20:46:23.466Z
+Profile response SHA-256: a1ac98e2849242d865a441bb29037e24c27966ee682b92c05b95025fdf3d802a
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1269
+GET https://api.twitter.com/2/users/23113993/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T21:16:20.874Z to 2026-12-17T21:16:21.434Z, HTTP 200, SHA-256 7dc3e3b7d96f5edf068e2573086b85c037b38038fcf65dd31c8969c0be9fa351
+Page 2: 2026-12-17T21:16:21.437Z to 2026-12-17T21:16:21.712Z, HTTP 200, SHA-256 ad3831e131e15e77462b8c0962b9aa7c81e38f606c94f73de5370de0969d1086
+Private snapshot SHA-256 (uncompressed): 9031b2710a48c4de5ad17a8b5bcf9a6a2f5690b59ae120dc57462e7a08499453
