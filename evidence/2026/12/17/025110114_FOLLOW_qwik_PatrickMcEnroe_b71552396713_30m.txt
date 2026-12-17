@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 025110114_FOLLOW_qwik_PatrickMcEnroe_b71552396713.txt
+Original SHA-256: e9e3c6792ffda8147d4a7eed8762544a505dc3b9f78078bf1e3a889af0b7728d
+Change: FOLLOW @qwik (ID 93498250) -> @PatrickMcEnroe (ID 154169973)
+Original observation (UTC): 2026-12-17T02:51:10.114Z
+Verified at (UTC): 2026-12-17T03:21:20.179Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T02:51:14.942Z
+Profile response SHA-256: fc5ef30c105b77dd8aa7a7cc723450992d1b0cf03bbf7750c9142585715747d4
+Latest visible post (UTC): 2026-12-16T23:15:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 242
+GET https://api.twitter.com/2/users/93498250/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T03:21:19.848Z to 2026-12-17T03:21:20.179Z, HTTP 200, SHA-256 b46dbbb8f3f3aa312b8c6f49c5132ede8eee50c5cddee5caf854343d503bcf3d
+Private snapshot SHA-256 (uncompressed): ef64d0c710707e682e35a255e15eec558a01548c4fa899623517791938ea0a42
