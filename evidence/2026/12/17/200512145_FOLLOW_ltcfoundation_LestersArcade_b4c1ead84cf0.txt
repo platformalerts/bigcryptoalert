@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 200512145_FOLLOW_ltcfoundation_LestersArcade_b4c1ead84cf0
+Change: FOLLOW (inferred from account IDs)
+Source: @ltcfoundation (ID 1656328279) https://x.com/ltcfoundation
+Target: @LestersArcade (ID 2064236330171949056) https://x.com/LestersArcade
+X account fields (JSON extract): {"id":"2064236330171949056","name":"Lester's Arcade","username":"LestersArcade"}
+Observed at (UTC): 2026-12-17T20:05:12.145Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 370
+GET https://api.twitter.com/2/users/1656328279/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T15:27:07.329Z to 2026-12-17T15:27:07.637Z, HTTP 200, SHA-256 ccacb69feb19a26dd38d637f5dd26048cd2c1c58557bec2d2b4b032e28d2bc03
+Private snapshot SHA-256 (uncompressed): 78c9a8dfb89f7809af919b1442b2e050cf922b70946bc5a20445322016c4a8fc
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 371
+GET https://api.twitter.com/2/users/1656328279/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T20:05:11.838Z to 2026-12-17T20:05:12.145Z, HTTP 200, SHA-256 73c5669601b46b5dc8970915eb0e2c975c2e4495fb36df2caf2a55045e920573
+Private snapshot SHA-256 (uncompressed): 39fadf7b7fff19f324f4c8731f17acb633fbebaec1c4f5bed96c3781211109b4
