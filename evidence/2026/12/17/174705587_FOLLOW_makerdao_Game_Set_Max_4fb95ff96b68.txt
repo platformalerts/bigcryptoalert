@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 174705587_FOLLOW_makerdao_Game_Set_Max_4fb95ff96b68
+Change: FOLLOW (inferred from account IDs)
+Source: @makerdao (ID 3190865591) https://x.com/makerdao
+Target: @Game_Set_Max (ID 173311933) https://x.com/Game_Set_Max
+X account fields (JSON extract): {"id":"173311933","name":"Max","username":"Game_Set_Max"}
+Observed at (UTC): 2026-12-17T17:47:05.587Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 161
+GET https://api.twitter.com/2/users/3190865591/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T07:58:29.671Z to 2026-12-17T07:58:29.927Z, HTTP 200, SHA-256 5a06cd321417c2e11c7b540c46a0129f2f057d92c8f38fee11da5057992e5b88
+Private snapshot SHA-256 (uncompressed): acd5e6b937389e3c7a5d5b82ce2a79febba399005dfa8b360b75ff97de484eb5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 162
+GET https://api.twitter.com/2/users/3190865591/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T17:47:05.318Z to 2026-12-17T17:47:05.587Z, HTTP 200, SHA-256 3e2e85fd729e33e96f4a7c115f2338e29792119afad1be6ff7f29fba2e5d83cf
+Private snapshot SHA-256 (uncompressed): 5a7538a340da5a3cd792e8612562ea84756364fe8100f8fd231ddd2268186d6f
