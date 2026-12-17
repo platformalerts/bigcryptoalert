@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 160633248_FOLLOW_bnbchain_Official_Upbit_6b165bdb241e.txt
+Original SHA-256: f0e6621cfeb52451ac6d23b5c3056fb8e8941a100086d1c51c5ca34d9acb0ded
+Change: FOLLOW @bnbchain (ID 1052454006537314306) -> @Official_Upbit (ID 1641009608822231041)
+Original observation (UTC): 2026-12-17T16:06:33.248Z
+Verified at (UTC): 2026-12-17T16:36:38.514Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T16:06:42.345Z
+Profile response SHA-256: 6a8d93a212d144961baa6a247159c910d4069423954ee8702d9a32fa62ce0c11
+Latest visible post (UTC): 2026-12-17T09:42:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 567
+GET https://api.twitter.com/2/users/1052454006537314306/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T16:36:38.198Z to 2026-12-17T16:36:38.514Z, HTTP 200, SHA-256 7b36eb2c8aa19c9a6bee7ec5f55587d8f57ff987c850d4b15f441e65cb322050
+Private snapshot SHA-256 (uncompressed): c31148138e51e809ede12163e045c89631f29278265b91bd53f685263512ee29
