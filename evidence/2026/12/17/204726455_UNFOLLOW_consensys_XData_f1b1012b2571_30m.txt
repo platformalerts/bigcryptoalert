@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 204726455_UNFOLLOW_consensys_XData_f1b1012b2571.txt
+Original SHA-256: 0d0a6da0ec220488597dcc4d46d5a72a700254f0d078cb1b738acac79a73d883
+Change: UNFOLLOW @consensys (ID 3129477561) -> @XData (ID 1526228120)
+Original observation (UTC): 2026-12-17T20:47:26.455Z
+Verified at (UTC): 2026-12-17T21:17:36.985Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T20:47:33.095Z
+Profile response SHA-256: a1ac98e2849242d865a441bb29037e24c27966ee682b92c05b95025fdf3d802a
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2357
+GET https://api.twitter.com/2/users/3129477561/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T21:17:35.850Z to 2026-12-17T21:17:36.293Z, HTTP 200, SHA-256 5f8711e7eb8af49e3d978e28debbf338794cd55f01da8874f031e1694dd36d9c
+Page 2: 2026-12-17T21:17:36.296Z to 2026-12-17T21:17:36.660Z, HTTP 200, SHA-256 907757c60682454f58ba3a6b27d8aeb55b96ca372b64fa7f5c0f7fef3abab828
+Page 3: 2026-12-17T21:17:36.664Z to 2026-12-17T21:17:36.985Z, HTTP 200, SHA-256 f79de9ce705cbb1851dab03f6646a20bc60d344fa0041b1f6650da39bc35645b
+Private snapshot SHA-256 (uncompressed): 3c3548c92b06316d03f58d05588036c42d976e2fbb416547b758c1dd0dec7494
