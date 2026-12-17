@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 204618114_UNFOLLOW_minchoi_AlexandreFiles_3aa3524cae99
+Change: UNFOLLOW (inferred from account IDs)
+Source: @minchoi (ID 23113993) https://x.com/minchoi
+Target: @AlexandreFiles (ID 1829656520662925312) https://x.com/AlexandreFiles
+X account fields (JSON extract): {"id":"1829656520662925312","name":"Alexandre Files","username":"AlexandreFiles"}
+Observed at (UTC): 2026-12-17T20:46:18.114Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1272
+GET https://api.twitter.com/2/users/23113993/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T16:29:11.158Z to 2026-12-17T16:29:11.616Z, HTTP 200, SHA-256 1f6079c7ec9e570073919a9de9e1422ae5861354a85f66d0118670a7fb562861
+Page 2: 2026-12-17T16:29:11.621Z to 2026-12-17T16:29:11.983Z, HTTP 200, SHA-256 08136e79b6309c20f4b668b60da45a2096cff09bf007b862afad505dc42f4768
+Private snapshot SHA-256 (uncompressed): b2fde85a3731181a1c6240809b02f4d74bc61343b0155bec9f606dadc8c1bd71
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1269
+GET https://api.twitter.com/2/users/23113993/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T20:46:17.498Z to 2026-12-17T20:46:17.851Z, HTTP 200, SHA-256 7dc3e3b7d96f5edf068e2573086b85c037b38038fcf65dd31c8969c0be9fa351
+Page 2: 2026-12-17T20:46:17.854Z to 2026-12-17T20:46:18.114Z, HTTP 200, SHA-256 ad3831e131e15e77462b8c0962b9aa7c81e38f606c94f73de5370de0969d1086
+Private snapshot SHA-256 (uncompressed): 6199d3d36a4b932b877291e2953f0070d7abf88acc7fb58edc336825fce2ef6f
