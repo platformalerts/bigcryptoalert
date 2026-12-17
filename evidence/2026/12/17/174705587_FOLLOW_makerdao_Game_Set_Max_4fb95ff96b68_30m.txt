@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 174705587_FOLLOW_makerdao_Game_Set_Max_4fb95ff96b68.txt
+Original SHA-256: cfb7c7fa2af9dce3f12428bb89741a404620019be3bdef86a29d1c77a2b6bcb0
+Change: FOLLOW @makerdao (ID 3190865591) -> @Game_Set_Max (ID 173311933)
+Original observation (UTC): 2026-12-17T17:47:05.587Z
+Verified at (UTC): 2026-12-17T18:17:13.105Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T17:47:08.087Z
+Profile response SHA-256: 50702c6fc23f8042685d289894d04ae9d2ae21b5753653edd3a1990b0d08553f
+Latest visible post (UTC): 2026-12-17T15:10:35Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 162
+GET https://api.twitter.com/2/users/3190865591/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T18:17:12.869Z to 2026-12-17T18:17:13.105Z, HTTP 200, SHA-256 3e2e85fd729e33e96f4a7c115f2338e29792119afad1be6ff7f29fba2e5d83cf
+Private snapshot SHA-256 (uncompressed): 590f083787d4a89fb408635cb9da78d6152307a70cc6af3693f89297678de980
