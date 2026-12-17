@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 182021516_FOLLOW_0xpolygon_0x_Sultan26_d3f454ba675f
+Change: FOLLOW (inferred from account IDs)
+Source: @0xpolygon (ID 914738730740715521) https://x.com/0xpolygon
+Target: @0x_Sultan26 (ID 1671818339751182337) https://x.com/0x_Sultan26
+X account fields (JSON extract): {"id":"1671818339751182337","name":"SULTAN","username":"0x_Sultan26"}
+Observed at (UTC): 2026-12-17T18:20:21.516Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2194
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T07:52:28.169Z to 2026-12-17T07:52:28.586Z, HTTP 200, SHA-256 500d571438f0876ccc8c8d6348e0a3505a739311361d27ddaead54ba450eeb80
+Page 2: 2026-12-17T07:52:28.589Z to 2026-12-17T07:52:29.041Z, HTTP 200, SHA-256 aee49970ae5a560392fe0660ec77551301137b86f055667475f4404506a287ae
+Page 3: 2026-12-17T07:52:29.051Z to 2026-12-17T07:52:29.323Z, HTTP 200, SHA-256 6c39827ac39a677ad17770cf72fbb4e426fd8769b9999d7bc457493e7ec86fc0
+Private snapshot SHA-256 (uncompressed): fb7c71d1cb832fe19c0f3a7970a09c00d20e10bac2f15190282344295cb7b3d0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2198
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T18:20:19.934Z to 2026-12-17T18:20:20.570Z, HTTP 200, SHA-256 916b5b893ef3cd86f6b091689b665fd03d0aa32435f225bd547d948365513fe6
+Page 2: 2026-12-17T18:20:20.573Z to 2026-12-17T18:20:21.219Z, HTTP 200, SHA-256 e81425293e4d6828a6512b7999e238b5c09ff087b5afede072a1ed36f7ff1fbb
+Page 3: 2026-12-17T18:20:21.230Z to 2026-12-17T18:20:21.516Z, HTTP 200, SHA-256 43e4b03785c00dae0021bb0e5322857d9b36853f69987c8e22d61338ef64a454
+Private snapshot SHA-256 (uncompressed): e6fc659d793193ef93e2d100a535846bc97848210b2acc82ff669e6f2ef58576
