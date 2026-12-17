@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 011935554_FOLLOW_casahodl_401Financial_3ec6a7237911.txt
+Original SHA-256: 85f995b0ae3d065370abff0c5586e4e59d00cb9778c55ffeb2633a0cbe4d4ab4
+Change: FOLLOW @casahodl (ID 789180648472797188) -> @401Financial (ID 1470251566875742209)
+Original observation (UTC): 2026-12-17T01:19:35.554Z
+Verified at (UTC): 2026-12-17T01:49:36.960Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T01:19:37.054Z
+Profile response SHA-256: 9ffed65ba1b5f7cf754254f34794b400e6247e77ddd5961ce26e41cba10a2cf5
+Latest visible post (UTC): 2026-07-22T19:26:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 477
+GET https://api.twitter.com/2/users/789180648472797188/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T01:49:36.603Z to 2026-12-17T01:49:36.960Z, HTTP 200, SHA-256 a73bb573b1d397d3a9f85b2e0602f815b7a5527966fe07712aebeebad7a7e9b9
+Private snapshot SHA-256 (uncompressed): 8d41576366c09a00e6d961859d63c19967fced96b4b19ea89d0556338a5d8df2
