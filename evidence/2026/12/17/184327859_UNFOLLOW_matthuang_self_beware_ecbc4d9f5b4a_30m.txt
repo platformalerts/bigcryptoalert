@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 184327859_UNFOLLOW_matthuang_self_beware_ecbc4d9f5b4a.txt
+Original SHA-256: 143431d89ca56e8dc006c4123749f7bf832cbbc2d8a17f299e74e7a616f9648b
+Change: UNFOLLOW @matthuang (ID 44322763) -> @self_beware (ID 1303443548193189889)
+Original observation (UTC): 2026-12-17T18:43:27.859Z
+Verified at (UTC): 2026-12-17T19:13:28.866Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T18:43:32.189Z
+Profile response SHA-256: 11de01b0f3e4e9746afb16292ef782c8010bf96dc63ddbba2e985150420421c7
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 843
+GET https://api.twitter.com/2/users/44322763/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T19:13:28.462Z to 2026-12-17T19:13:28.866Z, HTTP 200, SHA-256 7c816430a7e82f0e2232dad57c3f9253c1236e977f46ee9fbba4f9893327bda5
+Private snapshot SHA-256 (uncompressed): a13f85c11826f9dd0f9a9d8939f84ba7416d52af2d2d4581b8db7c844fd2d30f
