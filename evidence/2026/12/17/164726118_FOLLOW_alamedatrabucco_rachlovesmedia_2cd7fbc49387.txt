@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 164726118_FOLLOW_alamedatrabucco_rachlovesmedia_2cd7fbc49387
+Change: FOLLOW (inferred from account IDs)
+Source: @alamedatrabucco (ID 1260642356753129472) https://x.com/alamedatrabucco
+Target: @rachlovesmedia (ID 320531401) https://x.com/rachlovesmedia
+X account fields (JSON extract): {"id":"320531401","name":"Rachel (Cricket)","username":"rachlovesmedia"}
+Observed at (UTC): 2026-12-17T16:47:26.118Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 162
+GET https://api.twitter.com/2/users/1260642356753129472/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T21:08:15.077Z to 2026-12-16T21:08:15.346Z, HTTP 200, SHA-256 77301506cf35143cc9a6c3e609539769c2cb5f98a00d212325e3678bda05deb3
+Private snapshot SHA-256 (uncompressed): dd01a45de68155e69d2cb5107f531e5df2e9340ea39c346736637a44caada6be
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 163
+GET https://api.twitter.com/2/users/1260642356753129472/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T16:47:25.731Z to 2026-12-17T16:47:26.118Z, HTTP 200, SHA-256 7bbc30bd40a4ad9e31d6bc057c8fb2a3a7d3a379ed098d1a4eb4fde459af00db
+Private snapshot SHA-256 (uncompressed): a7704fd72f159fa6204073b82d742ac617e09bab3e7dac83b2e646135588f2be
