@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 082421629_FOLLOW_solana_Valiron_grade_82681ebc381a.txt
+Original SHA-256: d31698bad3127df3bffb5afe1c74e80cab343f7b904f1ce215d70cc0973666c0
+Change: FOLLOW @solana (ID 951329744804392960) -> @Valiron_grade (ID 2003920797249990656)
+Original observation (UTC): 2026-12-17T08:24:21.629Z
+Verified at (UTC): 2026-12-17T08:54:26.522Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T08:24:31.894Z
+Profile response SHA-256: 72edd60afcc4d1654850b1920c298c50f9dda7cea004ca7ff2ab400df92567bf
+Latest visible post (UTC): 2026-12-17T01:24:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3785
+GET https://api.twitter.com/2/users/951329744804392960/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T08:54:24.955Z to 2026-12-17T08:54:25.339Z, HTTP 200, SHA-256 1cb02ade90d90c3ff15fd38672dbd649377398c2397ae6229d4e6c8aec509dc5
+Page 2: 2026-12-17T08:54:25.343Z to 2026-12-17T08:54:25.729Z, HTTP 200, SHA-256 6cac37d6a48ce499416531e0d09a5b96e6605cbf67e35ab4ee877ea20dba3c6e
+Page 3: 2026-12-17T08:54:25.745Z to 2026-12-17T08:54:26.180Z, HTTP 200, SHA-256 64ebfce537691930f4dfff11bd9c7b9492199e89ecfe5cb69cdf452024ef6a90
+Page 4: 2026-12-17T08:54:26.184Z to 2026-12-17T08:54:26.522Z, HTTP 200, SHA-256 57d739773a77f23b7001d34acfe80bc491e0c23ae8673a501885d2eb7793bd67
+Private snapshot SHA-256 (uncompressed): b2e4ad9ac723e44c41f39654333c97a61673b18743c4f13576bf8e7d2fce9a59
