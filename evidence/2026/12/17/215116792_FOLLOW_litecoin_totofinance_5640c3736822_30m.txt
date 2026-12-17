@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215116792_FOLLOW_litecoin_totofinance_5640c3736822.txt
+Original SHA-256: cc99d0db12adccd5d6c6ba25427b87bd038e6a7b51de309b4fc7a269d8e15779
+Change: FOLLOW @litecoin (ID 385562752) -> @totofinance (ID 1385644529940930563)
+Original observation (UTC): 2026-12-17T21:51:16.792Z
+Verified at (UTC): 2026-12-17T22:21:21.496Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T21:51:27.372Z
+Profile response SHA-256: 8db311889f76ff06736df49f53ad6dc14e1db271faf766f03c9abc6f065b094e
+Latest visible post (UTC): 2026-12-17T20:24:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1077
+GET https://api.twitter.com/2/users/385562752/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T22:21:20.859Z to 2026-12-17T22:21:21.220Z, HTTP 200, SHA-256 930c8ebbd7ca597e47ead7e7c305c66f0249b1d4953f765d88f5a5e2ad99e51f
+Page 2: 2026-12-17T22:21:21.222Z to 2026-12-17T22:21:21.496Z, HTTP 200, SHA-256 941148efe72a28cc363e513d8b25590bc1654af9947f647639830f2dee17d679
+Private snapshot SHA-256 (uncompressed): c61cc07ba9048b4f23f1fb88cfcbd2bbad7874e5f3844014cb7c5b90bb64b975
