@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220711929_UNFOLLOW_gemini_Bangers_523b23b2011f.txt
+Original SHA-256: 4908160f34c120a1ac59ea73f383aa978ee710aa24be6f99186277ef9d5213a8
+Change: UNFOLLOW @gemini (ID 2815661158) -> @Bangers (ID 1982879428268232704)
+Original observation (UTC): 2026-12-17T22:07:11.929Z
+Verified at (UTC): 2026-12-17T22:37:19.740Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T22:07:17.061Z
+Profile response SHA-256: a799b160019459c642559d1c3206ab99802e908318e437f8659999896adf5135
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1724
+GET https://api.twitter.com/2/users/2815661158/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T22:37:18.857Z to 2026-12-17T22:37:19.331Z, HTTP 200, SHA-256 abd17898cbf172680d867d895db904b8805433edee2084b5a5b62a515bf010fe
+Page 2: 2026-12-17T22:37:19.334Z to 2026-12-17T22:37:19.740Z, HTTP 200, SHA-256 f88136b4daa7c151b2eb720ef86b768abbeb76e3181dc853b9b92dc40cc526a6
+Private snapshot SHA-256 (uncompressed): 640e0a3143aaabca498051479e4ae8408a3d7fc4a397c145669a84354b67a51b
