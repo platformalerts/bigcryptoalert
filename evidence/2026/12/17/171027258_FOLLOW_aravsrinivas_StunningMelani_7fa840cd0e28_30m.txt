@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 171027258_FOLLOW_aravsrinivas_StunningMelani_7fa840cd0e28.txt
+Original SHA-256: dc007e55521b1e7d946c0839d77eccf1e7e07f5628ffa8548a00b59c16ef33a8
+Change: FOLLOW @aravsrinivas (ID 759894532649545732) -> @StunningMelani (ID 110518977)
+Original observation (UTC): 2026-12-17T17:10:27.258Z
+Verified at (UTC): 2026-12-17T17:40:38.591Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T17:10:35.059Z
+Profile response SHA-256: ca5238267390f496efb58e9fb191c230441d1a8cc82f5633e2647db871cdc141
+Latest visible post (UTC): 2026-12-17T17:04:39Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1672
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T17:40:37.866Z to 2026-12-17T17:40:38.266Z, HTTP 200, SHA-256 dc57527e5f50cfd3a6af6ecc677bb362c8ec61270ae6bcbf0254a3bb855ef37f
+Page 2: 2026-12-17T17:40:38.269Z to 2026-12-17T17:40:38.591Z, HTTP 200, SHA-256 fd7981021992ea236f60a01a5fd2eeffc5eb028ae538993dcc36b352cd71cef4
+Private snapshot SHA-256 (uncompressed): db543843c3f540e49ba6c65aba100bbafe9bb35ee5c92022dc4de807b1a2a44b
