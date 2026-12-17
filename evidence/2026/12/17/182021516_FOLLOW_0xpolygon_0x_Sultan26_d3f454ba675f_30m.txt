@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 182021516_FOLLOW_0xpolygon_0x_Sultan26_d3f454ba675f.txt
+Original SHA-256: 321b594220135d1c35f44786554e69b9bf68baa4ffd620e16de084f904144519
+Change: FOLLOW @0xpolygon (ID 914738730740715521) -> @0x_Sultan26 (ID 1671818339751182337)
+Original observation (UTC): 2026-12-17T18:20:21.516Z
+Verified at (UTC): 2026-12-17T18:50:27.908Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T18:20:27.105Z
+Profile response SHA-256: dbafbf2eff4585b3caca773aedf09a06fcdc37944227a7119f97fdce64acead5
+Latest visible post (UTC): 2026-12-17T18:12:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2198
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T18:50:26.842Z to 2026-12-17T18:50:27.234Z, HTTP 200, SHA-256 916b5b893ef3cd86f6b091689b665fd03d0aa32435f225bd547d948365513fe6
+Page 2: 2026-12-17T18:50:27.237Z to 2026-12-17T18:50:27.641Z, HTTP 200, SHA-256 e81425293e4d6828a6512b7999e238b5c09ff087b5afede072a1ed36f7ff1fbb
+Page 3: 2026-12-17T18:50:27.645Z to 2026-12-17T18:50:27.908Z, HTTP 200, SHA-256 43e4b03785c00dae0021bb0e5322857d9b36853f69987c8e22d61338ef64a454
+Private snapshot SHA-256 (uncompressed): 822e78c3ef4be56525608389028fbce488894dc2a96c35aa3ba16b0f0266dfbe
