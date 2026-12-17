@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 194018488_UNFOLLOW_sandeepnailwal_righthalf_784c5a92ceba
+Change: UNFOLLOW (inferred from account IDs)
+Source: @sandeepnailwal (ID 100798845) https://x.com/sandeepnailwal
+Target: @righthalf (ID 41541638) https://x.com/righthalf
+X account fields (JSON extract): {"id":"41541638","name":"Kashyap Deorah","username":"righthalf"}
+Observed at (UTC): 2026-12-17T19:40:18.488Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4859
+GET https://api.twitter.com/2/users/100798845/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T16:14:05.235Z to 2026-12-17T16:14:05.807Z, HTTP 200, SHA-256 0ba6b4edd1ac1f157ebba0dd077aef39b6dd7ceaa5165e9c8ab7359654c31d3f
+Page 2: 2026-12-17T16:14:05.814Z to 2026-12-17T16:14:06.229Z, HTTP 200, SHA-256 9e91ec8827747c9504718f0bc85b4a860f3a2e9feee66e5eb6ae9852bc43ba62
+Page 3: 2026-12-17T16:14:06.237Z to 2026-12-17T16:14:06.589Z, HTTP 200, SHA-256 09df5f1335c9766d6428a188daadb194242a01eced582a69b7481c25d1df4c26
+Page 4: 2026-12-17T16:14:06.597Z to 2026-12-17T16:14:06.978Z, HTTP 200, SHA-256 9d15cc92579aa7c1fe87ee62126609ad82cb2939f3b4f66efddb330f1d92675a
+Page 5: 2026-12-17T16:14:06.984Z to 2026-12-17T16:14:07.324Z, HTTP 200, SHA-256 5227b2f0b23e514af47c040fccb4cd485b71768761d14eb6f65591d564cd9b64
+Private snapshot SHA-256 (uncompressed): 22706f28a65518c88122e63f60af7239640992be77cadb8f60b462ce8a25aa3c
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4858
+GET https://api.twitter.com/2/users/100798845/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T19:40:16.387Z to 2026-12-17T19:40:16.831Z, HTTP 200, SHA-256 0ba6b4edd1ac1f157ebba0dd077aef39b6dd7ceaa5165e9c8ab7359654c31d3f
+Page 2: 2026-12-17T19:40:16.837Z to 2026-12-17T19:40:17.243Z, HTTP 200, SHA-256 ca5f58487adc97a39d6d88835a510731314b3051766c5e997e04e6a648370a06
+Page 3: 2026-12-17T19:40:17.252Z to 2026-12-17T19:40:17.692Z, HTTP 200, SHA-256 09df5f1335c9766d6428a188daadb194242a01eced582a69b7481c25d1df4c26
+Page 4: 2026-12-17T19:40:17.700Z to 2026-12-17T19:40:18.153Z, HTTP 200, SHA-256 7c3c53008359f39da6583c14cfdf0011caa7a23a3f08a98a9db467bfc3ef35a2
+Page 5: 2026-12-17T19:40:18.165Z to 2026-12-17T19:40:18.488Z, HTTP 200, SHA-256 ef37c2bd38b3da5ff6f55bfd7b81f6c16bdabd5663518cad14392f24a292b726
+Private snapshot SHA-256 (uncompressed): 56cc25949935a7f857ee3510a95f8aede2ea120d65710e6781dfc351935e8986
