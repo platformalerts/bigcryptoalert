@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 211823932_FOLLOW_coinmarketcap_HerbertRSim_fdae0fce33ed
+Change: FOLLOW (inferred from account IDs)
+Source: @coinmarketcap (ID 2260491445) https://x.com/coinmarketcap
+Target: @HerbertRSim (ID 65563900) https://x.com/HerbertRSim
+X account fields (JSON extract): {"id":"65563900","name":"Herbert R. Sim","username":"HerbertRSim"}
+Observed at (UTC): 2026-12-17T21:18:23.932Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 602
+GET https://api.twitter.com/2/users/2260491445/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T11:26:09.841Z to 2026-12-17T11:26:10.178Z, HTTP 200, SHA-256 ff25a2645c157f1fdc97eeaa7bf16402fa3b6248b01549db03a5616e2d625299
+Private snapshot SHA-256 (uncompressed): 94b8b157b90a2259552ecde25e3f3289a7df4da099ef028be5000ff0e0864196
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 603
+GET https://api.twitter.com/2/users/2260491445/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T21:18:23.579Z to 2026-12-17T21:18:23.932Z, HTTP 200, SHA-256 2f097513510fd8c3b300a1214307493285424be1564939ace56f4438b5e4c027
+Private snapshot SHA-256 (uncompressed): b9c22e23eba6bd78380f7839c022d9b84e2e9c1440dfbae60f68f797fde48ca6
