@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 002052205_UNFOLLOW_mikebelshe_Five69_acc254f23f13.txt
+Original SHA-256: 95905294b07a089392431b5cec67671ab6c9b7809a618d5f7f09953ca2933b48
+Change: UNFOLLOW @mikebelshe (ID 141145166) -> @Five69 (ID 1691852372715184128)
+Original observation (UTC): 2026-12-17T00:20:52.205Z
+Verified at (UTC): 2026-12-17T00:50:58.499Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T00:20:59.584Z
+Profile response SHA-256: 9ecd2ec77b5436511b6cd4dbbfe054d84089881e9077a5d7f5665b0c1626e827
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1411
+GET https://api.twitter.com/2/users/141145166/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T00:50:57.858Z to 2026-12-17T00:50:58.197Z, HTTP 200, SHA-256 4d4662cc7ea0f2c1e0daa1e94d8bd2d15e1395626fda85979a680a41f28a5cd4
+Page 2: 2026-12-17T00:50:58.200Z to 2026-12-17T00:50:58.499Z, HTTP 200, SHA-256 951d999a08fa0a16226427c5bb32b02e7ad77ffedbb91046d40c465aef1a88e4
+Private snapshot SHA-256 (uncompressed): c0ae25c4a706dfcdd16158334ea9c3a987c44cb7990e50415f3a0fb8fa107950
