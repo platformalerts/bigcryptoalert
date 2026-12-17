@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 154637064_FOLLOW_dcgco_prjctCTRL_7d83fd984538.txt
+Original SHA-256: a9644075ed30e2f61432470ff4dcda6a8bbe34c62ef1745eaba4b5df71948d5c
+Change: FOLLOW @dcgco (ID 2803852087) -> @prjctCTRL (ID 2118017465405911040)
+Original observation (UTC): 2026-12-17T15:46:37.064Z
+Verified at (UTC): 2026-12-17T16:16:39.216Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T15:46:40.251Z
+Profile response SHA-256: c67dd4c6f8ee4c3fde4f59ebf42e1f78cf9688a9f9391c5ba1dbb12b9a56b1ca
+Latest visible post (UTC): 2026-12-17T12:59:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 656
+GET https://api.twitter.com/2/users/2803852087/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T16:16:38.842Z to 2026-12-17T16:16:39.216Z, HTTP 200, SHA-256 07c640fdacb8735120a988dce87ae310b10e1e0a7e9b7d7d938cd10a8d2e3680
+Private snapshot SHA-256 (uncompressed): 492c37d91b6faaecbab6c2115286b588a214d5fa8e8064fe71691f8ad2913b7e
