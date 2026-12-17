@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 063618839_UNFOLLOW_joepompliano_DakotaCrawford__477a8ea14f86.txt
+Original SHA-256: 1b0ae36503a7fc945b48524a9cd82c3b92c0c5c10b64b85d197661a0424922b8
+Change: UNFOLLOW @joepompliano (ID 1230676218770579456) -> @DakotaCrawford_ (ID 324108448)
+Original observation (UTC): 2026-12-17T06:36:18.839Z
+Verified at (UTC): 2026-12-17T07:06:21.534Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T06:36:24.777Z
+Profile response SHA-256: 45e8966a35b097b84d44b2f1b2a44194948ac4a5a507dd8cbe33dc84c694c6ad
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1637
+GET https://api.twitter.com/2/users/1230676218770579456/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T07:06:20.866Z to 2026-12-17T07:06:21.254Z, HTTP 200, SHA-256 29afe59b3453640da48f8e2fb01214fab2ed40bfd8b5fd02cbec368a2d79ccd3
+Page 2: 2026-12-17T07:06:21.257Z to 2026-12-17T07:06:21.534Z, HTTP 200, SHA-256 22e2e11dfc04a928933240dbaf691766497dd9514c233bb164deb214a3948a92
+Private snapshot SHA-256 (uncompressed): c6136165f78a40e72e04eb7250e43dd8fd7e638a0b765aa45255ae4a473cf7bc
