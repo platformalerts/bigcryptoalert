@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090812641_FOLLOW_arjunblj_saffronhuang_cdacc2bbab5d.txt
+Original SHA-256: 67550469e78e0c8d5b8e3e5fd08bc9fabfc25e37ae74039f02f947c9c44a5245
+Change: FOLLOW @arjunblj (ID 25552514) -> @saffronhuang (ID 1388103817)
+Original observation (UTC): 2026-12-17T09:08:12.641Z
+Verified at (UTC): 2026-12-17T09:38:20.852Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T09:08:16.654Z
+Profile response SHA-256: 4aefc8d785a86909d659d4d31ea1add0cb08b2411a053710ccef9ba3d6283f20
+Latest visible post (UTC): 2026-12-17T07:49:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4320
+GET https://api.twitter.com/2/users/25552514/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T09:38:18.938Z to 2026-12-17T09:38:19.304Z, HTTP 200, SHA-256 d93fa9d74422ae3a29954454a628702afb8f7dd2a5c399de6731716907a77f0d
+Page 2: 2026-12-17T09:38:19.307Z to 2026-12-17T09:38:19.722Z, HTTP 200, SHA-256 9b2c4de793532458d5763d94005242682ac91cfe7eed39df9cd39892a7801720
+Page 3: 2026-12-17T09:38:19.733Z to 2026-12-17T09:38:20.113Z, HTTP 200, SHA-256 c2861158348748ddc606e912e764ae6ed68b6a023e8086793d72a28fdadf7e48
+Page 4: 2026-12-17T09:38:20.122Z to 2026-12-17T09:38:20.528Z, HTTP 200, SHA-256 8039d87c2c85af7f6d57f9044957e61021a77fcfcb36bd47aad22a38438e694c
+Page 5: 2026-12-17T09:38:20.536Z to 2026-12-17T09:38:20.852Z, HTTP 200, SHA-256 81bd78dae864226624e4fe6130138931091b2499ac68af9668915cde58ebd854
+Private snapshot SHA-256 (uncompressed): fce58a8c0f0e3e1bf552ec7f7bfb9ff0387701d86d9746cbeaf85bde6c0eea32
