@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 211412367_UNFOLLOW_polymarket_tastycrypto_eae8f20b63d2.txt
+Original SHA-256: 61536a183a347ab91038e817ae51f0c66d377bad02e2abfe17395f1856f9bf67
+Change: UNFOLLOW @polymarket (ID 1261335549215989760) -> @tastycrypto (ID 1520058353023602688)
+Original observation (UTC): 2026-12-17T21:14:12.367Z
+Verified at (UTC): 2026-12-17T21:44:21.666Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-17T21:14:21.187Z
+Profile response SHA-256: 79c28593acaebfadb6d6dc30c41a480419a6386d085db76e49cce42f8bf2d69b
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5629
+GET https://api.twitter.com/2/users/1261335549215989760/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-17T21:44:19.063Z to 2026-12-17T21:44:19.551Z, HTTP 200, SHA-256 c4ed6dc7b9addf4ae8b0514dde85a3d2e613832a2739fd38342277d56a241674
+Page 2: 2026-12-17T21:44:19.554Z to 2026-12-17T21:44:20.007Z, HTTP 200, SHA-256 ffd26e30bc03537a6ebbd19f39ef10d94e6f2ad9d79f42ab794e78c6f2967def
+Page 3: 2026-12-17T21:44:20.011Z to 2026-12-17T21:44:20.411Z, HTTP 200, SHA-256 69f8ad512816daebf9234b268a179f3d6f233d1b59882201f50a24cab79274f2
+Page 4: 2026-12-17T21:44:20.413Z to 2026-12-17T21:44:20.828Z, HTTP 200, SHA-256 e86250e573317db56d41ee07f0cdd7354b4a3be76b2b313dcdf86a2ce4df0051
+Page 5: 2026-12-17T21:44:20.838Z to 2026-12-17T21:44:21.290Z, HTTP 200, SHA-256 895418de0fec16a7c7207053c665a6b1e9b383799fb902dcd0ade5aa35c74508
+Page 6: 2026-12-17T21:44:21.299Z to 2026-12-17T21:44:21.666Z, HTTP 200, SHA-256 9c489ecb5939b0812a4289521ce6c9197a2d0d3685ed509708a38ccd3f8bfca3
+Private snapshot SHA-256 (uncompressed): bf775f527419a4de8b70bd82f6c4d4f4b195a6f01e00ec5b8d17962852d57a94
