@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 011935554_FOLLOW_casahodl_401Financial_3ec6a7237911
+Change: FOLLOW (inferred from account IDs)
+Source: @casahodl (ID 789180648472797188) https://x.com/casahodl
+Target: @401Financial (ID 1470251566875742209) https://x.com/401Financial
+X account fields (JSON extract): {"id":"1470251566875742209","name":"401 Financial","username":"401Financial"}
+Observed at (UTC): 2026-12-17T01:19:35.554Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 476
+GET https://api.twitter.com/2/users/789180648472797188/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T20:10:11.068Z to 2026-12-16T20:10:11.436Z, HTTP 200, SHA-256 fda34f287f5ebd7c44a968926cf3816b09d3b023d2508053cdd9ce1c97919f2f
+Private snapshot SHA-256 (uncompressed): 3ef1e6958afb619b656b407f5b21b748dd6b619ed49e561fd1bb29158b6a9b07
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 477
+GET https://api.twitter.com/2/users/789180648472797188/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T01:19:35.215Z to 2026-12-17T01:19:35.554Z, HTTP 200, SHA-256 a73bb573b1d397d3a9f85b2e0602f815b7a5527966fe07712aebeebad7a7e9b9
+Private snapshot SHA-256 (uncompressed): a475f5b80c16e268f72e720613a5d3edfff388f2bde2fba9c55cdc4334693ce2
