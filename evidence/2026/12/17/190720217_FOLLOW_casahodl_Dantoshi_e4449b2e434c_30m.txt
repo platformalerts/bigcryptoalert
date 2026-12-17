@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190720217_FOLLOW_casahodl_Dantoshi_e4449b2e434c.txt
+Original SHA-256: d85f50331bfe7909102e0eb4ba58284e514f88e3039c4da7609b5a928a69563e
+Change: FOLLOW @casahodl (ID 789180648472797188) -> @Dantoshi (ID 987645447970975745)
+Original observation (UTC): 2026-12-17T19:07:20.217Z
+Verified at (UTC): 2026-12-17T19:37:29.161Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T19:07:30.683Z
+Profile response SHA-256: 4e0a0a7e3c93fb6bc6012bfcc4d0988de588c70f925398cb26b117111a505ab4
+Latest visible post (UTC): 2026-12-17T16:56:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 478
+GET https://api.twitter.com/2/users/789180648472797188/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T19:37:28.879Z to 2026-12-17T19:37:29.161Z, HTTP 200, SHA-256 f203fac23082d540c99b5755845f14b8348648685785ff21912a6b27bbc54ef9
+Private snapshot SHA-256 (uncompressed): e36ddacb154e7c47872e52edc3390f52da48cceccf2e6503db28372d30a2fb0e
