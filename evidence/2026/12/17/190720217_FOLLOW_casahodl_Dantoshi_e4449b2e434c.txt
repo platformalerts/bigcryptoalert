@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 190720217_FOLLOW_casahodl_Dantoshi_e4449b2e434c
+Change: FOLLOW (inferred from account IDs)
+Source: @casahodl (ID 789180648472797188) https://x.com/casahodl
+Target: @Dantoshi (ID 987645447970975745) https://x.com/Dantoshi
+X account fields (JSON extract): {"id":"987645447970975745","name":"Danny","username":"Dantoshi"}
+Observed at (UTC): 2026-12-17T19:07:20.217Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 477
+GET https://api.twitter.com/2/users/789180648472797188/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T13:04:05.574Z to 2026-12-17T13:04:05.895Z, HTTP 200, SHA-256 a73bb573b1d397d3a9f85b2e0602f815b7a5527966fe07712aebeebad7a7e9b9
+Private snapshot SHA-256 (uncompressed): 5efbce42dba6f6494ad7dbe54017df18dc285865f2454ef64cdb880a67905aa6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 478
+GET https://api.twitter.com/2/users/789180648472797188/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T19:07:19.899Z to 2026-12-17T19:07:20.217Z, HTTP 200, SHA-256 f203fac23082d540c99b5755845f14b8348648685785ff21912a6b27bbc54ef9
+Private snapshot SHA-256 (uncompressed): 2c6cbbe073e1db177dd23a88fd3f71f72026b6cc8cb2cef58b57d920fd588bef
