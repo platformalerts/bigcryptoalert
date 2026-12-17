@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 081810697_FOLLOW_decentraland_BudFoxDCL_9f6958884270.txt
+Original SHA-256: cd4d2a8f4867de95287c0f65952dd5b296059868146766687914d48f92cd7fe0
+Change: FOLLOW @decentraland (ID 3291830170) -> @BudFoxDCL (ID 2118493356019843072)
+Original observation (UTC): 2026-12-17T08:18:10.697Z
+Verified at (UTC): 2026-12-17T08:48:18.495Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T08:18:11.387Z
+Profile response SHA-256: c566888082137b43cccd09e5b4b20764b78229a23cbada73e0933f20b0f76302
+Latest visible post (UTC): 2026-12-13T22:50:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3589
+GET https://api.twitter.com/2/users/3291830170/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T08:48:16.845Z to 2026-12-17T08:48:17.345Z, HTTP 200, SHA-256 40b2b7f1ea4507833687a91aa1be98308c4b63fbeb5014cd4e793c02ec0a433a
+Page 2: 2026-12-17T08:48:17.348Z to 2026-12-17T08:48:17.714Z, HTTP 200, SHA-256 335a43f8701b2fded0d9797b15c7031c062a223efb1e4ae0c51566bbeab92665
+Page 3: 2026-12-17T08:48:17.726Z to 2026-12-17T08:48:18.158Z, HTTP 200, SHA-256 ed90f13e34af3509c7ee3e3392b0a74884dbc4ec947e03693e7bec2c2a85efd4
+Page 4: 2026-12-17T08:48:18.168Z to 2026-12-17T08:48:18.495Z, HTTP 200, SHA-256 323687c8914ffeb6b47d963dd99cde0d69aa60a525cd09f3a25c47efe819d85e
+Private snapshot SHA-256 (uncompressed): 4068e0261cb54c1137e7ba20e70d99d3fa9885498435796384b3147848692018
