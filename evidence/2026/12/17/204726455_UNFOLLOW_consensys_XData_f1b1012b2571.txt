@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 204726455_UNFOLLOW_consensys_XData_f1b1012b2571
+Change: UNFOLLOW (inferred from account IDs)
+Source: @consensys (ID 3129477561) https://x.com/consensys
+Target: @XData (ID 1526228120) https://x.com/XData
+X account fields (JSON extract): {"id":"1526228120","name":"Data","username":"XData"}
+Observed at (UTC): 2026-12-17T20:47:26.455Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2358
+GET https://api.twitter.com/2/users/3129477561/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T18:30:12.285Z to 2026-12-17T18:30:12.643Z, HTTP 200, SHA-256 16b660f7bd5159e7188d54f725832c7f752f73ad71e822690df7a6a7d43bde8f
+Page 2: 2026-12-17T18:30:12.648Z to 2026-12-17T18:30:13.042Z, HTTP 200, SHA-256 37f73cf3e5ee8e79d9ad2851386ef2aad8d24ad33fa267e7f19826508c163097
+Page 3: 2026-12-17T18:30:13.045Z to 2026-12-17T18:30:13.360Z, HTTP 200, SHA-256 c9745411b8ecc2e9eeb5e0cd54aa6b58757800d3a2ebc3670f379e78f9b9b341
+Private snapshot SHA-256 (uncompressed): 83c0c100f5a2909cef70941bfbd4c48f8c0bba013a4bfd01f30d627b43d0c464
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2357
+GET https://api.twitter.com/2/users/3129477561/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T20:47:25.245Z to 2026-12-17T20:47:25.647Z, HTTP 200, SHA-256 5f8711e7eb8af49e3d978e28debbf338794cd55f01da8874f031e1694dd36d9c
+Page 2: 2026-12-17T20:47:25.649Z to 2026-12-17T20:47:26.112Z, HTTP 200, SHA-256 907757c60682454f58ba3a6b27d8aeb55b96ca372b64fa7f5c0f7fef3abab828
+Page 3: 2026-12-17T20:47:26.115Z to 2026-12-17T20:47:26.455Z, HTTP 200, SHA-256 f79de9ce705cbb1851dab03f6646a20bc60d344fa0041b1f6650da39bc35645b
+Private snapshot SHA-256 (uncompressed): de9262c455f994ff9cb0a5a19554262772461cf43f5470ae982d7174855e93ff
