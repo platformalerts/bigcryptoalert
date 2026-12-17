@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005325565_FOLLOW_soumithchintala_Leon_Gao_19_5571fceefdcc.txt
+Original SHA-256: dfa10d76cc1c5e6f4d0fe0d05c8022980b705030081afd0f8e8b31448675dac8
+Change: FOLLOW @soumithchintala (ID 70831441) -> @Leon_Gao_19 (ID 707132534274981888)
+Original observation (UTC): 2026-12-17T00:53:25.565Z
+Verified at (UTC): 2026-12-17T01:23:28.045Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T00:53:28.829Z
+Profile response SHA-256: 2a6ba478f43fa7ea82e6894371091b070099e3d63739f340de8d7714925708ae
+Latest visible post (UTC): 2026-12-15T01:11:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1410
+GET https://api.twitter.com/2/users/70831441/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T01:23:27.355Z to 2026-12-17T01:23:27.764Z, HTTP 200, SHA-256 5bf32ed1a6189fac1bcb066a7fea26881112b7646426b9fb08647833aacb1b77
+Page 2: 2026-12-17T01:23:27.767Z to 2026-12-17T01:23:28.045Z, HTTP 200, SHA-256 77411e9a52e3be8bddcc79c7d2dbb75f37a322c6d333d72b110625fc0868f1fc
+Private snapshot SHA-256 (uncompressed): bf5ff983ee675e66a1cef1cbfb7d62097459d928f8cf897d832b0070f31109bb
