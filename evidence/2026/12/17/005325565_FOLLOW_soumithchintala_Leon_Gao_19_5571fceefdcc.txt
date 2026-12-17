@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 005325565_FOLLOW_soumithchintala_Leon_Gao_19_5571fceefdcc
+Change: FOLLOW (inferred from account IDs)
+Source: @soumithchintala (ID 70831441) https://x.com/soumithchintala
+Target: @Leon_Gao_19 (ID 707132534274981888) https://x.com/Leon_Gao_19
+X account fields (JSON extract): {"id":"707132534274981888","name":"Leon Gao","username":"Leon_Gao_19"}
+Observed at (UTC): 2026-12-17T00:53:25.565Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1409
+GET https://api.twitter.com/2/users/70831441/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-16T21:31:20.298Z to 2026-12-16T21:31:20.775Z, HTTP 200, SHA-256 e89374d4665a892e98035d1c2fced824327b59fa58c1c1d54f1fc7450359f094
+Page 2: 2026-12-16T21:31:20.777Z to 2026-12-16T21:31:21.068Z, HTTP 200, SHA-256 9b2b974c2df6bb3a453c95f2cbdb86ee7e9c80a753bd1fbd12818048e2ccb19a
+Private snapshot SHA-256 (uncompressed): ad02b0ecc05bcda5f5d65fee40de97ddb4ff501cfc7a60d0fe7c4e0665b17d11
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1410
+GET https://api.twitter.com/2/users/70831441/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T00:53:24.852Z to 2026-12-17T00:53:25.249Z, HTTP 200, SHA-256 5bf32ed1a6189fac1bcb066a7fea26881112b7646426b9fb08647833aacb1b77
+Page 2: 2026-12-17T00:53:25.254Z to 2026-12-17T00:53:25.565Z, HTTP 200, SHA-256 77411e9a52e3be8bddcc79c7d2dbb75f37a322c6d333d72b110625fc0868f1fc
+Private snapshot SHA-256 (uncompressed): ae14e39f1a44cca9105035bf2d9a5c5bfbc0bb20b82c48c02d80f10862f1eaf4
