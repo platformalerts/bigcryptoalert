@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 184327859_UNFOLLOW_matthuang_self_beware_ecbc4d9f5b4a
+Change: UNFOLLOW (inferred from account IDs)
+Source: @matthuang (ID 44322763) https://x.com/matthuang
+Target: @self_beware (ID 1303443548193189889) https://x.com/self_beware
+X account fields (JSON extract): {"id":"1303443548193189889","name":"James Ryan","username":"self_beware"}
+Observed at (UTC): 2026-12-17T18:43:27.859Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 844
+GET https://api.twitter.com/2/users/44322763/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T11:55:30.116Z to 2026-12-16T11:55:30.467Z, HTTP 200, SHA-256 af1e4856558c5e9020755e5151bcffd93be8a3b05d7fd446fddcd7aac4496aab
+Private snapshot SHA-256 (uncompressed): d8b9765812d8dd43e9a84c936a45fa289b66d4aff1847656299f30d134f10f48
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 843
+GET https://api.twitter.com/2/users/44322763/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T18:43:27.542Z to 2026-12-17T18:43:27.859Z, HTTP 200, SHA-256 7c816430a7e82f0e2232dad57c3f9253c1236e977f46ee9fbba4f9893327bda5
+Private snapshot SHA-256 (uncompressed): 17d798145de686d2eb0cba1b6995232f1450ef8174b18529045bf50e795de01b
