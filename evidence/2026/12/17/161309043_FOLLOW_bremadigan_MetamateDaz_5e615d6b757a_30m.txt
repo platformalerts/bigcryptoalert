@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 161309043_FOLLOW_bremadigan_MetamateDaz_5e615d6b757a.txt
+Original SHA-256: e36655c9e852626ea1319d839cc366f6ab3e0728d580b03aab7c144fbc5e53a3
+Change: FOLLOW @bremadigan (ID 300662719) -> @MetamateDaz (ID 298491091)
+Original observation (UTC): 2026-12-17T16:13:09.043Z
+Verified at (UTC): 2026-12-17T16:43:18.955Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T16:13:12.045Z
+Profile response SHA-256: 3528ddf240f1bfbc34c98e165048830629bda502c08c9333a17baa3c09010843
+Latest visible post (UTC): 2026-12-17T15:57:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4662
+GET https://api.twitter.com/2/users/300662719/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T16:43:16.845Z to 2026-12-17T16:43:17.291Z, HTTP 200, SHA-256 4a69aed0ab158c2fe75ed4a5345394b7bae635e689ffb8aab2f5e63f89754696
+Page 2: 2026-12-17T16:43:17.294Z to 2026-12-17T16:43:17.672Z, HTTP 200, SHA-256 91ef2e1d34f41edaeaec7c636a04b259e02e3d10197a249628f717af43d39a30
+Page 3: 2026-12-17T16:43:17.679Z to 2026-12-17T16:43:18.125Z, HTTP 200, SHA-256 a57f4989a625e0e5c276ae535a7cbcdd199a8ec486e16bddb8ebc91282ccde5d
+Page 4: 2026-12-17T16:43:18.128Z to 2026-12-17T16:43:18.570Z, HTTP 200, SHA-256 5cce974fc1f84fdeaa9b665cc56ef19534c395661fa54ba81f4fcba3452a7c3c
+Page 5: 2026-12-17T16:43:18.574Z to 2026-12-17T16:43:18.955Z, HTTP 200, SHA-256 84c4ea0c38a89e0d0200995a1f56eb8ba52163400718fb4427d599de55c5b0cf
+Private snapshot SHA-256 (uncompressed): 52cc5684128563dba6a5ee7697a45d96289f3c13e983e919e482e75d408481c7
