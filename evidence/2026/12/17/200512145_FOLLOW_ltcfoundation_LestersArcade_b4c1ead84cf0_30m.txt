@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200512145_FOLLOW_ltcfoundation_LestersArcade_b4c1ead84cf0.txt
+Original SHA-256: fa9d054be97eb9ab9ff62036525b12b559db4784450199f5331d0824676b1e65
+Change: FOLLOW @ltcfoundation (ID 1656328279) -> @LestersArcade (ID 2064236330171949056)
+Original observation (UTC): 2026-12-17T20:05:12.145Z
+Verified at (UTC): 2026-12-17T20:35:18.113Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T20:05:17.111Z
+Profile response SHA-256: f618d0c1d03abcca8dce065db3dbea3fea357ceaf94d4eacbe7f6de25f84c0e7
+Latest visible post (UTC): 2026-12-17T19:12:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 371
+GET https://api.twitter.com/2/users/1656328279/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T20:35:17.852Z to 2026-12-17T20:35:18.113Z, HTTP 200, SHA-256 73c5669601b46b5dc8970915eb0e2c975c2e4495fb36df2caf2a55045e920573
+Private snapshot SHA-256 (uncompressed): e057ed955fc48c7ab138eaf83408c226b7ec27c6af226d6e354b53890bea7183
