@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 224914974_UNFOLLOW_decentraland_tastycrypto_51a03286233b
+Change: UNFOLLOW (inferred from account IDs)
+Source: @decentraland (ID 3291830170) https://x.com/decentraland
+Target: @tastycrypto (ID 1520058353023602688) https://x.com/tastycrypto
+X account fields (JSON extract): {"id":"1520058353023602688","name":"tastycrypto","username":"tastycrypto"}
+Observed at (UTC): 2026-12-17T22:49:14.974Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3590
+GET https://api.twitter.com/2/users/3291830170/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T20:01:15.917Z to 2026-12-17T20:01:16.281Z, HTTP 200, SHA-256 3d450753868bef357606ee2a73ecf10364360ba3337f33207f1bd006a71a8bb7
+Page 2: 2026-12-17T20:01:16.287Z to 2026-12-17T20:01:16.662Z, HTTP 200, SHA-256 750d3d1e07811fb3d22f70f2c357e0edc2802e0da352e995c2ee4bcf1ea5b711
+Page 3: 2026-12-17T20:01:16.674Z to 2026-12-17T20:01:17.044Z, HTTP 200, SHA-256 be088258c85f8398922f1cd5c5dd152354e6affa34dbc128a2a26e5657f9b22e
+Page 4: 2026-12-17T20:01:17.049Z to 2026-12-17T20:01:17.426Z, HTTP 200, SHA-256 113a4d6366fc0969925488ba47f4cef36f0facb980fe841ea7900a617a98e387
+Private snapshot SHA-256 (uncompressed): ee50029ea57cff60819083e957801796ace1125445b3b98e9460e0836f11b963
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3590
+GET https://api.twitter.com/2/users/3291830170/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-17T22:49:13.273Z to 2026-12-17T22:49:13.610Z, HTTP 200, SHA-256 7d83acf68ff3e8671a3114861b05d96d03d81800d129393664a03154a9c5d3cc
+Page 2: 2026-12-17T22:49:13.617Z to 2026-12-17T22:49:14.256Z, HTTP 200, SHA-256 c826e0a02e5b187d9f371a1090cb636d5e115641ce5ed45e7c4607f4cf3199ed
+Page 3: 2026-12-17T22:49:14.268Z to 2026-12-17T22:49:14.636Z, HTTP 200, SHA-256 be088258c85f8398922f1cd5c5dd152354e6affa34dbc128a2a26e5657f9b22e
+Page 4: 2026-12-17T22:49:14.646Z to 2026-12-17T22:49:14.974Z, HTTP 200, SHA-256 6b972f7657c227fc67097ce1707598dea688b6684c869b4771e153e718ae8e06
+Private snapshot SHA-256 (uncompressed): 0562193f7dad1a276612e81b0b7a269fd8e8262978a51d3ea1998a9c0a48476f
