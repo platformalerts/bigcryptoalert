@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 160633248_FOLLOW_bnbchain_Official_Upbit_6b165bdb241e
+Change: FOLLOW (inferred from account IDs)
+Source: @bnbchain (ID 1052454006537314306) https://x.com/bnbchain
+Target: @Official_Upbit (ID 1641009608822231041) https://x.com/Official_Upbit
+X account fields (JSON extract): {"id":"1641009608822231041","name":"Upbit Korea","username":"Official_Upbit"}
+Observed at (UTC): 2026-12-17T16:06:33.248Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 566
+GET https://api.twitter.com/2/users/1052454006537314306/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-15T21:39:10.597Z to 2026-12-15T21:39:10.908Z, HTTP 200, SHA-256 d3af45bb3303e3fceceeb1907549506869f1c1baa719297576513473069b3ed3
+Private snapshot SHA-256 (uncompressed): 4444bfccd4cfd5dcfae2800af08896ec47bd925c2f5a4ac5b4048261833468b1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 567
+GET https://api.twitter.com/2/users/1052454006537314306/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T16:06:32.890Z to 2026-12-17T16:06:33.248Z, HTTP 200, SHA-256 7b36eb2c8aa19c9a6bee7ec5f55587d8f57ff987c850d4b15f441e65cb322050
+Private snapshot SHA-256 (uncompressed): 0799b7aed9244302d0667ec323471bdf2e03398b5fa09f17c295df57cc51a5a6
