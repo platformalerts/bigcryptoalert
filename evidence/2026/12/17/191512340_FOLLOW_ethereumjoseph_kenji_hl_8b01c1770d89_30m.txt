@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 191512340_FOLLOW_ethereumjoseph_kenji_hl_8b01c1770d89.txt
+Original SHA-256: 91971103833b639ca3a4d4f29c7fc9ef8f05239ec51f28c1774274651c04c80c
+Change: FOLLOW @ethereumjoseph (ID 2362854624) -> @kenji_hl (ID 1535086197227151361)
+Original observation (UTC): 2026-12-17T19:15:12.340Z
+Verified at (UTC): 2026-12-17T19:45:24.941Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-17T19:15:18.282Z
+Profile response SHA-256: 51ad210ac686ede3241a5cdc8f592ce0a48e7878ad351d98c4c9aa3103560038
+Latest visible post (UTC): 2026-12-17T00:45:42Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4033
+GET https://api.twitter.com/2/users/2362854624/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-17T19:45:22.845Z to 2026-12-17T19:45:23.185Z, HTTP 200, SHA-256 450b709920704770ae292d7e05abe2f4f3cbce4b1c5b940805eab14365e5aa2d
+Page 2: 2026-12-17T19:45:23.187Z to 2026-12-17T19:45:23.851Z, HTTP 200, SHA-256 7dccd9842f3d1533c429fe42c9a73185d8ba84f96378e9ccd6a2afa8eb4952a9
+Page 3: 2026-12-17T19:45:23.865Z to 2026-12-17T19:45:24.273Z, HTTP 200, SHA-256 4a2302c0ebd5342a60f8fbd52fad5292666d121beb73a7f1ce9c872b2cda5e82
+Page 4: 2026-12-17T19:45:24.280Z to 2026-12-17T19:45:24.711Z, HTTP 200, SHA-256 1c24936478d17e7b014b71b2c3a1a00fe822a570bf0658aa636f19fcd9fd3f26
+Page 5: 2026-12-17T19:45:24.715Z to 2026-12-17T19:45:24.941Z, HTTP 200, SHA-256 20d0e5e544452a1aaa3664e9ee658a1e7e7a367fa3088ebd42d30f983c6d1775
+Private snapshot SHA-256 (uncompressed): 623a5bff1baaf33ca4ed60bf935f7cb984d83593ec161ba603e841ae0e8a6e50
