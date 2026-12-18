@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 050127221_UNFOLLOW_rasbt_burrsettles_df7eb07b71a6
+Change: UNFOLLOW (inferred from account IDs)
+Source: @rasbt (ID 865622395) https://x.com/rasbt
+Target: @burrsettles (ID 125822301) https://x.com/burrsettles
+X account fields (JSON extract): {"id":"125822301","name":"@burrsettles@sigmoid.social","username":"burrsettles"}
+Observed at (UTC): 2026-12-18T05:01:27.221Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1283
+GET https://api.twitter.com/2/users/865622395/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T16:56:26.727Z to 2026-12-17T16:56:27.305Z, HTTP 200, SHA-256 328309eed212c70fcefd81d315098174418343ae73e0655d82a71f737c365b5d
+Page 2: 2026-12-17T16:56:27.310Z to 2026-12-17T16:56:27.620Z, HTTP 200, SHA-256 e01e37263cb859abe22ab586014a68eae034dec3bf5b93456a02f98622238661
+Private snapshot SHA-256 (uncompressed): fd06ee40c39f6b68a292566a8da5d5b83d66d137d9cbf98ef1882aec71ee70bd
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1282
+GET https://api.twitter.com/2/users/865622395/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T05:01:26.516Z to 2026-12-18T05:01:26.965Z, HTTP 200, SHA-256 f6da20dac3d33677a6800b7819c5a69bbf67c7f9dd61ee1e0a6458d3995506c4
+Page 2: 2026-12-18T05:01:26.971Z to 2026-12-18T05:01:27.221Z, HTTP 200, SHA-256 9a19ee5b0d4cf534269e2787063be332489b45ce7c95e46ddf28b2d749cfcfa1
+Private snapshot SHA-256 (uncompressed): d4b44fa068eb5153664748255806da5d1da9bb895a475f54e9acd72bbe1127a1
