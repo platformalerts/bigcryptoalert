@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200019495_UNFOLLOW_tradeblock_payxtz_6da6d281aaf5.txt
+Original SHA-256: a6801555215cc423401608ba1b9a012d479212a60c1ae6f6e2f545d275827e9c
+Change: UNFOLLOW @tradeblock (ID 1330477226) -> @payxtz (ID 88412541)
+Original observation (UTC): 2026-12-18T20:00:19.495Z
+Verified at (UTC): 2026-12-18T20:30:26.651Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T20:00:20.057Z
+Profile response SHA-256: a7687605812698c08fc753ecf6b44ed28507070513d31464a367994a3f682cc7
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 809
+GET https://api.twitter.com/2/users/1330477226/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T20:30:25.856Z to 2026-12-18T20:30:26.651Z, HTTP 200, SHA-256 e8f6c22c642fb4d56161f44e22f3416158ced8e32c1cf01dbffbed48f8d8ca2d
+Private snapshot SHA-256 (uncompressed): 4ceb2d142bda1349855b12b16ceda73d27d764fde3b85271251255ae54dceea5
