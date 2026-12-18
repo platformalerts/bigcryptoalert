@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 050714627_UNFOLLOW_cardano_XComms_a4401847a17b
+Change: UNFOLLOW (inferred from account IDs)
+Source: @cardano (ID 825920479055671296) https://x.com/cardano
+Target: @XComms (ID 234489024) https://x.com/XComms
+X account fields (JSON extract): {"id":"234489024","name":"Twitter Comms","username":"XComms"}
+Observed at (UTC): 2026-12-18T05:07:14.627Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 856
+GET https://api.twitter.com/2/users/825920479055671296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T14:41:17.728Z to 2026-12-17T14:41:18.116Z, HTTP 200, SHA-256 a009d8dc146f13afa80bfcd207f0e010d2028e88a63d73bbd9f2e3c31d2381ef
+Private snapshot SHA-256 (uncompressed): f0b8e80afeb3db1a06652814d6bea1e69f2ea05cbe8312bec3d54ab0ee5c69e6
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 855
+GET https://api.twitter.com/2/users/825920479055671296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T05:07:14.166Z to 2026-12-18T05:07:14.627Z, HTTP 200, SHA-256 ce9676fdb2092852dc722edc1b73fdc67a9630024a3b423fab990dcb9c17fe75
+Private snapshot SHA-256 (uncompressed): 592a20f018a5e3cab0f9916ee1770b41d77d4853ae3d3f25cb639e703f4c9370
