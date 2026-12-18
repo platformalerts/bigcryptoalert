@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 091921417_FOLLOW_solana_ownpermanent_d1864b936b97.txt
+Original SHA-256: 7b6d5f512d5c0af06dc5342ecff4789f1e9170d5eca7c9291f63980e951e10da
+Change: FOLLOW @solana (ID 951329744804392960) -> @ownpermanent (ID 2104905010563706880)
+Original observation (UTC): 2026-12-18T09:19:21.417Z
+Verified at (UTC): 2026-12-18T09:49:25.713Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T09:19:29.146Z
+Profile response SHA-256: 69492322c301a26c2b40ab1e9f41dfe58d05189333392efe47e90ff5fd6db27f
+Latest visible post (UTC): 2026-12-18T06:17:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3785
+GET https://api.twitter.com/2/users/951329744804392960/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T09:49:23.867Z to 2026-12-18T09:49:24.374Z, HTTP 200, SHA-256 984ca8183db4755c50f093de829fcca006450f7ab4d6bb3bb83067468dab2a2e
+Page 2: 2026-12-18T09:49:24.377Z to 2026-12-18T09:49:24.841Z, HTTP 200, SHA-256 d621f24284dc585ae885b5341634403c3bd08abca7551648e014febc833a859d
+Page 3: 2026-12-18T09:49:24.848Z to 2026-12-18T09:49:25.220Z, HTTP 200, SHA-256 cf523314b2f56bae9b04c5aed5bfa03b1bce5a4f38f8f5948d7c6db46d24868f
+Page 4: 2026-12-18T09:49:25.233Z to 2026-12-18T09:49:25.713Z, HTTP 200, SHA-256 6b25c4d6415423766b29b13005b58e74b3f6d3e9d670d9f237726cab0a43cd09
+Private snapshot SHA-256 (uncompressed): 0092addb422c9871881d7b0f9edd435eadbdad828c7bf1fccbaa2a4c52d0597c
