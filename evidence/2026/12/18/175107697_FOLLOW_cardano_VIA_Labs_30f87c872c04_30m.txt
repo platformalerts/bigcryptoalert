@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175107697_FOLLOW_cardano_VIA_Labs_30f87c872c04.txt
+Original SHA-256: 93d14e2600fa2ed5bd1afacee1c56adb6a7b40001a7bf66eead5e841fe89017f
+Change: FOLLOW @cardano (ID 825920479055671296) -> @VIA_Labs (ID 1485281182917046279)
+Original observation (UTC): 2026-12-18T17:51:07.697Z
+Verified at (UTC): 2026-12-18T18:21:13.217Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T17:51:14.563Z
+Profile response SHA-256: f7d5ad3cd834d9ac36b2cabf7c62e269b2da37d3349b66956797618a41ac7cab
+Latest visible post (UTC): 2026-12-18T16:25:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 856
+GET https://api.twitter.com/2/users/825920479055671296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T18:21:12.853Z to 2026-12-18T18:21:13.217Z, HTTP 200, SHA-256 3414db48f2069bbe0097016d0924037deeba740a2b9897f592180904adb1ec1e
+Private snapshot SHA-256 (uncompressed): f4b0800898eec0ad2e2df5ac1d293d9844cf912bc68cb42879ca0f0c0ac3bf8f
