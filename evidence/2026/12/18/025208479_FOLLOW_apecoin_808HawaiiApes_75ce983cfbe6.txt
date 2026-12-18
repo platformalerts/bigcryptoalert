@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 025208479_FOLLOW_apecoin_808HawaiiApes_75ce983cfbe6
+Change: FOLLOW (inferred from account IDs)
+Source: @apecoin (ID 1489018530511175681) https://x.com/apecoin
+Target: @808HawaiiApes (ID 1588987772445941760) https://x.com/808HawaiiApes
+X account fields (JSON extract): {"id":"1588987772445941760","name":"808 Apes","username":"808HawaiiApes"}
+Observed at (UTC): 2026-12-18T02:52:08.479Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 108
+GET https://api.twitter.com/2/users/1489018530511175681/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T20:56:18.681Z to 2026-12-16T20:56:18.936Z, HTTP 200, SHA-256 a6e2b62184c40cf66363e7c46d731a20b50684c0eb2b5d8de2e60d0cd95f0a15
+Private snapshot SHA-256 (uncompressed): 588c98a6a17c33377420e43e3a6183fb7b5e305f5c6a40caebd56db486b1653e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 110
+GET https://api.twitter.com/2/users/1489018530511175681/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T02:52:08.181Z to 2026-12-18T02:52:08.479Z, HTTP 200, SHA-256 781b39e76b71fafe070395ec06e856ba257067c1585aeaf43af79dadfbf14ac8
+Private snapshot SHA-256 (uncompressed): 67be2f9fac684d2d784852a9cd0157309ffed2766ddc30dcb7bd1740d34cffa2
