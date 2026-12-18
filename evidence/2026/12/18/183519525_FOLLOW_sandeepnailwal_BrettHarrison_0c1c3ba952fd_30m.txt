@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183519525_FOLLOW_sandeepnailwal_BrettHarrison_0c1c3ba952fd.txt
+Original SHA-256: 0f469cb56e22f449be75f0fc588fe38fcdd63bedc86235601110146b736ed953
+Change: FOLLOW @sandeepnailwal (ID 100798845) -> @BrettHarrison (ID 1392369347247710218)
+Original observation (UTC): 2026-12-18T18:35:19.525Z
+Verified at (UTC): 2026-12-18T19:05:25.900Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T18:35:27.270Z
+Profile response SHA-256: f90aaaf1fc7e7d964bfa19287c42ed4824bf3e127012465e8efcd8958674de79
+Latest visible post (UTC): 2026-12-18T01:20:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4860
+GET https://api.twitter.com/2/users/100798845/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T19:05:23.854Z to 2026-12-18T19:05:24.192Z, HTTP 200, SHA-256 586267c82b1437e1208e2fab2c5d8638283c5e5c21251291bce1e900846c3bb0
+Page 2: 2026-12-18T19:05:24.195Z to 2026-12-18T19:05:24.554Z, HTTP 200, SHA-256 e40d46ef20b18c881e79a86f135268298a5ae6c8c970c15791d9b6c1043001fa
+Page 3: 2026-12-18T19:05:24.563Z to 2026-12-18T19:05:24.988Z, HTTP 200, SHA-256 d59dd081da00ac5e0915b4445f51337ba44b2d295f73cebe61af20aa34eec2fb
+Page 4: 2026-12-18T19:05:24.997Z to 2026-12-18T19:05:25.491Z, HTTP 200, SHA-256 b838d8a1e297c3e95fa98b898b18397ade1317a616b0833fb874a87785c2db2a
+Page 5: 2026-12-18T19:05:25.502Z to 2026-12-18T19:05:25.900Z, HTTP 200, SHA-256 f2df02089ddd8b38b9e6264e18ffd4e94dfdcb816ac253fa35946a2014993266
+Private snapshot SHA-256 (uncompressed): cff21a16d87388c25f2afd4fa3bb186cb6d1bb62c32672664a80cb80aff7001f
