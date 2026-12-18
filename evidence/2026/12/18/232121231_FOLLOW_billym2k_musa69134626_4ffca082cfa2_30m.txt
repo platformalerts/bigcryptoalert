@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 232121231_FOLLOW_billym2k_musa69134626_4ffca082cfa2.txt
+Original SHA-256: 981a102adbbf91de816f651bd8961b74efc794756c95c8ba5118a7aceb41fc77
+Change: FOLLOW @billym2k (ID 30699048) -> @musa69134626 (ID 1327912163164393473)
+Original observation (UTC): 2026-12-18T23:21:21.231Z
+Verified at (UTC): 2026-12-18T23:51:31.223Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T23:21:32.066Z
+Profile response SHA-256: f03202d46c2f039a0e17f14eb1c1480475db531c44bfbccd8bb8d9e480f9a28f
+Latest visible post (UTC): 2026-12-18T14:24:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T23:51:30.951Z to 2026-12-18T23:51:31.223Z, HTTP 200, SHA-256 ae687c1f0869262d2034280678f3cf02eb509da3c869a450436f7689cac12bcf
+Private snapshot SHA-256 (uncompressed): 1697ee015445aa60d5f9ae5e69fb77d487cbca54d0d7f62012347bc8a33402b4
