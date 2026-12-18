@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 171725703_FOLLOW_huobiglobal_HTX_Studio_70e75502d3f9.txt
+Original SHA-256: 4fd28e026e6dd3e885f8e91953f6a6d438e6074b543526bad097759ae911e764
+Change: FOLLOW @huobiglobal (ID 1546055871955800065) -> @HTX_Studio (ID 1825804961164451840)
+Original observation (UTC): 2026-12-18T17:17:25.703Z
+Verified at (UTC): 2026-12-18T17:47:26.729Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T17:17:34.084Z
+Profile response SHA-256: 53bde1e32158846405274adc83e70557a97037dfb5b0ba7bb5c899258c992778
+Latest visible post (UTC): 2026-12-18T17:02:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 570
+GET https://api.twitter.com/2/users/1546055871955800065/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T17:47:26.403Z to 2026-12-18T17:47:26.729Z, HTTP 200, SHA-256 bf2a8204dce5e1fe31a4b7490e20154f62745765e3ec084e872aa16064c8bc9d
+Private snapshot SHA-256 (uncompressed): 526638e3a32ad883f9d0f082e33261876d29a515ccd808f52bfe7d90eaded938
