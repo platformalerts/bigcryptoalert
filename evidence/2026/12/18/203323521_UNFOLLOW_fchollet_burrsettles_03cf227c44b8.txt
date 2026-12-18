@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 203323521_UNFOLLOW_fchollet_burrsettles_03cf227c44b8
+Change: UNFOLLOW (inferred from account IDs)
+Source: @fchollet (ID 68746721) https://x.com/fchollet
+Target: @burrsettles (ID 125822301) https://x.com/burrsettles
+X account fields (JSON extract): {"id":"125822301","name":"@burrsettles@sigmoid.social","username":"burrsettles"}
+Observed at (UTC): 2026-12-18T20:33:23.521Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 833
+GET https://api.twitter.com/2/users/68746721/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-16T19:57:05.432Z to 2026-12-16T19:57:05.809Z, HTTP 200, SHA-256 2c538365553eb91960f81be164d94cc597232e8d1eed632140910ccd5f7b9b41
+Private snapshot SHA-256 (uncompressed): c8e3c1e9e263af511c2dc5fd6d2717b6118e1d8dea7827913eb24778a21e0426
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 832
+GET https://api.twitter.com/2/users/68746721/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T20:33:23.160Z to 2026-12-18T20:33:23.521Z, HTTP 200, SHA-256 9f0aaab866e64f7de825a17253a124ce5e56ca349b871dadc3a7417e69b33ffe
+Private snapshot SHA-256 (uncompressed): 010e868f41c4a6b763916f3679af6d2772f0a0f45cd743ca426d1c8097eb2a8f
