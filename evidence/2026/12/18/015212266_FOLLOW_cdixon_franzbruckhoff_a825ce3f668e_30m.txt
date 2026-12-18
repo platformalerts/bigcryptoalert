@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 015212266_FOLLOW_cdixon_franzbruckhoff_a825ce3f668e.txt
+Original SHA-256: 4a625da404bae49eaa9645c54cfcf77b2587b6efd14a948ac7bdcf51679df38d
+Change: FOLLOW @cdixon (ID 2529971) -> @franzbruckhoff (ID 2017663830508081153)
+Original observation (UTC): 2026-12-18T01:52:12.266Z
+Verified at (UTC): 2026-12-18T02:22:21.347Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T01:52:20.930Z
+Profile response SHA-256: 962f69e9341eee9ea65535b4e538c1ac0870e32db8d0a57ece29bc871a830cf1
+Latest visible post (UTC): 2026-12-18T00:48:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4758
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T02:22:19.300Z to 2026-12-18T02:22:19.710Z, HTTP 200, SHA-256 1f77883149b73b21aac3fb566332dc47b432ca2ac94bd106b86b33481d2dab28
+Page 2: 2026-12-18T02:22:19.712Z to 2026-12-18T02:22:20.271Z, HTTP 200, SHA-256 97bfa875045a4efedfb37ef1b449f126e35692fa12fb63b203c15933a7821bb1
+Page 3: 2026-12-18T02:22:20.275Z to 2026-12-18T02:22:20.633Z, HTTP 200, SHA-256 4b1a10d2afe7c8fb6c0852f65619eb7a465bd5c4831a55f0d74e4e797ea954ee
+Page 4: 2026-12-18T02:22:20.635Z to 2026-12-18T02:22:21.020Z, HTTP 200, SHA-256 258e6dc8bc030aa043867be1450c191b40a15710ce9ad5fbcde8d1e02380ada1
+Page 5: 2026-12-18T02:22:21.025Z to 2026-12-18T02:22:21.347Z, HTTP 200, SHA-256 adcf5d4b925f3a31bad135d0d921ee506961db41963f1938ab2532dc1ebaf972
+Private snapshot SHA-256 (uncompressed): 38ba32236b0be9ecd85c91584c9b55794f28543be3aa2eb33d0bf078d41892ce
