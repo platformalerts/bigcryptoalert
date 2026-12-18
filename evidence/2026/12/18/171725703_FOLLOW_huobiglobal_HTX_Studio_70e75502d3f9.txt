@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 171725703_FOLLOW_huobiglobal_HTX_Studio_70e75502d3f9
+Change: FOLLOW (inferred from account IDs)
+Source: @huobiglobal (ID 1546055871955800065) https://x.com/huobiglobal
+Target: @HTX_Studio (ID 1825804961164451840) https://x.com/HTX_Studio
+X account fields (JSON extract): {"id":"1825804961164451840","name":"HTX Studio","username":"HTX_Studio"}
+Observed at (UTC): 2026-12-18T17:17:25.703Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 569
+GET https://api.twitter.com/2/users/1546055871955800065/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T07:43:15.950Z to 2026-12-18T07:43:16.263Z, HTTP 200, SHA-256 4ca972f934be6ea2eff3a43086fa09464d587c5a6f37df2e0f287d22169fcb19
+Private snapshot SHA-256 (uncompressed): 2c3b55b1919dbda1ac6ca46c5220b3f38e39cb2efd2de294169c86323bd0389f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 570
+GET https://api.twitter.com/2/users/1546055871955800065/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T17:17:25.374Z to 2026-12-18T17:17:25.703Z, HTTP 200, SHA-256 bf2a8204dce5e1fe31a4b7490e20154f62745765e3ec084e872aa16064c8bc9d
+Private snapshot SHA-256 (uncompressed): cc1a1707443ad195d458d603b1bf5728081d19aed1eb176497507f81d7295f01
