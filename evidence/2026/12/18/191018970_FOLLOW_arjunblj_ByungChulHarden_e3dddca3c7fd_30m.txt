@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 191018970_FOLLOW_arjunblj_ByungChulHarden_e3dddca3c7fd.txt
+Original SHA-256: 59ecfcad73dba512309d8815e4a1327b05aef994b6ffd1119ed28a9e760e230d
+Change: FOLLOW @arjunblj (ID 25552514) -> @ByungChulHarden (ID 1361143736512741377)
+Original observation (UTC): 2026-12-18T19:10:18.970Z
+Verified at (UTC): 2026-12-18T19:40:31.295Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T19:10:29.547Z
+Profile response SHA-256: 7309b60fa81710f4f726ad49b83d11d48ecd8f6900674ddf363a821fe1735349
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4328
+GET https://api.twitter.com/2/users/25552514/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T19:40:28.846Z to 2026-12-18T19:40:29.197Z, HTTP 200, SHA-256 5e9b64a144fdc266cedae6a4d8ab770d3e6f806591a6a020e2dcb82f1374e2ca
+Page 2: 2026-12-18T19:40:29.201Z to 2026-12-18T19:40:29.802Z, HTTP 200, SHA-256 5f74a47db5ef58fe70091b65a333c1cdc3a814fdb7845f78bb51786b989ead8a
+Page 3: 2026-12-18T19:40:29.813Z to 2026-12-18T19:40:30.274Z, HTTP 200, SHA-256 e211fabf3e5dc4f365ab59dba067648520259b25ade6cc76a19185b3875f72e8
+Page 4: 2026-12-18T19:40:30.283Z to 2026-12-18T19:40:30.972Z, HTTP 200, SHA-256 c311679913bc7bceb8fcb5eedf1201f96add00bb08128b64f5b8b73be3aa3913
+Page 5: 2026-12-18T19:40:30.980Z to 2026-12-18T19:40:31.295Z, HTTP 200, SHA-256 bc0e3788de02a0e86f8887a9b7c62b2e855b74b15a9b7207e916152070ff503a
+Private snapshot SHA-256 (uncompressed): dfaad08fbee55965caabd7a2751eafa6ef370839aa0231a8b0eab9bc0dc9d516
