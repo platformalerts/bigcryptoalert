@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040619703_FOLLOW_bremadigan_LeakWireQ_1063b61c09a6.txt
+Original SHA-256: 06ba8440d71b00442bf03285a39baa7f6b2490ff1d706da8d4458263bdc44990
+Change: FOLLOW @bremadigan (ID 300662719) -> @LeakWireQ (ID 2091827231211343872)
+Original observation (UTC): 2026-12-18T04:06:19.703Z
+Verified at (UTC): 2026-12-18T04:36:30.003Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T04:06:23.829Z
+Profile response SHA-256: 3412a1f108f918165cb6b97e9711ae45fbde22e845650f8b20e3205a17c90b31
+Latest visible post (UTC): 2026-12-18T00:44:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4666
+GET https://api.twitter.com/2/users/300662719/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T04:36:27.849Z to 2026-12-18T04:36:28.334Z, HTTP 200, SHA-256 593b8255dee12996cc4bc675ca961d6d27311ed563442789169467cb5385e85d
+Page 2: 2026-12-18T04:36:28.337Z to 2026-12-18T04:36:28.687Z, HTTP 200, SHA-256 e87b272547cba8e157a29151e307952a6d5a6fda2bca2e3982a0086b133d7a8c
+Page 3: 2026-12-18T04:36:28.691Z to 2026-12-18T04:36:29.185Z, HTTP 200, SHA-256 e907939b8e764ea57bd1f8a1035377b4db0fe6485cfd8ee3bd3a315291b35865
+Page 4: 2026-12-18T04:36:29.190Z to 2026-12-18T04:36:29.689Z, HTTP 200, SHA-256 9091bcc97141864c34553de747af9943d16ba9c2869280a891046b477e22c84e
+Page 5: 2026-12-18T04:36:29.694Z to 2026-12-18T04:36:30.003Z, HTTP 200, SHA-256 4486c7ee2e06990d00609521df0b4024c45cac04c11da004b35d55a2bc6e8c5e
+Private snapshot SHA-256 (uncompressed): 038f748bca4b4986a85af1b0eb926b1c2bb3d522e3300dd6ab45f6df17988984
