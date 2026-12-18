@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 223422751_FOLLOW_coincenter_antoniehodge_6eb96ea266aa.txt
+Original SHA-256: a6108277782edbf37fdb9e50e41effa7847a1efba7c9b9ceed5c1c0f6822a788
+Change: FOLLOW @coincenter (ID 2601630428) -> @antoniehodge (ID 97301773)
+Original observation (UTC): 2026-12-18T22:34:22.751Z
+Verified at (UTC): 2026-12-18T23:04:26.047Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T22:34:24.069Z
+Profile response SHA-256: df40b8677ad9dea24fd333c6cb3976411288b1456b9afdf9fc841a02b1fe0936
+Latest visible post (UTC): 2026-12-18T21:59:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 12
+GET https://api.twitter.com/2/users/2601630428/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T23:04:25.846Z to 2026-12-18T23:04:26.047Z, HTTP 200, SHA-256 29b9b2aef79fb9b98cf0ff5d23c80561ea4d421a4340c6e35bcaa05cf32cf182
+Private snapshot SHA-256 (uncompressed): 8b22efb8386d3e56625bbbd8e1c490fc501d9e87c11277cf0a35f0b14940ee0c
