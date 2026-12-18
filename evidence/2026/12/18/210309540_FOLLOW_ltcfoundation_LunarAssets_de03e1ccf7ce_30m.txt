@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210309540_FOLLOW_ltcfoundation_LunarAssets_de03e1ccf7ce.txt
+Original SHA-256: 56a4def2403a80cbdd125d43a3cc847384031d540ee49854fd6ac9d2ff9024b0
+Change: FOLLOW @ltcfoundation (ID 1656328279) -> @LunarAssets (ID 956722266460495872)
+Original observation (UTC): 2026-12-18T21:03:09.540Z
+Verified at (UTC): 2026-12-18T21:33:11.145Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T21:03:12.089Z
+Profile response SHA-256: d2f9f59ef6ac0030591cdb9c19b9cf045856ff56e6d97536cf36fae3ee539fde
+Latest visible post (UTC): 2026-12-17T18:29:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 372
+GET https://api.twitter.com/2/users/1656328279/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T21:33:10.851Z to 2026-12-18T21:33:11.145Z, HTTP 200, SHA-256 a97f4aed8e5819ee6ab6ba1259fedbbf9dd21a466e0190eb1e0673bb8ee00d8f
+Private snapshot SHA-256 (uncompressed): d83d19505b91c80a26c2bb626a747df45db94a1186390da16284544fd9552f89
