@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 203323521_UNFOLLOW_fchollet_burrsettles_03cf227c44b8.txt
+Original SHA-256: 2d1af5b5d07988f30802651d28e48cff46d9633023d8e20350a4d6bf07586d4a
+Change: UNFOLLOW @fchollet (ID 68746721) -> @burrsettles (ID 125822301)
+Original observation (UTC): 2026-12-18T20:33:23.521Z
+Verified at (UTC): 2026-12-18T21:03:34.299Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T20:33:31.041Z
+Profile response SHA-256: d6378e0914bec00c14f006c6b7a2ed38377c4f0372c333ea4a65ca3670878a82
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 832
+GET https://api.twitter.com/2/users/68746721/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T21:03:33.962Z to 2026-12-18T21:03:34.299Z, HTTP 200, SHA-256 9f0aaab866e64f7de825a17253a124ce5e56ca349b871dadc3a7417e69b33ffe
+Private snapshot SHA-256 (uncompressed): c7eb4b82c4b455277cf20205219c23675146019b32c57f28b7b535843add6990
