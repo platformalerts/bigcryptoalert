@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 013516820_FOLLOW_litecoin_imikushin_48ae33724219
+Change: FOLLOW (inferred from account IDs)
+Source: @litecoin (ID 385562752) https://x.com/litecoin
+Target: @imikushin (ID 14845335) https://x.com/imikushin
+X account fields (JSON extract): {"id":"14845335","name":"Ivan Mikushin","username":"imikushin"}
+Observed at (UTC): 2026-12-18T01:35:16.820Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1077
+GET https://api.twitter.com/2/users/385562752/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T21:51:16.106Z to 2026-12-17T21:51:16.506Z, HTTP 200, SHA-256 930c8ebbd7ca597e47ead7e7c305c66f0249b1d4953f765d88f5a5e2ad99e51f
+Page 2: 2026-12-17T21:51:16.512Z to 2026-12-17T21:51:16.792Z, HTTP 200, SHA-256 941148efe72a28cc363e513d8b25590bc1654af9947f647639830f2dee17d679
+Private snapshot SHA-256 (uncompressed): b9229f84a8a6284624451bdf44291b4ddb5efa4c71b3bf98081c32a9fa5dbe2d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1078
+GET https://api.twitter.com/2/users/385562752/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T01:35:16.040Z to 2026-12-18T01:35:16.553Z, HTTP 200, SHA-256 4bb8e17e92f0e2e58e2d62ff2992029d2983f59b4ddf3c85f920233716da2ec1
+Page 2: 2026-12-18T01:35:16.561Z to 2026-12-18T01:35:16.820Z, HTTP 200, SHA-256 b4b0d144ec3399bb5fbc3b4c422d145b32cdde9776ac3d79adba67aa8cd48e48
+Private snapshot SHA-256 (uncompressed): f88ddf73f437818d4655d210818caf898e9a5feb137c2f3e3d87fb81d137d822
