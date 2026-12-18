@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 050521467_UNFOLLOW_minchoi_ThatCamMichaels_085b8530e66b
+Change: UNFOLLOW (inferred from account IDs)
+Source: @minchoi (ID 23113993) https://x.com/minchoi
+Target: @ThatCamMichaels (ID 1878141474727948289) https://x.com/ThatCamMichaels
+X account fields (JSON extract): {"id":"1878141474727948289","name":"Cam Michaels","username":"ThatCamMichaels"}
+Observed at (UTC): 2026-12-18T05:05:21.467Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1269
+GET https://api.twitter.com/2/users/23113993/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T20:46:17.498Z to 2026-12-17T20:46:17.851Z, HTTP 200, SHA-256 7dc3e3b7d96f5edf068e2573086b85c037b38038fcf65dd31c8969c0be9fa351
+Page 2: 2026-12-17T20:46:17.854Z to 2026-12-17T20:46:18.114Z, HTTP 200, SHA-256 ad3831e131e15e77462b8c0962b9aa7c81e38f606c94f73de5370de0969d1086
+Private snapshot SHA-256 (uncompressed): 6199d3d36a4b932b877291e2953f0070d7abf88acc7fb58edc336825fce2ef6f
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1268
+GET https://api.twitter.com/2/users/23113993/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T05:05:20.840Z to 2026-12-18T05:05:21.196Z, HTTP 200, SHA-256 c4cf97518fccbd8966113532c48fb8783d2cde22f8fc29b5fd461dac3d2b46e1
+Page 2: 2026-12-18T05:05:21.200Z to 2026-12-18T05:05:21.467Z, HTTP 200, SHA-256 18cf7d5fac360b19fee61353c9c1c057e3ccff2d6baa1d0b1aeb293bd5b06b11
+Private snapshot SHA-256 (uncompressed): 36b51dff02e57a8d63a686c924ea1b336d3094284b9c6f8dc4f5a99829fd2f90
