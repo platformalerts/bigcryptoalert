@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 160522463_FOLLOW_0xpolygon_0xbmiraj_0160e75287f1
+Change: FOLLOW (inferred from account IDs)
+Source: @0xpolygon (ID 914738730740715521) https://x.com/0xpolygon
+Target: @0xbmiraj (ID 2033240628176584704) https://x.com/0xbmiraj
+X account fields (JSON extract): {"id":"2033240628176584704","name":"0x_Miraj","username":"0xbmiraj"}
+Observed at (UTC): 2026-12-18T16:05:22.463Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2198
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T18:20:19.934Z to 2026-12-17T18:20:20.570Z, HTTP 200, SHA-256 916b5b893ef3cd86f6b091689b665fd03d0aa32435f225bd547d948365513fe6
+Page 2: 2026-12-17T18:20:20.573Z to 2026-12-17T18:20:21.219Z, HTTP 200, SHA-256 e81425293e4d6828a6512b7999e238b5c09ff087b5afede072a1ed36f7ff1fbb
+Page 3: 2026-12-17T18:20:21.230Z to 2026-12-17T18:20:21.516Z, HTTP 200, SHA-256 43e4b03785c00dae0021bb0e5322857d9b36853f69987c8e22d61338ef64a454
+Private snapshot SHA-256 (uncompressed): e6fc659d793193ef93e2d100a535846bc97848210b2acc82ff669e6f2ef58576
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2200
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T16:05:21.376Z to 2026-12-18T16:05:21.805Z, HTTP 200, SHA-256 c5661c93349ecc4d7a496e677c2211f747b863e035a409865bba94c19e0a1dc8
+Page 2: 2026-12-18T16:05:21.810Z to 2026-12-18T16:05:22.188Z, HTTP 200, SHA-256 e8e0758717683080ae5c6347948b0a1b9db5e90be57b9d2d1cf23f9666e07c53
+Page 3: 2026-12-18T16:05:22.197Z to 2026-12-18T16:05:22.463Z, HTTP 200, SHA-256 019630c6b3dd680a6ec9a0ea4fbd402ebab178514a0b95168dabd1beefcd3121
+Private snapshot SHA-256 (uncompressed): ead561c49e8206983a79f0a052ec4c7feda20a7b010b03088e45137238bdbe26
