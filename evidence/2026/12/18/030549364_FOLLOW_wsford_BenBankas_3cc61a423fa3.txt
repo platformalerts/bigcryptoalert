@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 030549364_FOLLOW_wsford_BenBankas_3cc61a423fa3
+Change: FOLLOW (inferred from account IDs)
+Source: @wsford (ID 143489027) https://x.com/wsford
+Target: @BenBankas (ID 224107242) https://x.com/BenBankas
+X account fields (JSON extract): {"id":"224107242","name":"Ben Bankas","username":"BenBankas"}
+Observed at (UTC): 2026-12-18T03:05:49.364Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1724
+GET https://api.twitter.com/2/users/143489027/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T23:28:30.136Z to 2026-12-17T23:28:30.520Z, HTTP 200, SHA-256 211dbd0c459a99659ef6178a16b99e420066318217b453d4691dd3d105bc0a13
+Page 2: 2026-12-17T23:28:30.526Z to 2026-12-17T23:28:30.868Z, HTTP 200, SHA-256 d2d85b4a43ae6a1f2e6487517fdd19deeaf3210d4c5e21c20399c57b926209e1
+Private snapshot SHA-256 (uncompressed): d7b64a4eb62c6f998181aad1f14600970681da0ee532725ed544e6fc43f1f3b1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1725
+GET https://api.twitter.com/2/users/143489027/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T03:05:48.562Z to 2026-12-18T03:05:48.942Z, HTTP 200, SHA-256 576d60e22718e253f0c2a07160a8ea9682e5a9b7f69d4abe6ffce8af24127d0c
+Page 2: 2026-12-18T03:05:48.947Z to 2026-12-18T03:05:49.364Z, HTTP 200, SHA-256 98885f5bf380574d89d1fae989c317e04dc5209f38e21a7470d148c9a9e2ae97
+Private snapshot SHA-256 (uncompressed): b7653be291024f9e39b4ed55f0c2a7a82cb6c7af9a7d263619549a59031333fe
