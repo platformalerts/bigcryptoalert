@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 110048353_FOLLOW_iohk_charles_benjedwards_c1027865cacf
+Change: FOLLOW (inferred from account IDs)
+Source: @iohk_charles (ID 1376161898) https://x.com/iohk_charles
+Target: @benjedwards (ID 19948217) https://x.com/benjedwards
+X account fields (JSON extract): {"id":"19948217","name":"Benj Edwards","username":"benjedwards"}
+Observed at (UTC): 2026-12-18T11:00:48.353Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1662
+GET https://api.twitter.com/2/users/1376161898/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T22:13:06.957Z to 2026-12-17T22:13:07.364Z, HTTP 200, SHA-256 9653974f760fc392e7e30216dd1c77243bd4f59a98cf9401eb4adfff7a9541e5
+Page 2: 2026-12-17T22:13:07.370Z to 2026-12-17T22:13:07.697Z, HTTP 200, SHA-256 dfe2bd1bb4fba1282b0b938a67bfedc8dee19e72b1b8803f258acde610c444eb
+Private snapshot SHA-256 (uncompressed): fcd03b3f0a965197b81669f1aa0ba544a389480ccd07b13645a99e310f0a6998
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1663
+GET https://api.twitter.com/2/users/1376161898/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T11:00:47.620Z to 2026-12-18T11:00:48.016Z, HTTP 200, SHA-256 8f8885c08581fb36ec9a8b866105702e7c36df6e6dcbc095ad91c0d0ebadd9c1
+Page 2: 2026-12-18T11:00:48.024Z to 2026-12-18T11:00:48.353Z, HTTP 200, SHA-256 8e61b6dbc7edd114a24f156f49e85aa63c38f8f14d58bee8432bc5b9457d9ad5
+Private snapshot SHA-256 (uncompressed): 90eb7a65881a7d4ed4a1ccb27920ae4bb47995c046b053cfb3613863cc492776
