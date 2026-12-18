@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 025208479_FOLLOW_apecoin_808HawaiiApes_75ce983cfbe6.txt
+Original SHA-256: 0de023348df98adcdef9ddb98d8be01109483a3fe06be8aad5145b7a28d19f05
+Change: FOLLOW @apecoin (ID 1489018530511175681) -> @808HawaiiApes (ID 1588987772445941760)
+Original observation (UTC): 2026-12-18T02:52:08.479Z
+Verified at (UTC): 2026-12-18T03:22:14.083Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T02:52:17.747Z
+Profile response SHA-256: 5cda44f19cd650b6788d2394fc2e7ae89d45d0de192967deb84df025bd06055c
+Latest visible post (UTC): 2026-12-18T02:34:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 110
+GET https://api.twitter.com/2/users/1489018530511175681/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T03:22:13.843Z to 2026-12-18T03:22:14.083Z, HTTP 200, SHA-256 781b39e76b71fafe070395ec06e856ba257067c1585aeaf43af79dadfbf14ac8
+Private snapshot SHA-256 (uncompressed): a4e5b41b3f81235c803cec065c91a2219a6e669a906561b41a1e973585b1d1f5
