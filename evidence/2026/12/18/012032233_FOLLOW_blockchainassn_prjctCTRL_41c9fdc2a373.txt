@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 012032233_FOLLOW_blockchainassn_prjctCTRL_41c9fdc2a373
+Change: FOLLOW (inferred from account IDs)
+Source: @blockchainassn (ID 1029797947540746242) https://x.com/blockchainassn
+Target: @prjctCTRL (ID 2118017465405911040) https://x.com/prjctCTRL
+X account fields (JSON extract): {"id":"2118017465405911040","name":"Project Ctrl","username":"prjctCTRL"}
+Observed at (UTC): 2026-12-18T01:20:32.233Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 898
+GET https://api.twitter.com/2/users/1029797947540746242/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T19:45:05.103Z to 2026-12-17T19:45:05.588Z, HTTP 200, SHA-256 95c31fce7fa5eb80322ef685ec579576250be044f7981fffa49dcd51e2f871bf
+Private snapshot SHA-256 (uncompressed): 60daae07df44bae88e30dab8d5940990e1522aa7c89be41a77b98790e9faba7e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 900
+GET https://api.twitter.com/2/users/1029797947540746242/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T01:20:31.886Z to 2026-12-18T01:20:32.233Z, HTTP 200, SHA-256 e32e0f15ab850305b7fd218f70a984c6113a2d3e6e531157031d475547db4e85
+Private snapshot SHA-256 (uncompressed): 49c0fbd661682cf03885ec56a4d9d75a20f699a6c02684d7b88d5dd8ee3151d6
