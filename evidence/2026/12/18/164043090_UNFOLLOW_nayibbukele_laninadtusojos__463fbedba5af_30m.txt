@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164043090_UNFOLLOW_nayibbukele_laninadtusojos__463fbedba5af.txt
+Original SHA-256: a24ed976e3552274fce3eecb7539495b9b9b800ab0e59173a7c37580dafb93eb
+Change: UNFOLLOW @nayibbukele (ID 20736511) -> @laninadtusojos_ (ID 436370547)
+Original observation (UTC): 2026-12-18T16:40:43.090Z
+Verified at (UTC): 2026-12-18T17:10:45.697Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T16:41:01.057Z
+Profile response SHA-256: 4bb97175f613a2d542ca10dd7ee099098fced203eaac7916975375f0fe55e82f
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 540
+GET https://api.twitter.com/2/users/20736511/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T17:10:45.359Z to 2026-12-18T17:10:45.697Z, HTTP 200, SHA-256 86f4f20d22e7d8ad33eb9da030d76b0aa1c3efda8d0d75eb3d6823ab0a507530
+Private snapshot SHA-256 (uncompressed): c63bc71e4aaae9a4f2aa3a325948884ee3ae82368193c0d605093a5518654545
