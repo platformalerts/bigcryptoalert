@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 224006009_FOLLOW_trondao_AxiymFinance_dd621d7e15ce
+Change: FOLLOW (inferred from account IDs)
+Source: @trondao (ID 894231710065446912) https://x.com/trondao
+Target: @AxiymFinance (ID 1499765757227540491) https://x.com/AxiymFinance
+X account fields (JSON extract): {"id":"1499765757227540491","name":"Axiym","username":"AxiymFinance"}
+Observed at (UTC): 2026-12-18T22:40:06.009Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 428
+GET https://api.twitter.com/2/users/894231710065446912/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T20:40:08.370Z to 2026-12-18T20:40:08.716Z, HTTP 200, SHA-256 19a8a972bc9f2be22a2a69b0e1a2985605f0fe563589a6be15eda560d872e565
+Private snapshot SHA-256 (uncompressed): 50fdceba57b51c81d1860ad6c13f6cb480b1d437fd440df1e6c961c94ca1d85d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 429
+GET https://api.twitter.com/2/users/894231710065446912/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T22:40:05.709Z to 2026-12-18T22:40:06.009Z, HTTP 200, SHA-256 6d89b1b43158e10376e7b0fd473ffa31769742e21a5d4fb66ad5c3eb40eb82e1
+Private snapshot SHA-256 (uncompressed): 8a904114367f990d7b156734051509a74e33a2766954611a9c0b6379c51aa6dc
