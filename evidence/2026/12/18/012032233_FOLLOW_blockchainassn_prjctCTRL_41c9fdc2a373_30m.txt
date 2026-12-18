@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 012032233_FOLLOW_blockchainassn_prjctCTRL_41c9fdc2a373.txt
+Original SHA-256: 5b751ece0e4e80edc22d8546a7946e7919a18d2053a033785787fa6c0ee01e24
+Change: FOLLOW @blockchainassn (ID 1029797947540746242) -> @prjctCTRL (ID 2118017465405911040)
+Original observation (UTC): 2026-12-18T01:20:32.233Z
+Verified at (UTC): 2026-12-18T01:50:43.304Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T01:20:35.323Z
+Profile response SHA-256: c8606d90ec58d1efcc80ae598b316cd7d96c43908419c490f2a59faf8a64df2d
+Latest visible post (UTC): 2026-12-17T17:03:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 900
+GET https://api.twitter.com/2/users/1029797947540746242/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T01:50:42.836Z to 2026-12-18T01:50:43.304Z, HTTP 200, SHA-256 f608444db13c0312241520399a934709181ee96d8110aa48df9a93e078cbf25d
+Private snapshot SHA-256 (uncompressed): fc32b842e2196cf1d34704234387fac9ba02752d3b07a45ede8c2676d22350d4
