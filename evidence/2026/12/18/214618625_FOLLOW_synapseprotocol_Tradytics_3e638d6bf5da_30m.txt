@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 214618625_FOLLOW_synapseprotocol_Tradytics_3e638d6bf5da.txt
+Original SHA-256: ff15c1c1e5194f3136b9dd3c9f5d86cf6cbe8c567a250bc25ac1033d4ccfe840
+Change: FOLLOW @synapseprotocol (ID 1363885953929142278) -> @Tradytics (ID 3197275843)
+Original observation (UTC): 2026-12-18T21:46:18.625Z
+Verified at (UTC): 2026-12-18T22:16:25.100Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T21:46:26.161Z
+Profile response SHA-256: b986b815657a6ac3cbe9b9f7727ffddf2810451f14b87f01b6e160a1828b8ca1
+Latest visible post (UTC): 2026-12-18T18:18:35Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 283
+GET https://api.twitter.com/2/users/1363885953929142278/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T22:16:24.846Z to 2026-12-18T22:16:25.100Z, HTTP 200, SHA-256 7fd23773b70b6bd4166fc24c90259f159a2d87f1ccb18651c76d6bb00b69c924
+Private snapshot SHA-256 (uncompressed): 91d62bb80c380671bbed9ebe6a82579df53c0556ddec0b1ef22581b8b4a96dd6
