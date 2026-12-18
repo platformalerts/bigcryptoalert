@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 110629062_FOLLOW_zxocw_allTheYud_a0e0d8a69c0a.txt
+Original SHA-256: 6fafb5fffab6a6036a983dc53976413ec74e69045dd3203bac68d329fd346cc3
+Change: FOLLOW @zxocw (ID 1312083283) -> @allTheYud (ID 1968709370587529216)
+Original observation (UTC): 2026-12-18T11:06:29.062Z
+Verified at (UTC): 2026-12-18T11:36:31.554Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T11:06:30.487Z
+Profile response SHA-256: 30ad9e2c9eafde2ea9fbce4e617621a2d0a33a97194e2888e8ff8532544025d4
+Latest visible post (UTC): 2026-12-18T08:38:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1222
+GET https://api.twitter.com/2/users/1312083283/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T11:36:30.850Z to 2026-12-18T11:36:31.276Z, HTTP 200, SHA-256 88caed1bfce8cafa80f05515c852a67840e5083d3f572b6e3063d883701a54f8
+Page 2: 2026-12-18T11:36:31.281Z to 2026-12-18T11:36:31.554Z, HTTP 200, SHA-256 e81437830287d492d15d9e8d28856f819dcb1ca8b003990fd11ea024f4e9d213
+Private snapshot SHA-256 (uncompressed): 1632442341c075385ae28e3402dbc5bdb27a425ae3f3cd1446369320b177fe83
