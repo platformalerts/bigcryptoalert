@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 223422751_FOLLOW_coincenter_antoniehodge_6eb96ea266aa
+Change: FOLLOW (inferred from account IDs)
+Source: @coincenter (ID 2601630428) https://x.com/coincenter
+Target: @antoniehodge (ID 97301773) https://x.com/antoniehodge
+X account fields (JSON extract): {"id":"97301773","name":"Antonie","username":"antoniehodge"}
+Observed at (UTC): 2026-12-18T22:34:22.751Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 11
+GET https://api.twitter.com/2/users/2601630428/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T23:10:05.274Z to 2026-12-17T23:10:05.514Z, HTTP 200, SHA-256 71483ca910e30d073d9696ff743e5a28c22f3b1c2895b74d930525a3e494e584
+Private snapshot SHA-256 (uncompressed): 3a7b49e2606cc34abfbab629675fe5cb1479581cb9671c0b8aaf02b75cea1334
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 12
+GET https://api.twitter.com/2/users/2601630428/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T22:34:22.517Z to 2026-12-18T22:34:22.751Z, HTTP 200, SHA-256 29b9b2aef79fb9b98cf0ff5d23c80561ea4d421a4340c6e35bcaa05cf32cf182
+Private snapshot SHA-256 (uncompressed): bbe2b279aa17edd06dd21bb2a640dedae6c456fe425076a1f193801344e03032
