@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175107697_FOLLOW_cardano_Cletus_VIA_c032db47e58d.txt
+Original SHA-256: e5b08f674a9caf903177f53017501cf35f52272413f4dcc07ae7f0b53a2f1f42
+Change: FOLLOW @cardano (ID 825920479055671296) -> @Cletus_VIA (ID 1531250513500680192)
+Original observation (UTC): 2026-12-18T17:51:07.697Z
+Verified at (UTC): 2026-12-18T18:21:13.217Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T17:51:14.365Z
+Profile response SHA-256: 9cb9289d8373a0e5782c6bc626d1da09ce97d7ca5d955e50fa5ab98a02069293
+Latest visible post (UTC): 2026-12-15T15:54:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 856
+GET https://api.twitter.com/2/users/825920479055671296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T18:21:12.853Z to 2026-12-18T18:21:13.217Z, HTTP 200, SHA-256 3414db48f2069bbe0097016d0924037deeba740a2b9897f592180904adb1ec1e
+Private snapshot SHA-256 (uncompressed): f4b0800898eec0ad2e2df5ac1d293d9844cf912bc68cb42879ca0f0c0ac3bf8f
