@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 022832870_FOLLOW_fehrsam_jareddk_1fba5e9e720d
+Change: FOLLOW (inferred from account IDs)
+Source: @fehrsam (ID 315991624) https://x.com/fehrsam
+Target: @jareddk (ID 18786500) https://x.com/jareddk
+X account fields (JSON extract): {"id":"18786500","name":"Jared Kaplan","username":"jareddk"}
+Observed at (UTC): 2026-12-18T02:28:32.870Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2876
+GET https://api.twitter.com/2/users/315991624/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T21:27:06.238Z to 2026-12-17T21:27:06.648Z, HTTP 200, SHA-256 4a2ed1b1a776f70516f03d39cc40ac17454d564a2515b6ec1209ffb645277058
+Page 2: 2026-12-17T21:27:06.654Z to 2026-12-17T21:27:07.450Z, HTTP 200, SHA-256 79676ed8527ac9ec3f4080be22a5ff710adf21aae7e47c405493b89f2a89e750
+Page 3: 2026-12-17T21:27:07.458Z to 2026-12-17T21:27:07.838Z, HTTP 200, SHA-256 1bd924d19eaf0f63cd921ed4e7f1d11848c2ee21795d0d2afa7c24651792bc65
+Private snapshot SHA-256 (uncompressed): ae7901550b70ac8f11d4f776ff41134c938345458fe14e5d0169b368e2dd1354
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2877
+GET https://api.twitter.com/2/users/315991624/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T02:28:31.379Z to 2026-12-18T02:28:31.860Z, HTTP 200, SHA-256 8b577f7ce4a05e67690015450db6923d0d5535f4fa847de561246e2dddf0e125
+Page 2: 2026-12-18T02:28:31.865Z to 2026-12-18T02:28:32.338Z, HTTP 200, SHA-256 529ac7837588c44450784da911fee7a4c4844d01e32e25368ccba86ebae1e6d1
+Page 3: 2026-12-18T02:28:32.348Z to 2026-12-18T02:28:32.870Z, HTTP 200, SHA-256 7865f57f456837947f30db17b594a6d78c92f122201612ba5d7c39a33d1bf611
+Private snapshot SHA-256 (uncompressed): 24ec9be01de4bfbe79e13a643e83f73d05dcca11d473704855c4db6ac07ac3d0
