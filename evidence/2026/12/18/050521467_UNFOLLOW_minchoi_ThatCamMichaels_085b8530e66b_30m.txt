@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 050521467_UNFOLLOW_minchoi_ThatCamMichaels_085b8530e66b.txt
+Original SHA-256: ab80b142e8760d2b0e0a0d0becbab7a6a7c6efa827b19a018e7179c21e71cdae
+Change: UNFOLLOW @minchoi (ID 23113993) -> @ThatCamMichaels (ID 1878141474727948289)
+Original observation (UTC): 2026-12-18T05:05:21.467Z
+Verified at (UTC): 2026-12-18T05:35:31.491Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T05:05:30.686Z
+Profile response SHA-256: af2022e9d1da3babdd9879c50741f72c25e71658e91e090135ff2999ae7ba7cd
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1268
+GET https://api.twitter.com/2/users/23113993/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T05:35:30.848Z to 2026-12-18T05:35:31.227Z, HTTP 200, SHA-256 c4cf97518fccbd8966113532c48fb8783d2cde22f8fc29b5fd461dac3d2b46e1
+Page 2: 2026-12-18T05:35:31.229Z to 2026-12-18T05:35:31.491Z, HTTP 200, SHA-256 18cf7d5fac360b19fee61353c9c1c057e3ccff2d6baa1d0b1aeb293bd5b06b11
+Private snapshot SHA-256 (uncompressed): 46f70dec0c0bac5f75970fb3eea008e8ed984103b5b676e73d6a428367e708b8
