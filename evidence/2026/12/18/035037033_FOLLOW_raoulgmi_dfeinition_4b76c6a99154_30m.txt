@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 035037033_FOLLOW_raoulgmi_dfeinition_4b76c6a99154.txt
+Original SHA-256: 12417f3be2a420a728bab72f6c0f4a8b499d7f18c029919969dff9ccfa85dd13
+Change: FOLLOW @raoulgmi (ID 2453385626) -> @dfeinition (ID 873393657998700545)
+Original observation (UTC): 2026-12-18T03:50:37.033Z
+Verified at (UTC): 2026-12-18T04:20:41.579Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T03:50:46.476Z
+Profile response SHA-256: f16b0e62fb612238b7ee09019247f6b5e376ef60ffd2f871249d86332b34440f
+Latest visible post (UTC): 2026-12-17T23:04:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1798
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T04:20:40.871Z to 2026-12-18T04:20:41.216Z, HTTP 200, SHA-256 5059addb60137da5647755743e1b294d3e5779d85334432a5ce44c9b158354db
+Page 2: 2026-12-18T04:20:41.218Z to 2026-12-18T04:20:41.579Z, HTTP 200, SHA-256 5782f73803ec08815d4f84eef213b08028b7b4294d7340f248d53993da9ca5b0
+Private snapshot SHA-256 (uncompressed): fde9ccc9915bea75433afb06d238a5d6f3bb39e931e2a56a124d650300027d89
