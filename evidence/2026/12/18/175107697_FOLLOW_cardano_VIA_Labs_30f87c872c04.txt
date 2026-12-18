@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 175107697_FOLLOW_cardano_VIA_Labs_30f87c872c04
+Change: FOLLOW (inferred from account IDs)
+Source: @cardano (ID 825920479055671296) https://x.com/cardano
+Target: @VIA_Labs (ID 1485281182917046279) https://x.com/VIA_Labs
+X account fields (JSON extract): {"id":"1485281182917046279","name":"VIA Labs","username":"VIA_Labs"}
+Observed at (UTC): 2026-12-18T17:51:07.697Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 855
+GET https://api.twitter.com/2/users/825920479055671296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T06:25:14.551Z to 2026-12-18T06:25:14.869Z, HTTP 200, SHA-256 ce9676fdb2092852dc722edc1b73fdc67a9630024a3b423fab990dcb9c17fe75
+Private snapshot SHA-256 (uncompressed): a65e7c2b53abe2044ffa833a53afc73bcb1a86754b7c635807531fe9a650b03c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 856
+GET https://api.twitter.com/2/users/825920479055671296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T17:51:07.349Z to 2026-12-18T17:51:07.697Z, HTTP 200, SHA-256 3414db48f2069bbe0097016d0924037deeba740a2b9897f592180904adb1ec1e
+Private snapshot SHA-256 (uncompressed): 914ca97ee1bd696fb318f9a7a22638fa668f66991dbbbff0f035d8363ee0029b
