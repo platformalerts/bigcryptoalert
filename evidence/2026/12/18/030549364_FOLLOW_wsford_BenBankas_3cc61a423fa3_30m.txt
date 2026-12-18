@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 030549364_FOLLOW_wsford_BenBankas_3cc61a423fa3.txt
+Original SHA-256: fe957f18be840d2e05ea88d26aab5dcd236496546d1519c0eab0723e772f359f
+Change: FOLLOW @wsford (ID 143489027) -> @BenBankas (ID 224107242)
+Original observation (UTC): 2026-12-18T03:05:49.364Z
+Verified at (UTC): 2026-12-18T03:35:50.582Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T03:05:55.309Z
+Profile response SHA-256: ee7027357777eb3f518358e3f0cb45d50ad29a4518afbc40a390e8d02f96d86b
+Latest visible post (UTC): 2026-12-17T21:22:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1725
+GET https://api.twitter.com/2/users/143489027/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T03:35:49.849Z to 2026-12-18T03:35:50.196Z, HTTP 200, SHA-256 576d60e22718e253f0c2a07160a8ea9682e5a9b7f69d4abe6ffce8af24127d0c
+Page 2: 2026-12-18T03:35:50.198Z to 2026-12-18T03:35:50.582Z, HTTP 200, SHA-256 98885f5bf380574d89d1fae989c317e04dc5209f38e21a7470d148c9a9e2ae97
+Private snapshot SHA-256 (uncompressed): 680116f2e5549fc3fd7613066194919269f6ab0e42e0ba87148c78e807ad084b
