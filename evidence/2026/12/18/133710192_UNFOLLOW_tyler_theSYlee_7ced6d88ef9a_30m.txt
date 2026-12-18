@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 133710192_UNFOLLOW_tyler_theSYlee_7ced6d88ef9a.txt
+Original SHA-256: 2c363cb362439b73ce77355e8c4fb8311facdf7796634cf9b9db57a23eef8daa
+Change: UNFOLLOW @tyler (ID 24222556) -> @theSYlee (ID 1360423440)
+Original observation (UTC): 2026-12-18T13:37:10.192Z
+Verified at (UTC): 2026-12-18T14:07:16.594Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T13:37:17.263Z
+Profile response SHA-256: bbd1b940462527d18e725e161d3e7411bb919a792155ae94f328933b8fd3421d
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3659
+GET https://api.twitter.com/2/users/24222556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T14:07:15.082Z to 2026-12-18T14:07:15.484Z, HTTP 200, SHA-256 a030ce04f870b6585601ad1be4edab845ec46d3656eea34f33e8b94472efc539
+Page 2: 2026-12-18T14:07:15.488Z to 2026-12-18T14:07:15.891Z, HTTP 200, SHA-256 a056b5e212d7b6e40a92b3f4f5e95dcd57900c216581fab38b5c835010d4d670
+Page 3: 2026-12-18T14:07:15.898Z to 2026-12-18T14:07:16.265Z, HTTP 200, SHA-256 6773527d411a374257f1a4d2a3ca2a4e5d17bc8888950a4c4653dec5d835f81b
+Page 4: 2026-12-18T14:07:16.270Z to 2026-12-18T14:07:16.594Z, HTTP 200, SHA-256 cc04fb917e905f080c6d691876953c03d856d8d7bb0a750ce88f151cf9841911
+Private snapshot SHA-256 (uncompressed): e4ea46be2c7e1f726f55ef8987d08363d0ab5d81060077047754e3ecda804ea0
