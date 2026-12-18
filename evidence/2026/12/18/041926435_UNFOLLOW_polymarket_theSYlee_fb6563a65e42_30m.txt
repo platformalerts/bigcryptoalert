@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 041926435_UNFOLLOW_polymarket_theSYlee_fb6563a65e42.txt
+Original SHA-256: 6df8493a9ecbc60802ff0bfc87389fc574fa5ac141a15e1f3e5bb7a526c586cd
+Change: UNFOLLOW @polymarket (ID 1261335549215989760) -> @theSYlee (ID 1360423440)
+Original observation (UTC): 2026-12-18T04:19:26.435Z
+Verified at (UTC): 2026-12-18T04:49:29.232Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T04:19:36.063Z
+Profile response SHA-256: bbd1b940462527d18e725e161d3e7411bb919a792155ae94f328933b8fd3421d
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5630
+GET https://api.twitter.com/2/users/1261335549215989760/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-18T04:49:26.845Z to 2026-12-18T04:49:27.372Z, HTTP 200, SHA-256 7a85dcb7e6b4b2bbe80fb02997683db23a9373d3d94269b832b70a497faa8c3b
+Page 2: 2026-12-18T04:49:27.375Z to 2026-12-18T04:49:27.729Z, HTTP 200, SHA-256 304b814599b3b5ba7d3758a1ca3facbcd026841ca57b8463c93aa9ee63c72176
+Page 3: 2026-12-18T04:49:27.732Z to 2026-12-18T04:49:28.116Z, HTTP 200, SHA-256 11c3def769b0a3b6369150e573e27a56cc2e55f445986ec6b0ac4c200a09d54a
+Page 4: 2026-12-18T04:49:28.125Z to 2026-12-18T04:49:28.490Z, HTTP 200, SHA-256 24b6084a8971b0bdf7a806aecb086809e0c03ff909927d95cb86f6d6a68b36d0
+Page 5: 2026-12-18T04:49:28.500Z to 2026-12-18T04:49:28.859Z, HTTP 200, SHA-256 895418de0fec16a7c7207053c665a6b1e9b383799fb902dcd0ade5aa35c74508
+Page 6: 2026-12-18T04:49:28.868Z to 2026-12-18T04:49:29.232Z, HTTP 200, SHA-256 bfb8a312298ea1e3621a812b5d7b2644711f9fec740912d5bb0ff104258cc7da
+Private snapshot SHA-256 (uncompressed): b356e3c101da78c9f887565a76901432cb7e929706c3d39aba872546ef5182eb
