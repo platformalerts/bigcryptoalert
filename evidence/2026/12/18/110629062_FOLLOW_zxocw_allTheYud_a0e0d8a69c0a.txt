@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 110629062_FOLLOW_zxocw_allTheYud_a0e0d8a69c0a
+Change: FOLLOW (inferred from account IDs)
+Source: @zxocw (ID 1312083283) https://x.com/zxocw
+Target: @allTheYud (ID 1968709370587529216) https://x.com/allTheYud
+X account fields (JSON extract): {"id":"1968709370587529216","name":"Eliezer Yudkowsky","username":"allTheYud"}
+Observed at (UTC): 2026-12-18T11:06:29.062Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1221
+GET https://api.twitter.com/2/users/1312083283/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T06:24:04.888Z to 2026-12-18T06:24:05.301Z, HTTP 200, SHA-256 8810e9ba493d3ad6fa6f96b055c5528194c3615a03dfbb28545c17d17506a47e
+Page 2: 2026-12-18T06:24:05.306Z to 2026-12-18T06:24:05.568Z, HTTP 200, SHA-256 d79a02abeacd2635d54ff0c89ede5a28b8c849116a08ba35032ca790575febf2
+Private snapshot SHA-256 (uncompressed): 50a65b38719695e58af99c35f86868fa1b0cf142d8f86c958aee839ffeaf7044
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1222
+GET https://api.twitter.com/2/users/1312083283/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T11:06:28.380Z to 2026-12-18T11:06:28.792Z, HTTP 200, SHA-256 88caed1bfce8cafa80f05515c852a67840e5083d3f572b6e3063d883701a54f8
+Page 2: 2026-12-18T11:06:28.798Z to 2026-12-18T11:06:29.062Z, HTTP 200, SHA-256 e81437830287d492d15d9e8d28856f819dcb1ca8b003990fd11ea024f4e9d213
+Private snapshot SHA-256 (uncompressed): dd4ab8a5fe694333e6f7b81151526db4913be35b28e9b6309953b6036a11ba05
