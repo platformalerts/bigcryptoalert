@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 232121231_FOLLOW_billym2k_musa69134626_4ffca082cfa2
+Change: FOLLOW (inferred from account IDs)
+Source: @billym2k (ID 30699048) https://x.com/billym2k
+Target: @musa69134626 (ID 1327912163164393473) https://x.com/musa69134626
+X account fields (JSON extract): {"id":"1327912163164393473","name":"musa🎷🐥🍀","username":"musa69134626"}
+Observed at (UTC): 2026-12-18T23:21:21.231Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T05:42:12.043Z to 2026-12-18T05:42:12.361Z, HTTP 200, SHA-256 bb682c72c4ce94fdb3c7af818be207d6dfd4d916c4fc8439a642f8c9734466b6
+Private snapshot SHA-256 (uncompressed): f7b77ebcadc57df27baf9c89de6bb31c1f0489e8684a25449dd065e412fd5350
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T23:21:20.921Z to 2026-12-18T23:21:21.231Z, HTTP 200, SHA-256 ae687c1f0869262d2034280678f3cf02eb509da3c869a450436f7689cac12bcf
+Private snapshot SHA-256 (uncompressed): 60560d3e5510640ef944dff59d80918700785c2d03f0e03089792f288d0000eb
