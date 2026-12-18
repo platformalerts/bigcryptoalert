@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 061507578_UNFOLLOW_dapperlabs_theSYlee_8bcbb8bdbf38
+Change: UNFOLLOW (inferred from account IDs)
+Source: @dapperlabs (ID 974676150092947457) https://x.com/dapperlabs
+Target: @theSYlee (ID 1360423440) https://x.com/theSYlee
+X account fields (JSON extract): {"id":"1360423440","name":"SY Lee","username":"theSYlee"}
+Observed at (UTC): 2026-12-18T06:15:07.578Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 520
+GET https://api.twitter.com/2/users/974676150092947457/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T01:34:13.982Z to 2026-12-18T01:34:14.276Z, HTTP 200, SHA-256 44f7d6669516ae4111b085ec010dad6b5672b9fc8eae43dde88ae630f899c916
+Private snapshot SHA-256 (uncompressed): d0165bfa30067aea63905856b6e93466eeb142f0cb038af5f3c0899aec5fa47d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 519
+GET https://api.twitter.com/2/users/974676150092947457/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T06:15:07.223Z to 2026-12-18T06:15:07.578Z, HTTP 200, SHA-256 1f32be507b249018e76893a78674219ca55e79b05704ca4f8df4fe6d6dc81c1e
+Private snapshot SHA-256 (uncompressed): de5abb2e50f3854397aca6af6983c432e264d5dd5919785660be2a0b2dc4df82
