@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 184811725_FOLLOW_consensys_Etherealize_io_f06afc5dc3c2.txt
+Original SHA-256: 534d7a76adb953c41bfdfa5a14db48ef205935f0d3c74c0130240364e667e630
+Change: FOLLOW @consensys (ID 3129477561) -> @Etherealize_io (ID 1879590539890475008)
+Original observation (UTC): 2026-12-18T18:48:11.725Z
+Verified at (UTC): 2026-12-18T19:18:20.926Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T18:48:20.068Z
+Profile response SHA-256: 4a1efbca59da2c345ab110438effd3a86661beacf1559b97129660c54b23c18c
+Latest visible post (UTC): 2026-12-17T17:13:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2358
+GET https://api.twitter.com/2/users/3129477561/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T19:18:19.877Z to 2026-12-18T19:18:20.254Z, HTTP 200, SHA-256 95ec45dde2a2b6e55e51e21c695a248f7b2a3860dac881ba508c9a2579139197
+Page 2: 2026-12-18T19:18:20.257Z to 2026-12-18T19:18:20.650Z, HTTP 200, SHA-256 37f73cf3e5ee8e79d9ad2851386ef2aad8d24ad33fa267e7f19826508c163097
+Page 3: 2026-12-18T19:18:20.655Z to 2026-12-18T19:18:20.926Z, HTTP 200, SHA-256 c9745411b8ecc2e9eeb5e0cd54aa6b58757800d3a2ebc3670f379e78f9b9b341
+Private snapshot SHA-256 (uncompressed): dc128788442550e528b661edd0915acfb7f851af4f3df5db9465880676cfb5f0
