@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183519525_FOLLOW_sandeepnailwal_markovrobotics_b15613a71a23.txt
+Original SHA-256: 1d247eb4fa638c7f7bd65fc9e4c8d47f20ed758b2882c7ae19bcb7b07f3e6e36
+Change: FOLLOW @sandeepnailwal (ID 100798845) -> @markovrobotics (ID 1998662736788729858)
+Original observation (UTC): 2026-12-18T18:35:19.525Z
+Verified at (UTC): 2026-12-18T19:05:25.900Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T18:35:27.509Z
+Profile response SHA-256: 97e44620dff0399b13403f768c9b70b4a9173130fe51936c8be1b9d4b000d3c7
+Latest visible post (UTC): 2026-12-17T23:01:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4860
+GET https://api.twitter.com/2/users/100798845/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T19:05:23.854Z to 2026-12-18T19:05:24.192Z, HTTP 200, SHA-256 586267c82b1437e1208e2fab2c5d8638283c5e5c21251291bce1e900846c3bb0
+Page 2: 2026-12-18T19:05:24.195Z to 2026-12-18T19:05:24.554Z, HTTP 200, SHA-256 e40d46ef20b18c881e79a86f135268298a5ae6c8c970c15791d9b6c1043001fa
+Page 3: 2026-12-18T19:05:24.563Z to 2026-12-18T19:05:24.988Z, HTTP 200, SHA-256 d59dd081da00ac5e0915b4445f51337ba44b2d295f73cebe61af20aa34eec2fb
+Page 4: 2026-12-18T19:05:24.997Z to 2026-12-18T19:05:25.491Z, HTTP 200, SHA-256 b838d8a1e297c3e95fa98b898b18397ade1317a616b0833fb874a87785c2db2a
+Page 5: 2026-12-18T19:05:25.502Z to 2026-12-18T19:05:25.900Z, HTTP 200, SHA-256 f2df02089ddd8b38b9e6264e18ffd4e94dfdcb816ac253fa35946a2014993266
+Private snapshot SHA-256 (uncompressed): cff21a16d87388c25f2afd4fa3bb186cb6d1bb62c32672664a80cb80aff7001f
