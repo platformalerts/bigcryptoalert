@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221306521_UNFOLLOW_chrisbarrett_was5p_ede1ab1e0e92.txt
+Original SHA-256: 8d43913458af761141b49abd7ffd0b83cfe2aba7c3c29cd5ea10817eb8d3fcbb
+Change: UNFOLLOW @chrisbarrett (ID 15510786) -> @was5p (ID 1846362407330881537)
+Original observation (UTC): 2026-12-18T22:13:06.521Z
+Verified at (UTC): 2026-12-18T22:43:16.145Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T22:13:09.293Z
+Profile response SHA-256: f832aee532fc4948f65c9c75e9150735c6c6232c5c50df1e6e9068c04135bfd9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 546
+GET https://api.twitter.com/2/users/15510786/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T22:43:15.846Z to 2026-12-18T22:43:16.145Z, HTTP 200, SHA-256 476ba7fb2c883aa7157fe5461c2705b5dbdb86c234cdad5b8a1c40692f4d8011
+Private snapshot SHA-256 (uncompressed): 4d1ac87684911073f3718eaf5c2fcdea90df193e82ad89f522815906ff9d08d3
