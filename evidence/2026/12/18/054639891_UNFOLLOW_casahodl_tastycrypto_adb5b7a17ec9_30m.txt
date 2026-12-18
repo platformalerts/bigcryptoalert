@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 054639891_UNFOLLOW_casahodl_tastycrypto_adb5b7a17ec9.txt
+Original SHA-256: 8f664583cbcb1dc984bf01d00608bb383ee2cf6a939a91e4e32a7f7dc31c1d21
+Change: UNFOLLOW @casahodl (ID 789180648472797188) -> @tastycrypto (ID 1520058353023602688)
+Original observation (UTC): 2026-12-18T05:46:39.891Z
+Verified at (UTC): 2026-12-18T06:16:47.316Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T05:46:45.073Z
+Profile response SHA-256: 79c28593acaebfadb6d6dc30c41a480419a6386d085db76e49cce42f8bf2d69b
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 477
+GET https://api.twitter.com/2/users/789180648472797188/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T06:16:46.990Z to 2026-12-18T06:16:47.316Z, HTTP 200, SHA-256 05c656a12321cc526da9d9ed899f1bab0bc1970483c704b8f9e614bb2e19e1de
+Private snapshot SHA-256 (uncompressed): 4b8cb0f2a00797b1c1ea3d4292449f9f745a437221289a8b84cf8d10407909b6
