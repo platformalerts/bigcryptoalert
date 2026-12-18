@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 232121231_UNFOLLOW_billym2k_decentraland_cf981a056c0a.txt
+Original SHA-256: 19359ad41479449487df22fb619ba4f1881ea0c3afe787b12fc7f3c09d771ca2
+Change: UNFOLLOW @billym2k (ID 30699048) -> @decentraland (ID 3291830170)
+Original observation (UTC): 2026-12-18T23:21:21.231Z
+Verified at (UTC): 2026-12-18T23:51:31.223Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T23:21:32.279Z
+Profile response SHA-256: 6ebd780d6178181ef08de350161c503f91d42e9f2cf716997464e6e53cb8e87d
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T23:51:30.951Z to 2026-12-18T23:51:31.223Z, HTTP 200, SHA-256 ae687c1f0869262d2034280678f3cf02eb509da3c869a450436f7689cac12bcf
+Private snapshot SHA-256 (uncompressed): 1697ee015445aa60d5f9ae5e69fb77d487cbca54d0d7f62012347bc8a33402b4
