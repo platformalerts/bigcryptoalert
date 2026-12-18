@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090508470_UNFOLLOW_ryanfang95_enlightenedcoop_c8e32c98ba66.txt
+Original SHA-256: 483e952c19f3b0d1bd84e1da16007402890d290c4bb463e44ce96542ce644b71
+Change: UNFOLLOW @ryanfang95 (ID 1355618043976589312) -> @enlightenedcoop (ID 1484666150600548355)
+Original observation (UTC): 2026-12-18T09:05:08.470Z
+Verified at (UTC): 2026-12-18T09:35:17.503Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T09:05:17.871Z
+Profile response SHA-256: 564f241959406b260bd8cf05ddb3e098a003c920385dcc02d514a97978ed8071
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4969
+GET https://api.twitter.com/2/users/1355618043976589312/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-18T09:35:14.869Z to 2026-12-18T09:35:15.320Z, HTTP 200, SHA-256 8892c566b5b1511a0817704c3e09b154a5929458a0b00fa477c2501d2c8821ce
+Page 2: 2026-12-18T09:35:15.323Z to 2026-12-18T09:35:15.996Z, HTTP 200, SHA-256 39b8651416a265eea517b2e8caa8278f9bfe580d630dff91ecfc0f396f43792e
+Page 3: 2026-12-18T09:35:16.008Z to 2026-12-18T09:35:16.431Z, HTTP 200, SHA-256 389e2b1b9e820eb879fe4c33965ce333169826c9546d1f3e5121a2fa6dcd109a
+Page 4: 2026-12-18T09:35:16.442Z to 2026-12-18T09:35:17.112Z, HTTP 200, SHA-256 0f29a46c631325a9daee2110d1cb74927fdb254bb9d4348d044ff4a4039fda14
+Page 5: 2026-12-18T09:35:17.124Z to 2026-12-18T09:35:17.503Z, HTTP 200, SHA-256 f7941bd934fd8ce631aac076820db9a72b145eba47d00af2923997767694aa97
+Private snapshot SHA-256 (uncompressed): 03944ea13c315a46c916d5b888f3e09f567c90e72bb8765c43629105638510d7
