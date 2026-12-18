@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 023813792_FOLLOW_polymarket_therobmacks_657391e7e048.txt
+Original SHA-256: 6dc316255d9f73ee56ad066d24c872517e0d25af06da9e8146b2698cfa14c61b
+Change: FOLLOW @polymarket (ID 1261335549215989760) -> @therobmacks (ID 1631118773326344194)
+Original observation (UTC): 2026-12-18T02:38:13.792Z
+Verified at (UTC): 2026-12-18T03:08:18.651Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T02:38:15.684Z
+Profile response SHA-256: acd18b57bb0a3483c7b33d0a44b159ab6c01690955c161f4af4f1c57927bd689
+Latest visible post (UTC): 2026-12-17T06:32:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5631
+GET https://api.twitter.com/2/users/1261335549215989760/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-18T03:08:16.155Z to 2026-12-18T03:08:16.667Z, HTTP 200, SHA-256 c4ed6dc7b9addf4ae8b0514dde85a3d2e613832a2739fd38342277d56a241674
+Page 2: 2026-12-18T03:08:16.670Z to 2026-12-18T03:08:17.015Z, HTTP 200, SHA-256 8947a04a94c7675ed349b08cdf810282268b2a561653e200f7695c705c87f524
+Page 3: 2026-12-18T03:08:17.023Z to 2026-12-18T03:08:17.413Z, HTTP 200, SHA-256 dc292a43c7a105cf6600d3f4246508a57f50f52aec7816bf28639fabb5b71938
+Page 4: 2026-12-18T03:08:17.422Z to 2026-12-18T03:08:17.874Z, HTTP 200, SHA-256 40d5dcedf3d8b751a00f2d705e64df9ff4b7dbaffaa2f9f64413bf5458d7002c
+Page 5: 2026-12-18T03:08:17.884Z to 2026-12-18T03:08:18.313Z, HTTP 200, SHA-256 b2050141928dd52c5709c960e1f7087996a8147f5c8d13a85e7fc85712e416e9
+Page 6: 2026-12-18T03:08:18.322Z to 2026-12-18T03:08:18.651Z, HTTP 200, SHA-256 2844dfd7327ede5b170915e03830be370f2f31d29ea425cf38da32cca2d11932
+Private snapshot SHA-256 (uncompressed): d1245e64b3bc3907f449f73ff6b099236dd7da8c6d7568da322e4df81577bd29
