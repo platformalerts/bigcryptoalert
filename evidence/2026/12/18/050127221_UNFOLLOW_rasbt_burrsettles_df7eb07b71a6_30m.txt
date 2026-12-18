@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 050127221_UNFOLLOW_rasbt_burrsettles_df7eb07b71a6.txt
+Original SHA-256: af842865f94827eb24297d1a92d72a6e9b0d4c24be7e4fdc7bf4b5dc4b6428cb
+Change: UNFOLLOW @rasbt (ID 865622395) -> @burrsettles (ID 125822301)
+Original observation (UTC): 2026-12-18T05:01:27.221Z
+Verified at (UTC): 2026-12-18T05:31:30.817Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T05:01:32.026Z
+Profile response SHA-256: d6378e0914bec00c14f006c6b7a2ed38377c4f0372c333ea4a65ca3670878a82
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1282
+GET https://api.twitter.com/2/users/865622395/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T05:31:29.853Z to 2026-12-18T05:31:30.537Z, HTTP 200, SHA-256 f6da20dac3d33677a6800b7819c5a69bbf67c7f9dd61ee1e0a6458d3995506c4
+Page 2: 2026-12-18T05:31:30.540Z to 2026-12-18T05:31:30.817Z, HTTP 200, SHA-256 9a19ee5b0d4cf534269e2787063be332489b45ce7c95e46ddf28b2d749cfcfa1
+Private snapshot SHA-256 (uncompressed): a126d84d5d42511af771a5e37cf88333e0efcfe3df781e2c3212c09d531aeba2
