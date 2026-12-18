@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 124107544_FOLLOW_gordonliao_saranormous_d12802c8d2de
+Change: FOLLOW (inferred from account IDs)
+Source: @gordonliao (ID 43579221) https://x.com/gordonliao
+Target: @saranormous (ID 339261041) https://x.com/saranormous
+X account fields (JSON extract): {"id":"339261041","name":"sarah guo","username":"saranormous"}
+Observed at (UTC): 2026-12-18T12:41:07.544Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1122
+GET https://api.twitter.com/2/users/43579221/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T17:52:06.787Z to 2026-12-17T17:52:07.192Z, HTTP 200, SHA-256 0cd798315c7de6698085fc78d137864d2bf7769242c34485487005b9145974b5
+Page 2: 2026-12-17T17:52:07.194Z to 2026-12-17T17:52:07.457Z, HTTP 200, SHA-256 f28a286d09f342f20e8feaf961cbeefc433e59c23a55e1886ddf604539859cde
+Private snapshot SHA-256 (uncompressed): 75e9f9906170e76bb8be3ccde5c8b3a2cf008bc2b93199fd2f9fb115ab2e6f24
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1123
+GET https://api.twitter.com/2/users/43579221/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T12:41:06.579Z to 2026-12-18T12:41:07.010Z, HTTP 200, SHA-256 582c7767689f7be2f8832338c7da08ecee53f1cbea8d4b0c264745deb7384916
+Page 2: 2026-12-18T12:41:07.020Z to 2026-12-18T12:41:07.544Z, HTTP 200, SHA-256 159658b3d47fc43b315c9581d70b546030959cb8aed5d38cdc1d56f17d4331b1
+Private snapshot SHA-256 (uncompressed): 8f9f4cd0fa7b763aeb0834ee0cae1de1d1eebab2213af88c4946dfc0ae3ff0af
