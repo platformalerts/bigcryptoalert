@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 124107544_FOLLOW_gordonliao_saranormous_d12802c8d2de.txt
+Original SHA-256: db22e9e5fae38aa684720990f8c6b1bf7d65659a8ddb14da17dad417d08323cc
+Change: FOLLOW @gordonliao (ID 43579221) -> @saranormous (ID 339261041)
+Original observation (UTC): 2026-12-18T12:41:07.544Z
+Verified at (UTC): 2026-12-18T13:11:15.473Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T12:41:17.404Z
+Profile response SHA-256: 95a6be0700ed93cb5b0f51c1bae7f80acb7168a3ac585ab0420e50d29c0e8169
+Latest visible post (UTC): 2026-12-18T05:13:35Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1123
+GET https://api.twitter.com/2/users/43579221/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T13:11:14.750Z to 2026-12-18T13:11:15.187Z, HTTP 200, SHA-256 582c7767689f7be2f8832338c7da08ecee53f1cbea8d4b0c264745deb7384916
+Page 2: 2026-12-18T13:11:15.190Z to 2026-12-18T13:11:15.473Z, HTTP 200, SHA-256 159658b3d47fc43b315c9581d70b546030959cb8aed5d38cdc1d56f17d4331b1
+Private snapshot SHA-256 (uncompressed): 25ba3d65221437e8b666b6d5ace84eec28176fe3ceef1405863f885067ac30d5
