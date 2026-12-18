@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 110048353_FOLLOW_iohk_charles_benjedwards_c1027865cacf.txt
+Original SHA-256: 310cd05b4cdc12b604dfbee2d99f84970f65d808fafc50609f5db03e2c86cd90
+Change: FOLLOW @iohk_charles (ID 1376161898) -> @benjedwards (ID 19948217)
+Original observation (UTC): 2026-12-18T11:00:48.353Z
+Verified at (UTC): 2026-12-18T11:30:58.623Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T11:00:58.223Z
+Profile response SHA-256: abdd5a8d6d399790c989e0a7606041a5647447e9dcffc4791ac0df940a53059a
+Latest visible post (UTC): 2026-12-18T04:18:55Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1663
+GET https://api.twitter.com/2/users/1376161898/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T11:30:57.849Z to 2026-12-18T11:30:58.211Z, HTTP 200, SHA-256 8f8885c08581fb36ec9a8b866105702e7c36df6e6dcbc095ad91c0d0ebadd9c1
+Page 2: 2026-12-18T11:30:58.213Z to 2026-12-18T11:30:58.623Z, HTTP 200, SHA-256 8e61b6dbc7edd114a24f156f49e85aa63c38f8f14d58bee8432bc5b9457d9ad5
+Private snapshot SHA-256 (uncompressed): f02ec0cadd005c63101cbac001a0cb90bd6097e4f0eac1c5fb87a4a654ab846d
