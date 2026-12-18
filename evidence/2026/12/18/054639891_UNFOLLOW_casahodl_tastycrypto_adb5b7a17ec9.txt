@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 054639891_UNFOLLOW_casahodl_tastycrypto_adb5b7a17ec9
+Change: UNFOLLOW (inferred from account IDs)
+Source: @casahodl (ID 789180648472797188) https://x.com/casahodl
+Target: @tastycrypto (ID 1520058353023602688) https://x.com/tastycrypto
+X account fields (JSON extract): {"id":"1520058353023602688","name":"tastycrypto","username":"tastycrypto"}
+Observed at (UTC): 2026-12-18T05:46:39.891Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 478
+GET https://api.twitter.com/2/users/789180648472797188/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T19:07:19.899Z to 2026-12-17T19:07:20.217Z, HTTP 200, SHA-256 f203fac23082d540c99b5755845f14b8348648685785ff21912a6b27bbc54ef9
+Private snapshot SHA-256 (uncompressed): 2c6cbbe073e1db177dd23a88fd3f71f72026b6cc8cb2cef58b57d920fd588bef
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 477
+GET https://api.twitter.com/2/users/789180648472797188/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T05:46:39.559Z to 2026-12-18T05:46:39.891Z, HTTP 200, SHA-256 05c656a12321cc526da9d9ed899f1bab0bc1970483c704b8f9e614bb2e19e1de
+Private snapshot SHA-256 (uncompressed): 9642b29ae1739d279610a87abae9cae3d80abb9e496d2ef48490cf480c3f2ab4
