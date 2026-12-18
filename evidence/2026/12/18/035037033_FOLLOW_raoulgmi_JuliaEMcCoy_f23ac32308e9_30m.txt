@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 035037033_FOLLOW_raoulgmi_JuliaEMcCoy_f23ac32308e9.txt
+Original SHA-256: 4f5d52fd987225ecfab5b6636e285fff78ae0a73f7b2d18463cfd2d6ba721c3c
+Change: FOLLOW @raoulgmi (ID 2453385626) -> @JuliaEMcCoy (ID 2319024469)
+Original observation (UTC): 2026-12-18T03:50:37.033Z
+Verified at (UTC): 2026-12-18T04:20:41.579Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T03:50:46.056Z
+Profile response SHA-256: 938f877a7e2d9653c4e8565da4651fbe25b5600f9a0815d8ac89d579499fd0c2
+Latest visible post (UTC): 2026-12-18T01:37:55Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1798
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T04:20:40.871Z to 2026-12-18T04:20:41.216Z, HTTP 200, SHA-256 5059addb60137da5647755743e1b294d3e5779d85334432a5ce44c9b158354db
+Page 2: 2026-12-18T04:20:41.218Z to 2026-12-18T04:20:41.579Z, HTTP 200, SHA-256 5782f73803ec08815d4f84eef213b08028b7b4294d7340f248d53993da9ca5b0
+Private snapshot SHA-256 (uncompressed): fde9ccc9915bea75433afb06d238a5d6f3bb39e931e2a56a124d650300027d89
