@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 214618625_FOLLOW_synapseprotocol_TrendSpider_91318dbe7aca
+Change: FOLLOW (inferred from account IDs)
+Source: @synapseprotocol (ID 1363885953929142278) https://x.com/synapseprotocol
+Target: @TrendSpider (ID 969571031030616071) https://x.com/TrendSpider
+X account fields (JSON extract): {"id":"969571031030616071","name":"TrendSpider","username":"TrendSpider"}
+Observed at (UTC): 2026-12-18T21:46:18.625Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 281
+GET https://api.twitter.com/2/users/1363885953929142278/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T18:14:20.567Z to 2026-12-18T18:14:20.842Z, HTTP 200, SHA-256 eda13f815a3e26f8fca56e2580780085df8fcb15b97b096eb433978774f2f381
+Private snapshot SHA-256 (uncompressed): 9933126a482bd1924070a8b9ac9c482b8561dc68933d2b396649065e22394c13
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 283
+GET https://api.twitter.com/2/users/1363885953929142278/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T21:46:18.352Z to 2026-12-18T21:46:18.625Z, HTTP 200, SHA-256 7fd23773b70b6bd4166fc24c90259f159a2d87f1ccb18651c76d6bb00b69c924
+Private snapshot SHA-256 (uncompressed): 3e3ffe77b4d34ba7e6ad3eb23525417771fbf74624bf4359dbeeb2cfa7792fab
