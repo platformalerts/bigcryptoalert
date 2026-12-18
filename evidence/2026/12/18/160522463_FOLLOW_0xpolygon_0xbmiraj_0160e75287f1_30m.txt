@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 160522463_FOLLOW_0xpolygon_0xbmiraj_0160e75287f1.txt
+Original SHA-256: d10e46cafe267e46281ac8d81ab242ddbd3699f84533e118d56204e66b6a77ee
+Change: FOLLOW @0xpolygon (ID 914738730740715521) -> @0xbmiraj (ID 2033240628176584704)
+Original observation (UTC): 2026-12-18T16:05:22.463Z
+Verified at (UTC): 2026-12-18T16:35:33.876Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T16:05:28.051Z
+Profile response SHA-256: 954d0f7317385d2082ac7120071c7196eecf1a620db99d17151f8510937717c2
+Latest visible post (UTC): 2026-12-18T15:54:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2216
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T16:35:32.854Z to 2026-12-18T16:35:33.273Z, HTTP 200, SHA-256 50e711659fa85462db12371e698d8167e6f1c7b97235523ad49134dafa097b28
+Page 2: 2026-12-18T16:35:33.276Z to 2026-12-18T16:35:33.637Z, HTTP 200, SHA-256 b600e5336c9305b6fc8c9afe6c90d34a95ffacdd0e3f7fa639f1db3f523757a6
+Page 3: 2026-12-18T16:35:33.643Z to 2026-12-18T16:35:33.876Z, HTTP 200, SHA-256 e2753b7157c4494d6a16a74b10582c08e92818ecec0581cc84baaf72dc67e65a
+Private snapshot SHA-256 (uncompressed): 8597ab6f49460c9da81cc27b5409539d67d7ac0319843bcba4702592e045a2e5
