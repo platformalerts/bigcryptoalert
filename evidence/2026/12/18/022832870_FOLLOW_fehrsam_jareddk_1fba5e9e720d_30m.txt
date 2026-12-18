@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022832870_FOLLOW_fehrsam_jareddk_1fba5e9e720d.txt
+Original SHA-256: 23ec630918ded662da80a658f18c6ab3e63b7923fa9b854b0cfbe652aef2d65c
+Change: FOLLOW @fehrsam (ID 315991624) -> @jareddk (ID 18786500)
+Original observation (UTC): 2026-12-18T02:28:32.870Z
+Verified at (UTC): 2026-12-18T02:58:34.964Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T02:28:40.651Z
+Profile response SHA-256: 9042a9afc0dea1fa602a8dc2a735bb3ae6f5456381a1bc4883b571323add5cc5
+Latest visible post (UTC): 2026-12-17T17:36:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2877
+GET https://api.twitter.com/2/users/315991624/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T02:58:33.840Z to 2026-12-18T02:58:34.232Z, HTTP 200, SHA-256 8b577f7ce4a05e67690015450db6923d0d5535f4fa847de561246e2dddf0e125
+Page 2: 2026-12-18T02:58:34.235Z to 2026-12-18T02:58:34.613Z, HTTP 200, SHA-256 6f5a18a4a6312f9eef7797b2d79adc034eefd45913f248a8a1db9754e77e67af
+Page 3: 2026-12-18T02:58:34.621Z to 2026-12-18T02:58:34.964Z, HTTP 200, SHA-256 7865f57f456837947f30db17b594a6d78c92f122201612ba5d7c39a33d1bf611
+Private snapshot SHA-256 (uncompressed): b5d190d3e0ca6673b0840a8641f081a2fbaaa4508438f3dda7251285252ab7a4
