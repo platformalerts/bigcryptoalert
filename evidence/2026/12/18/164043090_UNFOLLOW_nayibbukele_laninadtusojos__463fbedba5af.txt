@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 164043090_UNFOLLOW_nayibbukele_laninadtusojos__463fbedba5af
+Change: UNFOLLOW (inferred from account IDs)
+Source: @nayibbukele (ID 20736511) https://x.com/nayibbukele
+Target: @laninadtusojos_ (ID 436370547) https://x.com/laninadtusojos_
+X account fields (JSON extract): {"id":"436370547","name":"🖤 La Niña Jaz ","username":"laninadtusojos_"}
+Observed at (UTC): 2026-12-18T16:40:43.090Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 541
+GET https://api.twitter.com/2/users/20736511/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T04:56:17.499Z to 2026-12-18T04:56:17.926Z, HTTP 200, SHA-256 916f499d41f3cea105f89f8139f48cb1dcc5dabcb00bf9b386abdcc0dee2517a
+Private snapshot SHA-256 (uncompressed): cf7f9d6e59150966a85313116a4509af2c8ed5dde880717343444285b7cfb3c2
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 540
+GET https://api.twitter.com/2/users/20736511/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T16:40:42.695Z to 2026-12-18T16:40:43.090Z, HTTP 200, SHA-256 86f4f20d22e7d8ad33eb9da030d76b0aa1c3efda8d0d75eb3d6823ab0a507530
+Private snapshot SHA-256 (uncompressed): 80cae147c79a47fd1ae8869695c279e4910237f07a5fbeea05cad81c8e0abdc7
