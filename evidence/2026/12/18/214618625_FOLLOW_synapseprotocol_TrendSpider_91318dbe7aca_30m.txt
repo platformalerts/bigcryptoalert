@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 214618625_FOLLOW_synapseprotocol_TrendSpider_91318dbe7aca.txt
+Original SHA-256: 97a0b996d3b5d99bced8775dc1e20aca0f0b0bd4ebaf24943f7210fe8c746584
+Change: FOLLOW @synapseprotocol (ID 1363885953929142278) -> @TrendSpider (ID 969571031030616071)
+Original observation (UTC): 2026-12-18T21:46:18.625Z
+Verified at (UTC): 2026-12-18T22:16:25.100Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T21:46:26.587Z
+Profile response SHA-256: 90bba92030f155a437e99c4b119e6a26ca4237f00f1fb7b554031d15742a0a7d
+Latest visible post (UTC): 2026-12-18T20:53:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 283
+GET https://api.twitter.com/2/users/1363885953929142278/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T22:16:24.846Z to 2026-12-18T22:16:25.100Z, HTTP 200, SHA-256 7fd23773b70b6bd4166fc24c90259f159a2d87f1ccb18651c76d6bb00b69c924
+Private snapshot SHA-256 (uncompressed): 91d62bb80c380671bbed9ebe6a82579df53c0556ddec0b1ef22581b8b4a96dd6
