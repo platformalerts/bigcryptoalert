@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220723840_FOLLOW_rasbt_NeelNanda5_363449d0cffb.txt
+Original SHA-256: 91937c8105cf61306714d58e8420750c4ea84c73fd67e3881ace996f52876d01
+Change: FOLLOW @rasbt (ID 865622395) -> @NeelNanda5 (ID 1542528075128348674)
+Original observation (UTC): 2026-12-18T22:07:23.840Z
+Verified at (UTC): 2026-12-18T22:37:29.128Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T22:07:35.084Z
+Profile response SHA-256: 843ab3aa84bf3974def8351a1c2368db0514989475a7c8680ae634f0161601fb
+Latest visible post (UTC): 2026-12-18T22:02:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1283
+GET https://api.twitter.com/2/users/865622395/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T22:37:28.467Z to 2026-12-18T22:37:28.844Z, HTTP 200, SHA-256 f04c7ee70c9167c2d3fa395f80cb813909f1c3209c0d28239b68db62b7711d41
+Page 2: 2026-12-18T22:37:28.846Z to 2026-12-18T22:37:29.128Z, HTTP 200, SHA-256 e01e37263cb859abe22ab586014a68eae034dec3bf5b93456a02f98622238661
+Private snapshot SHA-256 (uncompressed): 53fe45ce057b2461bb835a45ac5a93a4c0e66d8b95c647105f023db5e1df612f
