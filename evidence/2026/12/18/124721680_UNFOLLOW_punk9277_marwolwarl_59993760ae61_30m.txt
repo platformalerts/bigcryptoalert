@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 124721680_UNFOLLOW_punk9277_marwolwarl_59993760ae61.txt
+Original SHA-256: f59652277ca5358fec5939e6a1cc583edf594472c0f0a62e3e9053eb9a1973f2
+Change: UNFOLLOW @punk9277 (ID 950486928784228352) -> @marwolwarl (ID 1244712130450001921)
+Original observation (UTC): 2026-12-18T12:47:21.680Z
+Verified at (UTC): 2026-12-18T13:17:34.517Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T12:47:24.090Z
+Profile response SHA-256: 8fc76cacfd95532904e29d683f4d81dd1454ad77517e298aed011afb0edc1b3a
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5228
+GET https://api.twitter.com/2/users/950486928784228352/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-18T13:17:31.844Z to 2026-12-18T13:17:32.303Z, HTTP 200, SHA-256 eb6a5963494a94362867a95a6dfeaeebb9f8f23ebd8cddefdc1688151330a38b
+Page 2: 2026-12-18T13:17:32.305Z to 2026-12-18T13:17:32.777Z, HTTP 200, SHA-256 85918519036273bb8f5516122a6f51fd1d1d6066e55ba005275d53c211de4b0f
+Page 3: 2026-12-18T13:17:32.791Z to 2026-12-18T13:17:33.287Z, HTTP 200, SHA-256 b2dcbdcc6670bff3837fb3d383d9460e9526ca21ed869d69139767aef5458fba
+Page 4: 2026-12-18T13:17:33.292Z to 2026-12-18T13:17:33.774Z, HTTP 200, SHA-256 e92021ff405471617267ed84c5647bacef4d8215cc4d89ec51c1d2f0aa8888f0
+Page 5: 2026-12-18T13:17:33.783Z to 2026-12-18T13:17:34.227Z, HTTP 200, SHA-256 50854db3307adefc0b0cbcb0fd09467243d45add1b048a25d1421e94c2b46724
+Page 6: 2026-12-18T13:17:34.239Z to 2026-12-18T13:17:34.517Z, HTTP 200, SHA-256 9ee4e39293396404516f8fd11eb18934d519e4d889dc0e68ceee7c826731048a
+Private snapshot SHA-256 (uncompressed): ff7df81d71cda2f7ea3e3a67f34197ec900bba39fbcfcc518a232643fe65ce45
