@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 050714627_UNFOLLOW_cardano_XComms_a4401847a17b.txt
+Original SHA-256: da00902a9d72bc11e30bb3f4cb6a0277d4167975ae63e93f6a51c11cf3670069
+Change: UNFOLLOW @cardano (ID 825920479055671296) -> @XComms (ID 234489024)
+Original observation (UTC): 2026-12-18T05:07:14.627Z
+Verified at (UTC): 2026-12-18T05:37:18.387Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T05:07:20.067Z
+Profile response SHA-256: 81d7ce818fa7dcfaaa5739dea89fc3629514d3e301e8b52bb443c59572296aaf
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 855
+GET https://api.twitter.com/2/users/825920479055671296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T05:37:17.958Z to 2026-12-18T05:37:18.387Z, HTTP 200, SHA-256 ce9676fdb2092852dc722edc1b73fdc67a9630024a3b423fab990dcb9c17fe75
+Private snapshot SHA-256 (uncompressed): f2b50b8a4b427716b872253dfdf20ef17343f78647b3b79df6dfe0c27093007f
