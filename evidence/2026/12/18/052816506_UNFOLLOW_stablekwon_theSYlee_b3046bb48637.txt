@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 052816506_UNFOLLOW_stablekwon_theSYlee_b3046bb48637
+Change: UNFOLLOW (inferred from account IDs)
+Source: @stablekwon (ID 357317524) https://x.com/stablekwon
+Target: @theSYlee (ID 1360423440) https://x.com/theSYlee
+X account fields (JSON extract): {"id":"1360423440","name":"SY Lee","username":"theSYlee"}
+Observed at (UTC): 2026-12-18T05:28:16.506Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1110
+GET https://api.twitter.com/2/users/357317524/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T22:40:13.064Z to 2026-12-17T22:40:13.497Z, HTTP 200, SHA-256 dd906a9f96c00496fe39fb411c1e4fdaa7a7eefd013dee2d3610851cf4583e27
+Page 2: 2026-12-17T22:40:13.503Z to 2026-12-17T22:40:13.771Z, HTTP 200, SHA-256 1bfdaf7be925f93d14cdd2c8cb6f398e9fd757c01fa25fe6b325f408ec98c45f
+Private snapshot SHA-256 (uncompressed): e0bd89c6046b8ca3f03586122e67704ff388b8ac3781d1e5ad8e1e098030620c
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1109
+GET https://api.twitter.com/2/users/357317524/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T05:28:15.763Z to 2026-12-18T05:28:16.230Z, HTTP 200, SHA-256 1c51f0285f74f91cecd6173f3857f53e92d2ca094cb9d3a60d38fa92cc2261d2
+Page 2: 2026-12-18T05:28:16.238Z to 2026-12-18T05:28:16.506Z, HTTP 200, SHA-256 24d6fc7941fd7392cf7a14ca123040eefaa4132ba28ed5f38f59788505cc3636
+Private snapshot SHA-256 (uncompressed): 7fc34b08e5669cabaffec47365a6dc7271f01baae8b5d97a7be23a19ba1b9739
