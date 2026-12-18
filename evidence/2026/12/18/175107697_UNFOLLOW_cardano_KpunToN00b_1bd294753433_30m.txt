@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175107697_UNFOLLOW_cardano_KpunToN00b_1bd294753433.txt
+Original SHA-256: b57550394874a3d132551691d3365ef41c9f3df14c74d576f7933dccf2242590
+Change: UNFOLLOW @cardano (ID 825920479055671296) -> @KpunToN00b (ID 949199152151371776)
+Original observation (UTC): 2026-12-18T17:51:07.697Z
+Verified at (UTC): 2026-12-18T18:21:13.217Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T17:51:14.763Z
+Profile response SHA-256: 7edee4e4fe6b8add2581199af766bede601ced2e90c19b37760b5b13659bf7cd
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 856
+GET https://api.twitter.com/2/users/825920479055671296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T18:21:12.853Z to 2026-12-18T18:21:13.217Z, HTTP 200, SHA-256 3414db48f2069bbe0097016d0924037deeba740a2b9897f592180904adb1ec1e
+Private snapshot SHA-256 (uncompressed): f4b0800898eec0ad2e2df5ac1d293d9844cf912bc68cb42879ca0f0c0ac3bf8f
