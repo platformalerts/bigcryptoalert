@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 210309540_FOLLOW_ltcfoundation_LunarAssets_de03e1ccf7ce
+Change: FOLLOW (inferred from account IDs)
+Source: @ltcfoundation (ID 1656328279) https://x.com/ltcfoundation
+Target: @LunarAssets (ID 956722266460495872) https://x.com/LunarAssets
+X account fields (JSON extract): {"id":"956722266460495872","name":"LDA x Tesseract","username":"LunarAssets"}
+Observed at (UTC): 2026-12-18T21:03:09.540Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 371
+GET https://api.twitter.com/2/users/1656328279/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T02:22:12.077Z to 2026-12-18T02:22:12.361Z, HTTP 200, SHA-256 73c5669601b46b5dc8970915eb0e2c975c2e4495fb36df2caf2a55045e920573
+Private snapshot SHA-256 (uncompressed): d679f99153645810af0920d5cd0aa645f82dc41929de012e0663ef6ecd41739a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 372
+GET https://api.twitter.com/2/users/1656328279/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T21:03:09.075Z to 2026-12-18T21:03:09.540Z, HTTP 200, SHA-256 a97f4aed8e5819ee6ab6ba1259fedbbf9dd21a466e0190eb1e0673bb8ee00d8f
+Private snapshot SHA-256 (uncompressed): c49f9447e8077454d725357718b544e100b39a6875d4b990818ab26437966af7
