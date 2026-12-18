@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 035037033_UNFOLLOW_raoulgmi_Bangers_5ac28079bf2d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @raoulgmi (ID 2453385626) https://x.com/raoulgmi
+Target: @Bangers (ID 1982879428268232704) https://x.com/Bangers
+X account fields (JSON extract): {"id":"1982879428268232704","name":"Bangers","username":"Bangers"}
+Observed at (UTC): 2026-12-18T03:50:37.033Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1797
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-17T18:16:13.084Z to 2026-12-17T18:16:13.478Z, HTTP 200, SHA-256 a2d623e9704b22ec29a8253c24f549b7d091fc09fd30edf23acf00194cc1db85
+Page 2: 2026-12-17T18:16:13.482Z to 2026-12-17T18:16:13.829Z, HTTP 200, SHA-256 3856c53b9fe3a3b658ea239c6a403e73874ce191305ff667f2412d326170aeee
+Private snapshot SHA-256 (uncompressed): 5a7e30c59e2851b03eac6d5c2a85c3dc76b61010d919888496d694529b3e25f0
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1798
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T03:50:36.273Z to 2026-12-18T03:50:36.648Z, HTTP 200, SHA-256 5059addb60137da5647755743e1b294d3e5779d85334432a5ce44c9b158354db
+Page 2: 2026-12-18T03:50:36.653Z to 2026-12-18T03:50:37.033Z, HTTP 200, SHA-256 5782f73803ec08815d4f84eef213b08028b7b4294d7340f248d53993da9ca5b0
+Private snapshot SHA-256 (uncompressed): 8797976b340258f1e1a4f9b14df131e00831700231f588ed421ca9e442fd6c75
