@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 200019495_UNFOLLOW_tradeblock_payxtz_6da6d281aaf5
+Change: UNFOLLOW (inferred from account IDs)
+Source: @tradeblock (ID 1330477226) https://x.com/tradeblock
+Target: @payxtz (ID 88412541) https://x.com/payxtz
+X account fields (JSON extract): {"id":"88412541","name":"PayTezos","username":"payxtz"}
+Observed at (UTC): 2026-12-18T20:00:19.495Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 810
+GET https://api.twitter.com/2/users/1330477226/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T09:56:10.928Z to 2026-12-18T09:56:11.265Z, HTTP 200, SHA-256 f5418f6b2154a5d5b527c253f9a286043cc86feb0a8636b2031b088bf62aeb84
+Private snapshot SHA-256 (uncompressed): 2f1820aa9fbcfe68e8d3b0229813fad049c69da8c0355e6827ce79137287fbe3
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 809
+GET https://api.twitter.com/2/users/1330477226/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T20:00:19.097Z to 2026-12-18T20:00:19.495Z, HTTP 200, SHA-256 e8f6c22c642fb4d56161f44e22f3416158ced8e32c1cf01dbffbed48f8d8ca2d
+Private snapshot SHA-256 (uncompressed): 9b1970542014a142d52df9940e4b8451a63c6acc9c97fd82d73c3115a2c87afd
