@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 224006009_FOLLOW_trondao_AxiymFinance_dd621d7e15ce.txt
+Original SHA-256: 37d65b359d20f021a599602959f972bfbf2b1606180939fd9c0188e529766d86
+Change: FOLLOW @trondao (ID 894231710065446912) -> @AxiymFinance (ID 1499765757227540491)
+Original observation (UTC): 2026-12-18T22:40:06.009Z
+Verified at (UTC): 2026-12-18T23:10:08.678Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T22:40:11.862Z
+Profile response SHA-256: 0a59aed6e25e1128049b30318fe6afab16f8231f5b8ac48b7c431f21fadb7616
+Latest visible post (UTC): 2026-12-18T19:09:53Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 429
+GET https://api.twitter.com/2/users/894231710065446912/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T23:10:08.382Z to 2026-12-18T23:10:08.678Z, HTTP 200, SHA-256 6d89b1b43158e10376e7b0fd473ffa31769742e21a5d4fb66ad5c3eb40eb82e1
+Private snapshot SHA-256 (uncompressed): 1184a336704781e158fdb35b2f105298e3ff9613acd761e4b04b71c5ef2a70d7
