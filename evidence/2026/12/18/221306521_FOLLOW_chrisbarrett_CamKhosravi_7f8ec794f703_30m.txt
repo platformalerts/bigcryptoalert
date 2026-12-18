@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221306521_FOLLOW_chrisbarrett_CamKhosravi_7f8ec794f703.txt
+Original SHA-256: 16688bed77b5681d99320f4a73c31c50de393c53c16dcd6eb9b6385c58f3f6b1
+Change: FOLLOW @chrisbarrett (ID 15510786) -> @CamKhosravi (ID 1995894745261113346)
+Original observation (UTC): 2026-12-18T22:13:06.521Z
+Verified at (UTC): 2026-12-18T22:43:16.145Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T22:13:09.056Z
+Profile response SHA-256: 306701332a6bad1a0afd068f286415dbcbadc3ed3361176a461da341b4bb3d02
+Latest visible post (UTC): 2026-12-18T21:58:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 546
+GET https://api.twitter.com/2/users/15510786/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T22:43:15.846Z to 2026-12-18T22:43:16.145Z, HTTP 200, SHA-256 476ba7fb2c883aa7157fe5461c2705b5dbdb86c234cdad5b8a1c40692f4d8011
+Private snapshot SHA-256 (uncompressed): 4d1ac87684911073f3718eaf5c2fcdea90df193e82ad89f522815906ff9d08d3
