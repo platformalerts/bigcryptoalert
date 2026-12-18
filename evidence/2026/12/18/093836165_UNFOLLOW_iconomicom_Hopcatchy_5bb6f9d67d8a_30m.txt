@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 093836165_UNFOLLOW_iconomicom_Hopcatchy_5bb6f9d67d8a.txt
+Original SHA-256: ae1b963ea29c91648dc6f025515f9f52aaa9d3e11d009cec21b58e3a2cf6e813
+Change: UNFOLLOW @iconomicom (ID 725253338640617472) -> @Hopcatchy (ID 2570955294)
+Original observation (UTC): 2026-12-18T09:38:36.165Z
+Verified at (UTC): 2026-12-18T10:08:40.208Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-18T09:38:44.291Z
+Profile response SHA-256: 17413b610fa6dcc1f497729c076f8751772cf3970093772513723b5c52af91ae
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5082
+GET https://api.twitter.com/2/users/725253338640617472/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-18T10:08:37.845Z to 2026-12-18T10:08:38.395Z, HTTP 200, SHA-256 814bc042edae95a015b63b8dc19d9d4767d60de297d1f3a00f8b64f21c77ef92
+Page 2: 2026-12-18T10:08:38.398Z to 2026-12-18T10:08:38.775Z, HTTP 200, SHA-256 736a4cce0e9f8ee2b7e138ea657bbeda6b6334b686fc3b9a5976a843691e7c35
+Page 3: 2026-12-18T10:08:38.788Z to 2026-12-18T10:08:39.151Z, HTTP 200, SHA-256 ca1254b8e02d181cecd7795b78710bebde180e9e024bc5e9b3b8ef795ea2fd6f
+Page 4: 2026-12-18T10:08:39.160Z to 2026-12-18T10:08:39.601Z, HTTP 200, SHA-256 3bd242307010457edee84108358e2e8d2a5efb114fd97595cc5e374ab44e0bf2
+Page 5: 2026-12-18T10:08:39.610Z to 2026-12-18T10:08:39.972Z, HTTP 200, SHA-256 2dd46b73451e8be72423bbe5021ff30473fc96c82ac1ad7aa575d229dc3b2d9b
+Page 6: 2026-12-18T10:08:39.976Z to 2026-12-18T10:08:40.208Z, HTTP 200, SHA-256 6f02fdd13e8e06ff1dede405d146738e604ec2f30bd7a287801995657d2a178a
+Private snapshot SHA-256 (uncompressed): a2323c87b644ea63ad9365605f23686b7baa35123f10978c80739ac5b7feb619
