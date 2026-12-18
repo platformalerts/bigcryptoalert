@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 013516820_FOLLOW_litecoin_imikushin_48ae33724219.txt
+Original SHA-256: 1c14c4211be3d3693cc91dc681e2ad431ed6d7f18e05cf88fd0f5e1a01650812
+Change: FOLLOW @litecoin (ID 385562752) -> @imikushin (ID 14845335)
+Original observation (UTC): 2026-12-18T01:35:16.820Z
+Verified at (UTC): 2026-12-18T02:05:21.421Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T01:35:21.331Z
+Profile response SHA-256: cad087a94e61956fe9cab6ddab920c26d0b00d2a5ab859f8d219a77d929d9b21
+Latest visible post (UTC): 2026-12-17T21:40:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1078
+GET https://api.twitter.com/2/users/385562752/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T02:05:20.854Z to 2026-12-18T02:05:21.177Z, HTTP 200, SHA-256 d6ec777a3a89d768b5b5120a6927b7a7247beb50e927123dc41c9007475e814d
+Page 2: 2026-12-18T02:05:21.181Z to 2026-12-18T02:05:21.421Z, HTTP 200, SHA-256 b4b0d144ec3399bb5fbc3b4c422d145b32cdde9776ac3d79adba67aa8cd48e48
+Private snapshot SHA-256 (uncompressed): 2de06cc6bea6fd3a9f900d9377a8afe12e343d951d6d613182d42e130f893ce6
