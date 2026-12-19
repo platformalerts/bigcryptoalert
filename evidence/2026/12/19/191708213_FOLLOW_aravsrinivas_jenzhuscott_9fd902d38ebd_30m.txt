@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 191708213_FOLLOW_aravsrinivas_jenzhuscott_9fd902d38ebd.txt
+Original SHA-256: b2894b291b371a2d6d5fb1f39de9b820ef02ffdbfd197f45e505af3fd6234813
+Change: FOLLOW @aravsrinivas (ID 759894532649545732) -> @jenzhuscott (ID 348197129)
+Original observation (UTC): 2026-12-19T19:17:08.213Z
+Verified at (UTC): 2026-12-19T19:47:16.903Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T19:17:17.280Z
+Profile response SHA-256: 725e2349727a1121869fe34022362d50208c9d25d39820cac97f199d246092b8
+Latest visible post (UTC): 2026-12-19T15:14:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1675
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T19:47:16.253Z to 2026-12-19T19:47:16.614Z, HTTP 200, SHA-256 52e1589a55417a699778be8f6e0cf78777aad3358cf2cd86088638a5f4365a9d
+Page 2: 2026-12-19T19:47:16.618Z to 2026-12-19T19:47:16.903Z, HTTP 200, SHA-256 4849c0d6bdb4589740a37b5918a4a5b97c8afd00279fb19b0b77ff7daff026a8
+Private snapshot SHA-256 (uncompressed): 52e005046888f97c0e8398e0490e70ea93a1ae7bbaf9c3189dbed18bb9d30713
