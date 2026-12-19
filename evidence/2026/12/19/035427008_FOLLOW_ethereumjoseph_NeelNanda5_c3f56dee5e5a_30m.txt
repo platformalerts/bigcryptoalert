@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 035427008_FOLLOW_ethereumjoseph_NeelNanda5_c3f56dee5e5a.txt
+Original SHA-256: f83e32daad985afddf67ff5251607a485e6078193f6f5f6357b525e8a4299c44
+Change: FOLLOW @ethereumjoseph (ID 2362854624) -> @NeelNanda5 (ID 1542528075128348674)
+Original observation (UTC): 2026-12-19T03:54:27.008Z
+Verified at (UTC): 2026-12-19T04:24:31.716Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T03:54:37.324Z
+Profile response SHA-256: 415729a286791a0e9eb8dcbc28a617e60f881b4beec0c3bbe3e3cc0f93979d7e
+Latest visible post (UTC): 2026-12-19T02:08:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4051
+GET https://api.twitter.com/2/users/2362854624/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T04:24:29.850Z to 2026-12-19T04:24:30.223Z, HTTP 200, SHA-256 8c147b938fcaa8f3360283deead156ae36bca99635c6b7fc9f0a72c31ca2a50d
+Page 2: 2026-12-19T04:24:30.226Z to 2026-12-19T04:24:30.791Z, HTTP 200, SHA-256 c8a06fe2f5783ca1be44259a353378e70ce71b78cd35b1f9bf2a1b37edf108a7
+Page 3: 2026-12-19T04:24:30.795Z to 2026-12-19T04:24:31.150Z, HTTP 200, SHA-256 e5a42d601b51b60fbf0902e51c6b2b3d3555c017164f95d6d09807f0415767c7
+Page 4: 2026-12-19T04:24:31.156Z to 2026-12-19T04:24:31.471Z, HTTP 200, SHA-256 915efe62eaac2653702eea7866575fbd11199b87ea7150a1def1ea88c466ed35
+Page 5: 2026-12-19T04:24:31.475Z to 2026-12-19T04:24:31.716Z, HTTP 200, SHA-256 3a32c870daae88d74f9f0df6b297687500e6a341286f2ea6f5904147ea70dfcd
+Private snapshot SHA-256 (uncompressed): d97155057fe141fe007aa20a8b2685a40cbfba3b6309fd0159ef941047a4907e
