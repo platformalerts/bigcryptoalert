@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 032914632_FOLLOW_joshwoodward_ryan_brownhill_30469646f4df.txt
+Original SHA-256: 4ab5524a1ca84f5998ee75ceda6e964388773127fb80fbefe0e513fbfca44fd4
+Change: FOLLOW @joshwoodward (ID 206546319) -> @ryan_brownhill (ID 469309010)
+Original observation (UTC): 2026-12-19T03:29:14.632Z
+Verified at (UTC): 2026-12-19T03:59:20.174Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T03:29:18.649Z
+Profile response SHA-256: 4dfaa5b14972c8cd93ab8c3ce732e3386e1d1a434b9b5ca646d80a33156c3c39
+Latest visible post (UTC): 2026-12-18T23:03:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 797
+GET https://api.twitter.com/2/users/206546319/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T03:59:19.858Z to 2026-12-19T03:59:20.174Z, HTTP 200, SHA-256 3f22b2132f9e4dd00a8408b4e5fc68679d632c335914571e45dfc2c710ea9d5e
+Private snapshot SHA-256 (uncompressed): 5ce388da0f0751e687ee96acb0a121dfa56722cc9cf9d74c89cf80cb68b88faf
