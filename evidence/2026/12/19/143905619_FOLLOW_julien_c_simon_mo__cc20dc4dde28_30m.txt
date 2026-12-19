@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 143905619_FOLLOW_julien_c_simon_mo__cc20dc4dde28.txt
+Original SHA-256: 5bdb3835c6b8e45caf82c8c66873e682637320ccc64a2d96134c2520ab4919b6
+Change: FOLLOW @julien_c (ID 16141659) -> @simon_mo_ (ID 1016136948845502465)
+Original observation (UTC): 2026-12-19T14:39:05.619Z
+Verified at (UTC): 2026-12-19T15:09:07.681Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T14:39:09.040Z
+Profile response SHA-256: 007f3a1301ec7e9d174dbbffe21abf8a409cb2598662360a5bd584949d467121
+Latest visible post (UTC): 2026-12-19T06:56:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1264
+GET https://api.twitter.com/2/users/16141659/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T15:09:06.851Z to 2026-12-19T15:09:07.366Z, HTTP 200, SHA-256 f6e930097e275a7c3480627539f3cb6f19de3450bf57a544d897bec5de37d9a2
+Page 2: 2026-12-19T15:09:07.370Z to 2026-12-19T15:09:07.681Z, HTTP 200, SHA-256 7abc518c4ca1c8e06e6ae9fc53138207ebf85c82cc93bb9b65bba85c72905cd9
+Private snapshot SHA-256 (uncompressed): e9de725e66262e7a29d9088f8a54ec3ada4460260c5cbd23852312e6cd53c6f1
