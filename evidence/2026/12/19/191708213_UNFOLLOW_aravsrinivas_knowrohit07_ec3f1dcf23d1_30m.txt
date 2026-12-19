@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 191708213_UNFOLLOW_aravsrinivas_knowrohit07_ec3f1dcf23d1.txt
+Original SHA-256: 00709bd34e1c2f7eb96f80350e2bea31198f631699838552068ca81acf0afbca
+Change: UNFOLLOW @aravsrinivas (ID 759894532649545732) -> @knowrohit07 (ID 1508858048550371330)
+Original observation (UTC): 2026-12-19T19:17:08.213Z
+Verified at (UTC): 2026-12-19T19:47:16.903Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T19:17:17.911Z
+Profile response SHA-256: 89b8f80c8a445ddfc76f52dc8781209af1b8fe653dfa169cc01596c1fd9c8525
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1675
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T19:47:16.253Z to 2026-12-19T19:47:16.614Z, HTTP 200, SHA-256 52e1589a55417a699778be8f6e0cf78777aad3358cf2cd86088638a5f4365a9d
+Page 2: 2026-12-19T19:47:16.618Z to 2026-12-19T19:47:16.903Z, HTTP 200, SHA-256 4849c0d6bdb4589740a37b5918a4a5b97c8afd00279fb19b0b77ff7daff026a8
+Private snapshot SHA-256 (uncompressed): 52e005046888f97c0e8398e0490e70ea93a1ae7bbaf9c3189dbed18bb9d30713
