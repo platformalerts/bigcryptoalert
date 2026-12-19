@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 045709655_FOLLOW_shibtoken_Romain_Web3_4dd94864243b
+Change: FOLLOW (inferred from account IDs)
+Source: @shibtoken (ID 1356248804899565569) https://x.com/shibtoken
+Target: @Romain_Web3 (ID 1403767643035820037) https://x.com/Romain_Web3
+X account fields (JSON extract): {"id":"1403767643035820037","name":"Romain \"Adam\"","username":"Romain_Web3"}
+Observed at (UTC): 2026-12-19T04:57:09.655Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 57
+GET https://api.twitter.com/2/users/1356248804899565569/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-17T23:33:04.375Z to 2026-12-17T23:33:04.619Z, HTTP 200, SHA-256 a7b05e1937cdacceb2d43a63dfe097226f1393d81260fc9e73e418ece8083450
+Private snapshot SHA-256 (uncompressed): fe2645ce490408540f3a83f81ab318a7b72efc6b119532782fef2f5245df7b5c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 58
+GET https://api.twitter.com/2/users/1356248804899565569/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T04:57:09.348Z to 2026-12-19T04:57:09.655Z, HTTP 200, SHA-256 900b5d0ef8feaab5a63969cde89103e3e0aaa18f62579f4bbba3596ffd48efb0
+Private snapshot SHA-256 (uncompressed): 3f1e01b1e11f6d15d9ec6cf6c7959a43dfa8dcb2d0c5db23ea52d55a30ee0962
