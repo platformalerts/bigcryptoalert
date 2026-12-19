@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040708311_FOLLOW_aravsrinivas_danluu_fa711982ada4.txt
+Original SHA-256: 23bf4e4e380bb1846a27ae82f4dd3df394412f18f39c2cbaa393bd1d1aa8147d
+Change: FOLLOW @aravsrinivas (ID 759894532649545732) -> @danluu (ID 18275645)
+Original observation (UTC): 2026-12-19T04:07:08.311Z
+Verified at (UTC): 2026-12-19T04:37:11.627Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T04:07:09.495Z
+Profile response SHA-256: 29be3a356df73c7ba06afcd3b34f006401fcd033609895828fd3c6fbbee8c4fe
+Latest visible post (UTC): 2026-11-28T22:09:46Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1675
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T04:37:10.852Z to 2026-12-19T04:37:11.240Z, HTTP 200, SHA-256 352a74852817e37c7caa23b24fd868ff0aad1865e41c9a2f47d9b1c71262b27b
+Page 2: 2026-12-19T04:37:11.244Z to 2026-12-19T04:37:11.627Z, HTTP 200, SHA-256 7bdbfdea490ea0914dbd29e7782dbd9de3bc6304c47fae57e5a123c50f9e5306
+Private snapshot SHA-256 (uncompressed): 96815e94f09174ccd73ac8065f1bf9151019f91a2db313824bd23dcf123e8c68
