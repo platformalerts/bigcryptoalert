@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040708311_FOLLOW_aravsrinivas_RonGabrisko3_9f9abb4301f8.txt
+Original SHA-256: 47a8b7de35b726ef2030d1c6cdd1d0cfab591736bde0f76c700c8b0fff24ca55
+Change: FOLLOW @aravsrinivas (ID 759894532649545732) -> @RonGabrisko3 (ID 2103211159591833600)
+Original observation (UTC): 2026-12-19T04:07:08.311Z
+Verified at (UTC): 2026-12-19T04:37:11.627Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T04:07:09.290Z
+Profile response SHA-256: 2879a4f44474a6c9d973c88243aaa41228d8f4ff7f65cb66ebf4bc1c3a74ca85
+Latest visible post (UTC): 2026-12-17T17:09:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1675
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T04:37:10.852Z to 2026-12-19T04:37:11.240Z, HTTP 200, SHA-256 352a74852817e37c7caa23b24fd868ff0aad1865e41c9a2f47d9b1c71262b27b
+Page 2: 2026-12-19T04:37:11.244Z to 2026-12-19T04:37:11.627Z, HTTP 200, SHA-256 7bdbfdea490ea0914dbd29e7782dbd9de3bc6304c47fae57e5a123c50f9e5306
+Private snapshot SHA-256 (uncompressed): 96815e94f09174ccd73ac8065f1bf9151019f91a2db313824bd23dcf123e8c68
