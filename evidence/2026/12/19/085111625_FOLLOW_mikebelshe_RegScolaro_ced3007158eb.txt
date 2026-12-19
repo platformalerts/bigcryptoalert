@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 085111625_FOLLOW_mikebelshe_RegScolaro_ced3007158eb
+Change: FOLLOW (inferred from account IDs)
+Source: @mikebelshe (ID 141145166) https://x.com/mikebelshe
+Target: @RegScolaro (ID 16598804) https://x.com/RegScolaro
+X account fields (JSON extract): {"id":"16598804","name":"Regina Scolaro | The Node","username":"RegScolaro"}
+Observed at (UTC): 2026-12-19T08:51:11.625Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1412
+GET https://api.twitter.com/2/users/141145166/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T21:59:08.183Z to 2026-12-18T21:59:08.532Z, HTTP 200, SHA-256 2afdb362c7373883008eed3199e8444dc26475f9e082cdd621dee74a22f1a57c
+Page 2: 2026-12-18T21:59:08.534Z to 2026-12-18T21:59:08.825Z, HTTP 200, SHA-256 c044afd8ed6f25a7bac093a03af4266ea46fd2684f99c12f5b4a5301fca959cc
+Private snapshot SHA-256 (uncompressed): 11279563a37fe6daa10e428d8a72f575af9b9b11f23b2d0d5573d28360a923d0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1414
+GET https://api.twitter.com/2/users/141145166/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T08:51:11.007Z to 2026-12-19T08:51:11.358Z, HTTP 200, SHA-256 1e095e587dbac765c1670b5cb7339a2e156b474b33f707343b64d445cca946d3
+Page 2: 2026-12-19T08:51:11.362Z to 2026-12-19T08:51:11.625Z, HTTP 200, SHA-256 45c228bd74b1ddb1b8df486f0238531bed6f0108e73eb5dfceee350505a1b9da
+Private snapshot SHA-256 (uncompressed): 066cec1f5393670fdc3266f2106a7e12bad337d1297a3817c7a503a680d96139
