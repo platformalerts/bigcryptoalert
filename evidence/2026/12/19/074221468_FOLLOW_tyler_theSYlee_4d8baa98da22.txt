@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 074221468_FOLLOW_tyler_theSYlee_4d8baa98da22
+Change: FOLLOW (inferred from account IDs)
+Source: @tyler (ID 24222556) https://x.com/tyler
+Target: @theSYlee (ID 1360423440) https://x.com/theSYlee
+X account fields (JSON extract): {"id":"1360423440","name":"SY Lee","username":"theSYlee"}
+Observed at (UTC): 2026-12-19T07:42:21.468Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3659
+GET https://api.twitter.com/2/users/24222556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-19T00:55:17.066Z to 2026-12-19T00:55:17.544Z, HTTP 200, SHA-256 9cac1e3d67e25302dda108ed33a2306f551384db8ac8df22e42bfeeefb446f6c
+Page 2: 2026-12-19T00:55:17.550Z to 2026-12-19T00:55:17.923Z, HTTP 200, SHA-256 a056b5e212d7b6e40a92b3f4f5e95dcd57900c216581fab38b5c835010d4d670
+Page 3: 2026-12-19T00:55:17.930Z to 2026-12-19T00:55:18.432Z, HTTP 200, SHA-256 6773527d411a374257f1a4d2a3ca2a4e5d17bc8888950a4c4653dec5d835f81b
+Page 4: 2026-12-19T00:55:18.436Z to 2026-12-19T00:55:18.733Z, HTTP 200, SHA-256 cc04fb917e905f080c6d691876953c03d856d8d7bb0a750ce88f151cf9841911
+Private snapshot SHA-256 (uncompressed): 3f4e1f140da0635fad0924b72e32bd841b761e2396b55b09b6ffce309884669d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3660
+GET https://api.twitter.com/2/users/24222556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-19T07:42:20.116Z to 2026-12-19T07:42:20.464Z, HTTP 200, SHA-256 0c033e7ee6c4487b1626a1e8f2abebe4e417290aada38b5e747d3514a2e0ef1e
+Page 2: 2026-12-19T07:42:20.469Z to 2026-12-19T07:42:20.819Z, HTTP 200, SHA-256 b5af8fba8f3c9d84ed5d542c6d89cdbfb30edc82d7c745b63fbb5f254808e1d1
+Page 3: 2026-12-19T07:42:20.824Z to 2026-12-19T07:42:21.175Z, HTTP 200, SHA-256 ce44680b5473c1f339d1faa5b4f123d19cc80ef40d270c01a12f419738684de4
+Page 4: 2026-12-19T07:42:21.180Z to 2026-12-19T07:42:21.468Z, HTTP 200, SHA-256 f05bd377868dde657ef21f8f6c0a2f295632aeedcb43cabc556856401fde4fb7
+Private snapshot SHA-256 (uncompressed): f3acf7a19829dd44ac0f2e0b90b947b8883a001c20394e4a3a2b2471390b5e63
