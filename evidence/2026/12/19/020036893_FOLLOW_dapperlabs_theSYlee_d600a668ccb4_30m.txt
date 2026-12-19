@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020036893_FOLLOW_dapperlabs_theSYlee_d600a668ccb4.txt
+Original SHA-256: 34cf2edee4680e6ac6b9450585e7b5316b88dc9e9a0c9540612df8755111eb41
+Change: FOLLOW @dapperlabs (ID 974676150092947457) -> @theSYlee (ID 1360423440)
+Original observation (UTC): 2026-12-19T02:00:36.893Z
+Verified at (UTC): 2026-12-19T02:30:46.207Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T02:00:41.082Z
+Profile response SHA-256: e62fe325c67d25173734690e5315a086e0dd0c0f238389b6e18f24958e4737e5
+Latest visible post (UTC): 2026-11-23T01:30:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 520
+GET https://api.twitter.com/2/users/974676150092947457/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T02:30:45.871Z to 2026-12-19T02:30:46.207Z, HTTP 200, SHA-256 44f7d6669516ae4111b085ec010dad6b5672b9fc8eae43dde88ae630f899c916
+Private snapshot SHA-256 (uncompressed): c0fb7e89d29159f19bcc0ca31f3e1545cb47358a3f68702b848aa5729904dab0
