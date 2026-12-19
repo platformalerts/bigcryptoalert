@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 150608747_FOLLOW_fehrsam_sashachapin_2e4e004a360e.txt
+Original SHA-256: a1b9523b92cf1ac5c8b24dc3c8a72a2d68cddb9b0d81c7f2f604ecd97c1a57f3
+Change: FOLLOW @fehrsam (ID 315991624) -> @sashachapin (ID 2568851817)
+Original observation (UTC): 2026-12-19T15:06:08.747Z
+Verified at (UTC): 2026-12-19T15:36:17.246Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-19T15:06:13.797Z
+Profile response SHA-256: d3fe592fd7481b025536af4c8a754031b4cb57e2a92428ea4ce4605ebad01778
+Latest visible post (UTC): 2024-12-01T19:30:59Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2879
+GET https://api.twitter.com/2/users/315991624/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T15:36:15.943Z to 2026-12-19T15:36:16.320Z, HTTP 200, SHA-256 acd77b59d74f70bb39a5414fc668a704ca2b622700110fa0da707f38cb362994
+Page 2: 2026-12-19T15:36:16.326Z to 2026-12-19T15:36:16.805Z, HTTP 200, SHA-256 75f7cfba3855aa1c914872eb62b35bf5fcf93098c366ebd78e0ee9c3bd9e927c
+Page 3: 2026-12-19T15:36:16.813Z to 2026-12-19T15:36:17.246Z, HTTP 200, SHA-256 a395136f67887a2e6d0c27f9a3897ee17cf55c2125d8a2ee167a775ac097a933
+Private snapshot SHA-256 (uncompressed): 7ead4f5fcdd88c78913b349952f08184856c1ff443fdbe6d6d3fdd1c1b13518f
