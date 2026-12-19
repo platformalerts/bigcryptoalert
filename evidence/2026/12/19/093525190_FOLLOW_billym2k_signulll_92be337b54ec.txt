@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 093525190_FOLLOW_billym2k_signulll_92be337b54ec
+Change: FOLLOW (inferred from account IDs)
+Source: @billym2k (ID 30699048) https://x.com/billym2k
+Target: @signulll (ID 1717671858521194496) https://x.com/signulll
+X account fields (JSON extract): {"id":"1717671858521194496","name":"signüll","username":"signulll"}
+Observed at (UTC): 2026-12-19T09:35:25.190Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T23:52:05.489Z to 2026-12-18T23:52:05.775Z, HTTP 200, SHA-256 ae687c1f0869262d2034280678f3cf02eb509da3c869a450436f7689cac12bcf
+Private snapshot SHA-256 (uncompressed): fded991589b707b498ac4f0f4849c47dc8c177e14ed546ca8229bcee6795ab5f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T09:35:24.899Z to 2026-12-19T09:35:25.190Z, HTTP 200, SHA-256 7a3359b02546592c17a473ff0b908751b2b719cf29a6b658d9a64b7ffcc2f615
+Private snapshot SHA-256 (uncompressed): 826d679e9f3e777d338d2c9ce956be7a7037e1121b31d4cb2d8e7bac0f8f9d4c
