@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 225805272_FOLLOW_emostaque_atShruti_373e8db8a353.txt
+Original SHA-256: eaafc9231c88bd6de49e51f0b0f343b71b65cdc9710fbf8c45eadb9e3ab5f93d
+Change: FOLLOW @emostaque (ID 407800233) -> @atShruti (ID 28017255)
+Original observation (UTC): 2026-12-19T22:58:05.272Z
+Verified at (UTC): 2026-12-19T23:28:14.118Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T22:58:09.055Z
+Profile response SHA-256: e74e186a112181788e53e8c96bdc472a2858b88dfce1ce1c3912c7f84152ee46
+Latest visible post (UTC): 2026-12-19T04:22:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 562
+GET https://api.twitter.com/2/users/407800233/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T23:28:13.843Z to 2026-12-19T23:28:14.118Z, HTTP 200, SHA-256 a93579a33150e29540a23eb4ed8e3473d7c718efdfb0e45e0cdd60ccf2eb4dd5
+Private snapshot SHA-256 (uncompressed): bdd477a5175cc7ed895d8ffef43902697f260f6f28b7858597f6ae7cfe26132d
