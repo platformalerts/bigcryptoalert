@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 045709655_FOLLOW_shibtoken_Romain_Web3_4dd94864243b.txt
+Original SHA-256: f4c398fbfb2f3a143d26e0b04f9f09bc72bad28d5781c46679a50eecb4d11d01
+Change: FOLLOW @shibtoken (ID 1356248804899565569) -> @Romain_Web3 (ID 1403767643035820037)
+Original observation (UTC): 2026-12-19T04:57:09.655Z
+Verified at (UTC): 2026-12-19T05:27:13.087Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-19T04:57:11.033Z
+Profile response SHA-256: f00af3de8c1386bb4d8a5eecf7874cad7e872c81598dfc5f3d1864db682faa58
+Latest visible post (UTC): 2026-05-01T22:22:24Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 58
+GET https://api.twitter.com/2/users/1356248804899565569/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T05:27:12.850Z to 2026-12-19T05:27:13.087Z, HTTP 200, SHA-256 900b5d0ef8feaab5a63969cde89103e3e0aaa18f62579f4bbba3596ffd48efb0
+Private snapshot SHA-256 (uncompressed): 525d4ca3ec59e8c88cc5dc8554dbf99880a60692c7d4144dce89de37022ee544
