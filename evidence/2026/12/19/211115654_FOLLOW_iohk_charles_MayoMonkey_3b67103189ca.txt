@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 211115654_FOLLOW_iohk_charles_MayoMonkey_3b67103189ca
+Change: FOLLOW (inferred from account IDs)
+Source: @iohk_charles (ID 1376161898) https://x.com/iohk_charles
+Target: @MayoMonkey (ID 1949155644109688832) https://x.com/MayoMonkey
+X account fields (JSON extract): {"id":"1949155644109688832","name":"MayoMonkey2: ElectricBoogaloo 🐰","username":"MayoMonkey"}
+Observed at (UTC): 2026-12-19T21:11:15.654Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1663
+GET https://api.twitter.com/2/users/1376161898/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T12:46:04.779Z to 2026-12-19T12:46:05.176Z, HTTP 200, SHA-256 8f8885c08581fb36ec9a8b866105702e7c36df6e6dcbc095ad91c0d0ebadd9c1
+Page 2: 2026-12-19T12:46:05.182Z to 2026-12-19T12:46:05.565Z, HTTP 200, SHA-256 8e61b6dbc7edd114a24f156f49e85aa63c38f8f14d58bee8432bc5b9457d9ad5
+Private snapshot SHA-256 (uncompressed): edd9a69858b32ea5309bd901497e76b7fd3bfec9f024241b17d5a96a0a42dd92
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1664
+GET https://api.twitter.com/2/users/1376161898/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T21:11:14.920Z to 2026-12-19T21:11:15.268Z, HTTP 200, SHA-256 b6f3dd7133ae5fa8440f8c7f94ebd48978c2115e05dad8b52cc4e7808f941994
+Page 2: 2026-12-19T21:11:15.274Z to 2026-12-19T21:11:15.654Z, HTTP 200, SHA-256 5023814a3c1d75a195c098d69b457c6a51d52d9652dfed6131140e7c9f59ea9e
+Private snapshot SHA-256 (uncompressed): 9eb76a5a8bb8ccc8500869ba349b63f45efe3bf13990764fa95656facb247fa7
