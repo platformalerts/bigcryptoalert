@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 024118079_FOLLOW_cameron_Timcast_b5417a3b255e
+Change: FOLLOW (inferred from account IDs)
+Source: @cameron (ID 250980843) https://x.com/cameron
+Target: @Timcast (ID 27000730) https://x.com/Timcast
+X account fields (JSON extract): {"id":"27000730","name":"Tim Pool","username":"Timcast"}
+Observed at (UTC): 2026-12-19T02:41:18.079Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2881
+GET https://api.twitter.com/2/users/250980843/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T10:42:24.617Z to 2026-12-17T10:42:25.120Z, HTTP 200, SHA-256 ed6268b33157ed404fd602d0720975d430576b27c7ea273596b220e0c7fbeed4
+Page 2: 2026-12-17T10:42:25.124Z to 2026-12-17T10:42:25.621Z, HTTP 200, SHA-256 9a988d358370778a871e0b019de2d1cef1f0758014c68b2b09c6e160323a5d94
+Page 3: 2026-12-17T10:42:25.624Z to 2026-12-17T10:42:26.109Z, HTTP 200, SHA-256 3f51be9c48e3c811d5e60cf3e501a54c5d5f237f9f685070c2f8bcb30b1a12fa
+Private snapshot SHA-256 (uncompressed): 63e66c3988587e19344964b12df3b173bba08f397814dce221faa574fb844316
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2882
+GET https://api.twitter.com/2/users/250980843/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T02:41:17.041Z to 2026-12-19T02:41:17.401Z, HTTP 200, SHA-256 fdccf79e305628fb3b1723a9ccf64f0135cbb54bbdc103df7322b48a4c001c64
+Page 2: 2026-12-19T02:41:17.404Z to 2026-12-19T02:41:17.749Z, HTTP 200, SHA-256 2ca023c9e6b955c9373821a1f604650938023a90a7a4961c313fb9d4d646bfc4
+Page 3: 2026-12-19T02:41:17.752Z to 2026-12-19T02:41:18.079Z, HTTP 200, SHA-256 6f238928d500611d9e02e3755bfc3f57991ec726214af3fa7531fdaf3bf158c9
+Private snapshot SHA-256 (uncompressed): 6806f3c60e92f35768a73c19e05108822ade6337507e6ddf3c6efa26bf2f0159
