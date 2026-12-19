@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173231960_FOLLOW_opensea_Alex_LFG__967463c695e0.txt
+Original SHA-256: 86faa544770fa749d647d12fd27df40a729614007bb903f245090791e35f36e7
+Change: FOLLOW @opensea (ID 946213559213555712) -> @Alex_LFG_ (ID 1546256407594520576)
+Original observation (UTC): 2026-12-19T17:32:31.960Z
+Verified at (UTC): 2026-12-19T18:02:42.437Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T17:32:41.066Z
+Profile response SHA-256: b501b661908922edd21136efb246da02a0899d0f676d02dc934ed4e22e421694
+Latest visible post (UTC): 2026-12-13T19:37:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3992
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-19T18:02:40.845Z to 2026-12-19T18:02:41.294Z, HTTP 200, SHA-256 187d28b119195363af30b37b21081e93cea7ac278a9b158de8ddd312c2041c23
+Page 2: 2026-12-19T18:02:41.298Z to 2026-12-19T18:02:41.722Z, HTTP 200, SHA-256 3dca8d0e4e1ffec5b7c120523a18392c8ba8408f1f8a43c248d67c92bf48a632
+Page 3: 2026-12-19T18:02:41.727Z to 2026-12-19T18:02:42.064Z, HTTP 200, SHA-256 df8b867603e5fd6b05721bdd6de7ea8b393dd4fbf692aeca12d18a438f82a061
+Page 4: 2026-12-19T18:02:42.072Z to 2026-12-19T18:02:42.437Z, HTTP 200, SHA-256 2f22838685ab987487e4506902b17f94abc469c6eb130abb868758209d4e6ba3
+Private snapshot SHA-256 (uncompressed): b60172643671dd124eaa543e88750bed8daad8d025ed1427af5e5935d374fd7a
