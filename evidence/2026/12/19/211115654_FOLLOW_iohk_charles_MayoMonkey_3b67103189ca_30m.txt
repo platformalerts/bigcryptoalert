@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 211115654_FOLLOW_iohk_charles_MayoMonkey_3b67103189ca.txt
+Original SHA-256: e7d04bf14961afb121e8ddff79a0cc472c8e768950d4768c1b5058b7f6fc24ce
+Change: FOLLOW @iohk_charles (ID 1376161898) -> @MayoMonkey (ID 1949155644109688832)
+Original observation (UTC): 2026-12-19T21:11:15.654Z
+Verified at (UTC): 2026-12-19T21:41:25.641Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T21:11:18.605Z
+Profile response SHA-256: 85f5f418d2949dc1b311ef5df32fb2f527b9e64f31c60bd140c3b2cdcbade279
+Latest visible post (UTC): 2026-12-19T21:01:32Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1664
+GET https://api.twitter.com/2/users/1376161898/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T21:41:24.883Z to 2026-12-19T21:41:25.272Z, HTTP 200, SHA-256 b6f3dd7133ae5fa8440f8c7f94ebd48978c2115e05dad8b52cc4e7808f941994
+Page 2: 2026-12-19T21:41:25.275Z to 2026-12-19T21:41:25.641Z, HTTP 200, SHA-256 5023814a3c1d75a195c098d69b457c6a51d52d9652dfed6131140e7c9f59ea9e
+Private snapshot SHA-256 (uncompressed): 884ce7c286e9c40e6ca3853423d7fcb00948fdfe7bdd3a0e0cbd1397584081b5
