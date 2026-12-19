@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202317390_FOLLOW_cdixon_gordic_aleksa_9d76ba976bd2.txt
+Original SHA-256: 6afce2e87c12ef3cdaaabbc003f5f55eeae91faac6ad515f04ccf3a52c4c6f4d
+Change: FOLLOW @cdixon (ID 2529971) -> @gordic_aleksa (ID 907007346546810881)
+Original observation (UTC): 2026-12-19T20:23:17.390Z
+Verified at (UTC): 2026-12-19T20:53:19.809Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T20:23:29.537Z
+Profile response SHA-256: f5b5e2ceab85b95724c55b9c8b76e7761771023887293f131b4a39990b96b279
+Latest visible post (UTC): 2026-12-19T19:26:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4772
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T20:53:17.751Z to 2026-12-19T20:53:18.091Z, HTTP 200, SHA-256 14b0ed8d4493f7ec138360c07d6645c7a7e01241f9c735e4b1fac9a9c778b940
+Page 2: 2026-12-19T20:53:18.095Z to 2026-12-19T20:53:18.482Z, HTTP 200, SHA-256 1f15a86ad40ba72b49d8fafe027902fac2e971158b9fb13ced3f001786dc28f1
+Page 3: 2026-12-19T20:53:18.489Z to 2026-12-19T20:53:18.867Z, HTTP 200, SHA-256 0185bae4177803dded57f5d1089c90867361e4e0086cb5d69013a0fa8c588dc9
+Page 4: 2026-12-19T20:53:18.874Z to 2026-12-19T20:53:19.332Z, HTTP 200, SHA-256 b40d7809e824b54dd9a57261d3bd14d86928e08819f44d141a2b8e2bfc20eb12
+Page 5: 2026-12-19T20:53:19.335Z to 2026-12-19T20:53:19.809Z, HTTP 200, SHA-256 f02a7be494b4a0d40d5c2ecb111c0d4ad6584026c72603e8154d526197987dab
+Private snapshot SHA-256 (uncompressed): 31fbf7384ef27f707196b4c3d2c3350770337921613c78db5db717ae8a3ae9cc
