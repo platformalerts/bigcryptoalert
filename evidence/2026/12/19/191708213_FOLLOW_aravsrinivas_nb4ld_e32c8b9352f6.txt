@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 191708213_FOLLOW_aravsrinivas_nb4ld_e32c8b9352f6
+Change: FOLLOW (inferred from account IDs)
+Source: @aravsrinivas (ID 759894532649545732) https://x.com/aravsrinivas
+Target: @nb4ld (ID 1389800922) https://x.com/nb4ld
+X account fields (JSON extract): {"id":"1389800922","name":"Nicolas Baldeck","username":"nb4ld"}
+Observed at (UTC): 2026-12-19T19:17:08.213Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1675
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T04:07:07.607Z to 2026-12-19T04:07:07.972Z, HTTP 200, SHA-256 352a74852817e37c7caa23b24fd868ff0aad1865e41c9a2f47d9b1c71262b27b
+Page 2: 2026-12-19T04:07:07.974Z to 2026-12-19T04:07:08.311Z, HTTP 200, SHA-256 8581e874e6de8fccf2951f9ea04bc18aab5bba8f88b785b5cc02dba0739e3047
+Private snapshot SHA-256 (uncompressed): 0ea2e3d16a91ffa78f21f7a51109b3398cce7bbec39736ef02c3158df21d47cb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1675
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T19:17:07.390Z to 2026-12-19T19:17:07.859Z, HTTP 200, SHA-256 52e1589a55417a699778be8f6e0cf78777aad3358cf2cd86088638a5f4365a9d
+Page 2: 2026-12-19T19:17:07.861Z to 2026-12-19T19:17:08.213Z, HTTP 200, SHA-256 4849c0d6bdb4589740a37b5918a4a5b97c8afd00279fb19b0b77ff7daff026a8
+Private snapshot SHA-256 (uncompressed): 7058341930de3f2646121296b070fd2d1eb947d07b45ca9e86f46f8b9eae6924
