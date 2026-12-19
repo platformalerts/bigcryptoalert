@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 031737424_FOLLOW_stablekwon_theSYlee_ecd1d39395c4.txt
+Original SHA-256: bf4d7b545b7fa8ca9b3a215c597a49a1ed069ad8284f8e9c94a2cba29e4be084
+Change: FOLLOW @stablekwon (ID 357317524) -> @theSYlee (ID 1360423440)
+Original observation (UTC): 2026-12-19T03:17:37.424Z
+Verified at (UTC): 2026-12-19T03:47:46.820Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T03:17:41.297Z
+Profile response SHA-256: e62fe325c67d25173734690e5315a086e0dd0c0f238389b6e18f24958e4737e5
+Latest visible post (UTC): 2026-11-23T01:30:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1110
+GET https://api.twitter.com/2/users/357317524/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T03:47:45.854Z to 2026-12-19T03:47:46.298Z, HTTP 200, SHA-256 dd906a9f96c00496fe39fb411c1e4fdaa7a7eefd013dee2d3610851cf4583e27
+Page 2: 2026-12-19T03:47:46.302Z to 2026-12-19T03:47:46.820Z, HTTP 200, SHA-256 1bfdaf7be925f93d14cdd2c8cb6f398e9fd757c01fa25fe6b325f408ec98c45f
+Private snapshot SHA-256 (uncompressed): 0aaccd7d9d31493a93769f95787bc214165ef493eb245b8ab95ca312df7d3f19
