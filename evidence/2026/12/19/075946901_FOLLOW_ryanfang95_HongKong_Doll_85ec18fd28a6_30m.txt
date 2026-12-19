@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 075946901_FOLLOW_ryanfang95_HongKong_Doll_85ec18fd28a6.txt
+Original SHA-256: a67851e1fac21e48d4a2c056fab8f2d5e9d7c57771d55eb69db7249f1c2fc73a
+Change: FOLLOW @ryanfang95 (ID 1355618043976589312) -> @HongKong_Doll (ID 1332890594604064768)
+Original observation (UTC): 2026-12-19T07:59:46.901Z
+Verified at (UTC): 2026-12-19T08:29:49.644Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T07:59:54.324Z
+Profile response SHA-256: ec8223bf7643962f571a642816aebbfbf426bd6e879f5c7d5119592488214b9b
+Latest visible post (UTC): 2026-12-04T04:37:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4972
+GET https://api.twitter.com/2/users/1355618043976589312/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T08:29:47.460Z to 2026-12-19T08:29:47.824Z, HTTP 200, SHA-256 a6a6a1e5c481fb35d5a0731b932ef72cb594cfa4f36e3b7bc64379957cf4b045
+Page 2: 2026-12-19T08:29:47.828Z to 2026-12-19T08:29:48.213Z, HTTP 200, SHA-256 817cb070a711f316f580a0f3ee09200d245c01f9e9d3649aa4ee7a31751eed0b
+Page 3: 2026-12-19T08:29:48.222Z to 2026-12-19T08:29:48.555Z, HTTP 200, SHA-256 95c15aee8129b615428453482af26b89a9f9a17d2611acda31e720544932433d
+Page 4: 2026-12-19T08:29:48.565Z to 2026-12-19T08:29:49.143Z, HTTP 200, SHA-256 7135b9eeffd91b800c3e147e13b911bf0c2a69a466a57d85fbe255c44fe905a3
+Page 5: 2026-12-19T08:29:49.156Z to 2026-12-19T08:29:49.644Z, HTTP 200, SHA-256 efb29d034213f25b52be53776345738b67d682fd6bb56810a14762f3f94df368
+Private snapshot SHA-256 (uncompressed): ca7ff9ee0787101166b9582ce197a604ef1a707099ff025417dd82afc8dff905
