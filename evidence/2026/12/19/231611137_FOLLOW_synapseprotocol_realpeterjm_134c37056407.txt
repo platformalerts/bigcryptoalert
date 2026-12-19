@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 231611137_FOLLOW_synapseprotocol_realpeterjm_134c37056407
+Change: FOLLOW (inferred from account IDs)
+Source: @synapseprotocol (ID 1363885953929142278) https://x.com/synapseprotocol
+Target: @realpeterjm (ID 986154471192453120) https://x.com/realpeterjm
+X account fields (JSON extract): {"id":"986154471192453120","name":"Peter","username":"realpeterjm"}
+Observed at (UTC): 2026-12-19T23:16:11.137Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 284
+GET https://api.twitter.com/2/users/1363885953929142278/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T05:04:22.055Z to 2026-12-19T05:04:22.318Z, HTTP 200, SHA-256 40f664c8b3c5eab919190d45ac907c67ffef07de885324cedfbf6bb9cbbec6fd
+Private snapshot SHA-256 (uncompressed): 5819bb59bbcb0c198090a1745251097c2ac3fc780f55324979a40b75fb35aaf3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 285
+GET https://api.twitter.com/2/users/1363885953929142278/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T23:16:10.866Z to 2026-12-19T23:16:11.137Z, HTTP 200, SHA-256 d3fcff830d3243dc4e15bbf5194233830a4ba8361c69039468b8ab1017d06c80
+Private snapshot SHA-256 (uncompressed): d62dce4662aecadc24241c640dcbd218446a65b62163b4c8c11d5152a02f8bcc
