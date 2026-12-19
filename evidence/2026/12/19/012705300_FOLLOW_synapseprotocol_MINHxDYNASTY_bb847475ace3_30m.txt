@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 012705300_FOLLOW_synapseprotocol_MINHxDYNASTY_bb847475ace3.txt
+Original SHA-256: 6a22b3d9dbedee35146bd393e7dfdaf9785183e5f21e2fca4039a89dd4c6419f
+Change: FOLLOW @synapseprotocol (ID 1363885953929142278) -> @MINHxDYNASTY (ID 1310378599984148480)
+Original observation (UTC): 2026-12-19T01:27:05.300Z
+Verified at (UTC): 2026-12-19T01:57:16.106Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T01:27:06.192Z
+Profile response SHA-256: 7187741b2e9c89fb268aa461d6b24b3895322218e8d35263ef4a66e1925e95e8
+Latest visible post (UTC): 2026-12-19T00:39:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 284
+GET https://api.twitter.com/2/users/1363885953929142278/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T01:57:15.854Z to 2026-12-19T01:57:16.106Z, HTTP 200, SHA-256 40f664c8b3c5eab919190d45ac907c67ffef07de885324cedfbf6bb9cbbec6fd
+Private snapshot SHA-256 (uncompressed): 819b9f37353f92927e005d165f39ef23be3819ad49f8b87040d77805bd17a095
