@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 040708311_FOLLOW_aravsrinivas_danluu_fa711982ada4
+Change: FOLLOW (inferred from account IDs)
+Source: @aravsrinivas (ID 759894532649545732) https://x.com/aravsrinivas
+Target: @danluu (ID 18275645) https://x.com/danluu
+X account fields (JSON extract): {"id":"18275645","name":"Dan Luu","username":"danluu"}
+Observed at (UTC): 2026-12-19T04:07:08.311Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1672
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-18T11:34:05.756Z to 2026-12-18T11:34:06.349Z, HTTP 200, SHA-256 dc57527e5f50cfd3a6af6ecc677bb362c8ec61270ae6bcbf0254a3bb855ef37f
+Page 2: 2026-12-18T11:34:06.352Z to 2026-12-18T11:34:06.748Z, HTTP 200, SHA-256 fd7981021992ea236f60a01a5fd2eeffc5eb028ae538993dcc36b352cd71cef4
+Private snapshot SHA-256 (uncompressed): a66337fe13d783a8a178457bad01a88d7f189c02eacfee50768494634c06da00
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1675
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T04:07:07.607Z to 2026-12-19T04:07:07.972Z, HTTP 200, SHA-256 352a74852817e37c7caa23b24fd868ff0aad1865e41c9a2f47d9b1c71262b27b
+Page 2: 2026-12-19T04:07:07.974Z to 2026-12-19T04:07:08.311Z, HTTP 200, SHA-256 8581e874e6de8fccf2951f9ea04bc18aab5bba8f88b785b5cc02dba0739e3047
+Private snapshot SHA-256 (uncompressed): 0ea2e3d16a91ffa78f21f7a51109b3398cce7bbec39736ef02c3158df21d47cb
