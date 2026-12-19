@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 012705300_FOLLOW_synapseprotocol_MINHxDYNASTY_bb847475ace3
+Change: FOLLOW (inferred from account IDs)
+Source: @synapseprotocol (ID 1363885953929142278) https://x.com/synapseprotocol
+Target: @MINHxDYNASTY (ID 1310378599984148480) https://x.com/MINHxDYNASTY
+X account fields (JSON extract): {"id":"1310378599984148480","name":"۟","username":"MINHxDYNASTY"}
+Observed at (UTC): 2026-12-19T01:27:05.300Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 283
+GET https://api.twitter.com/2/users/1363885953929142278/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T21:46:18.352Z to 2026-12-18T21:46:18.625Z, HTTP 200, SHA-256 7fd23773b70b6bd4166fc24c90259f159a2d87f1ccb18651c76d6bb00b69c924
+Private snapshot SHA-256 (uncompressed): 3e3ffe77b4d34ba7e6ad3eb23525417771fbf74624bf4359dbeeb2cfa7792fab
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 284
+GET https://api.twitter.com/2/users/1363885953929142278/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T01:27:05.032Z to 2026-12-19T01:27:05.300Z, HTTP 200, SHA-256 40f664c8b3c5eab919190d45ac907c67ffef07de885324cedfbf6bb9cbbec6fd
+Private snapshot SHA-256 (uncompressed): cab520029af2f2061ac95e4974881280fa293a3b5504012e8e2600c610234e1a
