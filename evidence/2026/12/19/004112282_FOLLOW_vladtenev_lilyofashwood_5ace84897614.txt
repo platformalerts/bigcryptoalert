@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 004112282_FOLLOW_vladtenev_lilyofashwood_5ace84897614
+Change: FOLLOW (inferred from account IDs)
+Source: @vladtenev (ID 605700792) https://x.com/vladtenev
+Target: @lilyofashwood (ID 1822803493771431936) https://x.com/lilyofashwood
+X account fields (JSON extract): {"id":"1822803493771431936","name":"mily lily bily","username":"lilyofashwood"}
+Observed at (UTC): 2026-12-19T00:41:12.282Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 899
+GET https://api.twitter.com/2/users/605700792/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T22:30:14.537Z to 2026-12-18T22:30:15.011Z, HTTP 200, SHA-256 91df5b9242c6bff682c58199be41e98e9d8e4af69398daecd61d52db6d738b50
+Private snapshot SHA-256 (uncompressed): 7bfa5812df59a939f12e0205006792abc916a9fd904b9d1088255fcc4ec0f003
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 900
+GET https://api.twitter.com/2/users/605700792/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T00:41:11.854Z to 2026-12-19T00:41:12.282Z, HTTP 200, SHA-256 9eb722cc41f2c1b804fadc65fde9d017ec080de7e6069e54534c14a50be0e98e
+Private snapshot SHA-256 (uncompressed): da265cce082b0f04006dc0b1269d89296a5fbd7a9ce57213051e656e26b87beb
