@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 221917042_FOLLOW_sandeepnailwal_TheHumanoidHub_d22fa996b502
+Change: FOLLOW (inferred from account IDs)
+Source: @sandeepnailwal (ID 100798845) https://x.com/sandeepnailwal
+Target: @TheHumanoidHub (ID 1682127524963426304) https://x.com/TheHumanoidHub
+X account fields (JSON extract): {"id":"1682127524963426304","name":"The Humanoid Hub","username":"TheHumanoidHub"}
+Observed at (UTC): 2026-12-19T22:19:17.042Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4860
+GET https://api.twitter.com/2/users/100798845/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T00:27:37.252Z to 2026-12-19T00:27:37.623Z, HTTP 200, SHA-256 2183477c48cc1322659d7dfcc4ea1f9a39fe787f0946fbd8a91c1752d182dd40
+Page 2: 2026-12-19T00:27:37.625Z to 2026-12-19T00:27:38.011Z, HTTP 200, SHA-256 e40d46ef20b18c881e79a86f135268298a5ae6c8c970c15791d9b6c1043001fa
+Page 3: 2026-12-19T00:27:38.025Z to 2026-12-19T00:27:38.454Z, HTTP 200, SHA-256 d59dd081da00ac5e0915b4445f51337ba44b2d295f73cebe61af20aa34eec2fb
+Page 4: 2026-12-19T00:27:38.459Z to 2026-12-19T00:27:38.850Z, HTTP 200, SHA-256 b838d8a1e297c3e95fa98b898b18397ade1317a616b0833fb874a87785c2db2a
+Page 5: 2026-12-19T00:27:38.856Z to 2026-12-19T00:27:39.177Z, HTTP 200, SHA-256 f2df02089ddd8b38b9e6264e18ffd4e94dfdcb816ac253fa35946a2014993266
+Private snapshot SHA-256 (uncompressed): fd32270dd80e397be4be3d6080242e1b1cd345e24af023d76f88665a08e663a0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4864
+GET https://api.twitter.com/2/users/100798845/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T22:19:14.887Z to 2026-12-19T22:19:15.286Z, HTTP 200, SHA-256 45cc0c9297b121811609b775fc28baa428b59236e5befda7f6af8fb0f7377512
+Page 2: 2026-12-19T22:19:15.293Z to 2026-12-19T22:19:15.657Z, HTTP 200, SHA-256 faee0cd4260debbfac838f5f7fe7c7e41c04cce2aaae22a1d01d1c495e0f047c
+Page 3: 2026-12-19T22:19:15.661Z to 2026-12-19T22:19:16.090Z, HTTP 200, SHA-256 d92eed5f9d3de222a707c119f63737886d9cb23b47aad11a0a9f027188a01a07
+Page 4: 2026-12-19T22:19:16.103Z to 2026-12-19T22:19:16.555Z, HTTP 200, SHA-256 3a79e043799fde4a5a093a395bdcd84857ac65fc6e3a1e5e4760755cc9937a89
+Page 5: 2026-12-19T22:19:16.569Z to 2026-12-19T22:19:17.042Z, HTTP 200, SHA-256 1afb5479dbe4412387d96d2fc2b3b0dc3f2602449f40c3246f4f4de204761806
+Private snapshot SHA-256 (uncompressed): 8978bbe472be273b7fe4ed12f5acaad3039b92b06289b4bf04ec05dd68ee1354
