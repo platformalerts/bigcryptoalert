@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 085111625_FOLLOW_mikebelshe_RegScolaro_ced3007158eb.txt
+Original SHA-256: 8da0dc0a866ffb840181ce82597c7aeb0a514e929f5a7b6a9a41b5e0a5da5ca4
+Change: FOLLOW @mikebelshe (ID 141145166) -> @RegScolaro (ID 16598804)
+Original observation (UTC): 2026-12-19T08:51:11.625Z
+Verified at (UTC): 2026-12-19T09:21:16.542Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T08:51:16.034Z
+Profile response SHA-256: 65a8617475418481e8b3cd41df4c799aa4bc7f7c690eac14524541cb3ccb19e1
+Latest visible post (UTC): 2026-12-19T04:36:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1414
+GET https://api.twitter.com/2/users/141145166/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T09:21:15.845Z to 2026-12-19T09:21:16.200Z, HTTP 200, SHA-256 1e095e587dbac765c1670b5cb7339a2e156b474b33f707343b64d445cca946d3
+Page 2: 2026-12-19T09:21:16.203Z to 2026-12-19T09:21:16.542Z, HTTP 200, SHA-256 45c228bd74b1ddb1b8df486f0238531bed6f0108e73eb5dfceee350505a1b9da
+Private snapshot SHA-256 (uncompressed): fe014b15ced3108a3d61f17ba1c1b0300fedeec23b6256727ee9448dd0dd3d24
