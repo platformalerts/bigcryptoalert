@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 191708213_UNFOLLOW_aravsrinivas_hojonathanho_4a310b15a671.txt
+Original SHA-256: 48cd28acd4b9368a4c6d68b8314b3ccb6372eaba99402316651270f252513f45
+Change: UNFOLLOW @aravsrinivas (ID 759894532649545732) -> @hojonathanho (ID 1476702158)
+Original observation (UTC): 2026-12-19T19:17:08.213Z
+Verified at (UTC): 2026-12-19T19:47:16.903Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T19:17:17.710Z
+Profile response SHA-256: c1066c431a1630e6473e6c6cd92a25e4aabbccff3e1027b50da82c7226e83808
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1675
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T19:47:16.253Z to 2026-12-19T19:47:16.614Z, HTTP 200, SHA-256 52e1589a55417a699778be8f6e0cf78777aad3358cf2cd86088638a5f4365a9d
+Page 2: 2026-12-19T19:47:16.618Z to 2026-12-19T19:47:16.903Z, HTTP 200, SHA-256 4849c0d6bdb4589740a37b5918a4a5b97c8afd00279fb19b0b77ff7daff026a8
+Private snapshot SHA-256 (uncompressed): 52e005046888f97c0e8398e0490e70ea93a1ae7bbaf9c3189dbed18bb9d30713
