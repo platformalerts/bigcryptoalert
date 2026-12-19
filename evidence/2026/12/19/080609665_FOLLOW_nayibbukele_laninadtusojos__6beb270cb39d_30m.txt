@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 080609665_FOLLOW_nayibbukele_laninadtusojos__6beb270cb39d.txt
+Original SHA-256: 3cc6ad5c6fa834d26e29be764702bc61919e920d53390610d7b981a9701cd1d9
+Change: FOLLOW @nayibbukele (ID 20736511) -> @laninadtusojos_ (ID 436370547)
+Original observation (UTC): 2026-12-19T08:06:09.665Z
+Verified at (UTC): 2026-12-19T08:36:13.138Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T08:06:11.262Z
+Profile response SHA-256: a257595e03d7f57d2bcfd75ea8c5eb297a3a23c27676791cdee640f41957a705
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 541
+GET https://api.twitter.com/2/users/20736511/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T08:36:12.852Z to 2026-12-19T08:36:13.138Z, HTTP 200, SHA-256 916f499d41f3cea105f89f8139f48cb1dcc5dabcb00bf9b386abdcc0dee2517a
+Private snapshot SHA-256 (uncompressed): 8bdb3f8155e3b2ac247291893e34d9b0a53885e496f8d8940cf4ec8ce1e2541d
