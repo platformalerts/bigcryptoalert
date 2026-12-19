@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 025509812_FOLLOW_cdixon_virotechnics_4f9e2cc21206.txt
+Original SHA-256: 773c2ec99e137d636abad349dfe34ddbd0a4a311e6388f604f5df4fbd3973571
+Change: FOLLOW @cdixon (ID 2529971) -> @virotechnics (ID 1508684893353435137)
+Original observation (UTC): 2026-12-19T02:55:09.812Z
+Verified at (UTC): 2026-12-19T03:25:16.964Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T02:55:14.436Z
+Profile response SHA-256: 8e660f740cc51a0a0d4380dd285c94294379eb871470fbe4361be1ac28dcaabc
+Latest visible post (UTC): 2026-12-19T02:17:42Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4767
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T03:25:14.848Z to 2026-12-19T03:25:15.237Z, HTTP 200, SHA-256 fc905533cb16ed68c91d3a690dd9012dc4a7285878ceb783c0999f5b5803475a
+Page 2: 2026-12-19T03:25:15.241Z to 2026-12-19T03:25:15.720Z, HTTP 200, SHA-256 e0f7f42ec40728cc84a43c97c2fbd0e56912d139c3f1e9d8977e1c5de7cf893e
+Page 3: 2026-12-19T03:25:15.727Z to 2026-12-19T03:25:16.133Z, HTTP 200, SHA-256 bcb2d481c499a4e9fb48011b8011bb5016072f6131b2998a52c135c4e566a2be
+Page 4: 2026-12-19T03:25:16.139Z to 2026-12-19T03:25:16.626Z, HTTP 200, SHA-256 da6cbf609238b4526612e649d22bccf6f28783c2814999ac005f5208824f1123
+Page 5: 2026-12-19T03:25:16.630Z to 2026-12-19T03:25:16.964Z, HTTP 200, SHA-256 b524eb02886485f40fae74de016c2b91202380f82afd8ce7f437cdbe8fccb924
+Private snapshot SHA-256 (uncompressed): f5675cbb73c5fa4e31f2eecb0e830db36dd08c2a6214d40f9884442b5a0af7f4
