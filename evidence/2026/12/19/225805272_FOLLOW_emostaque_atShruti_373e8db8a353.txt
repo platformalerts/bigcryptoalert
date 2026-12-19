@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 225805272_FOLLOW_emostaque_atShruti_373e8db8a353
+Change: FOLLOW (inferred from account IDs)
+Source: @emostaque (ID 407800233) https://x.com/emostaque
+Target: @atShruti (ID 28017255) https://x.com/atShruti
+X account fields (JSON extract): {"id":"28017255","name":"Shruti Gandhi \/ Array VC preseed rounds","username":"atShruti"}
+Observed at (UTC): 2026-12-19T22:58:05.272Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 561
+GET https://api.twitter.com/2/users/407800233/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T06:51:10.776Z to 2026-12-19T06:51:11.082Z, HTTP 200, SHA-256 9408a21f72a76907bb06f4fc7153ce17b103fa53bf9727a8485dee5cad3c28a7
+Private snapshot SHA-256 (uncompressed): af7dafc97300d41df00a75225f67c1ead82adb6591dbe87792a01074665cd7b5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 562
+GET https://api.twitter.com/2/users/407800233/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T22:58:04.979Z to 2026-12-19T22:58:05.272Z, HTTP 200, SHA-256 a93579a33150e29540a23eb4ed8e3473d7c718efdfb0e45e0cdd60ccf2eb4dd5
+Private snapshot SHA-256 (uncompressed): c170f209825a807a7e65893528cc5b5156d64621b1e870490ed9afa96903c8fa
