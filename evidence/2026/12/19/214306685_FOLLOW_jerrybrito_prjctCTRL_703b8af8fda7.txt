@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 214306685_FOLLOW_jerrybrito_prjctCTRL_703b8af8fda7
+Change: FOLLOW (inferred from account IDs)
+Source: @jerrybrito (ID 794532) https://x.com/jerrybrito
+Target: @prjctCTRL (ID 2118017465405911040) https://x.com/prjctCTRL
+X account fields (JSON extract): {"id":"2118017465405911040","name":"Project Ctrl","username":"prjctCTRL"}
+Observed at (UTC): 2026-12-19T21:43:06.685Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 795
+GET https://api.twitter.com/2/users/794532/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T14:14:07.423Z to 2026-12-19T14:14:08.005Z, HTTP 200, SHA-256 b96b74cf9660d27dee826f5b8f3ea60d1ed2ee2899aadb7d2777f95e39c840fd
+Private snapshot SHA-256 (uncompressed): ddfbeccd0b1b58a2521e16bc7e1a4b390ec23d88e1e2664a337665a95d324c1d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 796
+GET https://api.twitter.com/2/users/794532/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T21:43:06.301Z to 2026-12-19T21:43:06.685Z, HTTP 200, SHA-256 3b68354cf1cca0eaa87775346c9aaf624fdc3422f0d4d78792ca73e12eb741ae
+Private snapshot SHA-256 (uncompressed): 74087726b761ab0a4081fb157e1e4d0997c37faa4fb290fba86dce89873dbe26
