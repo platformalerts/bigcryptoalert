@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221917042_FOLLOW_sandeepnailwal_goformic_12a79b272172.txt
+Original SHA-256: bd421d8dcb251cb33f4115decf4335856fdbdf440c39064298dd9d8c882faa7f
+Change: FOLLOW @sandeepnailwal (ID 100798845) -> @goformic (ID 1295196929278619649)
+Original observation (UTC): 2026-12-19T22:19:17.042Z
+Verified at (UTC): 2026-12-19T22:49:20.224Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T22:19:20.610Z
+Profile response SHA-256: 04418115243006d5e3a13f668493ea24d5bedf17945e0fbd7e12e1abb8b8bad9
+Latest visible post (UTC): 2026-12-18T23:05:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4864
+GET https://api.twitter.com/2/users/100798845/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T22:49:17.852Z to 2026-12-19T22:49:18.380Z, HTTP 200, SHA-256 45cc0c9297b121811609b775fc28baa428b59236e5befda7f6af8fb0f7377512
+Page 2: 2026-12-19T22:49:18.383Z to 2026-12-19T22:49:18.859Z, HTTP 200, SHA-256 faee0cd4260debbfac838f5f7fe7c7e41c04cce2aaae22a1d01d1c495e0f047c
+Page 3: 2026-12-19T22:49:18.869Z to 2026-12-19T22:49:19.243Z, HTTP 200, SHA-256 d92eed5f9d3de222a707c119f63737886d9cb23b47aad11a0a9f027188a01a07
+Page 4: 2026-12-19T22:49:19.253Z to 2026-12-19T22:49:19.734Z, HTTP 200, SHA-256 3a79e043799fde4a5a093a395bdcd84857ac65fc6e3a1e5e4760755cc9937a89
+Page 5: 2026-12-19T22:49:19.746Z to 2026-12-19T22:49:20.224Z, HTTP 200, SHA-256 1afb5479dbe4412387d96d2fc2b3b0dc3f2602449f40c3246f4f4de204761806
+Private snapshot SHA-256 (uncompressed): 67fe48efb9ea237f150d052caa6b9dbfcdfca2a1d1fde5d4a1922c4fca10ee76
