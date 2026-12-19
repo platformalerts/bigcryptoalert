@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 074221468_FOLLOW_tyler_theSYlee_4d8baa98da22.txt
+Original SHA-256: b13694cb56bf6b1d0ccaf25babfbcde664211e1bb5db261e60ccdcc5b6fce083
+Change: FOLLOW @tyler (ID 24222556) -> @theSYlee (ID 1360423440)
+Original observation (UTC): 2026-12-19T07:42:21.468Z
+Verified at (UTC): 2026-12-19T08:12:30.379Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T07:42:25.591Z
+Profile response SHA-256: e62fe325c67d25173734690e5315a086e0dd0c0f238389b6e18f24958e4737e5
+Latest visible post (UTC): 2026-11-23T01:30:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3660
+GET https://api.twitter.com/2/users/24222556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-19T08:12:28.866Z to 2026-12-19T08:12:29.272Z, HTTP 200, SHA-256 0c033e7ee6c4487b1626a1e8f2abebe4e417290aada38b5e747d3514a2e0ef1e
+Page 2: 2026-12-19T08:12:29.275Z to 2026-12-19T08:12:29.666Z, HTTP 200, SHA-256 b5af8fba8f3c9d84ed5d542c6d89cdbfb30edc82d7c745b63fbb5f254808e1d1
+Page 3: 2026-12-19T08:12:29.673Z to 2026-12-19T08:12:30.026Z, HTTP 200, SHA-256 ce44680b5473c1f339d1faa5b4f123d19cc80ef40d270c01a12f419738684de4
+Page 4: 2026-12-19T08:12:30.028Z to 2026-12-19T08:12:30.379Z, HTTP 200, SHA-256 f05bd377868dde657ef21f8f6c0a2f295632aeedcb43cabc556856401fde4fb7
+Private snapshot SHA-256 (uncompressed): 2ae2c8a44a66ea54f56ddca8425dc3b7fbfd9567ab407523e18c6ce60972c56c
