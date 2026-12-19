@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230726375_FOLLOW_bremadigan_MaxJunestrand_5d8a82289e3b.txt
+Original SHA-256: 07a81419bc3f95fe28c914ba884234c4245d909251b438cdea62ca7b620f5d0e
+Change: FOLLOW @bremadigan (ID 300662719) -> @MaxJunestrand (ID 1686242890916225024)
+Original observation (UTC): 2026-12-19T23:07:26.375Z
+Verified at (UTC): 2026-12-19T23:37:29.643Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T23:07:35.253Z
+Profile response SHA-256: 2ac636f330ecd1a781e82fb55092dd1218aad003fc1bfdc4777e2aac25691d3f
+Latest visible post (UTC): 2026-12-17T15:22:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4668
+GET https://api.twitter.com/2/users/300662719/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T23:37:27.485Z to 2026-12-19T23:37:27.928Z, HTTP 200, SHA-256 ef41945c59e7b4e4847abd3f86e079ab0dc86d4d6fb9dd121361454ecb69294c
+Page 2: 2026-12-19T23:37:27.931Z to 2026-12-19T23:37:28.390Z, HTTP 200, SHA-256 30e51f41c6b0b56834b3ac73a6f3a8ed06b98dc2d34ad9cffcea09fd8e27912e
+Page 3: 2026-12-19T23:37:28.394Z to 2026-12-19T23:37:28.906Z, HTTP 200, SHA-256 9a8c72950dff48e1458667328040061f806e1eee4a760f055af8ecb1b4f70c01
+Page 4: 2026-12-19T23:37:28.908Z to 2026-12-19T23:37:29.307Z, HTTP 200, SHA-256 dd003318005fc29bb6458d780a0ddcc5bb66e435fbb695e1168cbd0ad950f01c
+Page 5: 2026-12-19T23:37:29.309Z to 2026-12-19T23:37:29.643Z, HTTP 200, SHA-256 432505166970bc62dae8a5d0a2bc38189bd298458fc8452229109b59a7fbdaab
+Private snapshot SHA-256 (uncompressed): 07ae2f5c36c6e441128e1a1b5da1512dc1cf8f35f146d41b9939632017f9e306
