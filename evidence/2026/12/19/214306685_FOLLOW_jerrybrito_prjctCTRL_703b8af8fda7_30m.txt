@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 214306685_FOLLOW_jerrybrito_prjctCTRL_703b8af8fda7.txt
+Original SHA-256: f1abda5fbaac7978580ce7e17db5cee8c241279f3d45c198c826e5f36deb7b73
+Change: FOLLOW @jerrybrito (ID 794532) -> @prjctCTRL (ID 2118017465405911040)
+Original observation (UTC): 2026-12-19T21:43:06.685Z
+Verified at (UTC): 2026-12-19T22:13:09.255Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T21:43:12.189Z
+Profile response SHA-256: 6a376e087662b7b686559c2c2b4ac19db1c7b5ae5b358394e1665ad66646a853
+Latest visible post (UTC): 2026-12-19T16:32:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 796
+GET https://api.twitter.com/2/users/794532/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T22:13:08.847Z to 2026-12-19T22:13:09.255Z, HTTP 200, SHA-256 3b68354cf1cca0eaa87775346c9aaf624fdc3422f0d4d78792ca73e12eb741ae
+Private snapshot SHA-256 (uncompressed): 6164851768e05574bd3aec08f9b90c7858c425a43e636171e213f604391854f0
