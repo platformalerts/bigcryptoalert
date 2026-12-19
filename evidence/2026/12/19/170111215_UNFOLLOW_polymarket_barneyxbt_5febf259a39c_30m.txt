@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 170111215_UNFOLLOW_polymarket_barneyxbt_5febf259a39c.txt
+Original SHA-256: d38d2eecd975bedea8adf2d795ad4252f2e63a7c7193e1481ba41d1cc1b698df
+Change: UNFOLLOW @polymarket (ID 1261335549215989760) -> @barneyxbt (ID 1393566244113195016)
+Original observation (UTC): 2026-12-19T17:01:11.215Z
+Verified at (UTC): 2026-12-19T17:31:17.140Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T17:01:21.433Z
+Profile response SHA-256: 1bc76661ccfb696d2a609b387d1e6560777d211e6632690965b4107c284e7799
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5633
+GET https://api.twitter.com/2/users/1261335549215989760/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-19T17:31:14.848Z to 2026-12-19T17:31:15.205Z, HTTP 200, SHA-256 f81f00c8d961e177ce1a0c63a079c55497f6a18f35f9655925677357791844ce
+Page 2: 2026-12-19T17:31:15.209Z to 2026-12-19T17:31:15.602Z, HTTP 200, SHA-256 5b3f71e4e25e6d47ff6822865af60f830f62bca9d3cf7bcb45dc08163e08c988
+Page 3: 2026-12-19T17:31:15.607Z to 2026-12-19T17:31:15.939Z, HTTP 200, SHA-256 06b2887890e5f3196cee3d5bf6026199dd55dab26c6eec737844db17de51ba3f
+Page 4: 2026-12-19T17:31:15.947Z to 2026-12-19T17:31:16.368Z, HTTP 200, SHA-256 a60b7a6d189fbafdf09280c09d6177e8a881ea3f7d47fb3ff719cec749d01d04
+Page 5: 2026-12-19T17:31:16.374Z to 2026-12-19T17:31:16.732Z, HTTP 200, SHA-256 9d356ff3196191819828d4cd93a50704c2343127878b95ffe41126e7b3abc5b6
+Page 6: 2026-12-19T17:31:16.743Z to 2026-12-19T17:31:17.140Z, HTTP 200, SHA-256 dcb6c7a8c206fe727b73c7e7546946a11e12f6f89e9ceebf43d80e7a6634f938
+Private snapshot SHA-256 (uncompressed): fb820d0e6df8b42d326d99dc461f4ec08b8a45a8a6ed9728e2807d8c890c741a
