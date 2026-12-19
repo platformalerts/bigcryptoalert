@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 092420347_UNFOLLOW_arjunblj_brookeleblanc_69d9b334f468.txt
+Original SHA-256: 429ee31a1864aa4ef189967240cde04afb7f3d0d133ede7a1631337675b69c27
+Change: UNFOLLOW @arjunblj (ID 25552514) -> @brookeleblanc (ID 331382754)
+Original observation (UTC): 2026-12-19T09:24:20.347Z
+Verified at (UTC): 2026-12-19T09:54:28.775Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T09:24:22.702Z
+Profile response SHA-256: b4289473c623c8bac7d62d959f4147eb4e0c8182c8022a1e975b2a17294905ea
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4330
+GET https://api.twitter.com/2/users/25552514/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T09:54:26.855Z to 2026-12-19T09:54:27.273Z, HTTP 200, SHA-256 afc878d85044d3152d99daf1f9f1fc0343f821e180352529226269f7087aeedb
+Page 2: 2026-12-19T09:54:27.276Z to 2026-12-19T09:54:27.671Z, HTTP 200, SHA-256 ffd539847bef4d501ddc386ad1045549ac17921d29932c0d19e700be2c8add62
+Page 3: 2026-12-19T09:54:27.675Z to 2026-12-19T09:54:28.082Z, HTTP 200, SHA-256 8814272c992b7f3facfbefd8a7fb5551f23a7048bc06f73476a5660ddf52864a
+Page 4: 2026-12-19T09:54:28.090Z to 2026-12-19T09:54:28.499Z, HTTP 200, SHA-256 1c3a078bf7dd958605b3fdbd8e5110bed66a7231f3495ff6fb58300d393da94c
+Page 5: 2026-12-19T09:54:28.510Z to 2026-12-19T09:54:28.775Z, HTTP 200, SHA-256 c4c643fb717efabc4c2e959d3579b65d9f42dbad2c41894888ebe9999f36e8e2
+Private snapshot SHA-256 (uncompressed): b9f63ee6753aa4308cce0cc3dba060fc7f3911032622093cab4fb619934b8129
