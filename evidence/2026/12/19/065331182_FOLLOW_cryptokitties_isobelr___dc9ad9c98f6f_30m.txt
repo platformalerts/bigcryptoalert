@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 065331182_FOLLOW_cryptokitties_isobelr___dc9ad9c98f6f.txt
+Original SHA-256: 62f77ab62be2800f579f8f954408a0b5757526f4b8ed5d9a899511f87ab79b29
+Change: FOLLOW @cryptokitties (ID 907638040377491457) -> @isobelr__ (ID 1465055375804280836)
+Original observation (UTC): 2026-12-19T06:53:31.182Z
+Verified at (UTC): 2026-12-19T07:23:37.022Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T06:53:32.040Z
+Profile response SHA-256: 0fda8bf70dfbf6cc575c46eac94612bfc06afedc14a9548c960693258d3fe61b
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2979
+GET https://api.twitter.com/2/users/907638040377491457/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T07:23:35.867Z to 2026-12-19T07:23:36.232Z, HTTP 200, SHA-256 541268e834e4adb003184a4b10024cba31d6baceb5f3a12b0ee677a88ab0c08a
+Page 2: 2026-12-19T07:23:36.235Z to 2026-12-19T07:23:36.588Z, HTTP 200, SHA-256 4cb64d797fe50d2fe5f364cdce9532d0227294f6bb8d5a43469899a9fb4da9dc
+Page 3: 2026-12-19T07:23:36.594Z to 2026-12-19T07:23:37.022Z, HTTP 200, SHA-256 299200efc82d9a4f76c04841665f1bebe3a4d24779300f3bcf7af340c03e1507
+Private snapshot SHA-256 (uncompressed): 4121cc2ed5d332c5c2fd81c575c6fe239f2b7c521981515feddc4a44e66ad0f9
