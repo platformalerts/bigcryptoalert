@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 214230162_UNFOLLOW_solana_ShipyardPAK_474189ce3968.txt
+Original SHA-256: 90e8eea24ad52adc1500a8818a2a553cfe8a7081be913c1842ed8e7e3ed10a0a
+Change: UNFOLLOW @solana (ID 951329744804392960) -> @ShipyardPAK (ID 1678786326366400512)
+Original observation (UTC): 2026-12-19T21:42:30.162Z
+Verified at (UTC): 2026-12-19T22:12:36.460Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-19T21:42:40.046Z
+Profile response SHA-256: b050bf612c59d90423f29aae8c331b1a62a4f72da1559d0e8f92064757bbf2b6
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3792
+GET https://api.twitter.com/2/users/951329744804392960/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-19T22:12:34.857Z to 2026-12-19T22:12:35.246Z, HTTP 200, SHA-256 1a7e21f8f7c70aaa4b5450492bcb324175b278dcdc3f6cc5de4550707d6b1e97
+Page 2: 2026-12-19T22:12:35.251Z to 2026-12-19T22:12:35.608Z, HTTP 200, SHA-256 7e4f739d85097667a0d635e651845cb560ff39ccc19eb7542f194c8b34e65223
+Page 3: 2026-12-19T22:12:35.620Z to 2026-12-19T22:12:36.045Z, HTTP 200, SHA-256 091662278e307069594fa1efb05983a2de4741e0b47e5d7e4cde6f20bd218abe
+Page 4: 2026-12-19T22:12:36.055Z to 2026-12-19T22:12:36.460Z, HTTP 200, SHA-256 dd0c403b6f15651245a16d6a41c8d9bfed12db00b5c93f057722885f8052a38d
+Private snapshot SHA-256 (uncompressed): 9164a1c56fd439d6779395ba066af27ddb3149a8b08ecf6bd6c05eca76efea14
