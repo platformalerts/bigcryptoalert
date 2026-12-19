@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 090723770_FOLLOW_davidmarcus_drfeifei_15de9944548d.txt
+Original SHA-256: 1747a3df8e3eaabbc05fac39c4cf1621472e252675101f44424d83c686e0fcd9
+Change: FOLLOW @davidmarcus (ID 1237411) -> @drfeifei (ID 130745589)
+Original observation (UTC): 2026-12-19T09:07:23.770Z
+Verified at (UTC): 2026-12-19T09:37:27.241Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T09:07:25.153Z
+Profile response SHA-256: c6e4b805539b0febde859a040c309603aa52da392abe1f6889364a9352e7e439
+Latest visible post (UTC): 2026-12-19T04:27:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1480
+GET https://api.twitter.com/2/users/1237411/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T09:37:26.494Z to 2026-12-19T09:37:26.950Z, HTTP 200, SHA-256 8baf0811ec2227733b2874754be8602834775eb487f2c01d9ac19ced0d28cf90
+Page 2: 2026-12-19T09:37:26.953Z to 2026-12-19T09:37:27.241Z, HTTP 200, SHA-256 28e31670ecfce1ea531a30e1dd018954ead64d381ae9c79e0037551fc0769e17
+Private snapshot SHA-256 (uncompressed): 22eb0f149645d15995da392b3639e050753555c9f7440b62620b4e5a3059123a
