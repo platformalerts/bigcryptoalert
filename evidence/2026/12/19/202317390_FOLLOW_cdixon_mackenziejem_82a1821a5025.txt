@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 202317390_FOLLOW_cdixon_mackenziejem_82a1821a5025
+Change: FOLLOW (inferred from account IDs)
+Source: @cdixon (ID 2529971) https://x.com/cdixon
+Target: @mackenziejem (ID 2899700503) https://x.com/mackenziejem
+X account fields (JSON extract): {"id":"2899700503","name":"Mackenzie Morehead","username":"mackenziejem"}
+Observed at (UTC): 2026-12-19T20:23:17.390Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4767
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T05:02:19.046Z to 2026-12-19T05:02:19.410Z, HTTP 200, SHA-256 250f5b8b966b294b737fd8f555ba258e9761a282115bd61b6829d2eedcd80e68
+Page 2: 2026-12-19T05:02:19.415Z to 2026-12-19T05:02:19.812Z, HTTP 200, SHA-256 e0f7f42ec40728cc84a43c97c2fbd0e56912d139c3f1e9d8977e1c5de7cf893e
+Page 3: 2026-12-19T05:02:19.818Z to 2026-12-19T05:02:20.199Z, HTTP 200, SHA-256 bcb2d481c499a4e9fb48011b8011bb5016072f6131b2998a52c135c4e566a2be
+Page 4: 2026-12-19T05:02:20.203Z to 2026-12-19T05:02:20.542Z, HTTP 200, SHA-256 da6cbf609238b4526612e649d22bccf6f28783c2814999ac005f5208824f1123
+Page 5: 2026-12-19T05:02:20.544Z to 2026-12-19T05:02:20.869Z, HTTP 200, SHA-256 b524eb02886485f40fae74de016c2b91202380f82afd8ce7f437cdbe8fccb924
+Private snapshot SHA-256 (uncompressed): 25ad35ac0db21dc00b8ec9600c16b5daeaf41c9d21912ed68a6c9848165f56b3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4770
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T20:23:15.209Z to 2026-12-19T20:23:15.627Z, HTTP 200, SHA-256 fce6f715851daf0835594b3523f242f6f33d63cb563556d0ec9feaea0d163804
+Page 2: 2026-12-19T20:23:15.631Z to 2026-12-19T20:23:16.112Z, HTTP 200, SHA-256 28f191c71168d221d6621369118cf4042c058b2635f62f1c18e290b7f159ef59
+Page 3: 2026-12-19T20:23:16.116Z to 2026-12-19T20:23:16.440Z, HTTP 200, SHA-256 63f119642757e4e4e66fc90c5d44e9dd1d4a1dc9759648ba9ece88ae505de6dc
+Page 4: 2026-12-19T20:23:16.443Z to 2026-12-19T20:23:16.901Z, HTTP 200, SHA-256 dc25204e1b804fb595ef150de8cefd0329765467db4f2b0bc797158afeaaac75
+Page 5: 2026-12-19T20:23:16.903Z to 2026-12-19T20:23:17.390Z, HTTP 200, SHA-256 4c9d67b7ea1f320c8eb8568efe29f12d1c563b84ba260e3427efe785fbf26eff
+Private snapshot SHA-256 (uncompressed): 8982464bb98ad5536e322bc7a2101da1e696b3adf863e3c14350153308e79ca5
