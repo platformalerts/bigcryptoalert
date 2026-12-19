@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 092420347_FOLLOW_arjunblj_sashachapin_324b36017470.txt
+Original SHA-256: 68746f070bfa9d8a05a85801fd67bb5bdf0984cc2abfe0d32e07aa31e6522bc4
+Change: FOLLOW @arjunblj (ID 25552514) -> @sashachapin (ID 2568851817)
+Original observation (UTC): 2026-12-19T09:24:20.347Z
+Verified at (UTC): 2026-12-19T09:54:28.775Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-19T09:24:22.502Z
+Profile response SHA-256: d3fe592fd7481b025536af4c8a754031b4cb57e2a92428ea4ce4605ebad01778
+Latest visible post (UTC): 2024-12-01T19:30:59Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4330
+GET https://api.twitter.com/2/users/25552514/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T09:54:26.855Z to 2026-12-19T09:54:27.273Z, HTTP 200, SHA-256 afc878d85044d3152d99daf1f9f1fc0343f821e180352529226269f7087aeedb
+Page 2: 2026-12-19T09:54:27.276Z to 2026-12-19T09:54:27.671Z, HTTP 200, SHA-256 ffd539847bef4d501ddc386ad1045549ac17921d29932c0d19e700be2c8add62
+Page 3: 2026-12-19T09:54:27.675Z to 2026-12-19T09:54:28.082Z, HTTP 200, SHA-256 8814272c992b7f3facfbefd8a7fb5551f23a7048bc06f73476a5660ddf52864a
+Page 4: 2026-12-19T09:54:28.090Z to 2026-12-19T09:54:28.499Z, HTTP 200, SHA-256 1c3a078bf7dd958605b3fdbd8e5110bed66a7231f3495ff6fb58300d393da94c
+Page 5: 2026-12-19T09:54:28.510Z to 2026-12-19T09:54:28.775Z, HTTP 200, SHA-256 c4c643fb717efabc4c2e959d3579b65d9f42dbad2c41894888ebe9999f36e8e2
+Private snapshot SHA-256 (uncompressed): b9f63ee6753aa4308cce0cc3dba060fc7f3911032622093cab4fb619934b8129
