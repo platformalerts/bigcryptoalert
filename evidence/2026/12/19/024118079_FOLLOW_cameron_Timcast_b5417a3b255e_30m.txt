@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024118079_FOLLOW_cameron_Timcast_b5417a3b255e.txt
+Original SHA-256: 81a4bc8bd825a12d1e125f015c1e26d7854f507a06d5e87b044bda63f4d46913
+Change: FOLLOW @cameron (ID 250980843) -> @Timcast (ID 27000730)
+Original observation (UTC): 2026-12-19T02:41:18.079Z
+Verified at (UTC): 2026-12-19T03:11:23.163Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T02:41:25.427Z
+Profile response SHA-256: 5917d53d3fd0a0ba8b00c93592e1137461faf907dc89f4d9c33031dd443ee283
+Latest visible post (UTC): 2026-12-19T01:00:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2882
+GET https://api.twitter.com/2/users/250980843/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T03:11:21.851Z to 2026-12-19T03:11:22.328Z, HTTP 200, SHA-256 fdccf79e305628fb3b1723a9ccf64f0135cbb54bbdc103df7322b48a4c001c64
+Page 2: 2026-12-19T03:11:22.331Z to 2026-12-19T03:11:22.807Z, HTTP 200, SHA-256 2ca023c9e6b955c9373821a1f604650938023a90a7a4961c313fb9d4d646bfc4
+Page 3: 2026-12-19T03:11:22.814Z to 2026-12-19T03:11:23.163Z, HTTP 200, SHA-256 6f238928d500611d9e02e3755bfc3f57991ec726214af3fa7531fdaf3bf158c9
+Private snapshot SHA-256 (uncompressed): df1e24079e09449da77560dabf5a4338b16f8114ffe9d19a5e506387b561d1bc
