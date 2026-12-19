@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 151616833_UNFOLLOW_ethereumjoseph_gveben_0f90574babf9.txt
+Original SHA-256: b82ce21c203eb68c846e9b45fdfcf061a3cc57c1c5204e276afe7ea2574bf22d
+Change: UNFOLLOW @ethereumjoseph (ID 2362854624) -> @gveben (ID 2109282652100362240)
+Original observation (UTC): 2026-12-19T15:16:16.833Z
+Verified at (UTC): 2026-12-19T15:46:27.707Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-19T15:16:20.050Z
+Profile response SHA-256: 183adf91f5c92156eef2ec3a54d2e945b7614500185d2c9cfc54d0d8dca079dd
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4050
+GET https://api.twitter.com/2/users/2362854624/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T15:46:25.843Z to 2026-12-19T15:46:26.236Z, HTTP 200, SHA-256 6069d2911255aa3126ee3e538261d61efdd7691dd8ca9dcdd31b5b3e47e968af
+Page 2: 2026-12-19T15:46:26.240Z to 2026-12-19T15:46:26.652Z, HTTP 200, SHA-256 eac000f941c2889b1a76e6ecb64fdd165a380955e1ce17e76c285d8e8d603c21
+Page 3: 2026-12-19T15:46:26.662Z to 2026-12-19T15:46:27.072Z, HTTP 200, SHA-256 1ba7f30b3f987aab0b6507a3aea05a87ff5f29e1c66d4ba175c9e4895d1bda6a
+Page 4: 2026-12-19T15:46:27.080Z to 2026-12-19T15:46:27.481Z, HTTP 200, SHA-256 ebfdd7708898b383fd4526b4f34072653e15e1c52faa0d908d8f030b43bd7d6f
+Page 5: 2026-12-19T15:46:27.485Z to 2026-12-19T15:46:27.707Z, HTTP 200, SHA-256 6242a581631e42f559f73aaa917d05d1577d85d8bf7ba25c1f0d607c6992e385
+Private snapshot SHA-256 (uncompressed): 8bd2687f10b3c35967a96d330f9d74ba7890949dcf597d9549ae7fa8c1c7fba1
