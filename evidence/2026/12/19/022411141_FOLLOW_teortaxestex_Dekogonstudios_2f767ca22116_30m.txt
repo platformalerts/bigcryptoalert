@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022411141_FOLLOW_teortaxestex_Dekogonstudios_2f767ca22116.txt
+Original SHA-256: 0514fc5697661c82e3863dca1b4f7b60f9e9ba48e0d391756f5eca5ef70297e6
+Change: FOLLOW @teortaxestex (ID 192201556) -> @Dekogonstudios (ID 752148457830309890)
+Original observation (UTC): 2026-12-19T02:24:11.141Z
+Verified at (UTC): 2026-12-19T02:54:19.440Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-19T02:24:18.838Z
+Profile response SHA-256: 41b40c073d5ed372d3d3339e1cf6d84a5133e1a25821115f0bd91946fe003b0e
+Latest visible post (UTC): 2024-10-29T22:33:35Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3537
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-19T02:54:17.976Z to 2026-12-19T02:54:18.381Z, HTTP 200, SHA-256 46d9377229231bbd4fb20eb98b541e7dda3db692cd2774fab818e271991e0c1a
+Page 2: 2026-12-19T02:54:18.385Z to 2026-12-19T02:54:18.717Z, HTTP 200, SHA-256 d5c7879fba0946d40165e43a18bddc2e402bc01ba8d1a69ad0b85ea0e772f050
+Page 3: 2026-12-19T02:54:18.731Z to 2026-12-19T02:54:19.123Z, HTTP 200, SHA-256 178fa13d00f0ec638eadc418d9a88a825a6c017637e64f2e16ba13f3ab747895
+Page 4: 2026-12-19T02:54:19.138Z to 2026-12-19T02:54:19.440Z, HTTP 200, SHA-256 2944b50dc0256dd6242513183ffe56e48db646221b39f9c8b511db3ee4382c53
+Private snapshot SHA-256 (uncompressed): 1c275f7ad6c68b79eb69b3fe3b7c639dcdec77f73073ce226b76bb45b6336d07
