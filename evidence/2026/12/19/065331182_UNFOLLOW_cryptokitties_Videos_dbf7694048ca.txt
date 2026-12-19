@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 065331182_UNFOLLOW_cryptokitties_Videos_dbf7694048ca
+Change: UNFOLLOW (inferred from account IDs)
+Source: @cryptokitties (ID 907638040377491457) https://x.com/cryptokitties
+Target: @Videos (ID 427475002) https://x.com/Videos
+X account fields (JSON extract): {"id":"427475002","name":"Videos","username":"Videos"}
+Observed at (UTC): 2026-12-19T06:53:31.182Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2979
+GET https://api.twitter.com/2/users/907638040377491457/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-17T18:31:18.967Z to 2026-12-17T18:31:19.321Z, HTTP 200, SHA-256 34bf3e66411963659cb259c635ae395702d6085d24e2819c0aaa129f1bf3d1bc
+Page 2: 2026-12-17T18:31:19.325Z to 2026-12-17T18:31:19.710Z, HTTP 200, SHA-256 543c4c2c36fd9ff0e2089b473c49af97a9a81fad68ba53e7c85f0bc21c271641
+Page 3: 2026-12-17T18:31:19.716Z to 2026-12-17T18:31:20.106Z, HTTP 200, SHA-256 0f97044694b80d7153d5ba593dceaece34d2654d5901b63e093edfba110ecd0f
+Private snapshot SHA-256 (uncompressed): 1daf1f74b99294176bda972daefc4024ac8e2541b7a76eae8ffe94dda064b9d3
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2979
+GET https://api.twitter.com/2/users/907638040377491457/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T06:53:29.947Z to 2026-12-19T06:53:30.454Z, HTTP 200, SHA-256 541268e834e4adb003184a4b10024cba31d6baceb5f3a12b0ee677a88ab0c08a
+Page 2: 2026-12-19T06:53:30.457Z to 2026-12-19T06:53:30.825Z, HTTP 200, SHA-256 4cb64d797fe50d2fe5f364cdce9532d0227294f6bb8d5a43469899a9fb4da9dc
+Page 3: 2026-12-19T06:53:30.833Z to 2026-12-19T06:53:31.182Z, HTTP 200, SHA-256 299200efc82d9a4f76c04841665f1bebe3a4d24779300f3bcf7af340c03e1507
+Private snapshot SHA-256 (uncompressed): bee606fc0b8668ea8b4921273ec00e578aea49b53bf9ac716367dd3cc789d28d
