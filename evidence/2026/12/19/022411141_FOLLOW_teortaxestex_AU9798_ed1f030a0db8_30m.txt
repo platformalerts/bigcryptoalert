@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022411141_FOLLOW_teortaxestex_AU9798_ed1f030a0db8.txt
+Original SHA-256: 5759cf382eaeec758b567922eb6ee3e2504af5f1c30f1e1b6eb14f196f177aec
+Change: FOLLOW @teortaxestex (ID 192201556) -> @AU9798 (ID 1598685084558802944)
+Original observation (UTC): 2026-12-19T02:24:11.141Z
+Verified at (UTC): 2026-12-19T02:54:19.440Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-19T02:24:18.050Z
+Profile response SHA-256: ec5a1825518d9cd37366c9a85430ade67d707782466d888b128bca125b667bbe
+Latest visible post (UTC): 2025-12-14T08:30:59Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3537
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-19T02:54:17.976Z to 2026-12-19T02:54:18.381Z, HTTP 200, SHA-256 46d9377229231bbd4fb20eb98b541e7dda3db692cd2774fab818e271991e0c1a
+Page 2: 2026-12-19T02:54:18.385Z to 2026-12-19T02:54:18.717Z, HTTP 200, SHA-256 d5c7879fba0946d40165e43a18bddc2e402bc01ba8d1a69ad0b85ea0e772f050
+Page 3: 2026-12-19T02:54:18.731Z to 2026-12-19T02:54:19.123Z, HTTP 200, SHA-256 178fa13d00f0ec638eadc418d9a88a825a6c017637e64f2e16ba13f3ab747895
+Page 4: 2026-12-19T02:54:19.138Z to 2026-12-19T02:54:19.440Z, HTTP 200, SHA-256 2944b50dc0256dd6242513183ffe56e48db646221b39f9c8b511db3ee4382c53
+Private snapshot SHA-256 (uncompressed): 1c275f7ad6c68b79eb69b3fe3b7c639dcdec77f73073ce226b76bb45b6336d07
