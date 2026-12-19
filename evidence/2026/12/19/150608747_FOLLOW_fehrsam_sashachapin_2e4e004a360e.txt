@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 150608747_FOLLOW_fehrsam_sashachapin_2e4e004a360e
+Change: FOLLOW (inferred from account IDs)
+Source: @fehrsam (ID 315991624) https://x.com/fehrsam
+Target: @sashachapin (ID 2568851817) https://x.com/sashachapin
+X account fields (JSON extract): {"id":"2568851817","name":"Sasha Chapin","username":"sashachapin"}
+Observed at (UTC): 2026-12-19T15:06:08.747Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2877
+GET https://api.twitter.com/2/users/315991624/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-18T08:32:22.325Z to 2026-12-18T08:32:22.683Z, HTTP 200, SHA-256 8b577f7ce4a05e67690015450db6923d0d5535f4fa847de561246e2dddf0e125
+Page 2: 2026-12-18T08:32:22.688Z to 2026-12-18T08:32:23.194Z, HTTP 200, SHA-256 6f5a18a4a6312f9eef7797b2d79adc034eefd45913f248a8a1db9754e77e67af
+Page 3: 2026-12-18T08:32:23.201Z to 2026-12-18T08:32:23.575Z, HTTP 200, SHA-256 7865f57f456837947f30db17b594a6d78c92f122201612ba5d7c39a33d1bf611
+Private snapshot SHA-256 (uncompressed): ab9462679f88e182b0162202710b15a867de8e299172ff4d739481abed4fc7c3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2879
+GET https://api.twitter.com/2/users/315991624/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-19T15:06:07.156Z to 2026-12-19T15:06:07.604Z, HTTP 200, SHA-256 acd77b59d74f70bb39a5414fc668a704ca2b622700110fa0da707f38cb362994
+Page 2: 2026-12-19T15:06:07.610Z to 2026-12-19T15:06:08.017Z, HTTP 200, SHA-256 75f7cfba3855aa1c914872eb62b35bf5fcf93098c366ebd78e0ee9c3bd9e927c
+Page 3: 2026-12-19T15:06:08.025Z to 2026-12-19T15:06:08.747Z, HTTP 200, SHA-256 a395136f67887a2e6d0c27f9a3897ee17cf55c2125d8a2ee167a775ac097a933
+Private snapshot SHA-256 (uncompressed): 3458e376daada9fbc8ea57a0da5b1299bd2274c24106bda799fb796c6938154c
