@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 114309832_UNFOLLOW_litecoin_LesterLTC_47d00b766026.txt
+Original SHA-256: 04126c16d0462fd4ed8e1215d98a8d69d29d643e5a77c812fbe11f5f03b8b31a
+Change: UNFOLLOW @litecoin (ID 385562752) -> @LesterLTC (ID 2115093897781096448)
+Original observation (UTC): 2026-12-19T11:43:09.832Z
+Verified at (UTC): 2026-12-19T12:13:12.302Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-19T11:43:13.028Z
+Profile response SHA-256: aba35323578c776fa148127c0875cfb075e6ffa0afdc73029c6ead2557e0f7c2
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1078
+GET https://api.twitter.com/2/users/385562752/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T12:13:11.734Z to 2026-12-19T12:13:12.080Z, HTTP 200, SHA-256 f346fa7b275d588626634119eae8f5307fa1b866737b7357991755c3587c2e6a
+Page 2: 2026-12-19T12:13:12.083Z to 2026-12-19T12:13:12.302Z, HTTP 200, SHA-256 b4b0d144ec3399bb5fbc3b4c422d145b32cdde9776ac3d79adba67aa8cd48e48
+Private snapshot SHA-256 (uncompressed): 60b5b4abad5510afd9481346fe88eb44f094e60668d3ccd0def94185b505c625
