@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 090723770_FOLLOW_davidmarcus_drfeifei_15de9944548d
+Change: FOLLOW (inferred from account IDs)
+Source: @davidmarcus (ID 1237411) https://x.com/davidmarcus
+Target: @drfeifei (ID 130745589) https://x.com/drfeifei
+X account fields (JSON extract): {"id":"130745589","name":"Fei-Fei Li","username":"drfeifei"}
+Observed at (UTC): 2026-12-19T09:07:23.770Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1479
+GET https://api.twitter.com/2/users/1237411/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T04:27:06.471Z to 2026-12-19T04:27:06.933Z, HTTP 200, SHA-256 70d29a6781fa07b87039e732cae57f7e593bc53e8706faf05be0a1e5b75638ab
+Page 2: 2026-12-19T04:27:06.938Z to 2026-12-19T04:27:07.303Z, HTTP 200, SHA-256 2b33872d3e7e611173ffcc680e9a082fbd150321a20dc2c0c8d9b963711ffbac
+Private snapshot SHA-256 (uncompressed): f1c35ac133bbd91477e96cd993a140c83737be8005a5e4a371689753db8a6973
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1480
+GET https://api.twitter.com/2/users/1237411/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T09:07:23.082Z to 2026-12-19T09:07:23.441Z, HTTP 200, SHA-256 8baf0811ec2227733b2874754be8602834775eb487f2c01d9ac19ced0d28cf90
+Page 2: 2026-12-19T09:07:23.449Z to 2026-12-19T09:07:23.770Z, HTTP 200, SHA-256 28e31670ecfce1ea531a30e1dd018954ead64d381ae9c79e0037551fc0769e17
+Private snapshot SHA-256 (uncompressed): 02fc0b40b879a3c95e5d8c5492a10def707fa5f06539b96f8100726ea216768c
