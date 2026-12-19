@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 235217775_FOLLOW_cdixon_cogsciadam_0ed4a04cb8d8.txt
+Original SHA-256: f052c5164a37cf4f15c3b0b163be283b8beb070dd9eba0406d7605656ac710f2
+Change: FOLLOW @cdixon (ID 2529971) -> @cogsciadam (ID 2081104418343116800)
+Original observation (UTC): 2026-12-18T23:52:17.775Z
+Verified at (UTC): 2026-12-19T00:22:19.887Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-18T23:52:24.730Z
+Profile response SHA-256: ddecd3abbaa11694d4557c81aac084c088637dc30da26bfb658fa8105345afcd
+Latest visible post (UTC): 2026-12-18T23:24:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4763
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T00:22:17.812Z to 2026-12-19T00:22:18.249Z, HTTP 200, SHA-256 79b67c8268e4e29e4654aa29111fcc264905a489ae38ce1972aeb8f62f9a9f7d
+Page 2: 2026-12-19T00:22:18.253Z to 2026-12-19T00:22:18.622Z, HTTP 200, SHA-256 d71d2b542863cf2ed615163b5626145263c4964209e1afab30fa5d785ebd4e16
+Page 3: 2026-12-19T00:22:18.628Z to 2026-12-19T00:22:19.096Z, HTTP 200, SHA-256 b0605fd2a80c8f664da411938f46a582902d07975e2b0f6bfa3bb0e23dce7071
+Page 4: 2026-12-19T00:22:19.100Z to 2026-12-19T00:22:19.524Z, HTTP 200, SHA-256 1ee52a7761081bd00ece5aa2d0ad7fe7a5f4d24cfa8d03c5a42ed97790417d62
+Page 5: 2026-12-19T00:22:19.528Z to 2026-12-19T00:22:19.887Z, HTTP 200, SHA-256 9dfc1768b3e391dcf77e90ba6a8b5933da84b07260dd0a4ebc61fd94e2ff311f
+Private snapshot SHA-256 (uncompressed): 722181a34faf4405d835ee0970608b4cbb0373bb4c450e16e26c8e431d5a38e5
