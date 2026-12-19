@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 075946901_FOLLOW_ryanfang95_theSYlee_dd34790c7b1a.txt
+Original SHA-256: 76b770bff8d8e7934ba594ee18143b691eb3d4ad32a82a2467dfe859cc5748e1
+Change: FOLLOW @ryanfang95 (ID 1355618043976589312) -> @theSYlee (ID 1360423440)
+Original observation (UTC): 2026-12-19T07:59:46.901Z
+Verified at (UTC): 2026-12-19T08:29:49.644Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T07:59:55.013Z
+Profile response SHA-256: e62fe325c67d25173734690e5315a086e0dd0c0f238389b6e18f24958e4737e5
+Latest visible post (UTC): 2026-11-23T01:30:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4972
+GET https://api.twitter.com/2/users/1355618043976589312/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T08:29:47.460Z to 2026-12-19T08:29:47.824Z, HTTP 200, SHA-256 a6a6a1e5c481fb35d5a0731b932ef72cb594cfa4f36e3b7bc64379957cf4b045
+Page 2: 2026-12-19T08:29:47.828Z to 2026-12-19T08:29:48.213Z, HTTP 200, SHA-256 817cb070a711f316f580a0f3ee09200d245c01f9e9d3649aa4ee7a31751eed0b
+Page 3: 2026-12-19T08:29:48.222Z to 2026-12-19T08:29:48.555Z, HTTP 200, SHA-256 95c15aee8129b615428453482af26b89a9f9a17d2611acda31e720544932433d
+Page 4: 2026-12-19T08:29:48.565Z to 2026-12-19T08:29:49.143Z, HTTP 200, SHA-256 7135b9eeffd91b800c3e147e13b911bf0c2a69a466a57d85fbe255c44fe905a3
+Page 5: 2026-12-19T08:29:49.156Z to 2026-12-19T08:29:49.644Z, HTTP 200, SHA-256 efb29d034213f25b52be53776345738b67d682fd6bb56810a14762f3f94df368
+Private snapshot SHA-256 (uncompressed): ca7ff9ee0787101166b9582ce197a604ef1a707099ff025417dd82afc8dff905
