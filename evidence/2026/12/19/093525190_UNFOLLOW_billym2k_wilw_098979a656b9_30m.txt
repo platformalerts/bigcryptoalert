@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 093525190_UNFOLLOW_billym2k_wilw_098979a656b9.txt
+Original SHA-256: 7cf139e21e4acce5e599fd60c86c7f1ea3a0a9645677e92a7e06ac6fec80f3c4
+Change: UNFOLLOW @billym2k (ID 30699048) -> @wilw (ID 1183041)
+Original observation (UTC): 2026-12-19T09:35:25.190Z
+Verified at (UTC): 2026-12-19T10:05:26.163Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T09:35:41.311Z
+Profile response SHA-256: f1980d8355ca1f91c89cc6efd5972af45e85f89f1cab44b7a60268f5637e2bb2
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T10:05:25.861Z to 2026-12-19T10:05:26.163Z, HTTP 200, SHA-256 7a3359b02546592c17a473ff0b908751b2b719cf29a6b658d9a64b7ffcc2f615
+Private snapshot SHA-256 (uncompressed): 16c56ccaa4d2dc3cc9c52b9ca0174630e5670a272df662f69e0d90096cb37873
