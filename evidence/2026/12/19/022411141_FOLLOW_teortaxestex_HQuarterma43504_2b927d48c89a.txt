@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 022411141_FOLLOW_teortaxestex_HQuarterma43504_2b927d48c89a
+Change: FOLLOW (inferred from account IDs)
+Source: @teortaxestex (ID 192201556) https://x.com/teortaxestex
+Target: @HQuarterma43504 (ID 2015858283752652800) https://x.com/HQuarterma43504
+X account fields (JSON extract): {"id":"2015858283752652800","name":"AWACS Sky Keeper","username":"HQuarterma43504"}
+Observed at (UTC): 2026-12-19T02:24:11.141Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3533
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-18T13:34:32.249Z to 2026-12-18T13:34:32.642Z, HTTP 200, SHA-256 2970cebdcc2b4420e2674b80a024fa7d65cb4a93064cbe44c17ae19b021db007
+Page 2: 2026-12-18T13:34:32.648Z to 2026-12-18T13:34:33.074Z, HTTP 200, SHA-256 01b5f8d72fd8ca8af928176771bcc272d0d2c04acd91496cfa928de79bab4393
+Page 3: 2026-12-18T13:34:33.089Z to 2026-12-18T13:34:33.486Z, HTTP 200, SHA-256 59fc49f1d5e70f408cdd0120cd40a10f0a15da222ffc758e1f395f386ae1d570
+Page 4: 2026-12-18T13:34:33.498Z to 2026-12-18T13:34:33.803Z, HTTP 200, SHA-256 e6b07bde8cf9140fcab7cf131a4575b12fb0cbf0e0ecf69aa9558c4c4c2dc6ba
+Private snapshot SHA-256 (uncompressed): e0902d8a9cad6d8b8b8cced57f1e143467a62546d8f526231d7156cbc819ea61
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3536
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-19T02:24:09.114Z to 2026-12-19T02:24:09.601Z, HTTP 200, SHA-256 d87aab1133bb53b7b12e3991dd963a2acc5d94f56d40fa7204b7ab7d6f5ffb17
+Page 2: 2026-12-19T02:24:09.608Z to 2026-12-19T02:24:09.989Z, HTTP 200, SHA-256 ff2c07abd76115fb45c9d3cc751332cd9d2d2224ec23c283e7d499518a747a6b
+Page 3: 2026-12-19T02:24:09.996Z to 2026-12-19T02:24:10.337Z, HTTP 200, SHA-256 b5018985f2bfce7b15075d6c2fde77eb5420b6f2ba0368d2f25432eb01b7bdc9
+Page 4: 2026-12-19T02:24:10.349Z to 2026-12-19T02:24:11.141Z, HTTP 200, SHA-256 d817abca1468e58d2a475913b149a0779712524baec842c90c49ff3f022c4e53
+Private snapshot SHA-256 (uncompressed): ed48b87d688e2104a17033568f63ddecf354a93226d7757f8ac1826051897357
