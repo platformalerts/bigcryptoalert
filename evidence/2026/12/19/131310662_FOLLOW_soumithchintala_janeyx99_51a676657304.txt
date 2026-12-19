@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 131310662_FOLLOW_soumithchintala_janeyx99_51a676657304
+Change: FOLLOW (inferred from account IDs)
+Source: @soumithchintala (ID 70831441) https://x.com/soumithchintala
+Target: @janeyx99 (ID 1600887373205835778) https://x.com/janeyx99
+X account fields (JSON extract): {"id":"1600887373205835778","name":"Jane Xu","username":"janeyx99"}
+Observed at (UTC): 2026-12-19T13:13:10.662Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1410
+GET https://api.twitter.com/2/users/70831441/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T03:27:07.242Z to 2026-12-19T03:27:07.733Z, HTTP 200, SHA-256 4ab55bcbe3242d5fa611ffc1b7d61c0136141c97ba00a0c89de43b1fe2e36b71
+Page 2: 2026-12-19T03:27:07.739Z to 2026-12-19T03:27:08.010Z, HTTP 200, SHA-256 77411e9a52e3be8bddcc79c7d2dbb75f37a322c6d333d72b110625fc0868f1fc
+Private snapshot SHA-256 (uncompressed): 3755a3fc1a4552bb25d979e7e7cff50f122823d6470a252546b2fed00cd9ce89
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1410
+GET https://api.twitter.com/2/users/70831441/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T13:13:09.973Z to 2026-12-19T13:13:10.373Z, HTTP 200, SHA-256 b1f212c3d58da2a4b5f6286369f7173d6e263c1bfb6541dbf32ee1d1732ddf8b
+Page 2: 2026-12-19T13:13:10.377Z to 2026-12-19T13:13:10.662Z, HTTP 200, SHA-256 7bc36b6ecf256c8aeec3ddcbeddddf6e51248ef80bb0b55c6d10184dd84cfcc0
+Private snapshot SHA-256 (uncompressed): 2babebc3c7532b25652f7b145e781b992303c5170be3fc2cd5cccbe54af25772
