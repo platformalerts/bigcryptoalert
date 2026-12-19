@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210433098_UNFOLLOW_magiceden_TheCryptoKing_T_8e9d0b5a559c.txt
+Original SHA-256: 7a778b1174b5ece686ad520950edefbbb4617c443015a2f9a74bed90a5d02d86
+Change: UNFOLLOW @magiceden (ID 1433121559057559555) -> @TheCryptoKing_T (ID 1883042393114525696)
+Original observation (UTC): 2026-12-19T21:04:33.098Z
+Verified at (UTC): 2026-12-19T21:34:34.838Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-19T21:04:38.043Z
+Profile response SHA-256: 6fd6c1a1f6c790f3f46f616033c07e15aef4b18fcb06fc2555955eb221315f3c
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3343
+GET https://api.twitter.com/2/users/1433121559057559555/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-19T21:34:33.356Z to 2026-12-19T21:34:33.780Z, HTTP 200, SHA-256 51cecbad4bd3aee622b3fbf76b39c5a3a218878866ac2fa33daf388f8e0c320b
+Page 2: 2026-12-19T21:34:33.785Z to 2026-12-19T21:34:34.139Z, HTTP 200, SHA-256 91a84164af26194e6d06fa248d389b51a855904b7916073da1bc5a62c9dac51e
+Page 3: 2026-12-19T21:34:34.145Z to 2026-12-19T21:34:34.550Z, HTTP 200, SHA-256 429885ba6c5d7396a7841a10091ddb80db329d6f41bd51298a5d614b033b2897
+Page 4: 2026-12-19T21:34:34.563Z to 2026-12-19T21:34:34.838Z, HTTP 200, SHA-256 64dc2245a19727db073e68136e03f791f990a0835a89e7393067b8ab61dccfa9
+Private snapshot SHA-256 (uncompressed): b27bb4f6f2d679064f83e4984640852bec80bf7831f353495850fb5f324e82fd
