@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 032914632_FOLLOW_joshwoodward_ryan_brownhill_30469646f4df
+Change: FOLLOW (inferred from account IDs)
+Source: @joshwoodward (ID 206546319) https://x.com/joshwoodward
+Target: @ryan_brownhill (ID 469309010) https://x.com/ryan_brownhill
+X account fields (JSON extract): {"id":"469309010","name":"ryan brownhill","username":"ryan_brownhill"}
+Observed at (UTC): 2026-12-19T03:29:14.632Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 796
+GET https://api.twitter.com/2/users/206546319/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-18T22:36:18.727Z to 2026-12-18T22:36:19.189Z, HTTP 200, SHA-256 25deba82b68a91464b6cba217622d20517d6ca7f0535e37e1185eeae03a8dda6
+Private snapshot SHA-256 (uncompressed): 0a5e097718359f92018928d2cce4546d9312c0dab40fd985042a0254d69eab0f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 797
+GET https://api.twitter.com/2/users/206546319/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T03:29:14.153Z to 2026-12-19T03:29:14.632Z, HTTP 200, SHA-256 3f22b2132f9e4dd00a8408b4e5fc68679d632c335914571e45dfc2c710ea9d5e
+Private snapshot SHA-256 (uncompressed): bc0f7c1e1682eeca07c70259460b462531042d42dcaff9c2d03eef2e9f0510d9
