@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231611137_FOLLOW_synapseprotocol_realpeterjm_134c37056407.txt
+Original SHA-256: da35ffb118f580183ba7f2213f00c8f9a13369afc801fde4af9812c57cbce21a
+Change: FOLLOW @synapseprotocol (ID 1363885953929142278) -> @realpeterjm (ID 986154471192453120)
+Original observation (UTC): 2026-12-19T23:16:11.137Z
+Verified at (UTC): 2026-12-19T23:46:13.141Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-19T23:16:13.032Z
+Profile response SHA-256: b766baea82fb691745d0fc48b257aabf322099b8e2d79bacb6bf0352eadc4021
+Latest visible post (UTC): 2026-12-19T18:20:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 285
+GET https://api.twitter.com/2/users/1363885953929142278/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T23:46:12.865Z to 2026-12-19T23:46:13.141Z, HTTP 200, SHA-256 d3fcff830d3243dc4e15bbf5194233830a4ba8361c69039468b8ab1017d06c80
+Private snapshot SHA-256 (uncompressed): f087dfbbecb8d0c23e5fdf06c141ef06b06bfc599322bc6e3bd2b0847a033b3d
