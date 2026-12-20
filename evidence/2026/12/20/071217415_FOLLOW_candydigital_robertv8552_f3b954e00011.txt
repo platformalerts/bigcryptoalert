@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 071217415_FOLLOW_candydigital_robertv8552_f3b954e00011
+Change: FOLLOW (inferred from account IDs)
+Source: @candydigital (ID 3752066973) https://x.com/candydigital
+Target: @robertv8552 (ID 1452855712070111235) https://x.com/robertv8552
+X account fields (JSON extract): {"id":"1452855712070111235","name":"Robert V","username":"robertv8552"}
+Observed at (UTC): 2026-12-20T07:12:17.415Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1043
+GET https://api.twitter.com/2/users/3752066973/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T18:11:22.386Z to 2026-12-19T18:11:22.776Z, HTTP 200, SHA-256 3406a6f380b74cfacc576c456150263c0e4c33697572c056630a6ae0f91769a6
+Page 2: 2026-12-19T18:11:22.778Z to 2026-12-19T18:11:23.002Z, HTTP 200, SHA-256 072aec0f06916688d5ce3c458c15c5b2dc176e16721736700cf68c97fd8bb859
+Private snapshot SHA-256 (uncompressed): da52a5417a00bd80bcbefe7c81ef9732ba4d9205a70e01c4bb47eeb4678483fb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1044
+GET https://api.twitter.com/2/users/3752066973/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T07:12:16.699Z to 2026-12-20T07:12:17.157Z, HTTP 200, SHA-256 7689c431c6eb02bc09188e745acfb3d4821a474c0120fa4fd24820618196c7a6
+Page 2: 2026-12-20T07:12:17.163Z to 2026-12-20T07:12:17.415Z, HTTP 200, SHA-256 168277490e865009b7557c95adac9e9d4325f22c0f1593c4893a2f5631e0bf50
+Private snapshot SHA-256 (uncompressed): 1902e783de524a3432f45e03c93e57859c92b31bc24efc8fd6a8a32ae5a24ec9
