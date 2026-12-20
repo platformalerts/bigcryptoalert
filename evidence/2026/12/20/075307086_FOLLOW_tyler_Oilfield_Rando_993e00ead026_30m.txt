@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 075307086_FOLLOW_tyler_Oilfield_Rando_993e00ead026.txt
+Original SHA-256: e23f91819b1b8b0fca5655bb38d595ce35a819cf1eb58ac2169d0e7dd0abcd99
+Change: FOLLOW @tyler (ID 24222556) -> @Oilfield_Rando (ID 1213227521392558080)
+Original observation (UTC): 2026-12-20T07:53:07.086Z
+Verified at (UTC): 2026-12-20T08:23:10.539Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T07:53:14.489Z
+Profile response SHA-256: 417909c98af0c1b6ffbd06097207f83e2ec70bc6d9c9d27625ed7d06767d3e5a
+Latest visible post (UTC): 2026-12-20T02:37:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3662
+GET https://api.twitter.com/2/users/24222556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T08:23:08.856Z to 2026-12-20T08:23:09.325Z, HTTP 200, SHA-256 037fdbbbc30c5a68d7856edb51c56f36a9e0bd471f4b71f923098e7b2b0133cc
+Page 2: 2026-12-20T08:23:09.328Z to 2026-12-20T08:23:09.763Z, HTTP 200, SHA-256 1854321be8f38e7cf1faf5eb86d8f244d4bd1edfaeeb0147cab2b5df403f98f3
+Page 3: 2026-12-20T08:23:09.772Z to 2026-12-20T08:23:10.211Z, HTTP 200, SHA-256 f9203fabed12bb866c42bb6169d971bbe449516e991833189b9db500b33f2ce4
+Page 4: 2026-12-20T08:23:10.218Z to 2026-12-20T08:23:10.539Z, HTTP 200, SHA-256 633dc3d65a9f37c8026f0180e19ecbb159db754c3359a699bf747b7c73c59cff
+Private snapshot SHA-256 (uncompressed): 104954096da2355cfaba7ceef119d8a6c8506e8964b5b0dc59b6e3513fad07b5
