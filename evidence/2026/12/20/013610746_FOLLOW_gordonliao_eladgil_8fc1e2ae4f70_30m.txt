@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 013610746_FOLLOW_gordonliao_eladgil_8fc1e2ae4f70.txt
+Original SHA-256: 4b42ee09d9e4fc264f59661baaf6b4284fa8573e4a403a14407cd9916a908918
+Change: FOLLOW @gordonliao (ID 43579221) -> @eladgil (ID 6535212)
+Original observation (UTC): 2026-12-20T01:36:10.746Z
+Verified at (UTC): 2026-12-20T02:06:19.528Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T01:36:15.805Z
+Profile response SHA-256: 0b4e148b6394a310d341bb233592e656db0ed6eedc9779d72b4b021656d08f32
+Latest visible post (UTC): 2026-12-19T18:10:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1124
+GET https://api.twitter.com/2/users/43579221/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T02:06:18.855Z to 2026-12-20T02:06:19.277Z, HTTP 200, SHA-256 57f0578abaa10e0b51675417cab7624cb960c2b31eb1e84aca95921959d6d5f7
+Page 2: 2026-12-20T02:06:19.281Z to 2026-12-20T02:06:19.528Z, HTTP 200, SHA-256 579aa396a56460b4036316538bc5897113a5cb9ac35df903307809f57609a6a8
+Private snapshot SHA-256 (uncompressed): bded61399ac19ed0dbf3033d7812c424485f39ecc7abc348316e77b2d7fccae4
