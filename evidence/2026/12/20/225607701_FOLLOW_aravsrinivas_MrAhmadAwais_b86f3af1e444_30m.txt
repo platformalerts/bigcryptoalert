@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 225607701_FOLLOW_aravsrinivas_MrAhmadAwais_b86f3af1e444.txt
+Original SHA-256: cfde1568763f335d9b067f2bba850788b668e743d12c9407fe81edb50ddcb8b1
+Change: FOLLOW @aravsrinivas (ID 759894532649545732) -> @MrAhmadAwais (ID 216727067)
+Original observation (UTC): 2026-12-20T22:56:07.701Z
+Verified at (UTC): 2026-12-20T23:26:08.445Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T22:56:10.054Z
+Profile response SHA-256: 6fa32a9088a818e032228a761142c7e1d794e800070bad64aca738200a686101
+Latest visible post (UTC): 2026-12-20T04:17:55Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1678
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T23:26:07.797Z to 2026-12-20T23:26:08.128Z, HTTP 200, SHA-256 49a6b6543ef696efd4d8ff235e5c4949ca583949887748ab44e5715c32d302bf
+Page 2: 2026-12-20T23:26:08.131Z to 2026-12-20T23:26:08.445Z, HTTP 200, SHA-256 eaef74039dfbc35e621e2a99099c1c29468001d2a53d73b56f3eeeecd0cb16a7
+Private snapshot SHA-256 (uncompressed): b6560d3f6fe974d6f55372adb4ca343daa8006bc1621abc92e48295dc12c846e
