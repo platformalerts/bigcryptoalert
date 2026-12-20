@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 170309435_UNFOLLOW_litecoin_PepecoinNetwork_46f7065150af
+Change: UNFOLLOW (inferred from account IDs)
+Source: @litecoin (ID 385562752) https://x.com/litecoin
+Target: @PepecoinNetwork (ID 1745200474360340480) https://x.com/PepecoinNetwork
+X account fields (JSON extract): {"id":"1745200474360340480","name":"Pepecoin","username":"PepecoinNetwork"}
+Observed at (UTC): 2026-12-20T17:03:09.435Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1078
+GET https://api.twitter.com/2/users/385562752/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T14:45:04.503Z to 2026-12-19T14:45:05.080Z, HTTP 200, SHA-256 f346fa7b275d588626634119eae8f5307fa1b866737b7357991755c3587c2e6a
+Page 2: 2026-12-19T14:45:05.088Z to 2026-12-19T14:45:05.332Z, HTTP 200, SHA-256 b4b0d144ec3399bb5fbc3b4c422d145b32cdde9776ac3d79adba67aa8cd48e48
+Private snapshot SHA-256 (uncompressed): e4e6b0177f63a5bbab1fec2834adfb77f53897dcc5872955bc203da52125229e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1077
+GET https://api.twitter.com/2/users/385562752/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T17:03:08.632Z to 2026-12-20T17:03:09.174Z, HTTP 200, SHA-256 f11f5f06213fbedc53235ea54c3bdf68b4c41a57f812d1f403bcc23e3f9960be
+Page 2: 2026-12-20T17:03:09.177Z to 2026-12-20T17:03:09.435Z, HTTP 200, SHA-256 941148efe72a28cc363e513d8b25590bc1654af9947f647639830f2dee17d679
+Private snapshot SHA-256 (uncompressed): 7bcaf9bf5df5f8c2d1d742411ed5ba97b026bd58a463685cc7917912c88676b2
