@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 185220742_FOLLOW_coinmarketcap_wesarn_real_04924c3a48f9
+Change: FOLLOW (inferred from account IDs)
+Source: @coinmarketcap (ID 2260491445) https://x.com/coinmarketcap
+Target: @wesarn_real (ID 1881875202021191680) https://x.com/wesarn_real
+X account fields (JSON extract): {"id":"1881875202021191680","name":"W Eric Saraniecki","username":"wesarn_real"}
+Observed at (UTC): 2026-12-20T18:52:20.742Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 603
+GET https://api.twitter.com/2/users/2260491445/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T16:26:05.953Z to 2026-12-20T16:26:06.276Z, HTTP 200, SHA-256 2f097513510fd8c3b300a1214307493285424be1564939ace56f4438b5e4c027
+Private snapshot SHA-256 (uncompressed): f479fa375e8536ef57486dcbc94a3e8953380835a1b78aa00e5eeaca27248439
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 604
+GET https://api.twitter.com/2/users/2260491445/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T18:52:20.374Z to 2026-12-20T18:52:20.742Z, HTTP 200, SHA-256 2e550135e43bbff142e04d7b1144ebcb09f6f277685ea88b6339da8ab6db07da
+Private snapshot SHA-256 (uncompressed): 0522735e7210dd97b58623a2359231f3d5e203bfb186efc832ad97706a6ad39d
