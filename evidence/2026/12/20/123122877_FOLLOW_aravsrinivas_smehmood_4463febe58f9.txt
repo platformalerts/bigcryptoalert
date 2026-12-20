@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 123122877_FOLLOW_aravsrinivas_smehmood_4463febe58f9
+Change: FOLLOW (inferred from account IDs)
+Source: @aravsrinivas (ID 759894532649545732) https://x.com/aravsrinivas
+Target: @smehmood (ID 25957130) https://x.com/smehmood
+X account fields (JSON extract): {"id":"25957130","name":"Sajid Mehmood","username":"smehmood"}
+Observed at (UTC): 2026-12-20T12:31:22.877Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1675
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T19:17:07.390Z to 2026-12-19T19:17:07.859Z, HTTP 200, SHA-256 52e1589a55417a699778be8f6e0cf78777aad3358cf2cd86088638a5f4365a9d
+Page 2: 2026-12-19T19:17:07.861Z to 2026-12-19T19:17:08.213Z, HTTP 200, SHA-256 4849c0d6bdb4589740a37b5918a4a5b97c8afd00279fb19b0b77ff7daff026a8
+Private snapshot SHA-256 (uncompressed): 7058341930de3f2646121296b070fd2d1eb947d07b45ca9e86f46f8b9eae6924
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1677
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T12:31:22.039Z to 2026-12-20T12:31:22.561Z, HTTP 200, SHA-256 a1015bff2a97b73f30fe5942364dd99665c49affd5ce1c0db693b5655c9c9abd
+Page 2: 2026-12-20T12:31:22.566Z to 2026-12-20T12:31:22.877Z, HTTP 200, SHA-256 381b837aaa5d9d6d74ee00d18036dfd376fc107c587debf885e6473dbe7c30e2
+Private snapshot SHA-256 (uncompressed): 5c0f4d8930ef473a7c8377965ae12d59ce3982ca41ae3d8d9d1df32434d1744b
