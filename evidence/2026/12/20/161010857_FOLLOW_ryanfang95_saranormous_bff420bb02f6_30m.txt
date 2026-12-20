@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 161010857_FOLLOW_ryanfang95_saranormous_bff420bb02f6.txt
+Original SHA-256: 653973794e53a5e79dd4cc56484d160f5952330e821fc1f179f8618aa2e4f11a
+Change: FOLLOW @ryanfang95 (ID 1355618043976589312) -> @saranormous (ID 339261041)
+Original observation (UTC): 2026-12-20T16:10:10.857Z
+Verified at (UTC): 2026-12-20T16:40:23.020Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T16:10:16.715Z
+Profile response SHA-256: b80897445162656cf034c0c3634d8d9f66b02f393bed8396d97ea7c2399a9af8
+Latest visible post (UTC): 2026-12-20T14:52:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4971
+GET https://api.twitter.com/2/users/1355618043976589312/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T16:40:20.853Z to 2026-12-20T16:40:21.250Z, HTTP 200, SHA-256 05907cc4f0ffa611408f530595f09fe7040561811efb41aecbaf83569a025e59
+Page 2: 2026-12-20T16:40:21.254Z to 2026-12-20T16:40:21.655Z, HTTP 200, SHA-256 9ce29c9f4ece425192a385739307306f030568853159813461d78104e728a0c2
+Page 3: 2026-12-20T16:40:21.661Z to 2026-12-20T16:40:22.168Z, HTTP 200, SHA-256 8265cc9789f83e0b23d67f3d2e5d30ab665b03a25fa01d4ac7aac2d1522efc30
+Page 4: 2026-12-20T16:40:22.179Z to 2026-12-20T16:40:22.585Z, HTTP 200, SHA-256 85e7b3f2d9f0cefac2e5614934a3754220edfceeeefea47f8ca5b1257e866ac2
+Page 5: 2026-12-20T16:40:22.599Z to 2026-12-20T16:40:23.020Z, HTTP 200, SHA-256 4ffe13b477feef432a5c9a51b130c438457d2fa02937abc3ae5757ab2ed59ead
+Private snapshot SHA-256 (uncompressed): e727afb619466dccfe10b6130a31a76a2e353938cc8e471355c29f86f845c50f
