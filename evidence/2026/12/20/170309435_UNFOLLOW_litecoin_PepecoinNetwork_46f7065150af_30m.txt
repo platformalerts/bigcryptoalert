@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 170309435_UNFOLLOW_litecoin_PepecoinNetwork_46f7065150af.txt
+Original SHA-256: 958a607e1ce3c13bba550a97bb893b1a867384bcb5f742e0e53ced9e4e0a7d11
+Change: UNFOLLOW @litecoin (ID 385562752) -> @PepecoinNetwork (ID 1745200474360340480)
+Original observation (UTC): 2026-12-20T17:03:09.435Z
+Verified at (UTC): 2026-12-20T17:33:17.544Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-20T17:03:15.169Z
+Profile response SHA-256: b26d466d0be0daaca6a174837fbe0b9fa03d121d02ebd7336abdd1db64c7e548
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1077
+GET https://api.twitter.com/2/users/385562752/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T17:33:16.851Z to 2026-12-20T17:33:17.309Z, HTTP 200, SHA-256 f11f5f06213fbedc53235ea54c3bdf68b4c41a57f812d1f403bcc23e3f9960be
+Page 2: 2026-12-20T17:33:17.312Z to 2026-12-20T17:33:17.544Z, HTTP 200, SHA-256 941148efe72a28cc363e513d8b25590bc1654af9947f647639830f2dee17d679
+Private snapshot SHA-256 (uncompressed): e7de8021499031d719cd11de4b39249ad06bc881f6a50a0e91644b21cc5c1ae2
