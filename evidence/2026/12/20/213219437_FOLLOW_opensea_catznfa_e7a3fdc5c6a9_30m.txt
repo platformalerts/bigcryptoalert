@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 213219437_FOLLOW_opensea_catznfa_e7a3fdc5c6a9.txt
+Original SHA-256: fde0994029fcd2f733ce4b59398bb42a97f06084f7f38d7d9f54efce9234b05f
+Change: FOLLOW @opensea (ID 946213559213555712) -> @catznfa (ID 1953094312365039616)
+Original observation (UTC): 2026-12-20T21:32:19.437Z
+Verified at (UTC): 2026-12-20T22:02:21.639Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T21:32:23.135Z
+Profile response SHA-256: 24441c4649001b154e03fe893f05081d8a03372f8db631527fe86d6e51df90cf
+Latest visible post (UTC): 2026-12-20T16:32:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3992
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T22:02:19.867Z to 2026-12-20T22:02:20.248Z, HTTP 200, SHA-256 56fecffdd7303147509990cbd209820bcffe9913e1966dc19257688aee1d97e5
+Page 2: 2026-12-20T22:02:20.251Z to 2026-12-20T22:02:20.628Z, HTTP 200, SHA-256 0ec8fb428e80ab495c6feb116f3b0130165bdd941df22c9f4f937586a40267ac
+Page 3: 2026-12-20T22:02:20.637Z to 2026-12-20T22:02:21.171Z, HTTP 200, SHA-256 df8b867603e5fd6b05721bdd6de7ea8b393dd4fbf692aeca12d18a438f82a061
+Page 4: 2026-12-20T22:02:21.175Z to 2026-12-20T22:02:21.639Z, HTTP 200, SHA-256 2f22838685ab987487e4506902b17f94abc469c6eb130abb868758209d4e6ba3
+Private snapshot SHA-256 (uncompressed): 90e240bb55cce6e8b7cc83c52701581379a2cd19d10e676662b1d81d0b5b03f0
