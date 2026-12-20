@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 071217415_FOLLOW_candydigital_robertv8552_f3b954e00011.txt
+Original SHA-256: a5cf1bda1955316108613fa0b46bbf840748a9e888ca6e04d73294ee7944fae9
+Change: FOLLOW @candydigital (ID 3752066973) -> @robertv8552 (ID 1452855712070111235)
+Original observation (UTC): 2026-12-20T07:12:17.415Z
+Verified at (UTC): 2026-12-20T07:42:24.512Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T07:12:19.147Z
+Profile response SHA-256: ebe0ac42cf5f6d38a0de50e7317d035e6ec614eb49248aa72c625e18e80585c3
+Latest visible post (UTC): 2026-12-19T21:59:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1044
+GET https://api.twitter.com/2/users/3752066973/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T07:42:23.858Z to 2026-12-20T07:42:24.265Z, HTTP 200, SHA-256 7689c431c6eb02bc09188e745acfb3d4821a474c0120fa4fd24820618196c7a6
+Page 2: 2026-12-20T07:42:24.269Z to 2026-12-20T07:42:24.512Z, HTTP 200, SHA-256 168277490e865009b7557c95adac9e9d4325f22c0f1593c4893a2f5631e0bf50
+Private snapshot SHA-256 (uncompressed): ffaf02b52da57a7815c28d7c7df2dfd4d286cebe475aa5263e21da70cdae27ac
