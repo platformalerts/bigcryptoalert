@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 105412376_FOLLOW_soumithchintala_martin_ma_007_a75102277e42.txt
+Original SHA-256: ab96d71a1b44dd335b8bc4ccf5459c4a4acbd59f7b69dbc0e7391007d66f4714
+Change: FOLLOW @soumithchintala (ID 70831441) -> @martin_ma_007 (ID 1375353157744615431)
+Original observation (UTC): 2026-12-20T10:54:12.376Z
+Verified at (UTC): 2026-12-20T11:24:15.628Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T10:54:20.359Z
+Profile response SHA-256: c1283c8fae6edec62282999aaa80750abe6ac1753cc42a122462be10f5e7229d
+Latest visible post (UTC): 2026-12-17T23:26:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1412
+GET https://api.twitter.com/2/users/70831441/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T11:24:14.857Z to 2026-12-20T11:24:15.280Z, HTTP 200, SHA-256 5c1763f76d1b12fb5a3034d36c2940e459ed51238184a369fe6e16a61c749f6b
+Page 2: 2026-12-20T11:24:15.286Z to 2026-12-20T11:24:15.628Z, HTTP 200, SHA-256 f2d99184d2c2b08349bedae73540860b1d05064ed74637d007570116fde7cb08
+Private snapshot SHA-256 (uncompressed): 2d4f59f2cc33c0177aaba35c06cb95626b160738ee67bac93fd5fc6c136c446f
