@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 134525292_FOLLOW_cdixon_Sam_McCandlish_643d4eb4b49c.txt
+Original SHA-256: a37dfb6ed0408e239253d91878d87afbfbeab87c2664805c6f72673a3cf091aa
+Change: FOLLOW @cdixon (ID 2529971) -> @Sam_McCandlish (ID 2118413905093607424)
+Original observation (UTC): 2026-12-20T13:45:25.292Z
+Verified at (UTC): 2026-12-20T14:15:30.910Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T13:45:26.724Z
+Profile response SHA-256: d64b7d5475b7f2c94a01d679de508b093c669d2f5503c1110753d9c82b380d2a
+Latest visible post (UTC): 2026-12-20T03:34:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4780
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T14:15:28.855Z to 2026-12-20T14:15:29.207Z, HTTP 200, SHA-256 ac8114721b8e5a652e82f1fbfa14e8d84382c837a4ec2a4a336b8899470713f0
+Page 2: 2026-12-20T14:15:29.210Z to 2026-12-20T14:15:29.788Z, HTTP 200, SHA-256 e68ac1161ec0353d78d1977e9d7bd18660e2653ae12e4584d47bedf1ac4d1039
+Page 3: 2026-12-20T14:15:29.791Z to 2026-12-20T14:15:30.113Z, HTTP 200, SHA-256 086008ccd8da125c0edd5805e7ec2ab162f244c4e1c77996cbab0e1453f69ef4
+Page 4: 2026-12-20T14:15:30.120Z to 2026-12-20T14:15:30.552Z, HTTP 200, SHA-256 25fc68083f501132846661843425197e038b257fd0bcddf035683861c9ec82b3
+Page 5: 2026-12-20T14:15:30.557Z to 2026-12-20T14:15:30.910Z, HTTP 200, SHA-256 5a1a54c66440a7933e22dcaa6e7ec6a789030eed9e8426c45be673e362a61522
+Private snapshot SHA-256 (uncompressed): b0348a811dc707c30be6e8feb581961ea1936e0014d87f06355c7b3ffb22207b
