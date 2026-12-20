@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 130617956_FOLLOW_synapseprotocol__WOOFi_8e6ec205ccd7.txt
+Original SHA-256: 3308d83453627ec4488aa375d5a648c83952c83565dc0abcc091a0d208216a4e
+Change: FOLLOW @synapseprotocol (ID 1363885953929142278) -> @_WOOFi (ID 1633752530734706693)
+Original observation (UTC): 2026-12-20T13:06:17.956Z
+Verified at (UTC): 2026-12-20T13:36:26.564Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T13:06:28.756Z
+Profile response SHA-256: cfb114496d1be222dc6ae26d205f72c72f88e3ac070db6a4d9399fa6c70f602a
+Latest visible post (UTC): 2026-12-19T10:33:35Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 287
+GET https://api.twitter.com/2/users/1363885953929142278/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T13:36:26.282Z to 2026-12-20T13:36:26.564Z, HTTP 200, SHA-256 4aa0aa8aa19f852b06e54aef3e1932f5cf581f5f128f77004bb6ce25da31543a
+Private snapshot SHA-256 (uncompressed): da0bd2f82dce0e51c73bdd0f8466d169729658fdf02e6eb26aeddf4ad8269803
