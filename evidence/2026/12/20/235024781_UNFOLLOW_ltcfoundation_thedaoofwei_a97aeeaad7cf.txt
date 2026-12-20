@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 235024781_UNFOLLOW_ltcfoundation_thedaoofwei_a97aeeaad7cf
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ltcfoundation (ID 1656328279) https://x.com/ltcfoundation
+Target: @thedaoofwei (ID 1252124760760152064) https://x.com/thedaoofwei
+X account fields (JSON extract): {"id":"1252124760760152064","name":"Wei","username":"thedaoofwei"}
+Observed at (UTC): 2026-12-20T23:50:24.781Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 372
+GET https://api.twitter.com/2/users/1656328279/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T21:10:10.569Z to 2026-12-20T21:10:10.892Z, HTTP 200, SHA-256 451573508cf26b50378d9c7c640c9693894b9b7f97c0dcd250f872f4de4a5077
+Private snapshot SHA-256 (uncompressed): 370e1284b9b239654d33e59bcbf89aa2788a900b663b9580f947baa8a147abda
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 371
+GET https://api.twitter.com/2/users/1656328279/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T23:50:24.521Z to 2026-12-20T23:50:24.781Z, HTTP 200, SHA-256 6d437f523b730f951fc5444bf3c81fe649dec6c7fefbf1144301286578271d7d
+Private snapshot SHA-256 (uncompressed): 82dbbb3e76a282ef78e761b3a42335b9b361dace41edbdc1bc234124fe342590
