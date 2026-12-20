@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 053521794_FOLLOW_ethereumjoseph_jalilwahdat_359c78eaef1c
+Change: FOLLOW (inferred from account IDs)
+Source: @ethereumjoseph (ID 2362854624) https://x.com/ethereumjoseph
+Target: @jalilwahdat (ID 146433225) https://x.com/jalilwahdat
+X account fields (JSON extract): {"id":"146433225","name":"jalil","username":"jalilwahdat"}
+Observed at (UTC): 2026-12-20T05:35:21.794Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4050
+GET https://api.twitter.com/2/users/2362854624/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-19T18:49:20.787Z to 2026-12-19T18:49:21.148Z, HTTP 200, SHA-256 6069d2911255aa3126ee3e538261d61efdd7691dd8ca9dcdd31b5b3e47e968af
+Page 2: 2026-12-19T18:49:21.154Z to 2026-12-19T18:49:21.607Z, HTTP 200, SHA-256 eac000f941c2889b1a76e6ecb64fdd165a380955e1ce17e76c285d8e8d603c21
+Page 3: 2026-12-19T18:49:21.622Z to 2026-12-19T18:49:22.104Z, HTTP 200, SHA-256 1ba7f30b3f987aab0b6507a3aea05a87ff5f29e1c66d4ba175c9e4895d1bda6a
+Page 4: 2026-12-19T18:49:22.108Z to 2026-12-19T18:49:22.572Z, HTTP 200, SHA-256 ebfdd7708898b383fd4526b4f34072653e15e1c52faa0d908d8f030b43bd7d6f
+Page 5: 2026-12-19T18:49:22.576Z to 2026-12-19T18:49:22.817Z, HTTP 200, SHA-256 6242a581631e42f559f73aaa917d05d1577d85d8bf7ba25c1f0d607c6992e385
+Private snapshot SHA-256 (uncompressed): 672e88e29a2d7aaead99acffb0a894126bedf19190fb84f350aa97c6c616cdad
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4052
+GET https://api.twitter.com/2/users/2362854624/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T05:35:19.989Z to 2026-12-20T05:35:20.365Z, HTTP 200, SHA-256 102939732e6a902aedd93912a13af05d56d37afb2ece1c5da90ca7f366723ff0
+Page 2: 2026-12-20T05:35:20.371Z to 2026-12-20T05:35:20.739Z, HTTP 200, SHA-256 06a9ffe611db0780f23d8d01bf6db0a93f357c77c58278cd80123159c91fc776
+Page 3: 2026-12-20T05:35:20.744Z to 2026-12-20T05:35:21.151Z, HTTP 200, SHA-256 1eabb83051d7e46c08ff625567613fbd46bfcd9f206a1327dbe733adbb8e27d1
+Page 4: 2026-12-20T05:35:21.154Z to 2026-12-20T05:35:21.558Z, HTTP 200, SHA-256 ed39d5a5ff9abad42559e3599dfcf55b3a44860c554f5006e8d852176b64b7b1
+Page 5: 2026-12-20T05:35:21.562Z to 2026-12-20T05:35:21.794Z, HTTP 200, SHA-256 2a10481f4a13495cfbe457ffa3871061e09eab0309ba1e12a0ae5a96bfd4523f
+Private snapshot SHA-256 (uncompressed): 5ddcaedb968671dfe6b9a551df7121f26d31d662d6719394668e821b9e6277ee
