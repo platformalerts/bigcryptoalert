@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 045228828_UNFOLLOW_arjunblj_0xnft_05fd28230456.txt
+Original SHA-256: 5e43e78f2afaa287052d6fc67c63a1df415efb661663173064bf24d0015ff511
+Change: UNFOLLOW @arjunblj (ID 25552514) -> @0xnft (ID 1353537470646931456)
+Original observation (UTC): 2026-12-20T04:52:28.828Z
+Verified at (UTC): 2026-12-20T05:22:38.853Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-20T04:52:40.312Z
+Profile response SHA-256: 04c7522a90fec1b32e2f64d836dc6cb961f39acd36f38c9f8a54690339c58f23
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4330
+GET https://api.twitter.com/2/users/25552514/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T05:22:36.861Z to 2026-12-20T05:22:37.329Z, HTTP 200, SHA-256 7cb70f6ad8a80be95e617f7eeba9abc76eb76e73db65311efeb50bd7f618bb96
+Page 2: 2026-12-20T05:22:37.331Z to 2026-12-20T05:22:37.703Z, HTTP 200, SHA-256 6acfa964dfe1ce31c3f32772b1c6a6640162e9d27c97c0455853917963d63da3
+Page 3: 2026-12-20T05:22:37.710Z to 2026-12-20T05:22:38.202Z, HTTP 200, SHA-256 d7aae31b8124f429e5f1f59a1b20d8f6ac3b6a16f8b7699a19bb54daec022cc7
+Page 4: 2026-12-20T05:22:38.205Z to 2026-12-20T05:22:38.589Z, HTTP 200, SHA-256 1c3a078bf7dd958605b3fdbd8e5110bed66a7231f3495ff6fb58300d393da94c
+Page 5: 2026-12-20T05:22:38.597Z to 2026-12-20T05:22:38.853Z, HTTP 200, SHA-256 c4c643fb717efabc4c2e959d3579b65d9f42dbad2c41894888ebe9999f36e8e2
+Private snapshot SHA-256 (uncompressed): bedad7736f48377cc93bd4a51fc643b8881bbe7c36cdfde5da45b8e6f993c68f
