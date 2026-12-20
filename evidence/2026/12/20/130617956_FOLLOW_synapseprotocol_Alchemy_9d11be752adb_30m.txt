@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 130617956_FOLLOW_synapseprotocol_Alchemy_9d11be752adb.txt
+Original SHA-256: 3a37388df83d5dfd900826473fc1c659e37e54fd75bf660334cc66849971effe
+Change: FOLLOW @synapseprotocol (ID 1363885953929142278) -> @Alchemy (ID 953748782394499072)
+Original observation (UTC): 2026-12-20T13:06:17.956Z
+Verified at (UTC): 2026-12-20T13:36:26.564Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T13:06:28.566Z
+Profile response SHA-256: 119acf43f183a2c0da9a68cd3f3ed7e2f8ce9bacc9f580a5a7b75d25f4d87be2
+Latest visible post (UTC): 2026-12-19T19:12:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 287
+GET https://api.twitter.com/2/users/1363885953929142278/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T13:36:26.282Z to 2026-12-20T13:36:26.564Z, HTTP 200, SHA-256 4aa0aa8aa19f852b06e54aef3e1932f5cf581f5f128f77004bb6ce25da31543a
+Private snapshot SHA-256 (uncompressed): da0bd2f82dce0e51c73bdd0f8466d169729658fdf02e6eb26aeddf4ad8269803
