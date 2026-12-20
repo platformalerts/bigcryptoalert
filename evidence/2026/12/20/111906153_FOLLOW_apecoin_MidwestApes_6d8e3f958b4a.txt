@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 111906153_FOLLOW_apecoin_MidwestApes_6d8e3f958b4a
+Change: FOLLOW (inferred from account IDs)
+Source: @apecoin (ID 1489018530511175681) https://x.com/apecoin
+Target: @MidwestApes (ID 2039552473459724289) https://x.com/MidwestApes
+X account fields (JSON extract): {"id":"2039552473459724289","name":"Midwest Apes","username":"MidwestApes"}
+Observed at (UTC): 2026-12-20T11:19:06.153Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 110
+GET https://api.twitter.com/2/users/1489018530511175681/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T11:04:19.707Z to 2026-12-19T11:04:19.964Z, HTTP 200, SHA-256 781b39e76b71fafe070395ec06e856ba257067c1585aeaf43af79dadfbf14ac8
+Private snapshot SHA-256 (uncompressed): f596233c049e7e82d74d14dd79c43609e85c2b67d2c305b1cff3fbc45c2ba347
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 111
+GET https://api.twitter.com/2/users/1489018530511175681/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T11:19:05.808Z to 2026-12-20T11:19:06.153Z, HTTP 200, SHA-256 83dded3c96aec302ca944e8164bb4e39b6474d258644d0ac52be92d7699b6c49
+Private snapshot SHA-256 (uncompressed): b2abc7fcd9bad77f000a9980245a99f57cae96d09993d836213069285eb86b37
