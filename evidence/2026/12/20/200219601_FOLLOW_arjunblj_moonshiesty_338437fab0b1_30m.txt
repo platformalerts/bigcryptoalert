@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200219601_FOLLOW_arjunblj_moonshiesty_338437fab0b1.txt
+Original SHA-256: b32b59fdef6d8cdc0a95aa2fa5081825216a736529b879adf480b11d5d183139
+Change: FOLLOW @arjunblj (ID 25552514) -> @moonshiesty (ID 1579611996676308992)
+Original observation (UTC): 2026-12-20T20:02:19.601Z
+Verified at (UTC): 2026-12-20T20:32:26.821Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T20:02:28.791Z
+Profile response SHA-256: cb48d302a4f07089c23720f73798fc6ba29fbc19e4b3f1f3bd3f26930b4c46b5
+Latest visible post (UTC): 2026-12-20T08:27:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4332
+GET https://api.twitter.com/2/users/25552514/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T20:32:24.852Z to 2026-12-20T20:32:25.251Z, HTTP 200, SHA-256 256456186e69cfd5dae94cde48a723045fe58f8a4211d624b2add1ced7ae4074
+Page 2: 2026-12-20T20:32:25.255Z to 2026-12-20T20:32:25.687Z, HTTP 200, SHA-256 80dc81a63cf1686c35739f0730eee8696044623327db5747ffb9a518026e40cf
+Page 3: 2026-12-20T20:32:25.702Z to 2026-12-20T20:32:26.120Z, HTTP 200, SHA-256 127f65837ec07237db519cad8a42d7cca88c67149ed8b3b29b79715c490b9132
+Page 4: 2026-12-20T20:32:26.130Z to 2026-12-20T20:32:26.534Z, HTTP 200, SHA-256 fae490496ce6d52a801fa43585cc4726452b7e1f83a0197db79bd8f6a40e5d54
+Page 5: 2026-12-20T20:32:26.542Z to 2026-12-20T20:32:26.821Z, HTTP 200, SHA-256 e25d5d4cf4ec478d0efe4853c50e9a3eb8f1d1ed13b3e2f57af4e55fa11f5093
+Private snapshot SHA-256 (uncompressed): b04160939ac9e702e0b94311de0377bbda8e38d7a68aa98b850170d6e78de260
