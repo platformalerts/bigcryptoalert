@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 105412376_FOLLOW_soumithchintala_martin_ma_007_a75102277e42
+Change: FOLLOW (inferred from account IDs)
+Source: @soumithchintala (ID 70831441) https://x.com/soumithchintala
+Target: @martin_ma_007 (ID 1375353157744615431) https://x.com/martin_ma_007
+X account fields (JSON extract): {"id":"1375353157744615431","name":"Martin Ma","username":"martin_ma_007"}
+Observed at (UTC): 2026-12-20T10:54:12.376Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1410
+GET https://api.twitter.com/2/users/70831441/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T14:03:10.953Z to 2026-12-19T14:03:11.317Z, HTTP 200, SHA-256 b1f212c3d58da2a4b5f6286369f7173d6e263c1bfb6541dbf32ee1d1732ddf8b
+Page 2: 2026-12-19T14:03:11.320Z to 2026-12-19T14:03:11.594Z, HTTP 200, SHA-256 7bc36b6ecf256c8aeec3ddcbeddddf6e51248ef80bb0b55c6d10184dd84cfcc0
+Private snapshot SHA-256 (uncompressed): 13af5e357c28d4d4cbecd0baffaa0dd4f0c0e75f37f1ef11f87b04224619978f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1412
+GET https://api.twitter.com/2/users/70831441/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T10:54:11.649Z to 2026-12-20T10:54:12.040Z, HTTP 200, SHA-256 5c1763f76d1b12fb5a3034d36c2940e459ed51238184a369fe6e16a61c749f6b
+Page 2: 2026-12-20T10:54:12.046Z to 2026-12-20T10:54:12.376Z, HTTP 200, SHA-256 f2d99184d2c2b08349bedae73540860b1d05064ed74637d007570116fde7cb08
+Private snapshot SHA-256 (uncompressed): 59ce8e7ce70279a3294ae7e43e2a1afaf7ec1fe19b4f5fcab0726db7822004a5
