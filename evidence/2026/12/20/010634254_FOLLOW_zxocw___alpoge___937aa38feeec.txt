@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 010634254_FOLLOW_zxocw___alpoge___937aa38feeec
+Change: FOLLOW (inferred from account IDs)
+Source: @zxocw (ID 1312083283) https://x.com/zxocw
+Target: @__alpoge__ (ID 1824947668763992064) https://x.com/__alpoge__
+X account fields (JSON extract): {"id":"1824947668763992064","name":"levent","username":"__alpoge__"}
+Observed at (UTC): 2026-12-20T01:06:34.254Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1222
+GET https://api.twitter.com/2/users/1312083283/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-19T01:45:06.059Z to 2026-12-19T01:45:06.429Z, HTTP 200, SHA-256 88caed1bfce8cafa80f05515c852a67840e5083d3f572b6e3063d883701a54f8
+Page 2: 2026-12-19T01:45:06.434Z to 2026-12-19T01:45:06.707Z, HTTP 200, SHA-256 0245caa542c8e4e950f7dfe12dd459e51d62a82127120334a7f248b3ebe44a99
+Private snapshot SHA-256 (uncompressed): 5b9c98c8e44bea93cf86c5027020e66affda671c76b7299e10159355cfe1b0e1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1223
+GET https://api.twitter.com/2/users/1312083283/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T01:06:33.526Z to 2026-12-20T01:06:33.982Z, HTTP 200, SHA-256 ca749854aeb66cd49b3922626afd34a54ea7521c2a858c63e3a9111b6d5de8e3
+Page 2: 2026-12-20T01:06:33.989Z to 2026-12-20T01:06:34.254Z, HTTP 200, SHA-256 69ce4ee8457faa189194e322a879e63e41e94372972c295b2ffc1fc6498d858c
+Private snapshot SHA-256 (uncompressed): eca44bb877a4a3abad3e14fc3770e910fed9970c76cafcd118a4f23fb2df1ce6
