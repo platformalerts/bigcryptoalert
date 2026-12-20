@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 123122877_FOLLOW_aravsrinivas_james406_eb39f11918d0.txt
+Original SHA-256: 20c974c7a6331298a072a0d351f4b07a6af864db0c27b9918a56da97076deef2
+Change: FOLLOW @aravsrinivas (ID 759894532649545732) -> @james406 (ID 29854810)
+Original observation (UTC): 2026-12-20T12:31:22.877Z
+Verified at (UTC): 2026-12-20T13:01:25.540Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T12:31:30.323Z
+Profile response SHA-256: 431673472555007148994126d66c79f41865a87415063caa032ff243d88d618d
+Latest visible post (UTC): 2026-12-20T08:15:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1677
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T13:01:24.775Z to 2026-12-20T13:01:25.194Z, HTTP 200, SHA-256 a1015bff2a97b73f30fe5942364dd99665c49affd5ce1c0db693b5655c9c9abd
+Page 2: 2026-12-20T13:01:25.197Z to 2026-12-20T13:01:25.540Z, HTTP 200, SHA-256 381b837aaa5d9d6d74ee00d18036dfd376fc107c587debf885e6473dbe7c30e2
+Private snapshot SHA-256 (uncompressed): 630de6d6a02c54ff6188e7bff7e89517a3ca58cbcc08ade68d654c0b0e892ab2
