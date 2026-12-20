@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 225607701_FOLLOW_aravsrinivas_MrAhmadAwais_b86f3af1e444
+Change: FOLLOW (inferred from account IDs)
+Source: @aravsrinivas (ID 759894532649545732) https://x.com/aravsrinivas
+Target: @MrAhmadAwais (ID 216727067) https://x.com/MrAhmadAwais
+X account fields (JSON extract): {"id":"216727067","name":"Ahmad Awais","username":"MrAhmadAwais"}
+Observed at (UTC): 2026-12-20T22:56:07.701Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1677
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T16:21:35.998Z to 2026-12-20T16:21:36.437Z, HTTP 200, SHA-256 a1015bff2a97b73f30fe5942364dd99665c49affd5ce1c0db693b5655c9c9abd
+Page 2: 2026-12-20T16:21:36.441Z to 2026-12-20T16:21:36.762Z, HTTP 200, SHA-256 381b837aaa5d9d6d74ee00d18036dfd376fc107c587debf885e6473dbe7c30e2
+Private snapshot SHA-256 (uncompressed): 8e57a002c26d72d0f47309453e048d5f7bdbb746f3816ff8004a8d9d0a4459ac
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1678
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T22:56:06.859Z to 2026-12-20T22:56:07.271Z, HTTP 200, SHA-256 49a6b6543ef696efd4d8ff235e5c4949ca583949887748ab44e5715c32d302bf
+Page 2: 2026-12-20T22:56:07.277Z to 2026-12-20T22:56:07.701Z, HTTP 200, SHA-256 eaef74039dfbc35e621e2a99099c1c29468001d2a53d73b56f3eeeecd0cb16a7
+Private snapshot SHA-256 (uncompressed): d8d928ff799b8e5a2f7d70690c24ae46f0dd522342bf85750e1c487f69734406
