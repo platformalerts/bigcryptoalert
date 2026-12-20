@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185220742_FOLLOW_coinmarketcap_wesarn_real_04924c3a48f9.txt
+Original SHA-256: 5716d0c5cb6670e4de83ca3ffd9ff18065ca46bd229d4a2fcaff086df05fbff6
+Change: FOLLOW @coinmarketcap (ID 2260491445) -> @wesarn_real (ID 1881875202021191680)
+Original observation (UTC): 2026-12-20T18:52:20.742Z
+Verified at (UTC): 2026-12-20T19:22:28.272Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T18:52:29.164Z
+Profile response SHA-256: e5d79863fcc26728e4394e767ec2cbfa95866a76e34f44748580f9a0f9a3e396
+Latest visible post (UTC): 2026-12-20T06:07:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 604
+GET https://api.twitter.com/2/users/2260491445/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T19:22:27.852Z to 2026-12-20T19:22:28.272Z, HTTP 200, SHA-256 2e550135e43bbff142e04d7b1144ebcb09f6f277685ea88b6339da8ab6db07da
+Private snapshot SHA-256 (uncompressed): 221aec21a3fb8072a2d11131a2624d20940bb20b618744049930d4952a9f6c84
