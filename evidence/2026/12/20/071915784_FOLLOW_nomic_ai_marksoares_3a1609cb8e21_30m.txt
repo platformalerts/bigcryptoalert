@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 071915784_FOLLOW_nomic_ai_marksoares_3a1609cb8e21.txt
+Original SHA-256: f7d944e3dbcb9fd346037ac646dcf38f4abd24f72c8fa7e414b3a84166c2c8b6
+Change: FOLLOW @nomic_ai (ID 1518517971190259715) -> @marksoares (ID 1243365604201041920)
+Original observation (UTC): 2026-12-20T07:19:15.784Z
+Verified at (UTC): 2026-12-20T07:49:16.151Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T07:19:25.034Z
+Profile response SHA-256: 9de1bbef3c365b095172403407d41b41c3a895f27e159ca842fefac14feb47b0
+Latest visible post (UTC): 2026-12-20T03:59:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 268
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T07:49:15.860Z to 2026-12-20T07:49:16.151Z, HTTP 200, SHA-256 c97af801bb3a78922ae3ddebe3f0524d7ad34e046041d2d64640e9b4dd461d85
+Private snapshot SHA-256 (uncompressed): 104959f9af4ac74872d48404339fea27d111245ab6f36c670f9438b2f2c741a9
