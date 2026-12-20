@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 111906153_FOLLOW_apecoin_MidwestApes_6d8e3f958b4a.txt
+Original SHA-256: f535be7fbef98fa6e5c52532bde8e99411dac12e94608615e46508b8d061ace0
+Change: FOLLOW @apecoin (ID 1489018530511175681) -> @MidwestApes (ID 2039552473459724289)
+Original observation (UTC): 2026-12-20T11:19:06.153Z
+Verified at (UTC): 2026-12-20T11:49:16.124Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T11:19:11.026Z
+Profile response SHA-256: 8be99ba9981680c2a4db5c915a55fd5828b7fd12968ace493d6de928e1cd1075
+Latest visible post (UTC): 2026-12-18T01:33:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 111
+GET https://api.twitter.com/2/users/1489018530511175681/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T11:49:15.868Z to 2026-12-20T11:49:16.124Z, HTTP 200, SHA-256 83dded3c96aec302ca944e8164bb4e39b6474d258644d0ac52be92d7699b6c49
+Private snapshot SHA-256 (uncompressed): 71333ba45439fa0a957ec4ceae322b4363dab94f0e2de48c8f4b20221d9dddd7
