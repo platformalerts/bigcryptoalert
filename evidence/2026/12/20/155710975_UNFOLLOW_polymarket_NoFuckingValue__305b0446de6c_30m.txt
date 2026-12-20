@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 155710975_UNFOLLOW_polymarket_NoFuckingValue__305b0446de6c.txt
+Original SHA-256: 3f38f10537e1c8ff5f18173c3bc59a447f14307f070acf5261d5d9c9699e213f
+Change: UNFOLLOW @polymarket (ID 1261335549215989760) -> @NoFuckingValue_ (ID 1443576240393183240)
+Original observation (UTC): 2026-12-20T15:57:10.975Z
+Verified at (UTC): 2026-12-20T16:27:23.176Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-20T15:57:19.136Z
+Profile response SHA-256: 076950d09f6b912f0eac55b8034af72e17fd546a377fcfa60a6bba3d9a59f0fc
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5632
+GET https://api.twitter.com/2/users/1261335549215989760/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-20T16:27:20.854Z to 2026-12-20T16:27:21.230Z, HTTP 200, SHA-256 f81f00c8d961e177ce1a0c63a079c55497f6a18f35f9655925677357791844ce
+Page 2: 2026-12-20T16:27:21.234Z to 2026-12-20T16:27:21.634Z, HTTP 200, SHA-256 21fdff64fdf94e6bc659ef8e21886fd34990b89c7eb3214718c843eab5e845c2
+Page 3: 2026-12-20T16:27:21.646Z to 2026-12-20T16:27:22.082Z, HTTP 200, SHA-256 ff6c1b3f997de7ae6be5be81898cdf86c68e1b1be3615e4d71f9f704ff9726ab
+Page 4: 2026-12-20T16:27:22.096Z to 2026-12-20T16:27:22.514Z, HTTP 200, SHA-256 cb2ad804acdbcf9892d5f6216cb8c18b165904c4421dcfb88d6da618c5ca2c24
+Page 5: 2026-12-20T16:27:22.521Z to 2026-12-20T16:27:22.868Z, HTTP 200, SHA-256 3b8f5b6f1e4277be64251a65ab4e1b2a10936f5a168dca7b5ee53f2acd48481d
+Page 6: 2026-12-20T16:27:22.873Z to 2026-12-20T16:27:23.176Z, HTTP 200, SHA-256 a10e1aa7ba77b72cccbd929a637a3f1081376622218c77a35612f7ca92395e35
+Private snapshot SHA-256 (uncompressed): 2f4c5a6aa86e6ffeb6b389ad57fa724ba9188f9d999d5b0addf64ea0f0afb849
