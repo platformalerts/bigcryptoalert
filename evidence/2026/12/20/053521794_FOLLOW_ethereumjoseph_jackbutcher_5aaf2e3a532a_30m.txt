@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 053521794_FOLLOW_ethereumjoseph_jackbutcher_5aaf2e3a532a.txt
+Original SHA-256: ec1aa63ac5ba11087f567ef09cfffd6b14c81348029137ccd62d5d62536bf303
+Change: FOLLOW @ethereumjoseph (ID 2362854624) -> @jackbutcher (ID 52188203)
+Original observation (UTC): 2026-12-20T05:35:21.794Z
+Verified at (UTC): 2026-12-20T06:05:32.665Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T05:35:28.074Z
+Profile response SHA-256: f00170afd55970d2bdd5aac9a0d55f429b65bcd748c7c53ef4c84f3090ebe214
+Latest visible post (UTC): 2026-12-19T22:02:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4052
+GET https://api.twitter.com/2/users/2362854624/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T06:05:30.861Z to 2026-12-20T06:05:31.202Z, HTTP 200, SHA-256 102939732e6a902aedd93912a13af05d56d37afb2ece1c5da90ca7f366723ff0
+Page 2: 2026-12-20T06:05:31.205Z to 2026-12-20T06:05:31.534Z, HTTP 200, SHA-256 06a9ffe611db0780f23d8d01bf6db0a93f357c77c58278cd80123159c91fc776
+Page 3: 2026-12-20T06:05:31.543Z to 2026-12-20T06:05:32.053Z, HTTP 200, SHA-256 1eabb83051d7e46c08ff625567613fbd46bfcd9f206a1327dbe733adbb8e27d1
+Page 4: 2026-12-20T06:05:32.060Z to 2026-12-20T06:05:32.435Z, HTTP 200, SHA-256 ed39d5a5ff9abad42559e3599dfcf55b3a44860c554f5006e8d852176b64b7b1
+Page 5: 2026-12-20T06:05:32.439Z to 2026-12-20T06:05:32.665Z, HTTP 200, SHA-256 2a10481f4a13495cfbe457ffa3871061e09eab0309ba1e12a0ae5a96bfd4523f
+Private snapshot SHA-256 (uncompressed): 61b1c78cb8a7df7f66598dec0887e88005e4f312afe79fd22117980b125b6eb0
