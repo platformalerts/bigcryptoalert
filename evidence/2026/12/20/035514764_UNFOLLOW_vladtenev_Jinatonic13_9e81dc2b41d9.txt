@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 035514764_UNFOLLOW_vladtenev_Jinatonic13_9e81dc2b41d9
+Change: UNFOLLOW (inferred from account IDs)
+Source: @vladtenev (ID 605700792) https://x.com/vladtenev
+Target: @Jinatonic13 (ID 772343647) https://x.com/Jinatonic13
+X account fields (JSON extract): {"id":"772343647","name":"Jinyan Cao","username":"Jinatonic13"}
+Observed at (UTC): 2026-12-20T03:55:14.764Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 900
+GET https://api.twitter.com/2/users/605700792/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-19T07:44:19.847Z to 2026-12-19T07:44:20.318Z, HTTP 200, SHA-256 9eb722cc41f2c1b804fadc65fde9d017ec080de7e6069e54534c14a50be0e98e
+Private snapshot SHA-256 (uncompressed): f6c89278593556bfe09f80e1a772733718181a56a9c79aeb7b131bd73321dc53
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 898
+GET https://api.twitter.com/2/users/605700792/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T03:55:14.355Z to 2026-12-20T03:55:14.764Z, HTTP 200, SHA-256 ffe1f9c825e8036dedaf8c17dfed86c87cd866c1408e1a75a05b39ae093c0e1e
+Private snapshot SHA-256 (uncompressed): ce027817532fff9bd95264e360a9ca64827c1e56f6f1d93a2c52baeeee916fdf
