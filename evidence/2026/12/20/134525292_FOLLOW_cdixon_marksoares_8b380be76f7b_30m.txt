@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 134525292_FOLLOW_cdixon_marksoares_8b380be76f7b.txt
+Original SHA-256: 9edd13e94ce1fa956039ea24b6dbb6ff2e3b9ff1d6863274ab0f8f3106bc4c19
+Change: FOLLOW @cdixon (ID 2529971) -> @marksoares (ID 1243365604201041920)
+Original observation (UTC): 2026-12-20T13:45:25.292Z
+Verified at (UTC): 2026-12-20T14:15:30.910Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T13:45:26.927Z
+Profile response SHA-256: 9de1bbef3c365b095172403407d41b41c3a895f27e159ca842fefac14feb47b0
+Latest visible post (UTC): 2026-12-20T03:59:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4780
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-20T14:15:28.855Z to 2026-12-20T14:15:29.207Z, HTTP 200, SHA-256 ac8114721b8e5a652e82f1fbfa14e8d84382c837a4ec2a4a336b8899470713f0
+Page 2: 2026-12-20T14:15:29.210Z to 2026-12-20T14:15:29.788Z, HTTP 200, SHA-256 e68ac1161ec0353d78d1977e9d7bd18660e2653ae12e4584d47bedf1ac4d1039
+Page 3: 2026-12-20T14:15:29.791Z to 2026-12-20T14:15:30.113Z, HTTP 200, SHA-256 086008ccd8da125c0edd5805e7ec2ab162f244c4e1c77996cbab0e1453f69ef4
+Page 4: 2026-12-20T14:15:30.120Z to 2026-12-20T14:15:30.552Z, HTTP 200, SHA-256 25fc68083f501132846661843425197e038b257fd0bcddf035683861c9ec82b3
+Page 5: 2026-12-20T14:15:30.557Z to 2026-12-20T14:15:30.910Z, HTTP 200, SHA-256 5a1a54c66440a7933e22dcaa6e7ec6a789030eed9e8426c45be673e362a61522
+Private snapshot SHA-256 (uncompressed): b0348a811dc707c30be6e8feb581961ea1936e0014d87f06355c7b3ffb22207b
