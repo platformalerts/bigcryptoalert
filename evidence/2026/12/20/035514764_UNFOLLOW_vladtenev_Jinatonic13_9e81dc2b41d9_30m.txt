@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 035514764_UNFOLLOW_vladtenev_Jinatonic13_9e81dc2b41d9.txt
+Original SHA-256: 756e2d4339fcd4b3025d16234aadbce59467852fe1430b6ae4d375d6cdb30127
+Change: UNFOLLOW @vladtenev (ID 605700792) -> @Jinatonic13 (ID 772343647)
+Original observation (UTC): 2026-12-20T03:55:14.764Z
+Verified at (UTC): 2026-12-20T04:25:21.238Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-20T03:55:18.264Z
+Profile response SHA-256: 494f39d76b538e213fb9575d192cc4c0879cbc68beacd8678b6f25c3586a91f5
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 898
+GET https://api.twitter.com/2/users/605700792/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T04:25:20.849Z to 2026-12-20T04:25:21.238Z, HTTP 200, SHA-256 ffe1f9c825e8036dedaf8c17dfed86c87cd866c1408e1a75a05b39ae093c0e1e
+Private snapshot SHA-256 (uncompressed): a2e1325b55cc15b7358948ea9223a34d3a2fe331cde552c5013e86bb97ebe67e
