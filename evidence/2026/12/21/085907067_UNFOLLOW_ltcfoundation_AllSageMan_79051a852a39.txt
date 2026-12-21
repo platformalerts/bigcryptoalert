@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 085907067_UNFOLLOW_ltcfoundation_AllSageMan_79051a852a39
+Change: UNFOLLOW (inferred from account IDs)
+Source: @ltcfoundation (ID 1656328279) https://x.com/ltcfoundation
+Target: @AllSageMan (ID 2578022006) https://x.com/AllSageMan
+X account fields (JSON extract): {"id":"2578022006","name":"The Sage","username":"AllSageMan"}
+Observed at (UTC): 2026-12-21T08:59:07.067Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 371
+GET https://api.twitter.com/2/users/1656328279/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T23:50:24.521Z to 2026-12-20T23:50:24.781Z, HTTP 200, SHA-256 6d437f523b730f951fc5444bf3c81fe649dec6c7fefbf1144301286578271d7d
+Private snapshot SHA-256 (uncompressed): 82dbbb3e76a282ef78e761b3a42335b9b361dace41edbdc1bc234124fe342590
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 370
+GET https://api.twitter.com/2/users/1656328279/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T08:59:06.764Z to 2026-12-21T08:59:07.067Z, HTTP 200, SHA-256 f63d363c35b10b92a3e39404cbb4f43242c6b931226b76838338b52f1f2b7803
+Private snapshot SHA-256 (uncompressed): a0db6a72345453ce46955d6b6e170d3c1a473eaebe085fb7d35145a089843be7
