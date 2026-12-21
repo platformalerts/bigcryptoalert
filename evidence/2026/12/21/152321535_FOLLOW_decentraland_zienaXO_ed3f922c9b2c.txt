@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 152321535_FOLLOW_decentraland_zienaXO_ed3f922c9b2c
+Change: FOLLOW (inferred from account IDs)
+Source: @decentraland (ID 3291830170) https://x.com/decentraland
+Target: @zienaXO (ID 2114778874949029888) https://x.com/zienaXO
+X account fields (JSON extract): {"id":"2114778874949029888","name":"Ziena","username":"zienaXO"}
+Observed at (UTC): 2026-12-21T15:23:21.535Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3590
+GET https://api.twitter.com/2/users/3291830170/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-21T08:50:07.158Z to 2026-12-21T08:50:07.569Z, HTTP 200, SHA-256 e70383fff9312a97997cf3002c4421526a3cbc40ca58cf226e1ae0045b790396
+Page 2: 2026-12-21T08:50:07.572Z to 2026-12-21T08:50:07.902Z, HTTP 200, SHA-256 a97ebe8b02aad9031a4aa54c8cfab3d37ad008cf4016a2eb8548732e14df52d8
+Page 3: 2026-12-21T08:50:07.917Z to 2026-12-21T08:50:08.273Z, HTTP 200, SHA-256 c3b829b0e1aae9be14067e8d7e93d5c5d717853f825e5ee0d506518eb199384a
+Page 4: 2026-12-21T08:50:08.283Z to 2026-12-21T08:50:08.618Z, HTTP 200, SHA-256 cc647798058843425a7bc70dab407fcfb101a940d9f58f76fa0e29bd29dcb2d4
+Private snapshot SHA-256 (uncompressed): 54ece9b14a5cfa5c8c596e1f1852b649309d8888d38b37e2fc5007a9ee984010
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3592
+GET https://api.twitter.com/2/users/3291830170/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-21T15:23:19.752Z to 2026-12-21T15:23:20.226Z, HTTP 200, SHA-256 8f29e59c2cb9015dcc61310fb8231dd592a252db163f6d91a53153c6420547ed
+Page 2: 2026-12-21T15:23:20.229Z to 2026-12-21T15:23:20.602Z, HTTP 200, SHA-256 3ec9081b458bf4fbad2f369cf4eab4434f9d0a552d6ddd5de6ff042d59c289bd
+Page 3: 2026-12-21T15:23:20.607Z to 2026-12-21T15:23:21.229Z, HTTP 200, SHA-256 eb0ad8073c0631a3ba40bce1168e130ac782828c334bac9be808e646227537d2
+Page 4: 2026-12-21T15:23:21.234Z to 2026-12-21T15:23:21.535Z, HTTP 200, SHA-256 32392b09e2576d86a796062986d68f0e734953bdeb485edddcc010e88e48981e
+Private snapshot SHA-256 (uncompressed): f69f42e1845574f7452c78269cfa86e176d936d4fb8f65083d5ec8e2eb45cc17
