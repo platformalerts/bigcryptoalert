@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210614031_FOLLOW_raoulgmi_markdaniel94_1b0582ff8e67.txt
+Original SHA-256: 114173437ee528ca874a6a3df22f2912ccc899862881da19c1ab6644750a4521
+Change: FOLLOW @raoulgmi (ID 2453385626) -> @markdaniel94 (ID 43226708)
+Original observation (UTC): 2026-12-21T21:06:14.031Z
+Verified at (UTC): 2026-12-21T21:36:24.857Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T21:06:20.175Z
+Profile response SHA-256: 06b69ec9d8d756f24308710dd9cc6b1bf90d10949868e07e1382df49eb9781c2
+Latest visible post (UTC): 2026-10-22T22:07:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1798
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T21:36:23.997Z to 2026-12-21T21:36:24.451Z, HTTP 200, SHA-256 08096d1bbfce126c21abbe846a160704a9e15c8b787cc893ab7c763826d4be8a
+Page 2: 2026-12-21T21:36:24.455Z to 2026-12-21T21:36:24.857Z, HTTP 200, SHA-256 5782f73803ec08815d4f84eef213b08028b7b4294d7340f248d53993da9ca5b0
+Private snapshot SHA-256 (uncompressed): 276d44288f3bb54d117d1c7c682e1293cd74263ef61be9a10dd170e85539c243
