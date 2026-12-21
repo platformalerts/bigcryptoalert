@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 142622276_FOLLOW_remicadene_CyberOriginai_01c717f8c27e
+Change: FOLLOW (inferred from account IDs)
+Source: @remicadene (ID 2329475887) https://x.com/remicadene
+Target: @CyberOriginai (ID 2066149952410304512) https://x.com/CyberOriginai
+X account fields (JSON extract): {"id":"2066149952410304512","name":"Cyber Origin","username":"CyberOriginai"}
+Observed at (UTC): 2026-12-21T14:26:22.276Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1130
+GET https://api.twitter.com/2/users/2329475887/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T12:44:40.401Z to 2026-12-20T12:44:40.791Z, HTTP 200, SHA-256 8a245435082b017a2ef21d773b57a8e015fd7a91316f157b9f2e467dd407973b
+Page 2: 2026-12-20T12:44:40.792Z to 2026-12-20T12:44:41.053Z, HTTP 200, SHA-256 70f93b25e33282f0cd70c8dbf7413d906863c524062b39d665670d3a0d7a1bcb
+Private snapshot SHA-256 (uncompressed): f3efaa0347ccdda867adff7fd7ae40bee5e922b5ca28f597dd9d5e244e1ac3db
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1131
+GET https://api.twitter.com/2/users/2329475887/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T14:26:21.452Z to 2026-12-21T14:26:21.986Z, HTTP 200, SHA-256 e62dd0730e034e5f3d70edcefc13ede21ca2a710a3936399cb02fe49fd72b786
+Page 2: 2026-12-21T14:26:21.989Z to 2026-12-21T14:26:22.276Z, HTTP 200, SHA-256 674e8c48021766fc100a9338a3dfaa9c9dd71154a417cd9138a1d78c8c39be43
+Private snapshot SHA-256 (uncompressed): a282a2e0ec314ac6bc0031121d60bfb4f3462522f8c047b29be4280a2c1fa668
