@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 032710002_FOLLOW_clairekart_brookeleblanc_cc6e577da711.txt
+Original SHA-256: bc74001a6f4e9bb34cdaf578be821b7910f23a5faa92f0e809a69077f3554333
+Change: FOLLOW @clairekart (ID 21838196) -> @brookeleblanc (ID 331382754)
+Original observation (UTC): 2026-12-21T03:27:10.002Z
+Verified at (UTC): 2026-12-21T03:57:18.016Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T03:27:13.610Z
+Profile response SHA-256: 215b4b0261889af2744630658f23b07ac9c0a3c7fbfb518b70277ea5ef0871af
+Latest visible post (UTC): 2026-10-29T22:58:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4991
+GET https://api.twitter.com/2/users/21838196/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T03:57:15.852Z to 2026-12-21T03:57:16.221Z, HTTP 200, SHA-256 02620e78b0fdd2f440033dd2b1d8b194c53af5b1fff476bb40f69a53e88f1f5a
+Page 2: 2026-12-21T03:57:16.226Z to 2026-12-21T03:57:16.611Z, HTTP 200, SHA-256 b7c4e8d8a1ea8e7507ba5ae5a107ff0c4a803a764502a7781591f614adfb5daf
+Page 3: 2026-12-21T03:57:16.618Z to 2026-12-21T03:57:16.995Z, HTTP 200, SHA-256 77792d6f56703f92fbbd1a8b6ff92360254e07f5db433cfce7d32c0a4a693a15
+Page 4: 2026-12-21T03:57:17.003Z to 2026-12-21T03:57:17.584Z, HTTP 200, SHA-256 658d72f70c96adb9b6ba64f8bd39136c50ea9927319fcc3e886c5993c8e62848
+Page 5: 2026-12-21T03:57:17.593Z to 2026-12-21T03:57:18.016Z, HTTP 200, SHA-256 0c1d6c570efef6666a771bbd9f458b9c667a95145e85b9eb0e8a389c4ee0340c
+Private snapshot SHA-256 (uncompressed): 3bb099f4333c2ccef15e4979e7a5d0bdd3b9c06aa6b8933bc0f322cce617dd7a
