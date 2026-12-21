@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040620578_UNFOLLOW_gemini_KriptoCoinKing_4a7a7c8554ce.txt
+Original SHA-256: 48fe6d2ba07525398300adbebbb8d9d0c6bc6df891327b2aa1aabef7e2207e7b
+Change: UNFOLLOW @gemini (ID 2815661158) -> @KriptoCoinKing (ID 1694964807621857280)
+Original observation (UTC): 2026-12-21T04:06:20.578Z
+Verified at (UTC): 2026-12-21T04:36:23.642Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T04:06:22.205Z
+Profile response SHA-256: 9d9cd553ac30bfe94c07dcdce4d124b626532c1a3657760212fa0f56dae26973
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1723
+GET https://api.twitter.com/2/users/2815661158/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T04:36:22.860Z to 2026-12-21T04:36:23.188Z, HTTP 200, SHA-256 91ab2ded4c3d105b9a553779753d25a4adf268a7782d149506718bc4ec3092a3
+Page 2: 2026-12-21T04:36:23.191Z to 2026-12-21T04:36:23.642Z, HTTP 200, SHA-256 f39a583da9a70ae0db5d56cec9f11e9ddc3e7de6d25829d593eb51749e0ed635
+Private snapshot SHA-256 (uncompressed): 9e14759f523ba327331e4fd7e907e3539df3ebf578286e7236c427fb024cb96e
