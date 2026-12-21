@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 162312221_FOLLOW_zxocw_Named666_b337cc326e7c
+Change: FOLLOW (inferred from account IDs)
+Source: @zxocw (ID 1312083283) https://x.com/zxocw
+Target: @Named666 (ID 210511653) https://x.com/Named666
+X account fields (JSON extract): {"id":"210511653","name":"XΞS","username":"Named666"}
+Observed at (UTC): 2026-12-21T16:23:12.221Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1223
+GET https://api.twitter.com/2/users/1312083283/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T02:15:06.668Z to 2026-12-21T02:15:07.073Z, HTTP 200, SHA-256 ca749854aeb66cd49b3922626afd34a54ea7521c2a858c63e3a9111b6d5de8e3
+Page 2: 2026-12-21T02:15:07.078Z to 2026-12-21T02:15:07.361Z, HTTP 200, SHA-256 69ce4ee8457faa189194e322a879e63e41e94372972c295b2ffc1fc6498d858c
+Private snapshot SHA-256 (uncompressed): 7ef286acdb1a38d4b0aa46e19c25cab1965fdeaf418a10b0fe496048c0fd07d9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1224
+GET https://api.twitter.com/2/users/1312083283/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T16:23:11.405Z to 2026-12-21T16:23:11.938Z, HTTP 200, SHA-256 74501ddce3c88f9dc9b3c95d3ebd3a6da90044a36ea8bc9f73528b12d025878a
+Page 2: 2026-12-21T16:23:11.944Z to 2026-12-21T16:23:12.221Z, HTTP 200, SHA-256 196441f1ab95d8298fc2c80e30b8d8a5f35555d52cf537de649200d93167549b
+Private snapshot SHA-256 (uncompressed): a863bbfad99c9a32337ecc8bae0619db691f449f2597ac38f0243786ffa47bcc
