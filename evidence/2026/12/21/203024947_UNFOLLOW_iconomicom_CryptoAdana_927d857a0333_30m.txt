@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 203024947_UNFOLLOW_iconomicom_CryptoAdana_927d857a0333.txt
+Original SHA-256: 445dc6484c85c9fbd6da282bc470ab95a53b4e5d720847e363daa5d7c5eb3b65
+Change: UNFOLLOW @iconomicom (ID 725253338640617472) -> @CryptoAdana (ID 922299205875462145)
+Original observation (UTC): 2026-12-21T20:30:24.947Z
+Verified at (UTC): 2026-12-21T21:00:35.364Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T20:30:29.049Z
+Profile response SHA-256: c3cd32561df4eb0eb944de23de66c00bbec499b39228e46770db0b926f917637
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5081
+GET https://api.twitter.com/2/users/725253338640617472/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-21T21:00:32.854Z to 2026-12-21T21:00:33.266Z, HTTP 200, SHA-256 bc3f9f355126518e00e784c8be857fedf2893e87adb20c6e49ea687c787b42b5
+Page 2: 2026-12-21T21:00:33.270Z to 2026-12-21T21:00:33.782Z, HTTP 200, SHA-256 19d089bbcf3ba64078da87a71b34ad80cf271e0ebf1173256868b9a102075099
+Page 3: 2026-12-21T21:00:33.793Z to 2026-12-21T21:00:34.200Z, HTTP 200, SHA-256 92b59e8103c80c96201c965b27b7fa3b661b469d36c0387f514d094ffc14abe4
+Page 4: 2026-12-21T21:00:34.208Z to 2026-12-21T21:00:34.665Z, HTTP 200, SHA-256 2b917b2cdde8a2f94135bf4fa8059369785f55f961fb678618c263d535dfe7a4
+Page 5: 2026-12-21T21:00:34.669Z to 2026-12-21T21:00:35.150Z, HTTP 200, SHA-256 a96a6cfef001adbf6cc75b441c6ed40adae0f5beff964615d70fd9800eeda77b
+Page 6: 2026-12-21T21:00:35.151Z to 2026-12-21T21:00:35.364Z, HTTP 200, SHA-256 09707399778134822fa03ef70c89c8881f449036e813c1e87dfd331a0c56f8d5
+Private snapshot SHA-256 (uncompressed): 21ee2948a0546b511509cec10ecd87826edcf16469523ce9504b78864b5b3c3c
