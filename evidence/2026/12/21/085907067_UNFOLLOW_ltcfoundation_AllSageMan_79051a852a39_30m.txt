@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 085907067_UNFOLLOW_ltcfoundation_AllSageMan_79051a852a39.txt
+Original SHA-256: 3cc1d4d57d99ed95f025c604288bc53c8c67b4c7feb5a497b86834a14d111cbc
+Change: UNFOLLOW @ltcfoundation (ID 1656328279) -> @AllSageMan (ID 2578022006)
+Original observation (UTC): 2026-12-21T08:59:07.067Z
+Verified at (UTC): 2026-12-21T09:29:09.203Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T08:59:08.106Z
+Profile response SHA-256: b4fa55b1bd5c03bd010cf51f01006ce28e8cbf54584c54f6b0a00cc94fd9262b
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 370
+GET https://api.twitter.com/2/users/1656328279/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T09:29:08.852Z to 2026-12-21T09:29:09.203Z, HTTP 200, SHA-256 f63d363c35b10b92a3e39404cbb4f43242c6b931226b76838338b52f1f2b7803
+Private snapshot SHA-256 (uncompressed): de077ab819f63edf57f0be92ac500bcacf9a054230fc4e33289c0bfcb64aeeea
