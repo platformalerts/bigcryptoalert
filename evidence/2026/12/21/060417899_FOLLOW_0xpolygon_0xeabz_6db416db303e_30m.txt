@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 060417899_FOLLOW_0xpolygon_0xeabz_6db416db303e.txt
+Original SHA-256: dcfa93358a61175f4e8e33a2cb2fed0e567fe0582c9e571d24cf5af8bd98f596
+Change: FOLLOW @0xpolygon (ID 914738730740715521) -> @0xeabz (ID 1435459142173413379)
+Original observation (UTC): 2026-12-21T06:04:17.899Z
+Verified at (UTC): 2026-12-21T06:34:21.986Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T06:04:22.061Z
+Profile response SHA-256: c84a670301140ea4e29ac976f65a16f28801f77936c8a3aadfc76a2bbc63fa35
+Latest visible post (UTC): 2026-12-17T18:13:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2217
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T06:34:20.850Z to 2026-12-21T06:34:21.326Z, HTTP 200, SHA-256 b811d889bc20d0329ab3989f868fe2cc08ee09566accd1b9969686fb9adc3ab4
+Page 2: 2026-12-21T06:34:21.331Z to 2026-12-21T06:34:21.696Z, HTTP 200, SHA-256 898ec31e5553ba1b2748b257512dd032e74326a30f39a97ff6b035cca0358c8b
+Page 3: 2026-12-21T06:34:21.702Z to 2026-12-21T06:34:21.986Z, HTTP 200, SHA-256 b75609ac43eaf641df38030b3a2a2af56c970b6c4566664f43222b770e660987
+Private snapshot SHA-256 (uncompressed): 17d72aef8cd5ca1731978c4624a6f1938f3e733c5c41e306ac3611ce746060e0
