@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 021217250_FOLLOW_aravsrinivas_spencermateega_6ed07cdc3625
+Change: FOLLOW (inferred from account IDs)
+Source: @aravsrinivas (ID 759894532649545732) https://x.com/aravsrinivas
+Target: @spencermateega (ID 930959130940059648) https://x.com/spencermateega
+X account fields (JSON extract): {"id":"930959130940059648","name":"Spencer Mateega","username":"spencermateega"}
+Observed at (UTC): 2026-12-21T02:12:17.250Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1678
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T22:56:06.859Z to 2026-12-20T22:56:07.271Z, HTTP 200, SHA-256 49a6b6543ef696efd4d8ff235e5c4949ca583949887748ab44e5715c32d302bf
+Page 2: 2026-12-20T22:56:07.277Z to 2026-12-20T22:56:07.701Z, HTTP 200, SHA-256 eaef74039dfbc35e621e2a99099c1c29468001d2a53d73b56f3eeeecd0cb16a7
+Private snapshot SHA-256 (uncompressed): d8d928ff799b8e5a2f7d70690c24ae46f0dd522342bf85750e1c487f69734406
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1679
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T02:12:16.546Z to 2026-12-21T02:12:16.932Z, HTTP 200, SHA-256 650b791208f4dd25ea4bbab15d787c9267e2302b004ab7710e5e7cf37edb1449
+Page 2: 2026-12-21T02:12:16.937Z to 2026-12-21T02:12:17.250Z, HTTP 200, SHA-256 b967f8fcb864623d05ee73258ae4e4ec2115844f2e42b041eb7cb9b808a5d6f5
+Private snapshot SHA-256 (uncompressed): b1c86db5ebdcf44deb7dc265c97625af9f9ba67126de1f91c6ed076a8ccf6139
