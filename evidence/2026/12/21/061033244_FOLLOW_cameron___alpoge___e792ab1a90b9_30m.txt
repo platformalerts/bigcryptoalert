@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 061033244_FOLLOW_cameron___alpoge___e792ab1a90b9.txt
+Original SHA-256: 960df894e7f6ed76534819d822a254e08d31e6bb19233979ef309c3675a802e3
+Change: FOLLOW @cameron (ID 250980843) -> @__alpoge__ (ID 1824947668763992064)
+Original observation (UTC): 2026-12-21T06:10:33.244Z
+Verified at (UTC): 2026-12-21T06:40:44.148Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T06:10:43.235Z
+Profile response SHA-256: 8f24a6f46b2337e0317911bf7075d3c6bf101a7829646a60bfc7df42957cab3a
+Latest visible post (UTC): 2026-12-18T22:20:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2884
+GET https://api.twitter.com/2/users/250980843/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T06:40:42.846Z to 2026-12-21T06:40:43.208Z, HTTP 200, SHA-256 0cc0572d0e8b519aeec961c45e8c54b643e96b388495962be339a3248359f641
+Page 2: 2026-12-21T06:40:43.210Z to 2026-12-21T06:40:43.785Z, HTTP 200, SHA-256 1b12c01b569b1e6e06daa9aeb85d725ff793a8827c06bbbee092b61370a4a75c
+Page 3: 2026-12-21T06:40:43.796Z to 2026-12-21T06:40:44.148Z, HTTP 200, SHA-256 697064a8e813e3f629ef3e5879145ba5c131f0eb09f5156b0eba16695dd71366
+Private snapshot SHA-256 (uncompressed): 9c72a9fc8906f5c3b92a356624e12fdb9bbb4c5c5f943f4694707eaf53766f38
