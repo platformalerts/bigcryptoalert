@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 044613672_FOLLOW_apecoin_UKApesChapter_3f430d13eed1
+Change: FOLLOW (inferred from account IDs)
+Source: @apecoin (ID 1489018530511175681) https://x.com/apecoin
+Target: @UKApesChapter (ID 1971102276317216768) https://x.com/UKApesChapter
+X account fields (JSON extract): {"id":"1971102276317216768","name":"UK Apes 🍌","username":"UKApesChapter"}
+Observed at (UTC): 2026-12-21T04:46:13.672Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 111
+GET https://api.twitter.com/2/users/1489018530511175681/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T22:03:08.979Z to 2026-12-20T22:03:09.230Z, HTTP 200, SHA-256 83dded3c96aec302ca944e8164bb4e39b6474d258644d0ac52be92d7699b6c49
+Private snapshot SHA-256 (uncompressed): 849bc85b1ccb5300ead92b796e465d0bcf764c97a45f13972ec5f7f19f2c9c79
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 112
+GET https://api.twitter.com/2/users/1489018530511175681/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T04:46:13.424Z to 2026-12-21T04:46:13.672Z, HTTP 200, SHA-256 14fa8c20cd0ad7fadb52a12b538a1862fb1d10488100e6125c214fa610acd381
+Private snapshot SHA-256 (uncompressed): 1d75686a5978174a615057f6eae1a804327b3d0576a3b78d84fc4f5b95caf59f
