@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 161346579_UNFOLLOW_blockstream_lakrn82_b84748df2435.txt
+Original SHA-256: 181c8892edec21f5fcd90671d7c67f4a025810b10ed7b954cfeab72e7af046ce
+Change: UNFOLLOW @blockstream (ID 2307692107) -> @lakrn82 (ID 96208410)
+Original observation (UTC): 2026-12-21T16:13:46.579Z
+Verified at (UTC): 2026-12-21T16:43:56.223Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-21T16:13:51.291Z
+Profile response SHA-256: ae158174fb761fb333939613a65e470718901e906198a163f7df1e1585ed2a63
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2186
+GET https://api.twitter.com/2/users/2307692107/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T16:43:54.855Z to 2026-12-21T16:43:55.427Z, HTTP 200, SHA-256 985b7f48bd74a3907ea4726ecb15a67ef68756cf81e49025078636dc64d2b8dd
+Page 2: 2026-12-21T16:43:55.430Z to 2026-12-21T16:43:55.972Z, HTTP 200, SHA-256 f83517cf790dc982486d1f466b819a33c6477c58c3ca83cb97ef4762d41da648
+Page 3: 2026-12-21T16:43:55.977Z to 2026-12-21T16:43:56.223Z, HTTP 200, SHA-256 f1228a084b20e6135e69ea97421439ed32d26edb3c73487a7dbe7072c4575c83
+Private snapshot SHA-256 (uncompressed): f17a7f082441e8b511095f6f4c9015bc1dda759d56ab960f916daf5a6c95d358
