@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 144111905_FOLLOW_huobiglobal_Coen_Feng_76a45f200cbe
+Change: FOLLOW (inferred from account IDs)
+Source: @huobiglobal (ID 1546055871955800065) https://x.com/huobiglobal
+Target: @Coen_Feng (ID 1853721818429038592) https://x.com/Coen_Feng
+X account fields (JSON extract): {"id":"1853721818429038592","name":"coen｜科恩","username":"Coen_Feng"}
+Observed at (UTC): 2026-12-21T14:41:11.905Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 570
+GET https://api.twitter.com/2/users/1546055871955800065/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T08:44:18.736Z to 2026-12-21T08:44:19.004Z, HTTP 200, SHA-256 34cafd0857cd2a0bca11db8348addf4a59d1ca67d11c60f0b276b5f1e5c0ab6a
+Private snapshot SHA-256 (uncompressed): 8d7748e01566c73b87d1ae16d5a83deb25badb6cb42593542f56b4029c636c09
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 571
+GET https://api.twitter.com/2/users/1546055871955800065/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T14:41:11.590Z to 2026-12-21T14:41:11.905Z, HTTP 200, SHA-256 4782146f271ea6291acdfa1f6e12e1d12dbb14ad209d7e01fa645410f8850638
+Private snapshot SHA-256 (uncompressed): 1219b33bf01eb58bfdbceb856a5f1ef97df26b3f4dcf12cecf303525dea36ad6
