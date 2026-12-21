@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 143610824_FOLLOW_cdixon_CryptoOrrDun_49bf38a817a2.txt
+Original SHA-256: a99db484efe290b559f816249e0641f02d226fbdfe3c460c6282605b3724342e
+Change: FOLLOW @cdixon (ID 2529971) -> @CryptoOrrDun (ID 1122808800573050881)
+Original observation (UTC): 2026-12-21T14:36:10.824Z
+Verified at (UTC): 2026-12-21T15:06:17.962Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T14:36:19.210Z
+Profile response SHA-256: 8fbc7de95e476d90bede439b68a89e56c5190721a6c1e4505531b934b402ee72
+Latest visible post (UTC): 2026-12-20T15:34:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4803
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T15:06:15.854Z to 2026-12-21T15:06:16.294Z, HTTP 200, SHA-256 ef87517874386312cafb9e5f1d6c52131a6f23c76ba2e0d222c1baf9e56e09eb
+Page 2: 2026-12-21T15:06:16.297Z to 2026-12-21T15:06:16.698Z, HTTP 200, SHA-256 33676b0959f010bc770dcc6eb8852c30705aecb9441ad4b8e954410c21c614da
+Page 3: 2026-12-21T15:06:16.703Z to 2026-12-21T15:06:17.125Z, HTTP 200, SHA-256 7232f2daae03423369c7dc39e21a45750e5efe7cdbe75f7cab8a8da85fd24b6d
+Page 4: 2026-12-21T15:06:17.131Z to 2026-12-21T15:06:17.526Z, HTTP 200, SHA-256 07d02aeebc5d591d6fd3854b134b8ca732d13e1925b2242c331ebe344dc801d3
+Page 5: 2026-12-21T15:06:17.529Z to 2026-12-21T15:06:17.962Z, HTTP 200, SHA-256 552a2a699df2d507157fc48a159366f53868bd287639a236999393ff3caffc6a
+Private snapshot SHA-256 (uncompressed): ecbb31d829f02a17278e4bb6241b70f815f04df56d4cf9538108cc9adac64b4b
