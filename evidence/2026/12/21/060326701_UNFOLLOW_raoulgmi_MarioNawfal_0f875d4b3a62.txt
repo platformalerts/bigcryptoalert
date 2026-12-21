@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 060326701_UNFOLLOW_raoulgmi_MarioNawfal_0f875d4b3a62
+Change: UNFOLLOW (inferred from account IDs)
+Source: @raoulgmi (ID 2453385626) https://x.com/raoulgmi
+Target: @MarioNawfal (ID 1319287761048723458) https://x.com/MarioNawfal
+X account fields (JSON extract): {"id":"1319287761048723458","name":"Mario Nawfal","username":"MarioNawfal"}
+Observed at (UTC): 2026-12-21T06:03:26.701Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1798
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T02:15:10.602Z to 2026-12-20T02:15:11.014Z, HTTP 200, SHA-256 b8e2f6bdace9468214ea702d7ebc933ba87549b3e75c43d0af7a60b6f2f84a0c
+Page 2: 2026-12-20T02:15:11.017Z to 2026-12-20T02:15:11.317Z, HTTP 200, SHA-256 5782f73803ec08815d4f84eef213b08028b7b4294d7340f248d53993da9ca5b0
+Private snapshot SHA-256 (uncompressed): dfad6fe1a99286069d725db2020d2181ad3e1d50e7905e610b64dff485170d2b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1797
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T06:03:25.758Z to 2026-12-21T06:03:26.314Z, HTTP 200, SHA-256 17861eced44106a91ea00830ae69a98336346d9e08102282d0d33430e1511115
+Page 2: 2026-12-21T06:03:26.320Z to 2026-12-21T06:03:26.701Z, HTTP 200, SHA-256 3856c53b9fe3a3b658ea239c6a403e73874ce191305ff667f2412d326170aeee
+Private snapshot SHA-256 (uncompressed): 6da81ccb7281a95e2db1eb9ef06875f3165ff791633c5272e8e2225502669412
