@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 235024781_UNFOLLOW_ltcfoundation_thedaoofwei_a97aeeaad7cf.txt
+Original SHA-256: 546fa450e5332d75c3a38ee3abd8d2512c1d91ffaa3b658554eaae337e5765fc
+Change: UNFOLLOW @ltcfoundation (ID 1656328279) -> @thedaoofwei (ID 1252124760760152064)
+Original observation (UTC): 2026-12-20T23:50:24.781Z
+Verified at (UTC): 2026-12-21T00:20:30.853Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T23:50:29.127Z
+Profile response SHA-256: dc0fc14fd0df59bcd4e472ae5bef7c786e9bfdeb5ff0aa038f1afd8803c2309b
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 371
+GET https://api.twitter.com/2/users/1656328279/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T00:20:30.599Z to 2026-12-21T00:20:30.853Z, HTTP 200, SHA-256 6d437f523b730f951fc5444bf3c81fe649dec6c7fefbf1144301286578271d7d
+Private snapshot SHA-256 (uncompressed): 08111f11ce83ceb9e8330817bafe23bfd50b1e52b87aaa1b81d2c28985229cce
