@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 073004788_UNFOLLOW_billym2k_tipdoge_356a03985b18.txt
+Original SHA-256: a1280683121d6f2bef87741eb22f73b188dba7d47af9fd38f7459d9e56af8dc8
+Change: UNFOLLOW @billym2k (ID 30699048) -> @tipdoge (ID 591713080)
+Original observation (UTC): 2026-12-21T07:30:04.788Z
+Verified at (UTC): 2026-12-21T08:00:12.139Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T07:30:09.734Z
+Profile response SHA-256: 42a470e6935b29b963e1af896238eff3e22419a8f02d332d5155432259a69faf
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T08:00:11.852Z to 2026-12-21T08:00:12.139Z, HTTP 200, SHA-256 eeb598377a88ffc980d5fd23d0c8bd205918f46f25c7711cd43daae2f563e76a
+Private snapshot SHA-256 (uncompressed): 9bfde790fcaeea63ddcf2d9a30fc61c91208964ea8ccc372fe865f4be774cf80
