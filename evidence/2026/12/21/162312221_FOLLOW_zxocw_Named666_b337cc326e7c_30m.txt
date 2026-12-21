@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 162312221_FOLLOW_zxocw_Named666_b337cc326e7c.txt
+Original SHA-256: 1cbf0137bcb2afcf2c08f4344bd92a9f39de1a15a9a9c1d8df958543f435be1f
+Change: FOLLOW @zxocw (ID 1312083283) -> @Named666 (ID 210511653)
+Original observation (UTC): 2026-12-21T16:23:12.221Z
+Verified at (UTC): 2026-12-21T16:53:20.009Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T16:23:12.723Z
+Profile response SHA-256: cdb867f7532dcfdc357735cac157de184572854815ad6ebd9a3249cb22d9400e
+Latest visible post (UTC): 2026-12-21T08:31:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1224
+GET https://api.twitter.com/2/users/1312083283/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T16:53:19.311Z to 2026-12-21T16:53:19.739Z, HTTP 200, SHA-256 74501ddce3c88f9dc9b3c95d3ebd3a6da90044a36ea8bc9f73528b12d025878a
+Page 2: 2026-12-21T16:53:19.742Z to 2026-12-21T16:53:20.009Z, HTTP 200, SHA-256 196441f1ab95d8298fc2c80e30b8d8a5f35555d52cf537de649200d93167549b
+Private snapshot SHA-256 (uncompressed): 388d0c0f3ea3c81c5aeab0bab190d9e0611626dbb265221c25b34549d1575d10
