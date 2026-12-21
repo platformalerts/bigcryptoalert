@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 061033244_FOLLOW_cameron___alpoge___e792ab1a90b9
+Change: FOLLOW (inferred from account IDs)
+Source: @cameron (ID 250980843) https://x.com/cameron
+Target: @__alpoge__ (ID 1824947668763992064) https://x.com/__alpoge__
+X account fields (JSON extract): {"id":"1824947668763992064","name":"levent","username":"__alpoge__"}
+Observed at (UTC): 2026-12-21T06:10:33.244Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2882
+GET https://api.twitter.com/2/users/250980843/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T13:53:19.495Z to 2026-12-20T13:53:20.036Z, HTTP 200, SHA-256 0e90b487cbe91f3eb618ab3ea7fc8a9032239c3a0096804a583752d721dfc51f
+Page 2: 2026-12-20T13:53:20.041Z to 2026-12-20T13:53:20.487Z, HTTP 200, SHA-256 2ca023c9e6b955c9373821a1f604650938023a90a7a4961c313fb9d4d646bfc4
+Page 3: 2026-12-20T13:53:20.496Z to 2026-12-20T13:53:20.931Z, HTTP 200, SHA-256 6f238928d500611d9e02e3755bfc3f57991ec726214af3fa7531fdaf3bf158c9
+Private snapshot SHA-256 (uncompressed): 00903c530fe80f7f38a7f94f6aa7a67a8203862f7f88245e22477a361c026fc8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2884
+GET https://api.twitter.com/2/users/250980843/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T06:10:31.946Z to 2026-12-21T06:10:32.276Z, HTTP 200, SHA-256 0cc0572d0e8b519aeec961c45e8c54b643e96b388495962be339a3248359f641
+Page 2: 2026-12-21T06:10:32.278Z to 2026-12-21T06:10:32.868Z, HTTP 200, SHA-256 1b12c01b569b1e6e06daa9aeb85d725ff793a8827c06bbbee092b61370a4a75c
+Page 3: 2026-12-21T06:10:32.870Z to 2026-12-21T06:10:33.244Z, HTTP 200, SHA-256 697064a8e813e3f629ef3e5879145ba5c131f0eb09f5156b0eba16695dd71366
+Private snapshot SHA-256 (uncompressed): 8192ff914cfa04b8d5937b5bd85c1c45816ca29dfecbd48f225e98dfb363e552
