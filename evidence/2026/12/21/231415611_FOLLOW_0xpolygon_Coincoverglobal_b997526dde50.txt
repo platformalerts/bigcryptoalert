@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 231415611_FOLLOW_0xpolygon_Coincoverglobal_b997526dde50
+Change: FOLLOW (inferred from account IDs)
+Source: @0xpolygon (ID 914738730740715521) https://x.com/0xpolygon
+Target: @Coincoverglobal (ID 1126185091875639297) https://x.com/Coincoverglobal
+X account fields (JSON extract): {"id":"1126185091875639297","name":"CoinCover","username":"Coincoverglobal"}
+Observed at (UTC): 2026-12-21T23:14:15.611Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2217
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T13:15:05.927Z to 2026-12-21T13:15:06.565Z, HTTP 200, SHA-256 c442cea3f5c947664390d99882326152235deb275cd89108c288a60eda375ce5
+Page 2: 2026-12-21T13:15:06.571Z to 2026-12-21T13:15:07.042Z, HTTP 200, SHA-256 898ec31e5553ba1b2748b257512dd032e74326a30f39a97ff6b035cca0358c8b
+Page 3: 2026-12-21T13:15:07.045Z to 2026-12-21T13:15:07.294Z, HTTP 200, SHA-256 b75609ac43eaf641df38030b3a2a2af56c970b6c4566664f43222b770e660987
+Private snapshot SHA-256 (uncompressed): 984d903ee40c3f1c1e70f4ccafaf79987fbfcab4bc52c6d28d8ec728c509bcc8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2219
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T23:14:14.314Z to 2026-12-21T23:14:14.696Z, HTTP 200, SHA-256 414c8d6e5362848c04e20f445b5d89447a91616cc6745d2b053dbe33c69b137f
+Page 2: 2026-12-21T23:14:14.702Z to 2026-12-21T23:14:15.060Z, HTTP 200, SHA-256 9c546e65028c5d42ce6a543ca6d6ebf0ec986343b2a5b50b1bbe46d34b4471d6
+Page 3: 2026-12-21T23:14:15.071Z to 2026-12-21T23:14:15.611Z, HTTP 200, SHA-256 af400c201067f6a181a1f51484243ed89539b1db02e524295799b078d7dd13e6
+Private snapshot SHA-256 (uncompressed): 70d584d1ff80e41a6e976fd080707b2631ed270e17d61ccb1fb162ab23ab55c3
