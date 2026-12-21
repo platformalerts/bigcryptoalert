@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 161346579_UNFOLLOW_blockstream_lakrn82_b84748df2435
+Change: UNFOLLOW (inferred from account IDs)
+Source: @blockstream (ID 2307692107) https://x.com/blockstream
+Target: @lakrn82 (ID 96208410) https://x.com/lakrn82
+X account fields (JSON extract): {"id":"96208410","name":"SJ","username":"lakrn82"}
+Observed at (UTC): 2026-12-21T16:13:46.579Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2187
+GET https://api.twitter.com/2/users/2307692107/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T06:45:06.898Z to 2026-12-21T06:45:07.368Z, HTTP 200, SHA-256 acee544b619a0ea30a68979f16047779c998cc4c16c161c005b3601402fa5005
+Page 2: 2026-12-21T06:45:07.375Z to 2026-12-21T06:45:07.790Z, HTTP 200, SHA-256 334a0dfbc46537c942729570d194bfc339cf23ba30c83ca1712f020b95759c60
+Page 3: 2026-12-21T06:45:07.800Z to 2026-12-21T06:45:08.032Z, HTTP 200, SHA-256 b895d625e868267f01b1885c806483af653b5bd0493dc398f4b5335624fec5b1
+Private snapshot SHA-256 (uncompressed): ac2dea032f15a0e8c1fffb5d06d212379848e24d7a4132e6a2bb7132b1279901
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2186
+GET https://api.twitter.com/2/users/2307692107/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T16:13:45.202Z to 2026-12-21T16:13:45.672Z, HTTP 200, SHA-256 985b7f48bd74a3907ea4726ecb15a67ef68756cf81e49025078636dc64d2b8dd
+Page 2: 2026-12-21T16:13:45.678Z to 2026-12-21T16:13:46.326Z, HTTP 200, SHA-256 f83517cf790dc982486d1f466b819a33c6477c58c3ca83cb97ef4762d41da648
+Page 3: 2026-12-21T16:13:46.330Z to 2026-12-21T16:13:46.579Z, HTTP 200, SHA-256 f1228a084b20e6135e69ea97421439ed32d26edb3c73487a7dbe7072c4575c83
+Private snapshot SHA-256 (uncompressed): 98a42a01967582711d64ffcd7d14ce13a8f1081ba1d896f9470b97103fa06b45
