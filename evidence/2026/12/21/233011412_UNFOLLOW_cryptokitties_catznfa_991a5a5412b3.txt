@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 233011412_UNFOLLOW_cryptokitties_catznfa_991a5a5412b3
+Change: UNFOLLOW (inferred from account IDs)
+Source: @cryptokitties (ID 907638040377491457) https://x.com/cryptokitties
+Target: @catznfa (ID 1953094312365039616) https://x.com/catznfa
+X account fields (JSON extract): {"id":"1953094312365039616","name":"CATZ","username":"catznfa"}
+Observed at (UTC): 2026-12-21T23:30:11.412Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2979
+GET https://api.twitter.com/2/users/907638040377491457/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T17:47:07.172Z to 2026-12-21T17:47:07.574Z, HTTP 200, SHA-256 1f6d63d41d3d0e6319c4a5a885e214c9a7e55bcdcb48d236efa3b2e01cdc1e3b
+Page 2: 2026-12-21T17:47:07.578Z to 2026-12-21T17:47:07.949Z, HTTP 200, SHA-256 4cb64d797fe50d2fe5f364cdce9532d0227294f6bb8d5a43469899a9fb4da9dc
+Page 3: 2026-12-21T17:47:07.954Z to 2026-12-21T17:47:08.402Z, HTTP 200, SHA-256 5a2452d87a471afae4b27798cbda2ad533d121a62dcb84a8db47b6e19823e450
+Private snapshot SHA-256 (uncompressed): f889ecef625a03b95abe85fe36bfa0ca6ba095dec5899a01cc60cd29bf627981
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2979
+GET https://api.twitter.com/2/users/907638040377491457/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T23:30:10.200Z to 2026-12-21T23:30:10.681Z, HTTP 200, SHA-256 106ddf0bd99f2096e70bfc15dc97bffe3b90075849e7d7c8f46c0cdc4afbc930
+Page 2: 2026-12-21T23:30:10.689Z to 2026-12-21T23:30:11.054Z, HTTP 200, SHA-256 4cb64d797fe50d2fe5f364cdce9532d0227294f6bb8d5a43469899a9fb4da9dc
+Page 3: 2026-12-21T23:30:11.057Z to 2026-12-21T23:30:11.412Z, HTTP 200, SHA-256 5a2452d87a471afae4b27798cbda2ad533d121a62dcb84a8db47b6e19823e450
+Private snapshot SHA-256 (uncompressed): dbcabd8319be5da08be4b2fd11fdc00b7d22f74185501c5e7c11e3881ac845df
