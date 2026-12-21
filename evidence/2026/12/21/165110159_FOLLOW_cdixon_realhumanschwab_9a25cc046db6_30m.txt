@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 165110159_FOLLOW_cdixon_realhumanschwab_9a25cc046db6.txt
+Original SHA-256: 195951e7ce689cb9509b5665ef6ee8c11682b75f7591c7c9943784e7d00b292f
+Change: FOLLOW @cdixon (ID 2529971) -> @realhumanschwab (ID 1387757869932728324)
+Original observation (UTC): 2026-12-21T16:51:10.159Z
+Verified at (UTC): 2026-12-21T17:21:17.251Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T16:51:19.875Z
+Profile response SHA-256: d29190a775c36111f290ce7182733ac511eac21500f925934b913d29aebd2373
+Latest visible post (UTC): 2026-12-21T15:09:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4803
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T17:21:14.866Z to 2026-12-21T17:21:15.355Z, HTTP 200, SHA-256 ef87517874386312cafb9e5f1d6c52131a6f23c76ba2e0d222c1baf9e56e09eb
+Page 2: 2026-12-21T17:21:15.358Z to 2026-12-21T17:21:15.959Z, HTTP 200, SHA-256 33676b0959f010bc770dcc6eb8852c30705aecb9441ad4b8e954410c21c614da
+Page 3: 2026-12-21T17:21:15.965Z to 2026-12-21T17:21:16.394Z, HTTP 200, SHA-256 bc67f4d6e0cfffc3f6a9693a069cfd61c6a45e0b6310276bddaa83be4b9f3797
+Page 4: 2026-12-21T17:21:16.400Z to 2026-12-21T17:21:16.829Z, HTTP 200, SHA-256 07d02aeebc5d591d6fd3854b134b8ca732d13e1925b2242c331ebe344dc801d3
+Page 5: 2026-12-21T17:21:16.833Z to 2026-12-21T17:21:17.251Z, HTTP 200, SHA-256 552a2a699df2d507157fc48a159366f53868bd287639a236999393ff3caffc6a
+Private snapshot SHA-256 (uncompressed): b2751c15b70900af44e224a88e2952240a31deb02e61a419312c54496e3fab30
