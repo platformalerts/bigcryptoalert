@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 072606540_FOLLOW_fehrsam_bobme_b84671df5a86
+Change: FOLLOW (inferred from account IDs)
+Source: @fehrsam (ID 315991624) https://x.com/fehrsam
+Target: @bobme (ID 14230052) https://x.com/bobme
+X account fields (JSON extract): {"id":"14230052","name":"Bob Messerschmidt","username":"bobme"}
+Observed at (UTC): 2026-12-21T07:26:06.540Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2879
+GET https://api.twitter.com/2/users/315991624/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-20T16:29:21.077Z to 2026-12-20T16:29:21.557Z, HTTP 200, SHA-256 acd77b59d74f70bb39a5414fc668a704ca2b622700110fa0da707f38cb362994
+Page 2: 2026-12-20T16:29:21.559Z to 2026-12-20T16:29:21.984Z, HTTP 200, SHA-256 bffd995f8575d6ff1ef27333b16afab717a6d49671828a269303d5817733f672
+Page 3: 2026-12-20T16:29:21.991Z to 2026-12-20T16:29:22.406Z, HTTP 200, SHA-256 a395136f67887a2e6d0c27f9a3897ee17cf55c2125d8a2ee167a775ac097a933
+Private snapshot SHA-256 (uncompressed): 7178a5c87eff418445fe8404c4aa0eb0bca94e89a39193ca6a3082fb050287bb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2880
+GET https://api.twitter.com/2/users/315991624/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T07:26:05.306Z to 2026-12-21T07:26:05.667Z, HTTP 200, SHA-256 6f3ec524523753b48db04bb9996b7e22e3017788173d44e8542be50b74c264e2
+Page 2: 2026-12-21T07:26:05.671Z to 2026-12-21T07:26:06.074Z, HTTP 200, SHA-256 a971be471d84426c403e0a99ef5f45b1d3a05b22b12856571a80d6291fa9186b
+Page 3: 2026-12-21T07:26:06.081Z to 2026-12-21T07:26:06.540Z, HTTP 200, SHA-256 56fe4308b53ca45c49186f208993095ee0eb2a345938d8846f661986ed4c81dd
+Private snapshot SHA-256 (uncompressed): cb45ddaa4b45d51229633e422a0ef1bee153d683ed3fba7623ca9439b8895cd5
