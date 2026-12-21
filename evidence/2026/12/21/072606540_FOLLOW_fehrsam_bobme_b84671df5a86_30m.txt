@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 072606540_FOLLOW_fehrsam_bobme_b84671df5a86.txt
+Original SHA-256: 6e5c46a582f2134c6d42436a2cbdde948e030f3165b5f6549043c3b9c196d825
+Change: FOLLOW @fehrsam (ID 315991624) -> @bobme (ID 14230052)
+Original observation (UTC): 2026-12-21T07:26:06.540Z
+Verified at (UTC): 2026-12-21T07:56:14.319Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T07:26:09.025Z
+Profile response SHA-256: 1c1af6b77c3492260e75f564a0dce3c2ec7cb37f4fe16be6fb0a049b76725530
+Latest visible post (UTC): 2026-12-21T04:39:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2880
+GET https://api.twitter.com/2/users/315991624/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T07:56:12.953Z to 2026-12-21T07:56:13.340Z, HTTP 200, SHA-256 6f3ec524523753b48db04bb9996b7e22e3017788173d44e8542be50b74c264e2
+Page 2: 2026-12-21T07:56:13.343Z to 2026-12-21T07:56:13.904Z, HTTP 200, SHA-256 a971be471d84426c403e0a99ef5f45b1d3a05b22b12856571a80d6291fa9186b
+Page 3: 2026-12-21T07:56:13.912Z to 2026-12-21T07:56:14.319Z, HTTP 200, SHA-256 56fe4308b53ca45c49186f208993095ee0eb2a345938d8846f661986ed4c81dd
+Private snapshot SHA-256 (uncompressed): 980fbbe6d5aa4c59d4b0da43127c2a91ddc6566cec5f5cfdcdb95436343ad570
