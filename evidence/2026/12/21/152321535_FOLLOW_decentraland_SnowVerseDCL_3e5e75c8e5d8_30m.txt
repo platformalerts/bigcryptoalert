@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 152321535_FOLLOW_decentraland_SnowVerseDCL_3e5e75c8e5d8.txt
+Original SHA-256: e02873ad0a0e505364d0f744b00123e36db4fe6b2e5e5999abb6d531190dda1c
+Change: FOLLOW @decentraland (ID 3291830170) -> @SnowVerseDCL (ID 2133902078732914688)
+Original observation (UTC): 2026-12-21T15:23:21.535Z
+Verified at (UTC): 2026-12-21T15:53:25.432Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T15:23:24.422Z
+Profile response SHA-256: 4c827c7fbb59f8080627166bbd10bdcfb724a00f64cad43a5aef0b81beab5563
+Latest visible post (UTC): 2026-12-19T16:24:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3592
+GET https://api.twitter.com/2/users/3291830170/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-21T15:53:23.858Z to 2026-12-21T15:53:24.259Z, HTTP 200, SHA-256 8f29e59c2cb9015dcc61310fb8231dd592a252db163f6d91a53153c6420547ed
+Page 2: 2026-12-21T15:53:24.264Z to 2026-12-21T15:53:24.699Z, HTTP 200, SHA-256 3ec9081b458bf4fbad2f369cf4eab4434f9d0a552d6ddd5de6ff042d59c289bd
+Page 3: 2026-12-21T15:53:24.711Z to 2026-12-21T15:53:25.114Z, HTTP 200, SHA-256 05b102fce576adb2d56ef35aecf457ccd8d3f9a5fa63af23dd8ecbeede270959
+Page 4: 2026-12-21T15:53:25.117Z to 2026-12-21T15:53:25.432Z, HTTP 200, SHA-256 32392b09e2576d86a796062986d68f0e734953bdeb485edddcc010e88e48981e
+Private snapshot SHA-256 (uncompressed): 1a13f70ab5425eeaa59a589f6fe751e68aae8e64e7ab0bb31a854e8b1b89b2c6
