@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021217250_FOLLOW_aravsrinivas_spencermateega_6ed07cdc3625.txt
+Original SHA-256: 6041e6dfb66746cacf5369ce44ac4166b0151d22d0a559ca5c44b585ab35af23
+Change: FOLLOW @aravsrinivas (ID 759894532649545732) -> @spencermateega (ID 930959130940059648)
+Original observation (UTC): 2026-12-21T02:12:17.250Z
+Verified at (UTC): 2026-12-21T02:42:25.504Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T02:12:27.306Z
+Profile response SHA-256: 827f727d67732d3488911d655c8eff15ca6266d83e43d861893cc6d3ee89bf16
+Latest visible post (UTC): 2026-12-20T23:00:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1679
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T02:42:24.842Z to 2026-12-21T02:42:25.197Z, HTTP 200, SHA-256 650b791208f4dd25ea4bbab15d787c9267e2302b004ab7710e5e7cf37edb1449
+Page 2: 2026-12-21T02:42:25.201Z to 2026-12-21T02:42:25.504Z, HTTP 200, SHA-256 b967f8fcb864623d05ee73258ae4e4ec2115844f2e42b041eb7cb9b808a5d6f5
+Private snapshot SHA-256 (uncompressed): 5ec5e187aecb4d0f8d8c2642e1166473bf8756a5e93983ebe1165ede11d10434
