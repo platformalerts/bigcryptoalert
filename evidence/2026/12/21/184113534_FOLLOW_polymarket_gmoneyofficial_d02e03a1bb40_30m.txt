@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 184113534_FOLLOW_polymarket_gmoneyofficial_d02e03a1bb40.txt
+Original SHA-256: 5bee7d8077b35db33670d2bb49c4fb4d3eebdab5aae963f53a2707cebba11c7a
+Change: FOLLOW @polymarket (ID 1261335549215989760) -> @gmoneyofficial (ID 1086270709049942018)
+Original observation (UTC): 2026-12-21T18:41:13.534Z
+Verified at (UTC): 2026-12-21T19:11:21.080Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T18:41:17.278Z
+Profile response SHA-256: d10ef9ab2c9c7a8442da8708ff9c2ea72ecca2445197a7d1b3245a7e8f868329
+Latest visible post (UTC): 2026-12-21T18:39:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5632
+GET https://api.twitter.com/2/users/1261335549215989760/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-21T19:11:18.847Z to 2026-12-21T19:11:19.250Z, HTTP 200, SHA-256 7f3b327f778ce538505af86b491749b94b62b32a6c26d09aa8aff35b89ade19c
+Page 2: 2026-12-21T19:11:19.254Z to 2026-12-21T19:11:19.598Z, HTTP 200, SHA-256 dcf70a5f6c5245a4ee41f77d4baf7ea23af709a8bb7f227ad0249000d84ca151
+Page 3: 2026-12-21T19:11:19.607Z to 2026-12-21T19:11:19.976Z, HTTP 200, SHA-256 ff6c1b3f997de7ae6be5be81898cdf86c68e1b1be3615e4d71f9f704ff9726ab
+Page 4: 2026-12-21T19:11:19.980Z to 2026-12-21T19:11:20.372Z, HTTP 200, SHA-256 cb2ad804acdbcf9892d5f6216cb8c18b165904c4421dcfb88d6da618c5ca2c24
+Page 5: 2026-12-21T19:11:20.379Z to 2026-12-21T19:11:20.733Z, HTTP 200, SHA-256 3b8f5b6f1e4277be64251a65ab4e1b2a10936f5a168dca7b5ee53f2acd48481d
+Page 6: 2026-12-21T19:11:20.742Z to 2026-12-21T19:11:21.080Z, HTTP 200, SHA-256 d9838a8449a501766d59f6487e841fee45d43192b6b02075cb86aa04ba69081c
+Private snapshot SHA-256 (uncompressed): 510c9b54413156911e3cf8522741db8fc08203f0b114155f0d670263ae65c857
