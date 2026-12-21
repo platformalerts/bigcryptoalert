@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 194730226_FOLLOW_ethereumjoseph_EricLDaugh_072a564deffd.txt
+Original SHA-256: e675673ccc9d61705bf330a0608ca81626f6f0821bfd4b14558010b1a74e3dda
+Change: FOLLOW @ethereumjoseph (ID 2362854624) -> @EricLDaugh (ID 763094579491008512)
+Original observation (UTC): 2026-12-21T19:47:30.226Z
+Verified at (UTC): 2026-12-21T20:17:38.723Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T19:47:34.023Z
+Profile response SHA-256: 51f50b101defb7e695390151cf11ef716cb16e38b5d254b0b82efa3036f578d8
+Latest visible post (UTC): 2026-12-21T19:43:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4071
+GET https://api.twitter.com/2/users/2362854624/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T20:17:36.870Z to 2026-12-21T20:17:37.325Z, HTTP 200, SHA-256 1110184b40a6ce62ad43716edc192fc1b0fe7d43b641a25fb6fd80f8c4d6b6fc
+Page 2: 2026-12-21T20:17:37.328Z to 2026-12-21T20:17:37.699Z, HTTP 200, SHA-256 8206c628990df517daaa2090ebee4d73da797518f2890b162b22784139f3dc7a
+Page 3: 2026-12-21T20:17:37.708Z to 2026-12-21T20:17:38.064Z, HTTP 200, SHA-256 bd4b4946f6660312a5b23271134809d9bf56df000bb37786a1c01349625bf205
+Page 4: 2026-12-21T20:17:38.073Z to 2026-12-21T20:17:38.476Z, HTTP 200, SHA-256 0d3b9fd5959fd243f3dad456689eb1401c89f1d0320871891e867f5dd83ffbba
+Page 5: 2026-12-21T20:17:38.479Z to 2026-12-21T20:17:38.723Z, HTTP 200, SHA-256 cc4fa51322d7831ca044891dfa42370b4b724e4843a127c1e4123eb3c07bd803
+Private snapshot SHA-256 (uncompressed): cb861619d99661844a70b790dda24d5deba68b2bb15da119e1fb254ef2b2db19
