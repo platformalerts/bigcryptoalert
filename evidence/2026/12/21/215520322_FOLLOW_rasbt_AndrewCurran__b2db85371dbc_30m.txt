@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215520322_FOLLOW_rasbt_AndrewCurran__b2db85371dbc.txt
+Original SHA-256: 150931cb07baa15d9fec87a5fdf3b50943c8c1fbbf4c734825d0f4f97b85534c
+Change: FOLLOW @rasbt (ID 865622395) -> @AndrewCurran_ (ID 1538525334781370368)
+Original observation (UTC): 2026-12-21T21:55:20.322Z
+Verified at (UTC): 2026-12-21T22:25:28.540Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T21:55:31.099Z
+Profile response SHA-256: ec1e46ae3e7b9daf35530cf2b5935860d664a8ab8cdf87946521be714459cd95
+Latest visible post (UTC): 2026-12-21T21:49:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1285
+GET https://api.twitter.com/2/users/865622395/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T22:25:27.866Z to 2026-12-21T22:25:28.251Z, HTTP 200, SHA-256 3cebf57507385797ad66c592871c072205652a3a1d3bee247f05531a16122038
+Page 2: 2026-12-21T22:25:28.254Z to 2026-12-21T22:25:28.540Z, HTTP 200, SHA-256 d1e837ba51a38e7333472226313833238746ce75d2f6c2b3deeb1a904fc09c99
+Private snapshot SHA-256 (uncompressed): 1bc75433b9ef5aca52b7eb2624294daa721f5de9dbf631ed7c6497a66d769e46
