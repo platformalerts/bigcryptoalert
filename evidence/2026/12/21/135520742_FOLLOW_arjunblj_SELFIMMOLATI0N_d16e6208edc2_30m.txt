@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 135520742_FOLLOW_arjunblj_SELFIMMOLATI0N_d16e6208edc2.txt
+Original SHA-256: baf138eec0fc29e3970f44e2918ff76e88821b163943b1bc45e899fff14a3865
+Change: FOLLOW @arjunblj (ID 25552514) -> @SELFIMMOLATI0N (ID 1392689089586008064)
+Original observation (UTC): 2026-12-21T13:55:20.742Z
+Verified at (UTC): 2026-12-21T14:25:27.861Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T13:55:29.921Z
+Profile response SHA-256: 73feae85327f91c179fe889787425343cee8f89a50372a6c1eb03ee5eb92703b
+Latest visible post (UTC): 2026-12-21T07:16:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4334
+GET https://api.twitter.com/2/users/25552514/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T14:25:25.849Z to 2026-12-21T14:25:26.213Z, HTTP 200, SHA-256 d7b78331218db1964ce84d68c9f3d85bb4f92c3be565b6efba2c317c6212e99d
+Page 2: 2026-12-21T14:25:26.216Z to 2026-12-21T14:25:26.640Z, HTTP 200, SHA-256 3113cc711f4a9fdf7f6138ab1d3f8898743664f4166e3aceb730e9dbd7b878a7
+Page 3: 2026-12-21T14:25:26.651Z to 2026-12-21T14:25:27.077Z, HTTP 200, SHA-256 b3277a3b5a8edf328593b07084106ccc93ed413a472c5dc9bc9a00e2c0983db7
+Page 4: 2026-12-21T14:25:27.086Z to 2026-12-21T14:25:27.569Z, HTTP 200, SHA-256 50d41e80a200f98418fb177677b84abcafe566a18d9be4b707cca2bd751a0f42
+Page 5: 2026-12-21T14:25:27.578Z to 2026-12-21T14:25:27.861Z, HTTP 200, SHA-256 067aa393c98b412c7abdc749e0df7a5793238f3586224f0d1bedb9559fffbf3e
+Private snapshot SHA-256 (uncompressed): 630aed60f919449a38c0897fcfe89a000fdaa4b5d3c5b3c84e36f87655b23083
