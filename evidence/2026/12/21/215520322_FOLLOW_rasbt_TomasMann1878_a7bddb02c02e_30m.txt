@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215520322_FOLLOW_rasbt_TomasMann1878_a7bddb02c02e.txt
+Original SHA-256: 8616ff02d1cc7327fea4eecf50007248f9298dcc9ff7d36e510037401408b908
+Change: FOLLOW @rasbt (ID 865622395) -> @TomasMann1878 (ID 1929678029841932288)
+Original observation (UTC): 2026-12-21T21:55:20.322Z
+Verified at (UTC): 2026-12-21T22:25:28.540Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T21:55:31.312Z
+Profile response SHA-256: b88399ddcfb179c3fb5943c99f861b76ec0fade56dc44e3201efacc9a7d5df5a
+Latest visible post (UTC): 2026-12-21T21:48:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1285
+GET https://api.twitter.com/2/users/865622395/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T22:25:27.866Z to 2026-12-21T22:25:28.251Z, HTTP 200, SHA-256 3cebf57507385797ad66c592871c072205652a3a1d3bee247f05531a16122038
+Page 2: 2026-12-21T22:25:28.254Z to 2026-12-21T22:25:28.540Z, HTTP 200, SHA-256 d1e837ba51a38e7333472226313833238746ce75d2f6c2b3deeb1a904fc09c99
+Private snapshot SHA-256 (uncompressed): 1bc75433b9ef5aca52b7eb2624294daa721f5de9dbf631ed7c6497a66d769e46
