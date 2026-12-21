@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 143515545_UNFOLLOW_s_alderoty_MattRosendin_ee8c278887a8.txt
+Original SHA-256: 570ffd36c42aa32c53392b10e459c8e936cd89be1338ae2020f469ccd20247d9
+Change: UNFOLLOW @s_alderoty (ID 755438286110195712) -> @MattRosendin (ID 338801327)
+Original observation (UTC): 2026-12-21T14:35:15.545Z
+Verified at (UTC): 2026-12-21T15:05:21.386Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-21T14:35:23.882Z
+Profile response SHA-256: 2b30890e16a810c86cd8e6c5fbe5cbf4c6096ebcf4a5e1e53c9b4e3c17ae1ba1
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 305
+GET https://api.twitter.com/2/users/755438286110195712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T15:05:21.100Z to 2026-12-21T15:05:21.386Z, HTTP 200, SHA-256 c7898f7d9a9ee37db3fcc90a5384883ebc27be0470b30173b26d9cdc79cdba73
+Private snapshot SHA-256 (uncompressed): ad6d623961769fd03cb1d8ded619b6425056158a0781e6ff5cc8137ce74289d9
