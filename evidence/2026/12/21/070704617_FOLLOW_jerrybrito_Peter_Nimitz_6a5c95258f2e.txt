@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 070704617_FOLLOW_jerrybrito_Peter_Nimitz_6a5c95258f2e
+Change: FOLLOW (inferred from account IDs)
+Source: @jerrybrito (ID 794532) https://x.com/jerrybrito
+Target: @Peter_Nimitz (ID 1032468021485293568) https://x.com/Peter_Nimitz
+X account fields (JSON extract): {"id":"1032468021485293568","name":"Nemets","username":"Peter_Nimitz"}
+Observed at (UTC): 2026-12-21T07:07:04.617Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 796
+GET https://api.twitter.com/2/users/794532/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T02:25:25.500Z to 2026-12-21T02:25:25.990Z, HTTP 200, SHA-256 3b68354cf1cca0eaa87775346c9aaf624fdc3422f0d4d78792ca73e12eb741ae
+Private snapshot SHA-256 (uncompressed): 06fa660d4004e9503c2197ed3399191bf42854510b8e49b4c4c23d8564b37167
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 797
+GET https://api.twitter.com/2/users/794532/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T07:07:04.277Z to 2026-12-21T07:07:04.617Z, HTTP 200, SHA-256 6e927fac07f5b3eb5c8ae214124fe541ed011e412e79aea98ef174601673b8d3
+Private snapshot SHA-256 (uncompressed): 39f190b4319a13af080f62acb6ba1d6b1e2f7aff65afa4043d9dd6bf982aa64f
