@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 050807762_FOLLOW_teortaxestex_MicahCarroll_2aefbf902b88.txt
+Original SHA-256: 3912a09964980f85958d2b9b063c5cb5327c9717795b16e20166f21fb7b9a1a8
+Change: FOLLOW @teortaxestex (ID 192201556) -> @MicahCarroll (ID 356711942)
+Original observation (UTC): 2026-12-21T05:08:07.762Z
+Verified at (UTC): 2026-12-21T05:38:15.821Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T05:08:15.644Z
+Profile response SHA-256: ed78fc09e487e801410db725bce67cda19bbf971c9c55c84217619dd6c6d2773
+Latest visible post (UTC): 2026-12-20T23:24:39Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3547
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-21T05:38:14.203Z to 2026-12-21T05:38:14.513Z, HTTP 200, SHA-256 939c556847509717f901259642d9a419cac6ed5e64f703aed9b041c84fdfc29d
+Page 2: 2026-12-21T05:38:14.517Z to 2026-12-21T05:38:15.061Z, HTTP 200, SHA-256 c92268ef55f1ef3cc46ca2ec94831e520bdca74911ffb93040de1398e504717d
+Page 3: 2026-12-21T05:38:15.076Z to 2026-12-21T05:38:15.470Z, HTTP 200, SHA-256 7f4438797e1e33971f8584287cfd8e1237db379c1e2dc5aad870fde7154cb1c2
+Page 4: 2026-12-21T05:38:15.475Z to 2026-12-21T05:38:15.821Z, HTTP 200, SHA-256 ca74c09b50ca68ec057f1f44c6012733f17db8dbe68b6fd9f9a7d87b013174ee
+Private snapshot SHA-256 (uncompressed): 6b9da8554e05fba25b605a93f301131da5631e1bfb29c05315d7ec2f04c4c1e8
