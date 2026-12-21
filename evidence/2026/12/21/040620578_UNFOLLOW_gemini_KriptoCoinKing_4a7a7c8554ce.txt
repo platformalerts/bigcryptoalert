@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 040620578_UNFOLLOW_gemini_KriptoCoinKing_4a7a7c8554ce
+Change: UNFOLLOW (inferred from account IDs)
+Source: @gemini (ID 2815661158) https://x.com/gemini
+Target: @KriptoCoinKing (ID 1694964807621857280) https://x.com/KriptoCoinKing
+X account fields (JSON extract): {"id":"1694964807621857280","name":"Dragon of Kripto","username":"KriptoCoinKing"}
+Observed at (UTC): 2026-12-21T04:06:20.578Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1724
+GET https://api.twitter.com/2/users/2815661158/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T01:33:26.163Z to 2026-12-20T01:33:26.638Z, HTTP 200, SHA-256 76b34b60da46ced6235bb7dacf8c2fa642d067f12e7a8f9b709bb4b3b370c7c0
+Page 2: 2026-12-20T01:33:26.643Z to 2026-12-20T01:33:26.984Z, HTTP 200, SHA-256 64ae5b6cd477cabb5679730bc64a61f6899c07b3cdc2ae1acbc71b7bdb2fd8e7
+Private snapshot SHA-256 (uncompressed): b75c5ab14ee9a6b0febaf22ec375689505878c3768803948a586fdaea54d9d22
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1723
+GET https://api.twitter.com/2/users/2815661158/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T04:06:19.794Z to 2026-12-21T04:06:20.202Z, HTTP 200, SHA-256 89e13cc7f1453c1b2c81fb08f0f2c58330a52f1673905779d57db4d279a9d9fc
+Page 2: 2026-12-21T04:06:20.204Z to 2026-12-21T04:06:20.578Z, HTTP 200, SHA-256 f39a583da9a70ae0db5d56cec9f11e9ddc3e7de6d25829d593eb51749e0ed635
+Private snapshot SHA-256 (uncompressed): bc1fcfd81443cd139fd00e8064cbb34c5938b9a9db10764439300d7f2599b5d5
