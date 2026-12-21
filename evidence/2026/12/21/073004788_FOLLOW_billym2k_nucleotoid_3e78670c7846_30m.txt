@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 073004788_FOLLOW_billym2k_nucleotoid_3e78670c7846.txt
+Original SHA-256: d157d433091282db4d504104196ff1ae626cac442ac01debfe74ff08fd44e4b4
+Change: FOLLOW @billym2k (ID 30699048) -> @nucleotoid (ID 2049310721670877186)
+Original observation (UTC): 2026-12-21T07:30:04.788Z
+Verified at (UTC): 2026-12-21T08:00:12.139Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T07:30:09.553Z
+Profile response SHA-256: 691f6b26289dd464bc07bdd1071d5afff00e686a1feab4277e7f6ee1228a26ca
+Latest visible post (UTC): 2026-12-21T04:59:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T08:00:11.852Z to 2026-12-21T08:00:12.139Z, HTTP 200, SHA-256 eeb598377a88ffc980d5fd23d0c8bd205918f46f25c7711cd43daae2f563e76a
+Private snapshot SHA-256 (uncompressed): 9bfde790fcaeea63ddcf2d9a30fc61c91208964ea8ccc372fe865f4be774cf80
