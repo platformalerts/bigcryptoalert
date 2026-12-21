@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 045318443_FOLLOW_olivercameron_brookeleblanc_bcd361875f2f.txt
+Original SHA-256: eadf38d0a21109c5df8d7106bf65b0ff2dd5e96feda3606248165ef677626286
+Change: FOLLOW @olivercameron (ID 13634322) -> @brookeleblanc (ID 331382754)
+Original observation (UTC): 2026-12-21T04:53:18.443Z
+Verified at (UTC): 2026-12-21T05:23:24.405Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T04:53:22.627Z
+Profile response SHA-256: 215b4b0261889af2744630658f23b07ac9c0a3c7fbfb518b70277ea5ef0871af
+Latest visible post (UTC): 2026-10-29T22:58:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 501
+GET https://api.twitter.com/2/users/13634322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T05:23:24.131Z to 2026-12-21T05:23:24.405Z, HTTP 200, SHA-256 7800478bdf391b6d70ea84a8ccfb0078b38ce8aec105ca8e857aacafecefb0f8
+Private snapshot SHA-256 (uncompressed): 16f31bce82d68205d925740278a2f1f416414be1a435a8858ed70122fe08961e
