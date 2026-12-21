@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 123120910_UNFOLLOW_wsford_MatthewTeifke_518b72a276dc.txt
+Original SHA-256: 8ddc1ae523e158436914e14507cf89cf69a31d3d59b8eb7e64d1fb1c39000fe1
+Change: UNFOLLOW @wsford (ID 143489027) -> @MatthewTeifke (ID 298330790)
+Original observation (UTC): 2026-12-21T12:31:20.910Z
+Verified at (UTC): 2026-12-21T13:01:25.655Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-21T12:31:30.271Z
+Profile response SHA-256: dd17d89d6fb6750d8780f6911867f3d77d59be804d1bdada656b04439d6f23d6
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1724
+GET https://api.twitter.com/2/users/143489027/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T13:01:24.854Z to 2026-12-21T13:01:25.269Z, HTTP 200, SHA-256 0a8e0fe7cace9ff6c357ceeaa41c18430b37165f654cc08f4cbcfad169407d6f
+Page 2: 2026-12-21T13:01:25.272Z to 2026-12-21T13:01:25.655Z, HTTP 200, SHA-256 9e58dc21fae9a61cef8abc0fd6952fe110a537fbd62b93c29b1de09e0d236002
+Private snapshot SHA-256 (uncompressed): ef9a12fb2e747cf4ed9b82c4e224adef10fcd77942a7922749c5888aa922997b
