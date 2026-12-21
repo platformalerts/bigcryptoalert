@@ -1,0 +1,31 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 103615810_FOLLOW_boredapeyc_markdaniel94_13f437235a49.txt
+Original SHA-256: 7023b5a2d9671b1c21838522f606adce52d4a5ae5f6e7c60c35265c82b44e0dc
+Change: FOLLOW @boredapeyc (ID 1381699264011771906) -> @markdaniel94 (ID 43226708)
+Original observation (UTC): 2026-12-21T10:36:15.810Z
+Verified at (UTC): 2026-12-21T11:06:20.168Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T10:36:26.049Z
+Profile response SHA-256: 06b69ec9d8d756f24308710dd9cc6b1bf90d10949868e07e1382df49eb9781c2
+Latest visible post (UTC): 2026-10-22T22:07:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 7509
+GET https://api.twitter.com/2/users/1381699264011771906/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-21T11:06:16.348Z to 2026-12-21T11:06:16.735Z, HTTP 200, SHA-256 1623910d3022a176a24ba57f029e340377f9626227c8fc808e70bcfedc5214cd
+Page 2: 2026-12-21T11:06:16.739Z to 2026-12-21T11:06:17.208Z, HTTP 200, SHA-256 fc010ef528912de9cd356ac7e4ef4e9131cc6926c1f9d5645a3a7f3e3dc84ba8
+Page 3: 2026-12-21T11:06:17.212Z to 2026-12-21T11:06:17.713Z, HTTP 200, SHA-256 cc581c115fc5ab1018847ac43f72944c67d88ada163575eabc679445ccecb534
+Page 4: 2026-12-21T11:06:17.722Z to 2026-12-21T11:06:18.259Z, HTTP 200, SHA-256 b32403e91399fdde6d47510f219bad4b5f56c87ef27566ce9223feabbe2ca7a6
+Page 5: 2026-12-21T11:06:18.264Z to 2026-12-21T11:06:18.931Z, HTTP 200, SHA-256 053a7cb764601bd71ee7082fd02a38e853e68d7b63b3e12f6062c8631bdbbe27
+Page 6: 2026-12-21T11:06:18.939Z to 2026-12-21T11:06:19.350Z, HTTP 200, SHA-256 48f3fad30dd313414ec76f4ebe94a365647a5549ac8ec72454ac637a80dd83b5
+Page 7: 2026-12-21T11:06:19.358Z to 2026-12-21T11:06:19.799Z, HTTP 200, SHA-256 c5a181ea626697e61fb19df9a83658f9c8b248c5d0ca828408810582be90343a
+Page 8: 2026-12-21T11:06:19.804Z to 2026-12-21T11:06:20.168Z, HTTP 200, SHA-256 8a1b2bc1e27bddaac456fd3eb9a676bc6572c80d5292e73736bbb406fb7db3a4
+Private snapshot SHA-256 (uncompressed): e6bf6ff359655c4d4f9fb693bfb4eb724f6becc5fe419ab9372fe37f3119ad84
