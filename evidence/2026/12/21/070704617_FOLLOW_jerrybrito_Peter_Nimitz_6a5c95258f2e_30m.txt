@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 070704617_FOLLOW_jerrybrito_Peter_Nimitz_6a5c95258f2e.txt
+Original SHA-256: 92024cd730d65e0b4b6aa5494440d9a29674de0235503846499f8790b3f2adf9
+Change: FOLLOW @jerrybrito (ID 794532) -> @Peter_Nimitz (ID 1032468021485293568)
+Original observation (UTC): 2026-12-21T07:07:04.617Z
+Verified at (UTC): 2026-12-21T07:37:13.635Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T07:07:07.094Z
+Profile response SHA-256: 3a2ee235da145ffe194b08564b6fc8d520d48fe29ae2a7310b8d34057bc43557
+Latest visible post (UTC): 2026-06-30T12:55:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 797
+GET https://api.twitter.com/2/users/794532/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T07:37:13.295Z to 2026-12-21T07:37:13.635Z, HTTP 200, SHA-256 6e927fac07f5b3eb5c8ae214124fe541ed011e412e79aea98ef174601673b8d3
+Private snapshot SHA-256 (uncompressed): 072ffda1334ab44081d71cce242f0775d95d9b38f70e2bab1b8fcb3ea7cd4045
