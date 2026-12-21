@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 073004788_UNFOLLOW_billym2k_tipdoge_356a03985b18
+Change: UNFOLLOW (inferred from account IDs)
+Source: @billym2k (ID 30699048) https://x.com/billym2k
+Target: @tipdoge (ID 591713080) https://x.com/tipdoge
+X account fields (JSON extract): {"id":"591713080","name":"Doge Tip Bot","username":"tipdoge"}
+Observed at (UTC): 2026-12-21T07:30:04.788Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-20T18:58:07.217Z to 2026-12-20T18:58:07.547Z, HTTP 200, SHA-256 7a3359b02546592c17a473ff0b908751b2b719cf29a6b658d9a64b7ffcc2f615
+Private snapshot SHA-256 (uncompressed): a6bc6cd16a188a0c73bb25b60fda16977873c92876f70ae7466e3b74b579647c
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T07:30:04.429Z to 2026-12-21T07:30:04.788Z, HTTP 200, SHA-256 eeb598377a88ffc980d5fd23d0c8bd205918f46f25c7711cd43daae2f563e76a
+Private snapshot SHA-256 (uncompressed): 9d279a3fd595c6025ed6931ee50dca55bc238eeb616a81dcb175afad5404aad1
