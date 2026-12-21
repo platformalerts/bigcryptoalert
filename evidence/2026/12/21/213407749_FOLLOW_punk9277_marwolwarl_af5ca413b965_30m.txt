@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 213407749_FOLLOW_punk9277_marwolwarl_af5ca413b965.txt
+Original SHA-256: 60faa7b240944c03925afe8ffaf52e34c5e1c991f89686d3442db30ee06db867
+Change: FOLLOW @punk9277 (ID 950486928784228352) -> @marwolwarl (ID 1244712130450001921)
+Original observation (UTC): 2026-12-21T21:34:07.749Z
+Verified at (UTC): 2026-12-21T22:04:17.363Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T21:34:15.634Z
+Profile response SHA-256: 34b262e98944fa70d965bc4e391fe85ad9eeed3f8f346bd21af9c2ada6862a34
+Latest visible post (UTC): 2026-11-28T09:38:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5230
+GET https://api.twitter.com/2/users/950486928784228352/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-21T22:04:14.857Z to 2026-12-21T22:04:15.243Z, HTTP 200, SHA-256 ee5a79ff9d93aa283956f6f39e3b93cfa80f3c3d6882f8db9274435dd43f8d97
+Page 2: 2026-12-21T22:04:15.249Z to 2026-12-21T22:04:15.678Z, HTTP 200, SHA-256 5ee540b5288a8584c30bee8c82ff8e60029ad3c940d1497ba045538c7227992d
+Page 3: 2026-12-21T22:04:15.686Z to 2026-12-21T22:04:16.094Z, HTTP 200, SHA-256 4a843431cc9bb8d15d0efe1b44c4c2bff39f41dde693ee3af2817111259f06b6
+Page 4: 2026-12-21T22:04:16.107Z to 2026-12-21T22:04:16.642Z, HTTP 200, SHA-256 9172ae9648b1b094fbd63f0f57d310d85f848e4c058e92d37bd2abdde4dbd808
+Page 5: 2026-12-21T22:04:16.658Z to 2026-12-21T22:04:17.084Z, HTTP 200, SHA-256 fadc162564d74ffc9cd5212e18f86087736fbe00f994fe18e809f9f8901c1742
+Page 6: 2026-12-21T22:04:17.096Z to 2026-12-21T22:04:17.363Z, HTTP 200, SHA-256 c8a1b441b074b5248b3db8fd57d9297d650ea6facb33d8c0effacf3991af7858
+Private snapshot SHA-256 (uncompressed): d95249e5017eb33b78ee9cae40feb8fca8e5d699fee565c3cfa1c918454fb292
