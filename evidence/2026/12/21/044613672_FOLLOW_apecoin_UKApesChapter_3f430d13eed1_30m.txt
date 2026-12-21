@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 044613672_FOLLOW_apecoin_UKApesChapter_3f430d13eed1.txt
+Original SHA-256: 3229e4be22667ea3840f7bace3440ff986d242c4685196f5a384d6d67787c18c
+Change: FOLLOW @apecoin (ID 1489018530511175681) -> @UKApesChapter (ID 1971102276317216768)
+Original observation (UTC): 2026-12-21T04:46:13.672Z
+Verified at (UTC): 2026-12-21T05:16:22.094Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T04:46:23.366Z
+Profile response SHA-256: e93e6331ff4a002d1bc2bda664f522dae18c3b3385a094bd1d935097f62f9692
+Latest visible post (UTC): 2026-12-21T00:37:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 112
+GET https://api.twitter.com/2/users/1489018530511175681/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T05:16:21.849Z to 2026-12-21T05:16:22.094Z, HTTP 200, SHA-256 14fa8c20cd0ad7fadb52a12b538a1862fb1d10488100e6125c214fa610acd381
+Private snapshot SHA-256 (uncompressed): c4af642484daea0601b5420750b3ee264e82369293fb7adcbc310c2e12b0f9dc
