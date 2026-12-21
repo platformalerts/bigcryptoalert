@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220115351_FOLLOW_litecoin_girlgone_crypto_2bc200f77959.txt
+Original SHA-256: 30e852be435f9e8dba58d7829c2d38667de0fadb42324416805404a4fc670734
+Change: FOLLOW @litecoin (ID 385562752) -> @girlgone_crypto (ID 1150790822813560833)
+Original observation (UTC): 2026-12-21T22:01:15.351Z
+Verified at (UTC): 2026-12-21T22:31:23.548Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T22:01:21.551Z
+Profile response SHA-256: 4651fe6cd50860609cc25ddef7b4ecab46c32642dd12106d39dcd063e6633dee
+Latest visible post (UTC): 2026-12-20T15:04:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1078
+GET https://api.twitter.com/2/users/385562752/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T22:31:22.864Z to 2026-12-21T22:31:23.274Z, HTTP 200, SHA-256 d462d01d140e38f28297b632dc3541d0cb2ff6a886c4b9bb4a70a2304a512595
+Page 2: 2026-12-21T22:31:23.279Z to 2026-12-21T22:31:23.548Z, HTTP 200, SHA-256 b4b0d144ec3399bb5fbc3b4c422d145b32cdde9776ac3d79adba67aa8cd48e48
+Private snapshot SHA-256 (uncompressed): 7af28c84d9b87bb1f191846713c007b98e6bfcce79db1010d668d078691568ef
