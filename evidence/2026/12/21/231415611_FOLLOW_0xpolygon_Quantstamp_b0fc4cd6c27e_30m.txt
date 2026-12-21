@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231415611_FOLLOW_0xpolygon_Quantstamp_b0fc4cd6c27e.txt
+Original SHA-256: 42de87bec0ac02bcc1472e12ceb7c978883e43fbd8f4cea1fbdaad8bd4e2a793
+Change: FOLLOW @0xpolygon (ID 914738730740715521) -> @Quantstamp (ID 906057790707216384)
+Original observation (UTC): 2026-12-21T23:14:15.611Z
+Verified at (UTC): 2026-12-21T23:44:21.807Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T23:14:20.088Z
+Profile response SHA-256: f442d0e1bbf24df623a96a97871c1f24c6b9e6a9478b8f58f2ea673c1bc4b0dc
+Latest visible post (UTC): 2026-12-17T09:20:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2219
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-21T23:44:20.850Z to 2026-12-21T23:44:21.203Z, HTTP 200, SHA-256 414c8d6e5362848c04e20f445b5d89447a91616cc6745d2b053dbe33c69b137f
+Page 2: 2026-12-21T23:44:21.205Z to 2026-12-21T23:44:21.542Z, HTTP 200, SHA-256 9c546e65028c5d42ce6a543ca6d6ebf0ec986343b2a5b50b1bbe46d34b4471d6
+Page 3: 2026-12-21T23:44:21.548Z to 2026-12-21T23:44:21.807Z, HTTP 200, SHA-256 af400c201067f6a181a1f51484243ed89539b1db02e524295799b078d7dd13e6
+Private snapshot SHA-256 (uncompressed): 0292e52f424eb85258a9041a9eb76a69e020c0e6898625163b7c48896de8d470
