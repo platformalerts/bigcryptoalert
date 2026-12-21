@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 152321535_FOLLOW_decentraland_zienaXO_ed3f922c9b2c.txt
+Original SHA-256: ae3ccbed95aeda3128cde3b5017a85877fde0b2d43dd57c3e5f1c45bda36aa30
+Change: FOLLOW @decentraland (ID 3291830170) -> @zienaXO (ID 2114778874949029888)
+Original observation (UTC): 2026-12-21T15:23:21.535Z
+Verified at (UTC): 2026-12-21T15:53:25.432Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T15:23:24.724Z
+Profile response SHA-256: c33c291554932a69900923d7897e652fddbad50c27f9d734c1d745850400f3be
+Latest visible post (UTC): 2026-12-21T10:14:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3592
+GET https://api.twitter.com/2/users/3291830170/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-21T15:53:23.858Z to 2026-12-21T15:53:24.259Z, HTTP 200, SHA-256 8f29e59c2cb9015dcc61310fb8231dd592a252db163f6d91a53153c6420547ed
+Page 2: 2026-12-21T15:53:24.264Z to 2026-12-21T15:53:24.699Z, HTTP 200, SHA-256 3ec9081b458bf4fbad2f369cf4eab4434f9d0a552d6ddd5de6ff042d59c289bd
+Page 3: 2026-12-21T15:53:24.711Z to 2026-12-21T15:53:25.114Z, HTTP 200, SHA-256 05b102fce576adb2d56ef35aecf457ccd8d3f9a5fa63af23dd8ecbeede270959
+Page 4: 2026-12-21T15:53:25.117Z to 2026-12-21T15:53:25.432Z, HTTP 200, SHA-256 32392b09e2576d86a796062986d68f0e734953bdeb485edddcc010e88e48981e
+Private snapshot SHA-256 (uncompressed): 1a13f70ab5425eeaa59a589f6fe751e68aae8e64e7ab0bb31a854e8b1b89b2c6
