@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 142622276_FOLLOW_remicadene_CyberOriginai_01c717f8c27e.txt
+Original SHA-256: 539ba543ffc61653a0ed94e4a1eb2b1a89df952182989aa1dfd7721c9c30d998
+Change: FOLLOW @remicadene (ID 2329475887) -> @CyberOriginai (ID 2066149952410304512)
+Original observation (UTC): 2026-12-21T14:26:22.276Z
+Verified at (UTC): 2026-12-21T14:56:23.503Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T14:26:33.051Z
+Profile response SHA-256: c1fdfd99d6032fb11a980151f1386d4345e7a34f4a319f8e67ddf31e04996bcc
+Latest visible post (UTC): 2026-12-19T18:26:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1131
+GET https://api.twitter.com/2/users/2329475887/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T14:56:22.855Z to 2026-12-21T14:56:23.261Z, HTTP 200, SHA-256 e62dd0730e034e5f3d70edcefc13ede21ca2a710a3936399cb02fe49fd72b786
+Page 2: 2026-12-21T14:56:23.266Z to 2026-12-21T14:56:23.503Z, HTTP 200, SHA-256 674e8c48021766fc100a9338a3dfaa9c9dd71154a417cd9138a1d78c8c39be43
+Private snapshot SHA-256 (uncompressed): 9169faaac314297b32fa49d973df9220d101aabbbe323a18170f23668815d9d5
