@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 144111905_FOLLOW_huobiglobal_Coen_Feng_76a45f200cbe.txt
+Original SHA-256: 2cab22519cc6c8373d6c8eb35ad2d9fef0b741428f610bfb788a3084294ef85c
+Change: FOLLOW @huobiglobal (ID 1546055871955800065) -> @Coen_Feng (ID 1853721818429038592)
+Original observation (UTC): 2026-12-21T14:41:11.905Z
+Verified at (UTC): 2026-12-21T15:11:20.242Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T14:41:21.951Z
+Profile response SHA-256: 37545693ef4f32a1f0e57163d2a3baf0e41f229d8ecb2a34aab3d487d916db3d
+Latest visible post (UTC): 2026-12-21T13:00:26Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 571
+GET https://api.twitter.com/2/users/1546055871955800065/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T15:11:19.845Z to 2026-12-21T15:11:20.242Z, HTTP 200, SHA-256 4782146f271ea6291acdfa1f6e12e1d12dbb14ad209d7e01fa645410f8850638
+Private snapshot SHA-256 (uncompressed): 62f0806883950f81d5fea33c5e9d3449da38137999eaafd9d33c4ccdaa33ffef
