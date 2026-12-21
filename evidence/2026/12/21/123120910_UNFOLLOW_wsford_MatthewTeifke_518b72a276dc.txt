@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 123120910_UNFOLLOW_wsford_MatthewTeifke_518b72a276dc
+Change: UNFOLLOW (inferred from account IDs)
+Source: @wsford (ID 143489027) https://x.com/wsford
+Target: @MatthewTeifke (ID 298330790) https://x.com/MatthewTeifke
+X account fields (JSON extract): {"id":"298330790","name":"Matthew TRE","username":"MatthewTeifke"}
+Observed at (UTC): 2026-12-21T12:31:20.910Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1725
+GET https://api.twitter.com/2/users/143489027/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T02:02:43.392Z to 2026-12-21T02:02:43.778Z, HTTP 200, SHA-256 0a8e0fe7cace9ff6c357ceeaa41c18430b37165f654cc08f4cbcfad169407d6f
+Page 2: 2026-12-21T02:02:43.784Z to 2026-12-21T02:02:44.157Z, HTTP 200, SHA-256 98885f5bf380574d89d1fae989c317e04dc5209f38e21a7470d148c9a9e2ae97
+Private snapshot SHA-256 (uncompressed): b7cf93443df97001ff67d0bd81e3e217345b7ea34ef2206903fde8addae6f946
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1724
+GET https://api.twitter.com/2/users/143489027/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T12:31:20.184Z to 2026-12-21T12:31:20.585Z, HTTP 200, SHA-256 0a8e0fe7cace9ff6c357ceeaa41c18430b37165f654cc08f4cbcfad169407d6f
+Page 2: 2026-12-21T12:31:20.587Z to 2026-12-21T12:31:20.910Z, HTTP 200, SHA-256 9e58dc21fae9a61cef8abc0fd6952fe110a537fbd62b93c29b1de09e0d236002
+Private snapshot SHA-256 (uncompressed): f859d995c8c5f6c2cad6e595d1aabd1a9f0415f1a0817e92beec31b96f64e693
