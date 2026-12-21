@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 122308431_FOLLOW_ethereumjoseph_abledoc_a1cd68a0e27b.txt
+Original SHA-256: 2f3f5963fc1166b560448b25e3afd1a9ce5094b6a05659805312fa8b78129ca1
+Change: FOLLOW @ethereumjoseph (ID 2362854624) -> @abledoc (ID 19286530)
+Original observation (UTC): 2026-12-21T12:23:08.431Z
+Verified at (UTC): 2026-12-21T12:53:10.866Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T12:23:15.238Z
+Profile response SHA-256: 84b49b772d67b88b92e722f6078f860c8648b22eb3c780b5f7e4670501562c9b
+Latest visible post (UTC): 2026-12-21T10:22:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4066
+GET https://api.twitter.com/2/users/2362854624/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T12:53:08.851Z to 2026-12-21T12:53:09.268Z, HTTP 200, SHA-256 ae0f9b61ce17a34c4c3a0a98f99abef845f3a48adf3c5584ea50cdf039a0c874
+Page 2: 2026-12-21T12:53:09.271Z to 2026-12-21T12:53:09.699Z, HTTP 200, SHA-256 09a9b7ae748870b727938795ee6bbbd35fdf2c60bf8a642f602c5955cc637f65
+Page 3: 2026-12-21T12:53:09.704Z to 2026-12-21T12:53:10.163Z, HTTP 200, SHA-256 9718e82b76f8041b0ebe83ef79ff99dae98a7ef2a2ebba96669b07d40c86b086
+Page 4: 2026-12-21T12:53:10.167Z to 2026-12-21T12:53:10.622Z, HTTP 200, SHA-256 bd56a2cbd23a8f21e5853607108cb135fb8eed9de72a095fd5035f1474f40c15
+Page 5: 2026-12-21T12:53:10.627Z to 2026-12-21T12:53:10.866Z, HTTP 200, SHA-256 9b23fc555fea24091df698c00f4c7048a7a60c2fd605e73489634a8248c22977
+Private snapshot SHA-256 (uncompressed): 2720b159aa5bc4bf17440c1ec2b5ac451f123b4018d97a77067c76db28483f38
