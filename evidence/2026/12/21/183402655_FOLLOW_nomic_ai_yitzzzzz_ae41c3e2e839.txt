@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 183402655_FOLLOW_nomic_ai_yitzzzzz_ae41c3e2e839
+Change: FOLLOW (inferred from account IDs)
+Source: @nomic_ai (ID 1518517971190259715) https://x.com/nomic_ai
+Target: @yitzzzzz (ID 1710718005410201600) https://x.com/yitzzzzz
+X account fields (JSON extract): {"id":"1710718005410201600","name":"Yitz","username":"yitzzzzz"}
+Observed at (UTC): 2026-12-21T18:34:02.655Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 268
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T08:08:21.934Z to 2026-12-21T08:08:22.185Z, HTTP 200, SHA-256 efa2c9acc5d523fe4f4d59ed59ef1cee2b798a6f160f7c7f363187a47aff8a55
+Private snapshot SHA-256 (uncompressed): a5ab6cc940a44120a0570ad66e76514a4f40ba6790a758d54d9bf3e665b41254
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 269
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T18:34:02.377Z to 2026-12-21T18:34:02.655Z, HTTP 200, SHA-256 20049f84ded3297eee4e02596063003102d98e53cb8e76852efd6df1df9a1eee
+Private snapshot SHA-256 (uncompressed): 930f62e9589bbbc84f13bf6d07193e6f9c558ccc09cb6f540e85ce1ff9658ef3
