@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 215520322_FOLLOW_rasbt_AndrewCurran__b2db85371dbc
+Change: FOLLOW (inferred from account IDs)
+Source: @rasbt (ID 865622395) https://x.com/rasbt
+Target: @AndrewCurran_ (ID 1538525334781370368) https://x.com/AndrewCurran_
+X account fields (JSON extract): {"id":"1538525334781370368","name":"Andrew Curran","username":"AndrewCurran_"}
+Observed at (UTC): 2026-12-21T21:55:20.322Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1283
+GET https://api.twitter.com/2/users/865622395/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-20T15:24:28.479Z to 2026-12-20T15:24:28.951Z, HTTP 200, SHA-256 ed3efb4685899475a2d7bb1c7361ebfc60f4d795ef01b31775eedf30770863cb
+Page 2: 2026-12-20T15:24:28.956Z to 2026-12-20T15:24:29.213Z, HTTP 200, SHA-256 676ad06e7a0aae7eccbc66cc35963c51e06ecbb3fb9ac7f1680e6afe1b4de267
+Private snapshot SHA-256 (uncompressed): 480110c80b17bd969197afa39ae48c6b5d39ae8dd5371bc5598909ebaec8ef62
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1285
+GET https://api.twitter.com/2/users/865622395/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T21:55:19.569Z to 2026-12-21T21:55:20.040Z, HTTP 200, SHA-256 3cebf57507385797ad66c592871c072205652a3a1d3bee247f05531a16122038
+Page 2: 2026-12-21T21:55:20.043Z to 2026-12-21T21:55:20.322Z, HTTP 200, SHA-256 d1e837ba51a38e7333472226313833238746ce75d2f6c2b3deeb1a904fc09c99
+Private snapshot SHA-256 (uncompressed): cc1a94fa13455a8479c7652d1ba0cda3b0ae7a9f10f4dab764efbafefd1bfa48
