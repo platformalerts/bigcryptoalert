@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 183402655_FOLLOW_nomic_ai_yitzzzzz_ae41c3e2e839.txt
+Original SHA-256: d185f4477cdda4245ea4f09d65fbefb234414680b656593c6d3007bd5ac67b5c
+Change: FOLLOW @nomic_ai (ID 1518517971190259715) -> @yitzzzzz (ID 1710718005410201600)
+Original observation (UTC): 2026-12-21T18:34:02.655Z
+Verified at (UTC): 2026-12-21T19:04:05.107Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T18:34:12.519Z
+Profile response SHA-256: 37abeb6394b6ca28314e1338a520bd3dcba18aee23d5a21072d6bef90e429542
+Latest visible post (UTC): 2026-12-21T18:18:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 269
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T19:04:04.857Z to 2026-12-21T19:04:05.107Z, HTTP 200, SHA-256 20049f84ded3297eee4e02596063003102d98e53cb8e76852efd6df1df9a1eee
+Private snapshot SHA-256 (uncompressed): 3d7bf0eaef449f5b2c2efa6b8057e21f6cb6c01d82a32bba2f94275ba3fa0f47
