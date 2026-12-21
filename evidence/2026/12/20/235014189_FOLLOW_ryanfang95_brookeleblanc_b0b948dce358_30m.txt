@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 235014189_FOLLOW_ryanfang95_brookeleblanc_b0b948dce358.txt
+Original SHA-256: 6337285d4a8184e421ff5e0ca94540e440410bdc50c50b346e3dbd06abdb7eae
+Change: FOLLOW @ryanfang95 (ID 1355618043976589312) -> @brookeleblanc (ID 331382754)
+Original observation (UTC): 2026-12-20T23:50:14.189Z
+Verified at (UTC): 2026-12-21T00:20:19.963Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-20T23:50:18.040Z
+Profile response SHA-256: 215b4b0261889af2744630658f23b07ac9c0a3c7fbfb518b70277ea5ef0871af
+Latest visible post (UTC): 2026-10-29T22:58:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4972
+GET https://api.twitter.com/2/users/1355618043976589312/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T00:20:17.728Z to 2026-12-21T00:20:18.340Z, HTTP 200, SHA-256 8b60aa2c59bbaf4086fdeecac8d956e06e9913fa3e75b0648957406b6441daa5
+Page 2: 2026-12-21T00:20:18.343Z to 2026-12-21T00:20:18.728Z, HTTP 200, SHA-256 f45e19dd3df3de0b40ff01896d9beb311934abb4ebe7e87027166d4dc3dd7328
+Page 3: 2026-12-21T00:20:18.742Z to 2026-12-21T00:20:19.162Z, HTTP 200, SHA-256 ece85ef2fb19a76d154ac83090233b6e29279062c3aaf469c43605f7d9a5f92a
+Page 4: 2026-12-21T00:20:19.167Z to 2026-12-21T00:20:19.517Z, HTTP 200, SHA-256 729b5407a5a74488c0d4dd4a20fde53e58e141f4bfaf9fe8f5f55559f033df6f
+Page 5: 2026-12-21T00:20:19.530Z to 2026-12-21T00:20:19.963Z, HTTP 200, SHA-256 020f8838c211b9edebe73cf9d7d15ed19560de99100e3d3c1d47757e82a1cc8a
+Private snapshot SHA-256 (uncompressed): 9c9ddf2422d08fb9e628523b1bbb627f0fdc6e90f8bfb8f2bf07dc13959569cb
