@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 022124093_UNFOLLOW_teortaxestex_fleshsimulator_3a795f415270
+Change: UNFOLLOW (inferred from account IDs)
+Source: @teortaxestex (ID 192201556) https://x.com/teortaxestex
+Target: @fleshsimulator (ID 1437324518515789825) https://x.com/fleshsimulator
+X account fields (JSON extract): {"id":"1437324518515789825","name":"HDR Simulator","username":"fleshsimulator"}
+Observed at (UTC): 2026-12-22T02:21:24.093Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3548
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-21T23:49:13.874Z to 2026-12-21T23:49:14.298Z, HTTP 200, SHA-256 289a2e0ac5de0e960477a15114a706f0c43f6344478f793025540e88f01176a0
+Page 2: 2026-12-21T23:49:14.304Z to 2026-12-21T23:49:14.711Z, HTTP 200, SHA-256 df769edf72abbc1de3534f0e37ca469869e17face459fb06265438e4562524e8
+Page 3: 2026-12-21T23:49:14.724Z to 2026-12-21T23:49:15.112Z, HTTP 200, SHA-256 59f2ab018b1ccf0f1e064305c8ec91fe05c41d756bc2c33a9c977780cd3ff610
+Page 4: 2026-12-21T23:49:15.125Z to 2026-12-21T23:49:15.430Z, HTTP 200, SHA-256 eb4fe5dc981391b53e4f3b9e9590cad7b47ee61968b15b8ca15cf91a644cdae6
+Private snapshot SHA-256 (uncompressed): e9108b3378d68e9def96a0eccaa2230a6e69c9cacc06e36a91760658c92b07c2
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3547
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T02:21:22.449Z to 2026-12-22T02:21:22.814Z, HTTP 200, SHA-256 289a2e0ac5de0e960477a15114a706f0c43f6344478f793025540e88f01176a0
+Page 2: 2026-12-22T02:21:22.818Z to 2026-12-22T02:21:23.242Z, HTTP 200, SHA-256 f17ea211e0f19d8276ec368e24857a03bd9b6bf5772408dec0737a573f0e3bf8
+Page 3: 2026-12-22T02:21:23.252Z to 2026-12-22T02:21:23.745Z, HTTP 200, SHA-256 562c3057a10b9821e4a3d49b3fbb92bf2fca769f27edc69753077ddf3253d9f6
+Page 4: 2026-12-22T02:21:23.757Z to 2026-12-22T02:21:24.093Z, HTTP 200, SHA-256 ec5a1c374d4839fcd21bfde9859433ec0438a1ac90c3ffacd34c79b3f280bacd
+Private snapshot SHA-256 (uncompressed): a08b97942230e95c57018e32256ed35740826f3a80ad3a7227a983452d5865fe
