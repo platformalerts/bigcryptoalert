@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 124607914_FOLLOW_billym2k_tinahelloworld_b0305ce506ff
+Change: FOLLOW (inferred from account IDs)
+Source: @billym2k (ID 30699048) https://x.com/billym2k
+Target: @tinahelloworld (ID 1576227596534046720) https://x.com/tinahelloworld
+X account fields (JSON extract): {"id":"1576227596534046720","name":"Tina Chi","username":"tinahelloworld"}
+Observed at (UTC): 2026-12-22T12:46:07.914Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T08:03:22.464Z to 2026-12-22T08:03:22.736Z, HTTP 200, SHA-256 f66d50449d85baceb2996c98f7b48192393790c2dc781423ce77c9fad0599b25
+Private snapshot SHA-256 (uncompressed): 68ad1d17f4b45b63c569f430cf9fc32dfdad99e8fa714b647893c118ab48d05b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T12:46:07.621Z to 2026-12-22T12:46:07.914Z, HTTP 200, SHA-256 53aecaee09f421431741ae6e0f07c8efb18101e9c3c502f8ff08a9b33bfee898
+Private snapshot SHA-256 (uncompressed): 7d76fa98d45451947f4f27f09e2df7b2959165023cd4e31f756c38689a9040b3
