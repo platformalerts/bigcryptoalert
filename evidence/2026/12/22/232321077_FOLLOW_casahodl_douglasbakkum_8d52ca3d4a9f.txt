@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 232321077_FOLLOW_casahodl_douglasbakkum_8d52ca3d4a9f
+Change: FOLLOW (inferred from account IDs)
+Source: @casahodl (ID 789180648472797188) https://x.com/casahodl
+Target: @douglasbakkum (ID 832965192556376064) https://x.com/douglasbakkum
+X account fields (JSON extract): {"id":"832965192556376064","name":"Douglas Bakkum","username":"douglasbakkum"}
+Observed at (UTC): 2026-12-22T23:23:21.077Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 477
+GET https://api.twitter.com/2/users/789180648472797188/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T07:20:08.137Z to 2026-12-22T07:20:08.451Z, HTTP 200, SHA-256 33411fa61b2ef41e908ce20e78a4d563424942f725ce0840d547612603cad10b
+Private snapshot SHA-256 (uncompressed): 423dbe10aac1e6bea7fd7dc383ffe52c3b4e94fdc8865e597f2ad6a8e081b5ee
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 479
+GET https://api.twitter.com/2/users/789180648472797188/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T23:23:20.525Z to 2026-12-22T23:23:21.077Z, HTTP 200, SHA-256 5498b523c06cb416cf1d0cde9de3bc0cb09a1ecc6ddc6f8ea2ef1aba8d2fe0c2
+Private snapshot SHA-256 (uncompressed): 4d335ceb836b87aa87b6f34c9ccef7c5e6242714e5df95071cb47a3f2ce640d9
