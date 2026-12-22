@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 112811887_FOLLOW_sandeepnailwal_davidjrbrill_10290561cceb.txt
+Original SHA-256: f45594c87c41b6aa19c1bddb15b337d16336156090d098f4f7e881774ce05dbc
+Change: FOLLOW @sandeepnailwal (ID 100798845) -> @davidjrbrill (ID 393109441)
+Original observation (UTC): 2026-12-22T11:28:11.887Z
+Verified at (UTC): 2026-12-22T11:58:22.953Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T11:28:16.098Z
+Profile response SHA-256: ffac15c92f2f93c5bf1bc344f218f1555fc7a21fbb076063ad6c4a4e633210de
+Latest visible post (UTC): 2026-12-22T11:03:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4864
+GET https://api.twitter.com/2/users/100798845/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T11:58:20.877Z to 2026-12-22T11:58:21.235Z, HTTP 200, SHA-256 b8569c2ac2f5d1753d79ca87bc44ac804fb0d0f2e1a1baec63c086dff0e66b69
+Page 2: 2026-12-22T11:58:21.237Z to 2026-12-22T11:58:21.741Z, HTTP 200, SHA-256 465d279c5e401be1199fad8c091da85d5a0b9e0b121b4d7d533bf518adfc5c79
+Page 3: 2026-12-22T11:58:21.746Z to 2026-12-22T11:58:22.098Z, HTTP 200, SHA-256 79a308737b4af1c20248b4b983b3e469294ad06a2b0df06be8680e2663d2638b
+Page 4: 2026-12-22T11:58:22.102Z to 2026-12-22T11:58:22.589Z, HTTP 200, SHA-256 06e7260913f54ef48d9d0658ba267c0247c5c4767bb79853ddbd3ab20edfc22c
+Page 5: 2026-12-22T11:58:22.594Z to 2026-12-22T11:58:22.953Z, HTTP 200, SHA-256 1afb5479dbe4412387d96d2fc2b3b0dc3f2602449f40c3246f4f4de204761806
+Private snapshot SHA-256 (uncompressed): aa5ff0fe43bc2eeaed765523d53cd511ae9ba6af83899d30ea3fc20a42a1d744
