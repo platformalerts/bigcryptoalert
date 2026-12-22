@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 061840009_UNFOLLOW_litecoin_MyDogeUpdate_ce20efbadb0e.txt
+Original SHA-256: 2923196bccd3b61c3b72356628ce063c506ddaccc240adf86618b7f5e29c26e5
+Change: UNFOLLOW @litecoin (ID 385562752) -> @MyDogeUpdate (ID 1743715339740090368)
+Original observation (UTC): 2026-12-22T06:18:40.009Z
+Verified at (UTC): 2026-12-22T06:48:51.447Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-22T06:18:45.765Z
+Profile response SHA-256: 365f711d78345aa439092b350ca51ce8501e1e5313d90f299e0e9c57989ff3df
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1077
+GET https://api.twitter.com/2/users/385562752/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T06:48:50.826Z to 2026-12-22T06:48:51.205Z, HTTP 200, SHA-256 67e7748453628f46323d02fdc4d9c4795c638aae22375c5c14574bcc79a9f325
+Page 2: 2026-12-22T06:48:51.210Z to 2026-12-22T06:48:51.447Z, HTTP 200, SHA-256 941148efe72a28cc363e513d8b25590bc1654af9947f647639830f2dee17d679
+Private snapshot SHA-256 (uncompressed): 2586f6d281abf4b825bd0cc8d3cb9598e0c193f2e2d52873d230b571cc5342ed
