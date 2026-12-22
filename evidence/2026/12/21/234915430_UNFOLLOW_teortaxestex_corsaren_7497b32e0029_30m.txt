@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234915430_UNFOLLOW_teortaxestex_corsaren_7497b32e0029.txt
+Original SHA-256: 9dfb93934b9ca7f761e7243c0d53936cf9633b7d1604d56d51ca4af8ac215764
+Change: UNFOLLOW @teortaxestex (ID 192201556) -> @corsaren (ID 1866548556061962240)
+Original observation (UTC): 2026-12-21T23:49:15.430Z
+Verified at (UTC): 2026-12-22T00:19:25.369Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T23:49:16.813Z
+Profile response SHA-256: ce54af8671f653ccc47c387f72f2583a3595de7a53d14464df0552bc02afadcb
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3548
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T00:19:23.856Z to 2026-12-22T00:19:24.277Z, HTTP 200, SHA-256 289a2e0ac5de0e960477a15114a706f0c43f6344478f793025540e88f01176a0
+Page 2: 2026-12-22T00:19:24.282Z to 2026-12-22T00:19:24.643Z, HTTP 200, SHA-256 19bc5fba17f19304dcc64c975e7b3e85f50ac24e3bc7808d8954733fff2a28b6
+Page 3: 2026-12-22T00:19:24.659Z to 2026-12-22T00:19:25.050Z, HTTP 200, SHA-256 59f2ab018b1ccf0f1e064305c8ec91fe05c41d756bc2c33a9c977780cd3ff610
+Page 4: 2026-12-22T00:19:25.065Z to 2026-12-22T00:19:25.369Z, HTTP 200, SHA-256 eb4fe5dc981391b53e4f3b9e9590cad7b47ee61968b15b8ca15cf91a644cdae6
+Private snapshot SHA-256 (uncompressed): 51ee2343c9e17510c05f3a696e36a7f2bbccdc511e7d727fa8c400eb6db67a1f
