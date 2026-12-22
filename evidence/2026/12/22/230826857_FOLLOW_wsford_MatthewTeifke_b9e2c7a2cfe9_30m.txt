@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230826857_FOLLOW_wsford_MatthewTeifke_b9e2c7a2cfe9.txt
+Original SHA-256: f96423653b374e4bd9fab5ee4c9c6ed172a3a81a96290c00e328ad73fcb302a8
+Change: FOLLOW @wsford (ID 143489027) -> @MatthewTeifke (ID 298330790)
+Original observation (UTC): 2026-12-22T23:08:26.857Z
+Verified at (UTC): 2026-12-22T23:38:34.651Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T23:08:33.048Z
+Profile response SHA-256: fb5377f7afb2d8b686571da834b57b37aaad51c3e0fe105eeaa8d297534d4976
+Latest visible post (UTC): 2026-12-21T02:09:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1725
+GET https://api.twitter.com/2/users/143489027/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T23:38:33.856Z to 2026-12-22T23:38:34.278Z, HTTP 200, SHA-256 ae29524d38f3d258bc9c20f8f53a9dc3f8200f3f1eb66dbe8b6c12be96cf90fe
+Page 2: 2026-12-22T23:38:34.282Z to 2026-12-22T23:38:34.651Z, HTTP 200, SHA-256 98885f5bf380574d89d1fae989c317e04dc5209f38e21a7470d148c9a9e2ae97
+Private snapshot SHA-256 (uncompressed): a357ea188ef1f6f8145d9dbc04427238ec23870e71e3433503975e870250be08
