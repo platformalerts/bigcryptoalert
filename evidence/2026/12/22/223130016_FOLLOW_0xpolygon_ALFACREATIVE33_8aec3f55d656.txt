@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 223130016_FOLLOW_0xpolygon_ALFACREATIVE33_8aec3f55d656
+Change: FOLLOW (inferred from account IDs)
+Source: @0xpolygon (ID 914738730740715521) https://x.com/0xpolygon
+Target: @ALFACREATIVE33 (ID 1450261507883864069) https://x.com/ALFACREATIVE33
+X account fields (JSON extract): {"id":"1450261507883864069","name":"alfadanil","username":"ALFACREATIVE33"}
+Observed at (UTC): 2026-12-22T22:31:30.016Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2219
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T06:28:36.318Z to 2026-12-22T06:28:36.685Z, HTTP 200, SHA-256 414c8d6e5362848c04e20f445b5d89447a91616cc6745d2b053dbe33c69b137f
+Page 2: 2026-12-22T06:28:36.687Z to 2026-12-22T06:28:37.096Z, HTTP 200, SHA-256 9c546e65028c5d42ce6a543ca6d6ebf0ec986343b2a5b50b1bbe46d34b4471d6
+Page 3: 2026-12-22T06:28:37.102Z to 2026-12-22T06:28:37.341Z, HTTP 200, SHA-256 af400c201067f6a181a1f51484243ed89539b1db02e524295799b078d7dd13e6
+Private snapshot SHA-256 (uncompressed): 7023308086efdd93e207d331a4f6d39f6f9b37e9fa8cd6bd1182b73e4e7ae99f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2220
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T22:31:28.916Z to 2026-12-22T22:31:29.328Z, HTTP 200, SHA-256 7d97ef3995c85a6adc0c3178aa7baed3461011481dc761e929ca7cfba58b0662
+Page 2: 2026-12-22T22:31:29.333Z to 2026-12-22T22:31:29.762Z, HTTP 200, SHA-256 054ecd2c16814342e4b4800c69f5f8cf86bd322cf2c5c9d987e2d096b6bf61f8
+Page 3: 2026-12-22T22:31:29.766Z to 2026-12-22T22:31:30.016Z, HTTP 200, SHA-256 8282c9b44766e5ac1ec5f79ceaf10a249b77eaeaa154478f33a7a6a2dbffb5a0
+Private snapshot SHA-256 (uncompressed): 2920c162b4fcaf763b8a08398329ba659168e9602e2f59ce9e87a11f006579c1
