@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201206471_FOLLOW_joepompliano_StatsbyLopez_8ac89e3200e1.txt
+Original SHA-256: 7ec3f3abd482dffc58904d57f8554d41e246a7c6d7d8575a1f32e59e23f27d06
+Change: FOLLOW @joepompliano (ID 1230676218770579456) -> @StatsbyLopez (ID 532752544)
+Original observation (UTC): 2026-12-22T20:12:06.471Z
+Verified at (UTC): 2026-12-22T20:42:14.677Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T20:12:16.279Z
+Profile response SHA-256: a7702172f69c6c0cc3724d5352fb64b647878caf85c41615cdbd558f0e1b1075
+Latest visible post (UTC): 2026-12-22T19:12:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1638
+GET https://api.twitter.com/2/users/1230676218770579456/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T20:42:13.845Z to 2026-12-22T20:42:14.305Z, HTTP 200, SHA-256 6d690448463f41bca090281c80698345626367f95019ff3bbc04cacab30f4f55
+Page 2: 2026-12-22T20:42:14.308Z to 2026-12-22T20:42:14.677Z, HTTP 200, SHA-256 b4feb5b94d0db7545d85550e1adba924c0867073f1ab1d35be2238a100ecb64f
+Private snapshot SHA-256 (uncompressed): 062a176c278cdc1ee801cd1e8f73b09ce583433f3292d1e5b647c8af902e5765
