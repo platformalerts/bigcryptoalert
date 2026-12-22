@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 230806901_FOLLOW_opensea_RollerJack89_f53b5a31dd65
+Change: FOLLOW (inferred from account IDs)
+Source: @opensea (ID 946213559213555712) https://x.com/opensea
+Target: @RollerJack89 (ID 1471922188710301696) https://x.com/RollerJack89
+X account fields (JSON extract): {"id":"1471922188710301696","name":"RollerJack.ink","username":"RollerJack89"}
+Observed at (UTC): 2026-12-22T23:08:06.901Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3991
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T03:51:11.233Z to 2026-12-22T03:51:11.639Z, HTTP 200, SHA-256 f1c3ec0b02eac90aca8494c5bbf7ee61b87a12e9052cf0784e8def1d31cec83a
+Page 2: 2026-12-22T03:51:11.641Z to 2026-12-22T03:51:11.959Z, HTTP 200, SHA-256 d8596ccbf3a2a4d3e43ed74ca48d231028291378b62d365ea752aa532f543087
+Page 3: 2026-12-22T03:51:11.963Z to 2026-12-22T03:51:13.040Z, HTTP 200, SHA-256 de4b969262d120814936615229fb24200d952a569a66fb06a21c5aa09970d9de
+Page 4: 2026-12-22T03:51:13.048Z to 2026-12-22T03:51:13.473Z, HTTP 200, SHA-256 b95340169fb85d0d3a58fe7b3c52e0532c7dc033430b39530eae30896108e458
+Private snapshot SHA-256 (uncompressed): 177a9ebef0ae73b23c30dafdc12a1957fb782aaaa138ab0124c6252c7c7c18be
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3996
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T23:08:05.224Z to 2026-12-22T23:08:05.599Z, HTTP 200, SHA-256 4770aa0962d5d622e4c95ca88a90c8362400b29fd56a48c9bac897d8455a071d
+Page 2: 2026-12-22T23:08:05.605Z to 2026-12-22T23:08:06.069Z, HTTP 200, SHA-256 a3ac9264650cba22d774dbdcdf6009dfb513a2fb8faf05edd70e5d7cb14ea18f
+Page 3: 2026-12-22T23:08:06.079Z to 2026-12-22T23:08:06.474Z, HTTP 200, SHA-256 16469210a7b220a56fffa1aa96645278a7bf68341663d544983c331a5d8b7a5d
+Page 4: 2026-12-22T23:08:06.481Z to 2026-12-22T23:08:06.901Z, HTTP 200, SHA-256 8c769cb987293694a4320cd43b42a7a0557e0fa6cfaf2d3a565e4a1cdd58dad6
+Private snapshot SHA-256 (uncompressed): 4a02b25799c2cf9efaa175e226ac6f6dc4be2a612b9a0db9f7301e9758568807
