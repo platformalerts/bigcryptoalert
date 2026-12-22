@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 084423177_FOLLOW_ryanfang95_yusen_9189342545fc.txt
+Original SHA-256: 59d2121e5c2e319f9032adf99fbe10cd90c1293b8f9ee29db449cc69b2066df3
+Change: FOLLOW @ryanfang95 (ID 1355618043976589312) -> @yusen (ID 7186122)
+Original observation (UTC): 2026-12-22T08:44:23.177Z
+Verified at (UTC): 2026-12-22T09:14:29.129Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T08:44:27.623Z
+Profile response SHA-256: 001cb3cb1af3dfc76bc3b1138576388dede1f2b6873ee517d93037269684b639
+Latest visible post (UTC): 2026-12-22T06:41:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4971
+GET https://api.twitter.com/2/users/1355618043976589312/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T09:14:27.163Z to 2026-12-22T09:14:27.502Z, HTTP 200, SHA-256 ce087a5333fe80921e8a9cbd9f6cc5aa2b40b4fafc477b2b61e482df712d09b1
+Page 2: 2026-12-22T09:14:27.505Z to 2026-12-22T09:14:27.870Z, HTTP 200, SHA-256 bf04f23ada906ff2051bf9bb2249b282244687e93c79ad1ec593ba1ecb9a6ae6
+Page 3: 2026-12-22T09:14:27.881Z to 2026-12-22T09:14:28.236Z, HTTP 200, SHA-256 2895e74b73c61cb4fee15e1ed244551a841bcf8ca071cb7661631089409a9280
+Page 4: 2026-12-22T09:14:28.248Z to 2026-12-22T09:14:28.649Z, HTTP 200, SHA-256 905d3e56e31487e4483ab563939ca21f9ccedae89c07d6c36af1adf037a1386f
+Page 5: 2026-12-22T09:14:28.662Z to 2026-12-22T09:14:29.129Z, HTTP 200, SHA-256 4ffe13b477feef432a5c9a51b130c438457d2fa02937abc3ae5757ab2ed59ead
+Private snapshot SHA-256 (uncompressed): db59e569d8571a76b479e7275ebddd8b67c95f4efb0cb1ab88a6fc3b4e5b4a73
