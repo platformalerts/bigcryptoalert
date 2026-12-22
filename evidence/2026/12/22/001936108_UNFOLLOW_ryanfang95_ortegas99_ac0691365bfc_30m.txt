@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 001936108_UNFOLLOW_ryanfang95_ortegas99_ac0691365bfc.txt
+Original SHA-256: 763b7debf41ae1bc8049e554cf6257c75af0f0686b9b90f219f624d11a3aae88
+Change: UNFOLLOW @ryanfang95 (ID 1355618043976589312) -> @ortegas99 (ID 1571502470563504128)
+Original observation (UTC): 2026-12-22T00:19:36.108Z
+Verified at (UTC): 2026-12-22T00:49:39.892Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T00:19:37.162Z
+Profile response SHA-256: a94fe4c1ce013004df5fcc901b16d880397bdd13e22b2371409d43e1a637b783
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4970
+GET https://api.twitter.com/2/users/1355618043976589312/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T00:49:37.860Z to 2026-12-22T00:49:38.230Z, HTTP 200, SHA-256 8f973171a164e90da2b519fac185fdb85fa75ebb37ef6c48e970c45d735d367e
+Page 2: 2026-12-22T00:49:38.235Z to 2026-12-22T00:49:38.598Z, HTTP 200, SHA-256 9ce29c9f4ece425192a385739307306f030568853159813461d78104e728a0c2
+Page 3: 2026-12-22T00:49:38.609Z to 2026-12-22T00:49:39.019Z, HTTP 200, SHA-256 941244b6e623998638026e1b718a644a6f6783a4c08ffb32f1b9cfb4396d925b
+Page 4: 2026-12-22T00:49:39.024Z to 2026-12-22T00:49:39.398Z, HTTP 200, SHA-256 6b760b5394261a2ed9cee34639a207fb1140e996aba8836cad8a64557563bfbb
+Page 5: 2026-12-22T00:49:39.412Z to 2026-12-22T00:49:39.892Z, HTTP 200, SHA-256 4484fec54b7001f9bbcbf8ab31e24fa1594c8ebf2e1c05001047d0fd3861a519
+Private snapshot SHA-256 (uncompressed): 40e8e73a6d157083befcef5e56cbff2c88dacb534b75337b5fddbabbe491d344
