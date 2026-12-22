@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 033233825_FOLLOW_solana_validotxyz_24c882fecc32
+Change: FOLLOW (inferred from account IDs)
+Source: @solana (ID 951329744804392960) https://x.com/solana
+Target: @validotxyz (ID 1368481264446148625) https://x.com/validotxyz
+X account fields (JSON extract): {"id":"1368481264446148625","name":"Vali in SEA🇻🇳","username":"validotxyz"}
+Observed at (UTC): 2026-12-22T03:32:33.825Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3792
+GET https://api.twitter.com/2/users/951329744804392960/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-20T22:48:20.341Z to 2026-12-20T22:48:20.733Z, HTTP 200, SHA-256 1a7e21f8f7c70aaa4b5450492bcb324175b278dcdc3f6cc5de4550707d6b1e97
+Page 2: 2026-12-20T22:48:20.737Z to 2026-12-20T22:48:21.087Z, HTTP 200, SHA-256 8160ede8a8ae5702b13262063738f705270569ec191071ef97191d4c9354ef0c
+Page 3: 2026-12-20T22:48:21.095Z to 2026-12-20T22:48:21.672Z, HTTP 200, SHA-256 091662278e307069594fa1efb05983a2de4741e0b47e5d7e4cde6f20bd218abe
+Page 4: 2026-12-20T22:48:21.685Z to 2026-12-20T22:48:22.050Z, HTTP 200, SHA-256 dd0c403b6f15651245a16d6a41c8d9bfed12db00b5c93f057722885f8052a38d
+Private snapshot SHA-256 (uncompressed): 4b76ed9df9fb6651c412a61b532382730d993ab21317186fe83d029aecf8b01d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3795
+GET https://api.twitter.com/2/users/951329744804392960/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T03:32:32.235Z to 2026-12-22T03:32:32.718Z, HTTP 200, SHA-256 202d1e3aa17227b163c9ccce2ad01a92475295b73a8d6451cb75950a9c85ae49
+Page 2: 2026-12-22T03:32:32.721Z to 2026-12-22T03:32:33.090Z, HTTP 200, SHA-256 8173143f279c14115d13e47e7690d1b9e71a8de3a8d381ddcc003cfee72152fd
+Page 3: 2026-12-22T03:32:33.108Z to 2026-12-22T03:32:33.507Z, HTTP 200, SHA-256 e1d74481d59ed591f10ebd4ed70e3d0b2b39240b290c44d7a948c647b26b7247
+Page 4: 2026-12-22T03:32:33.520Z to 2026-12-22T03:32:33.825Z, HTTP 200, SHA-256 1b5e6586297d3d2e69dacb8e1ee7489f4fc5041b900deead1d2dedbeaa59051a
+Private snapshot SHA-256 (uncompressed): 9c8cc9ad9c4457cd901d776e4959b9d509e9625a0967c2966f34246ac74ee935
