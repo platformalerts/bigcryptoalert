@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201324312_FOLLOW_cdixon__sholtodouglas_a9aea5d44f14.txt
+Original SHA-256: 3ed4d2f5a0a95c4581c84ecf64e81a499d166a543d1363b597816843ab5361e2
+Change: FOLLOW @cdixon (ID 2529971) -> @_sholtodouglas (ID 968053955845484545)
+Original observation (UTC): 2026-12-22T20:13:24.312Z
+Verified at (UTC): 2026-12-22T20:43:32.991Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T20:13:32.437Z
+Profile response SHA-256: 90a51f2b5380e5677f83315a96dd2beebe359dfcaa70f7d46a1a4c4c7b7a0667
+Latest visible post (UTC): 2026-12-22T19:09:53Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4807
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T20:43:30.854Z to 2026-12-22T20:43:31.313Z, HTTP 200, SHA-256 f3941a0217aa130dbae30cbbea94e1b99b9085a48bd5c4785ed8384a434c0b51
+Page 2: 2026-12-22T20:43:31.318Z to 2026-12-22T20:43:31.720Z, HTTP 200, SHA-256 75d932df551ff234c97858d0b17d959fcb0b9f4d2378a73d56ad42e2ebd0003c
+Page 3: 2026-12-22T20:43:31.724Z to 2026-12-22T20:43:32.082Z, HTTP 200, SHA-256 cdad21a696c251473863b8a4f066a96ad68ee5d5ceca6c6082d6a8f84fec46f2
+Page 4: 2026-12-22T20:43:32.088Z to 2026-12-22T20:43:32.573Z, HTTP 200, SHA-256 813f8d3a87cdf0e75647d5a96ea3d7d74ad86fb49bb5e9ab60e8d15db3223446
+Page 5: 2026-12-22T20:43:32.577Z to 2026-12-22T20:43:32.991Z, HTTP 200, SHA-256 bb8866fb56cba68081f57e8a9d274b63794374f87b7cdaace6d9941d3e92e1a3
+Private snapshot SHA-256 (uncompressed): 14c04429edcd9f34495d1050ade7de31be4755b9a32a93a152e494f0e26438e6
