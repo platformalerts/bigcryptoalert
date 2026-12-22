@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230806901_FOLLOW_opensea_iclipz_f02617df2741.txt
+Original SHA-256: 744a605473d4217d90c9a3e5ecfa5125c16697ca717c2fe1305b8acc2f132eae
+Change: FOLLOW @opensea (ID 946213559213555712) -> @iclipz (ID 4527911001)
+Original observation (UTC): 2026-12-22T23:08:06.901Z
+Verified at (UTC): 2026-12-22T23:38:11.259Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T23:08:12.351Z
+Profile response SHA-256: 0f8abc3fac37241aa900172de436c319ff3fea96bf340a5aafc2a595053a7a00
+Latest visible post (UTC): 2026-12-22T18:36:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3996
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T23:38:09.694Z to 2026-12-22T23:38:10.049Z, HTTP 200, SHA-256 4770aa0962d5d622e4c95ca88a90c8362400b29fd56a48c9bac897d8455a071d
+Page 2: 2026-12-22T23:38:10.052Z to 2026-12-22T23:38:10.469Z, HTTP 200, SHA-256 a3ac9264650cba22d774dbdcdf6009dfb513a2fb8faf05edd70e5d7cb14ea18f
+Page 3: 2026-12-22T23:38:10.477Z to 2026-12-22T23:38:10.888Z, HTTP 200, SHA-256 16469210a7b220a56fffa1aa96645278a7bf68341663d544983c331a5d8b7a5d
+Page 4: 2026-12-22T23:38:10.895Z to 2026-12-22T23:38:11.259Z, HTTP 200, SHA-256 8c769cb987293694a4320cd43b42a7a0557e0fa6cfaf2d3a565e4a1cdd58dad6
+Private snapshot SHA-256 (uncompressed): 351992186058e00f0031a5f9147538afaae7a0b2a2afb2b62e516588d84599db
