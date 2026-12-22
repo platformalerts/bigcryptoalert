@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 101441032_FOLLOW_vladtenev_frankjbisignano_4032083dac69.txt
+Original SHA-256: 16cfcdfbccd990cd08a9aaf713717b0f6534a9abd39bd92cb4164f63be2aa8b2
+Change: FOLLOW @vladtenev (ID 605700792) -> @frankjbisignano (ID 1891450860732825600)
+Original observation (UTC): 2026-12-22T10:14:41.032Z
+Verified at (UTC): 2026-12-22T10:44:45.289Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T10:14:45.044Z
+Profile response SHA-256: 5531da9dcf84eabc496ed907a8f0cd35ac217d91364bc5e79cd608b7cd17d3e7
+Latest visible post (UTC): 2026-12-21T23:07:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 899
+GET https://api.twitter.com/2/users/605700792/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T10:44:44.862Z to 2026-12-22T10:44:45.289Z, HTTP 200, SHA-256 58e4cf187a621ecf1dde5c4807149b920a2264a2e9a738b5cf4f2129fa80eb36
+Private snapshot SHA-256 (uncompressed): 1e816f78412e4ef19c239d40f3d2f974dabacef68d772f2be44647fe6cf10933
