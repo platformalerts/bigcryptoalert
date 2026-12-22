@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010841407_FOLLOW_synapseprotocol_homentheomen_5f6b1f60db49.txt
+Original SHA-256: faf0febb2c96dd08164200dc0fc04eb9976bbb302fdf86cc4281ec831994b849
+Change: FOLLOW @synapseprotocol (ID 1363885953929142278) -> @homentheomen (ID 1783566121574047744)
+Original observation (UTC): 2026-12-22T01:08:41.407Z
+Verified at (UTC): 2026-12-22T01:38:47.167Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T01:08:43.078Z
+Profile response SHA-256: 268896e1de04722772287d4ef7c1ecf9a189d587b6ed0b8d2c65bbd6223436a2
+Latest visible post (UTC): 2026-12-21T21:15:08Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 288
+GET https://api.twitter.com/2/users/1363885953929142278/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T01:38:46.889Z to 2026-12-22T01:38:47.167Z, HTTP 200, SHA-256 a67108035f23bda568925b2d835d0c80c2b3b9ca76b59406e1eaae7ff349c90c
+Private snapshot SHA-256 (uncompressed): bdc96778cd3fd460c9be3d8744481bdc58e5069fe99626d0d94b066e3a05348f
