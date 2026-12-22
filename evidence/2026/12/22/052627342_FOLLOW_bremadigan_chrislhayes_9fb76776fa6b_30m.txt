@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052627342_FOLLOW_bremadigan_chrislhayes_9fb76776fa6b.txt
+Original SHA-256: 8766dbcaae63e37ad5023676918c9d8bbcaa5665e77462872229d837d0d9e036
+Change: FOLLOW @bremadigan (ID 300662719) -> @chrislhayes (ID 4207961)
+Original observation (UTC): 2026-12-22T05:26:27.342Z
+Verified at (UTC): 2026-12-22T05:56:32.758Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T05:26:29.705Z
+Profile response SHA-256: 054ea33dc29a899c3f930733bd20055994c49e71904d1ee610b4083c89be8667
+Latest visible post (UTC): 2026-12-22T01:35:31Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4670
+GET https://api.twitter.com/2/users/300662719/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T05:56:30.958Z to 2026-12-22T05:56:31.350Z, HTTP 200, SHA-256 0fa1f3915ce61a42eae311c98a9265bc8fba9547b143153fd8976e8000678d62
+Page 2: 2026-12-22T05:56:31.352Z to 2026-12-22T05:56:31.673Z, HTTP 200, SHA-256 68b855712caaaab36f9e49ad56a292685d10b6dade01dac9525a7680c9bd20da
+Page 3: 2026-12-22T05:56:31.676Z to 2026-12-22T05:56:32.041Z, HTTP 200, SHA-256 7bc488563e8b99a0cc6de2c22b31b2c9029443c577f24ec94b64525565761bc4
+Page 4: 2026-12-22T05:56:32.043Z to 2026-12-22T05:56:32.439Z, HTTP 200, SHA-256 284a77caef9af926dfb8d79a1c3dceef155e254e7b20c72c696786bb6044685d
+Page 5: 2026-12-22T05:56:32.443Z to 2026-12-22T05:56:32.758Z, HTTP 200, SHA-256 15c876f7f53d941083acb92260edf462510d4534c7dde9f306c82083d9a09b94
+Private snapshot SHA-256 (uncompressed): a035c4f2fda00f1d674d22ea4088a2a999124eb75e3961bdafb575e8d06e64a5
