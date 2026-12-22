@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005417586_FOLLOW_nomic_ai_arthurmensch_7b64ba845d01.txt
+Original SHA-256: cb415c25816cc0bf8adeb560c82d3f60a6b334c0b5e240ef221ee0246148abc3
+Change: FOLLOW @nomic_ai (ID 1518517971190259715) -> @arthurmensch (ID 51091819)
+Original observation (UTC): 2026-12-22T00:54:17.586Z
+Verified at (UTC): 2026-12-22T01:24:28.134Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T00:54:25.594Z
+Profile response SHA-256: 087bb4f7d5d134cc28a94325570a08cef842384431ccd6df466576daf58b9ce8
+Latest visible post (UTC): 2026-12-21T14:30:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 271
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T01:24:27.858Z to 2026-12-22T01:24:28.134Z, HTTP 200, SHA-256 a7d704eeb841311ef3c4ee63f7ff7ec32392d78b0052ea341891166f90994669
+Private snapshot SHA-256 (uncompressed): 687297d99f8f7549daf7c8460ca7dd8e9d57b35c554d6959c60df2ca96c16a39
