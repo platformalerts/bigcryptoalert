@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 010841407_FOLLOW_synapseprotocol_homentheomen_5f6b1f60db49
+Change: FOLLOW (inferred from account IDs)
+Source: @synapseprotocol (ID 1363885953929142278) https://x.com/synapseprotocol
+Target: @homentheomen (ID 1783566121574047744) https://x.com/homentheomen
+X account fields (JSON extract): {"id":"1783566121574047744","name":"Joni","username":"homentheomen"}
+Observed at (UTC): 2026-12-22T01:08:41.407Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 287
+GET https://api.twitter.com/2/users/1363885953929142278/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T19:17:04.431Z to 2026-12-21T19:17:04.700Z, HTTP 200, SHA-256 4aa0aa8aa19f852b06e54aef3e1932f5cf581f5f128f77004bb6ce25da31543a
+Private snapshot SHA-256 (uncompressed): 0cc3b94fa4155ad3ddadaf5d24ddee0802ad3d0c5e7a9511a977e5ed9f330d3c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 288
+GET https://api.twitter.com/2/users/1363885953929142278/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T01:08:41.158Z to 2026-12-22T01:08:41.407Z, HTTP 200, SHA-256 a67108035f23bda568925b2d835d0c80c2b3b9ca76b59406e1eaae7ff349c90c
+Private snapshot SHA-256 (uncompressed): e6efd4a9255bb7b79763cdfade8ede8b8c7ae6cf7df311c498f90d3e8a09245d
