@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 173129244_UNFOLLOW_bittorrent_Heatherlgreen_0c2d7c151b76
+Change: UNFOLLOW (inferred from account IDs)
+Source: @bittorrent (ID 36208197) https://x.com/bittorrent
+Target: @Heatherlgreen (ID 1174241) https://x.com/Heatherlgreen
+X account fields (JSON extract): {"id":"1174241","name":"Heather Green","username":"Heatherlgreen"}
+Observed at (UTC): 2026-12-22T17:31:29.244Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2281
+GET https://api.twitter.com/2/users/36208197/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T08:12:06.629Z to 2026-12-22T08:12:07.068Z, HTTP 200, SHA-256 4ced88e51729368ca158811c8f090e9b66198f02d8834f55565c85b549285650
+Page 2: 2026-12-22T08:12:07.073Z to 2026-12-22T08:12:07.456Z, HTTP 200, SHA-256 1a9f1b99218e1176d57f8495dcc50d6e3a1e20e0ec4c09e621f6155680c2e9b7
+Page 3: 2026-12-22T08:12:07.458Z to 2026-12-22T08:12:07.721Z, HTTP 200, SHA-256 9d507243752bc113ff2f80d586b1a5dc30bd0fd7ae439ecad3dacf6167ffb4df
+Private snapshot SHA-256 (uncompressed): b6a7c98c684110b705144d7602e66a81b4690a710fa68628043878af18eb7dcb
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2280
+GET https://api.twitter.com/2/users/36208197/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T17:31:28.099Z to 2026-12-22T17:31:28.547Z, HTTP 200, SHA-256 4ced88e51729368ca158811c8f090e9b66198f02d8834f55565c85b549285650
+Page 2: 2026-12-22T17:31:28.548Z to 2026-12-22T17:31:28.929Z, HTTP 200, SHA-256 ba7892f1973a332d4f652b4062e2c30e0984faab36e0b4b2cb8e166565873b6b
+Page 3: 2026-12-22T17:31:28.932Z to 2026-12-22T17:31:29.244Z, HTTP 200, SHA-256 0dfeb7ff3263b56b81f48d50291dfef2bd6a8e3de5124893ca4b2582edcb1e58
+Private snapshot SHA-256 (uncompressed): 5d537a5698992a6fd71de7fb79d045891a347e79ab956abfc33707b302c5ed8d
