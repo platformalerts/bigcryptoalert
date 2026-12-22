@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 145317883_FOLLOW_aravsrinivas_greghkahn_9e18da2047de
+Change: FOLLOW (inferred from account IDs)
+Source: @aravsrinivas (ID 759894532649545732) https://x.com/aravsrinivas
+Target: @greghkahn (ID 21248250) https://x.com/greghkahn
+X account fields (JSON extract): {"id":"21248250","name":"Greg Kahn","username":"greghkahn"}
+Observed at (UTC): 2026-12-22T14:53:17.883Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1679
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T02:54:22.506Z to 2026-12-22T02:54:22.901Z, HTTP 200, SHA-256 11a54090738c58a6cc07c095461f29da379c299730b74d477700cef46555b4c3
+Page 2: 2026-12-22T02:54:22.909Z to 2026-12-22T02:54:23.230Z, HTTP 200, SHA-256 5cf9a319f15dcd6fd9bc6f3fa217f765decd84d044a8f366e2ef4b11f34286d6
+Private snapshot SHA-256 (uncompressed): 47dbe5567d1e9c165e0f3e1f683dbf0b1eae948baa35e13a5fe50dac615a5360
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1680
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T14:53:17.110Z to 2026-12-22T14:53:17.551Z, HTTP 200, SHA-256 6ea90cbc292c6048ae08214cc0a4e3cf4a60bbc67dede571113401baa0d9c379
+Page 2: 2026-12-22T14:53:17.553Z to 2026-12-22T14:53:17.883Z, HTTP 200, SHA-256 7c3a79f1dce90e5b3ad616c4ef951898f9a22dc04590ab84ab8ade668d93fc78
+Private snapshot SHA-256 (uncompressed): 5ce0d6810b3f384483b92389463166013900f125314fbe0dad8f24da197f2ebb
