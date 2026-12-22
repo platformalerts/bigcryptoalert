@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 033233825_FOLLOW_solana_validotxyz_24c882fecc32.txt
+Original SHA-256: bb0126238e7e3ad87abf36ef3025298b39e32fe5f4f9b475fff620e58e30ea16
+Change: FOLLOW @solana (ID 951329744804392960) -> @validotxyz (ID 1368481264446148625)
+Original observation (UTC): 2026-12-22T03:32:33.825Z
+Verified at (UTC): 2026-12-22T04:02:37.491Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T03:32:41.992Z
+Profile response SHA-256: 3e0b216ed335229b78b19bdf89511366be4b96d723bcf9e01e95582ef79dee34
+Latest visible post (UTC): 2026-12-22T03:25:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3795
+GET https://api.twitter.com/2/users/951329744804392960/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T04:02:35.850Z to 2026-12-22T04:02:36.304Z, HTTP 200, SHA-256 202d1e3aa17227b163c9ccce2ad01a92475295b73a8d6451cb75950a9c85ae49
+Page 2: 2026-12-22T04:02:36.310Z to 2026-12-22T04:02:36.684Z, HTTP 200, SHA-256 8173143f279c14115d13e47e7690d1b9e71a8de3a8d381ddcc003cfee72152fd
+Page 3: 2026-12-22T04:02:36.699Z to 2026-12-22T04:02:37.176Z, HTTP 200, SHA-256 e1d74481d59ed591f10ebd4ed70e3d0b2b39240b290c44d7a948c647b26b7247
+Page 4: 2026-12-22T04:02:37.180Z to 2026-12-22T04:02:37.491Z, HTTP 200, SHA-256 1b5e6586297d3d2e69dacb8e1ee7489f4fc5041b900deead1d2dedbeaa59051a
+Private snapshot SHA-256 (uncompressed): dcbdf5e17651d7f0a756d4ce8bff3050265ff7d28eeee289bad2b1f1c33b802d
