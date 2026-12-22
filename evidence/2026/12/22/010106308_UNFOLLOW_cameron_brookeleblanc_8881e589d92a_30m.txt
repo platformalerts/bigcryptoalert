@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010106308_UNFOLLOW_cameron_brookeleblanc_8881e589d92a.txt
+Original SHA-256: 7d2e40f39a6e4b972f014210e65fb628436cc8eed9f998e3d5e5ccf3d64c72ff
+Change: UNFOLLOW @cameron (ID 250980843) -> @brookeleblanc (ID 331382754)
+Original observation (UTC): 2026-12-22T01:01:06.308Z
+Verified at (UTC): 2026-12-22T01:31:11.976Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T01:01:17.777Z
+Profile response SHA-256: b4289473c623c8bac7d62d959f4147eb4e0c8182c8022a1e975b2a17294905ea
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2883
+GET https://api.twitter.com/2/users/250980843/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T01:31:10.849Z to 2026-12-22T01:31:11.187Z, HTTP 200, SHA-256 72601c05c8e1bdc888f4aa7de745a5d07155f1e2a7a3a6be75170f4c4a815f29
+Page 2: 2026-12-22T01:31:11.193Z to 2026-12-22T01:31:11.543Z, HTTP 200, SHA-256 3e7f8f2ac5f73798fbd39932f02068e7d93a8e9b3d971bf00ce4eab830a4018c
+Page 3: 2026-12-22T01:31:11.547Z to 2026-12-22T01:31:11.976Z, HTTP 200, SHA-256 b17eb2bc9306a1b6e752c22c7b4b8ddd1894c150337c8290f8278dee95947499
+Private snapshot SHA-256 (uncompressed): 6a1fc39b329018319df986f2834b673ddd72c56ba1626eb65e5ff26163348753
