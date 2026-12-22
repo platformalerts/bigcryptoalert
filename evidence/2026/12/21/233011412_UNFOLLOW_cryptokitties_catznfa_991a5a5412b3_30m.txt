@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 233011412_UNFOLLOW_cryptokitties_catznfa_991a5a5412b3.txt
+Original SHA-256: d5203136fedee84f3eb7c5c7fc74a5db4507ba334752015227de0bdaa501a575
+Change: UNFOLLOW @cryptokitties (ID 907638040377491457) -> @catznfa (ID 1953094312365039616)
+Original observation (UTC): 2026-12-21T23:30:11.412Z
+Verified at (UTC): 2026-12-22T00:00:17.035Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-21T23:30:19.667Z
+Profile response SHA-256: ee404349d64ca8115dd05b6edf0f6c973b2d8eda367321db349de3db2d59baf3
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2979
+GET https://api.twitter.com/2/users/907638040377491457/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T00:00:15.863Z to 2026-12-22T00:00:16.203Z, HTTP 200, SHA-256 106ddf0bd99f2096e70bfc15dc97bffe3b90075849e7d7c8f46c0cdc4afbc930
+Page 2: 2026-12-22T00:00:16.208Z to 2026-12-22T00:00:16.565Z, HTTP 200, SHA-256 4cb64d797fe50d2fe5f364cdce9532d0227294f6bb8d5a43469899a9fb4da9dc
+Page 3: 2026-12-22T00:00:16.574Z to 2026-12-22T00:00:17.035Z, HTTP 200, SHA-256 5a2452d87a471afae4b27798cbda2ad533d121a62dcb84a8db47b6e19823e450
+Private snapshot SHA-256 (uncompressed): bb594fa0de2fc909917414d2a613bacf2a26dddd53b8819453d1cd1cc73a4d64
