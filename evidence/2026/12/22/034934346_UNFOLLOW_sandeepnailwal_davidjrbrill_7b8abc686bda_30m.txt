@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 034934346_UNFOLLOW_sandeepnailwal_davidjrbrill_7b8abc686bda.txt
+Original SHA-256: 697df3872fa78f1ddbd8d01fa9c8d01ecb11dfe68abd668f9246485bd265ded3
+Change: UNFOLLOW @sandeepnailwal (ID 100798845) -> @davidjrbrill (ID 393109441)
+Original observation (UTC): 2026-12-22T03:49:34.346Z
+Verified at (UTC): 2026-12-22T04:19:41.898Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T03:49:45.157Z
+Profile response SHA-256: 1d5b3c52238d4d9f04ca075c043a5c3b87b1183bc00fa24da8a910b078079be8
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4863
+GET https://api.twitter.com/2/users/100798845/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T04:19:39.944Z to 2026-12-22T04:19:40.282Z, HTTP 200, SHA-256 b8569c2ac2f5d1753d79ca87bc44ac804fb0d0f2e1a1baec63c086dff0e66b69
+Page 2: 2026-12-22T04:19:40.285Z to 2026-12-22T04:19:40.797Z, HTTP 200, SHA-256 465d279c5e401be1199fad8c091da85d5a0b9e0b121b4d7d533bf518adfc5c79
+Page 3: 2026-12-22T04:19:40.804Z to 2026-12-22T04:19:41.142Z, HTTP 200, SHA-256 3678d898134d9b89ff3579a9d1c739c81a7ed5873ba4b59fa236787e56fb9366
+Page 4: 2026-12-22T04:19:41.147Z to 2026-12-22T04:19:41.573Z, HTTP 200, SHA-256 1fc77f3d60fbcde84820bcbf97f2eab79e2205c101b955eb65402dfcab319836
+Page 5: 2026-12-22T04:19:41.582Z to 2026-12-22T04:19:41.898Z, HTTP 200, SHA-256 9ec89d299363e367a7b754f658f37b5250627bd6bdc50d4a2dd11cf7c8d0affe
+Private snapshot SHA-256 (uncompressed): cf82eaf7a4224bd9f03ec9b728fe0f6cdbae12d06cad37c38b776a2875ae4af5
