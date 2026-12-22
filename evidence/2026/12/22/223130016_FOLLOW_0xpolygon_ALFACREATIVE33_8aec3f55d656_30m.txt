@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 223130016_FOLLOW_0xpolygon_ALFACREATIVE33_8aec3f55d656.txt
+Original SHA-256: 19f5f136077f7b0e0f3fe228bb73e30ca1d7c77d597471035aa4a4dc4f48612b
+Change: FOLLOW @0xpolygon (ID 914738730740715521) -> @ALFACREATIVE33 (ID 1450261507883864069)
+Original observation (UTC): 2026-12-22T22:31:30.016Z
+Verified at (UTC): 2026-12-22T23:01:35.718Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T22:31:43.858Z
+Profile response SHA-256: 3056b2a72bec89fabb136e25a0860769cf6b80f7c726c02e608c47756f571243
+Latest visible post (UTC): 2026-12-22T21:45:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2220
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T23:01:34.606Z to 2026-12-22T23:01:35.043Z, HTTP 200, SHA-256 7d97ef3995c85a6adc0c3178aa7baed3461011481dc761e929ca7cfba58b0662
+Page 2: 2026-12-22T23:01:35.047Z to 2026-12-22T23:01:35.440Z, HTTP 200, SHA-256 054ecd2c16814342e4b4800c69f5f8cf86bd322cf2c5c9d987e2d096b6bf61f8
+Page 3: 2026-12-22T23:01:35.448Z to 2026-12-22T23:01:35.718Z, HTTP 200, SHA-256 8282c9b44766e5ac1ec5f79ceaf10a249b77eaeaa154478f33a7a6a2dbffb5a0
+Private snapshot SHA-256 (uncompressed): c716cd264ca3f3f8a38a46753ed3cf52136565e82ab6de53f495bc1a78008e9d
