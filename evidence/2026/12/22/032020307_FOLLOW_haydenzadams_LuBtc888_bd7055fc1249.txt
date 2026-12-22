@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 032020307_FOLLOW_haydenzadams_LuBtc888_bd7055fc1249
+Change: FOLLOW (inferred from account IDs)
+Source: @haydenzadams (ID 702654540387127296) https://x.com/haydenzadams
+Target: @LuBtc888 (ID 1400390484967690241) https://x.com/LuBtc888
+X account fields (JSON extract): {"id":"1400390484967690241","name":"0x鸣人","username":"LuBtc888"}
+Observed at (UTC): 2026-12-22T03:20:20.307Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 686
+GET https://api.twitter.com/2/users/702654540387127296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T00:00:35.810Z to 2026-12-22T00:00:36.150Z, HTTP 200, SHA-256 7df1e04342e5706aefc5c8dc0e46ffaa590e54d77356bc21db06af58321d9bf1
+Private snapshot SHA-256 (uncompressed): 87be7dbabfb72b48f4604d97879803a9638aa81bc112cf377775e3999e68dfd4
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 687
+GET https://api.twitter.com/2/users/702654540387127296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T03:20:19.906Z to 2026-12-22T03:20:20.307Z, HTTP 200, SHA-256 0f05d9e407fd6c75bb43a4b46c1c18f109db3ff94cf810e9b1f96f79b065b8b9
+Private snapshot SHA-256 (uncompressed): 1c958f22d20c10091be64213cb994c4093aaf0fe1ccb8c5593847bb4c7fe85b2
