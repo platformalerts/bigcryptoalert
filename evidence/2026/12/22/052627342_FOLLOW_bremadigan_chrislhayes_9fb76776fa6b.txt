@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 052627342_FOLLOW_bremadigan_chrislhayes_9fb76776fa6b
+Change: FOLLOW (inferred from account IDs)
+Source: @bremadigan (ID 300662719) https://x.com/bremadigan
+Target: @chrislhayes (ID 4207961) https://x.com/chrislhayes
+X account fields (JSON extract): {"id":"4207961","name":"Chris Hayes","username":"chrislhayes"}
+Observed at (UTC): 2026-12-22T05:26:27.342Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4668
+GET https://api.twitter.com/2/users/300662719/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T18:32:22.012Z to 2026-12-21T18:32:22.371Z, HTTP 200, SHA-256 ef41945c59e7b4e4847abd3f86e079ab0dc86d4d6fb9dd121361454ecb69294c
+Page 2: 2026-12-21T18:32:22.378Z to 2026-12-21T18:32:22.786Z, HTTP 200, SHA-256 361da598c0613d7489e4fe74c8c246f1c6d2e2b4cb4bedd7593a54970916a2b6
+Page 3: 2026-12-21T18:32:22.790Z to 2026-12-21T18:32:23.217Z, HTTP 200, SHA-256 9a8c72950dff48e1458667328040061f806e1eee4a760f055af8ecb1b4f70c01
+Page 4: 2026-12-21T18:32:23.219Z to 2026-12-21T18:32:23.594Z, HTTP 200, SHA-256 dd003318005fc29bb6458d780a0ddcc5bb66e435fbb695e1168cbd0ad950f01c
+Page 5: 2026-12-21T18:32:23.599Z to 2026-12-21T18:32:23.894Z, HTTP 200, SHA-256 432505166970bc62dae8a5d0a2bc38189bd298458fc8452229109b59a7fbdaab
+Private snapshot SHA-256 (uncompressed): 0fe2f36161a307cbc69b7a364cde531035f2f3d22f9f2d9ff3edacc6df603eb0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4670
+GET https://api.twitter.com/2/users/300662719/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T05:26:25.265Z to 2026-12-22T05:26:25.660Z, HTTP 200, SHA-256 0fa1f3915ce61a42eae311c98a9265bc8fba9547b143153fd8976e8000678d62
+Page 2: 2026-12-22T05:26:25.668Z to 2026-12-22T05:26:26.102Z, HTTP 200, SHA-256 68b855712caaaab36f9e49ad56a292685d10b6dade01dac9525a7680c9bd20da
+Page 3: 2026-12-22T05:26:26.108Z to 2026-12-22T05:26:26.586Z, HTTP 200, SHA-256 7bc488563e8b99a0cc6de2c22b31b2c9029443c577f24ec94b64525565761bc4
+Page 4: 2026-12-22T05:26:26.590Z to 2026-12-22T05:26:26.995Z, HTTP 200, SHA-256 284a77caef9af926dfb8d79a1c3dceef155e254e7b20c72c696786bb6044685d
+Page 5: 2026-12-22T05:26:27.000Z to 2026-12-22T05:26:27.342Z, HTTP 200, SHA-256 15c876f7f53d941083acb92260edf462510d4534c7dde9f306c82083d9a09b94
+Private snapshot SHA-256 (uncompressed): 49ac8fde61826e7474fb7a3aa49c398f6030187a317e043661342f7933c856b9
