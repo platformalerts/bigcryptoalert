@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 094708094_FOLLOW_arjunblj_taiwei_shi_b8ababdfe77f.txt
+Original SHA-256: 138c2f4aafaf9b536ebbca0bebc1c2b0ee42b444235e7d65a1c8c264330ed710
+Change: FOLLOW @arjunblj (ID 25552514) -> @taiwei_shi (ID 2894306821)
+Original observation (UTC): 2026-12-22T09:47:08.094Z
+Verified at (UTC): 2026-12-22T10:17:17.922Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T09:47:18.769Z
+Profile response SHA-256: e2e575e91c53bab9456130dc00034bbbbcf72793c2811c383b1e150cdb5c771f
+Latest visible post (UTC): 2026-12-22T02:22:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4336
+GET https://api.twitter.com/2/users/25552514/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T10:17:15.867Z to 2026-12-22T10:17:16.371Z, HTTP 200, SHA-256 e759b4c063ec17353d78e2694eae9c6935c15ed1f8e07aa24aad1fbf74d93298
+Page 2: 2026-12-22T10:17:16.376Z to 2026-12-22T10:17:16.825Z, HTTP 200, SHA-256 4c0439a6cc11ae4f8d20a12f083a402647c6d7ad98184e7a45f5898666319a0f
+Page 3: 2026-12-22T10:17:16.830Z to 2026-12-22T10:17:17.243Z, HTTP 200, SHA-256 da39f0ddc70d1831b4eeb90205f3e0b9650468c657e978936947429703489fb7
+Page 4: 2026-12-22T10:17:17.251Z to 2026-12-22T10:17:17.656Z, HTTP 200, SHA-256 31c3860016b1a9517afabccabc3baeba4dcda1d7d9d50673289671d6d9a3db90
+Page 5: 2026-12-22T10:17:17.659Z to 2026-12-22T10:17:17.922Z, HTTP 200, SHA-256 6995dab8603898dcad376cab6ed8c30487babe8b236a066913b89baf944674a6
+Private snapshot SHA-256 (uncompressed): 800ad31c31d56ccdf4e35ba1b314287f6c6413cd12d4a00f1577552d8de957f6
