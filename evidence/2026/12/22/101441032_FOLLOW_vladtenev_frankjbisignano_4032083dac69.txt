@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 101441032_FOLLOW_vladtenev_frankjbisignano_4032083dac69
+Change: FOLLOW (inferred from account IDs)
+Source: @vladtenev (ID 605700792) https://x.com/vladtenev
+Target: @frankjbisignano (ID 1891450860732825600) https://x.com/frankjbisignano
+X account fields (JSON extract): {"id":"1891450860732825600","name":"Frank Bisignano","username":"frankjbisignano"}
+Observed at (UTC): 2026-12-22T10:14:41.032Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 898
+GET https://api.twitter.com/2/users/605700792/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T23:29:20.461Z to 2026-12-21T23:29:21.009Z, HTTP 200, SHA-256 ffe1f9c825e8036dedaf8c17dfed86c87cd866c1408e1a75a05b39ae093c0e1e
+Private snapshot SHA-256 (uncompressed): 8f1bd5d01b11e81c1d543fc2335aa1afe3ec3497150e92692f111a09ebd21290
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 899
+GET https://api.twitter.com/2/users/605700792/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T10:14:40.535Z to 2026-12-22T10:14:41.032Z, HTTP 200, SHA-256 58e4cf187a621ecf1dde5c4807149b920a2264a2e9a738b5cf4f2129fa80eb36
+Private snapshot SHA-256 (uncompressed): b295f2034bb2bb8a7e1cec4d765d5509da82e62a89051bf15234708ebca1c3e7
