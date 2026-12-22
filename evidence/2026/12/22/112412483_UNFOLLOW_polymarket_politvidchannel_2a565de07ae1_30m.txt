@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 112412483_UNFOLLOW_polymarket_politvidchannel_2a565de07ae1.txt
+Original SHA-256: c09d3fc793d40bf0b5e5c93c4bdc714b7eed3050a73a430b17b5b870bdf0d5d3
+Change: UNFOLLOW @polymarket (ID 1261335549215989760) -> @politvidchannel (ID 4878610324)
+Original observation (UTC): 2026-12-22T11:24:12.483Z
+Verified at (UTC): 2026-12-22T11:54:23.429Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T11:24:15.065Z
+Profile response SHA-256: 5975bcdfb4b93ad9ecea6799345181e957013f2b9f387e54bb457535d30d208a
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5630
+GET https://api.twitter.com/2/users/1261335549215989760/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-22T11:54:20.843Z to 2026-12-22T11:54:21.242Z, HTTP 200, SHA-256 5632073c730b4dd01db803877766e09dc00a346a46ec0450a0629436c3aa7e23
+Page 2: 2026-12-22T11:54:21.246Z to 2026-12-22T11:54:21.629Z, HTTP 200, SHA-256 80fd94c5223be9645a9756f2a82800016178cb86bdfd8ca8b2c45c365503e8b7
+Page 3: 2026-12-22T11:54:21.633Z to 2026-12-22T11:54:22.071Z, HTTP 200, SHA-256 1e97f4109d70a1fb4d972dbf2e9a9f68fc5275efd62cd298b13ce508fe29ab85
+Page 4: 2026-12-22T11:54:22.079Z to 2026-12-22T11:54:22.500Z, HTTP 200, SHA-256 fd699764508565d3b418454f22dd7a54a2eb009773facb2bc7e4d9e0c4a72df7
+Page 5: 2026-12-22T11:54:22.510Z to 2026-12-22T11:54:23.005Z, HTTP 200, SHA-256 ebad672ad01bda6d63f86100705579685181eb1f645270850ffffefe05874abf
+Page 6: 2026-12-22T11:54:23.013Z to 2026-12-22T11:54:23.429Z, HTTP 200, SHA-256 19df9c85a20c3b080361fa2458b445e4478748241804c9348d401ccbbed30cab
+Private snapshot SHA-256 (uncompressed): cb4f960011eae5c97292c89e1a020f183162a54292aa6707bc02426742ad5b45
