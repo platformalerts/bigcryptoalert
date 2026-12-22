@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 170318698_UNFOLLOW_magiceden_elliotlfg_7c58552ebb7f.txt
+Original SHA-256: f8db5b1b6a28b371a3ca424490a44e3cde0278b8297c59d0c3d39931ecd58c69
+Change: UNFOLLOW @magiceden (ID 1433121559057559555) -> @elliotlfg (ID 1482177303899684865)
+Original observation (UTC): 2026-12-22T17:03:18.698Z
+Verified at (UTC): 2026-12-22T17:33:23.479Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T17:03:27.524Z
+Profile response SHA-256: 74ab8451389c0865326752fc348b1b90b4967560f5fbed7f12c16d5752341c30
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3342
+GET https://api.twitter.com/2/users/1433121559057559555/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T17:33:21.850Z to 2026-12-22T17:33:22.277Z, HTTP 200, SHA-256 26e922b880b9dee9f1480c63de37f8bbd1a59112f4a6d76e721ef35595332c1b
+Page 2: 2026-12-22T17:33:22.281Z to 2026-12-22T17:33:22.803Z, HTTP 200, SHA-256 66653843a79182f9ff454dd9078864a939f519df9b8f10017d171472bbbd7c37
+Page 3: 2026-12-22T17:33:22.809Z to 2026-12-22T17:33:23.212Z, HTTP 200, SHA-256 6b1ea4b240af3095c4707675d7bfe01211bef19e611d572d95974d727a149f72
+Page 4: 2026-12-22T17:33:23.216Z to 2026-12-22T17:33:23.479Z, HTTP 200, SHA-256 40fd1d59d2494fb58dad44d1729732a141443f43633c2ed4bb571e19f06bd3c8
+Private snapshot SHA-256 (uncompressed): 214d0c21ec4516279e428800d2eff618531890701d09fb47cd6f70a37ad5aeb1
