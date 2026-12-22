@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230806901_FOLLOW_opensea_drdavecoin_44570d99ec5c.txt
+Original SHA-256: 752d9dcfdadd5311a20a59745986bca87a12963adeca3c071b1b93abf14da6d1
+Change: FOLLOW @opensea (ID 946213559213555712) -> @drdavecoin (ID 172167797)
+Original observation (UTC): 2026-12-22T23:08:06.901Z
+Verified at (UTC): 2026-12-22T23:38:11.259Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T23:08:12.133Z
+Profile response SHA-256: a9416e69e3bab283193078ae44cd67380a2038b2484b2ef626674d19afa87dc8
+Latest visible post (UTC): 2026-12-22T22:50:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3996
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T23:38:09.694Z to 2026-12-22T23:38:10.049Z, HTTP 200, SHA-256 4770aa0962d5d622e4c95ca88a90c8362400b29fd56a48c9bac897d8455a071d
+Page 2: 2026-12-22T23:38:10.052Z to 2026-12-22T23:38:10.469Z, HTTP 200, SHA-256 a3ac9264650cba22d774dbdcdf6009dfb513a2fb8faf05edd70e5d7cb14ea18f
+Page 3: 2026-12-22T23:38:10.477Z to 2026-12-22T23:38:10.888Z, HTTP 200, SHA-256 16469210a7b220a56fffa1aa96645278a7bf68341663d544983c331a5d8b7a5d
+Page 4: 2026-12-22T23:38:10.895Z to 2026-12-22T23:38:11.259Z, HTTP 200, SHA-256 8c769cb987293694a4320cd43b42a7a0557e0fa6cfaf2d3a565e4a1cdd58dad6
+Private snapshot SHA-256 (uncompressed): 351992186058e00f0031a5f9147538afaae7a0b2a2afb2b62e516588d84599db
