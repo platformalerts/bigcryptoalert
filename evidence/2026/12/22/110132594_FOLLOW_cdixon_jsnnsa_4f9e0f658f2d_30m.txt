@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 110132594_FOLLOW_cdixon_jsnnsa_4f9e0f658f2d.txt
+Original SHA-256: ff8ff579e154ce5a5dd938267dd5c117690070205a912093d1e2955165dd3426
+Change: FOLLOW @cdixon (ID 2529971) -> @jsnnsa (ID 1052605092057243648)
+Original observation (UTC): 2026-12-22T11:01:32.594Z
+Verified at (UTC): 2026-12-22T11:31:36.224Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T11:01:36.519Z
+Profile response SHA-256: b1f9d6338df2584ee9d313094a784d667e7c948bde92a302a6b6dc1dde7a6577
+Latest visible post (UTC): 2026-12-22T02:53:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4806
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T11:31:33.983Z to 2026-12-22T11:31:34.393Z, HTTP 200, SHA-256 882fbdc1624305bb0ff798994bfa85ebd236aef94f85ceaafa8e7581735f820b
+Page 2: 2026-12-22T11:31:34.395Z to 2026-12-22T11:31:34.853Z, HTTP 200, SHA-256 5ab308330f4608daca4a3ec3450fe69226904a3e67871c0e827d23dd61fcfcc5
+Page 3: 2026-12-22T11:31:34.856Z to 2026-12-22T11:31:35.429Z, HTTP 200, SHA-256 b31b05fbdc9aa68b7ac932a14d76423c0dec23c355c7b551360a11850b35d9e8
+Page 4: 2026-12-22T11:31:35.433Z to 2026-12-22T11:31:35.879Z, HTTP 200, SHA-256 176d20b6b497eac1bddb6b1174dff17ca4f32c63c3214855df15c25a6e994078
+Page 5: 2026-12-22T11:31:35.881Z to 2026-12-22T11:31:36.224Z, HTTP 200, SHA-256 c0431a05be3c2cdab67598c9e6205b87a8511f9f19ca4d0280492ad8d731e711
+Private snapshot SHA-256 (uncompressed): 41af48284b297649650517469c16407b6d25ad40b3c7047c4079864b2f2940ae
