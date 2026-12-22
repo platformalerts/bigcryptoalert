@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175209960_FOLLOW_fehrsam_Oskarlso_564e2a6aba65.txt
+Original SHA-256: 68cd15fcba00dc6cb434d0bd9c5a98696ad5a98b36641c64bbdb7b2af9a76fdf
+Change: FOLLOW @fehrsam (ID 315991624) -> @Oskarlso (ID 1242559092138201089)
+Original observation (UTC): 2026-12-22T17:52:09.960Z
+Verified at (UTC): 2026-12-22T18:22:20.993Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T17:52:20.369Z
+Profile response SHA-256: 08925a9ab9632bbaf6c46945a30fd3a78b8529f27eef76392beb60cd1885c0d0
+Latest visible post (UTC): 2026-12-05T16:40:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2881
+GET https://api.twitter.com/2/users/315991624/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T18:22:19.876Z to 2026-12-22T18:22:20.225Z, HTTP 200, SHA-256 b2372f18b11e4cb221cbf7b0c08789115c745e86aa0c3b02fab7bd9655f21c9b
+Page 2: 2026-12-22T18:22:20.228Z to 2026-12-22T18:22:20.622Z, HTTP 200, SHA-256 3e173a5497e1d65c85e83108cd62d8e7d998288f61def5dad4b604a894a55b8e
+Page 3: 2026-12-22T18:22:20.629Z to 2026-12-22T18:22:20.993Z, HTTP 200, SHA-256 3865b50f720b0ea1b601ec95d151527b5a1e3a68a9e61cb4cefc90ea3141f665
+Private snapshot SHA-256 (uncompressed): 9b324cbefe2cda23508e66fca9893d6289cf5e86337d2e22561b3303f96a28db
