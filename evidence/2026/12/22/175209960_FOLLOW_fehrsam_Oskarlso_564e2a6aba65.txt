@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 175209960_FOLLOW_fehrsam_Oskarlso_564e2a6aba65
+Change: FOLLOW (inferred from account IDs)
+Source: @fehrsam (ID 315991624) https://x.com/fehrsam
+Target: @Oskarlso (ID 1242559092138201089) https://x.com/Oskarlso
+X account fields (JSON extract): {"id":"1242559092138201089","name":"Oskar Schulz","username":"Oskarlso"}
+Observed at (UTC): 2026-12-22T17:52:09.960Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2880
+GET https://api.twitter.com/2/users/315991624/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T09:40:16.500Z to 2026-12-22T09:40:16.905Z, HTTP 200, SHA-256 6f3ec524523753b48db04bb9996b7e22e3017788173d44e8542be50b74c264e2
+Page 2: 2026-12-22T09:40:16.911Z to 2026-12-22T09:40:17.280Z, HTTP 200, SHA-256 77fdb85260f197dfe997c87329e67b5477da8b324629d656092772c709609e39
+Page 3: 2026-12-22T09:40:17.284Z to 2026-12-22T09:40:17.630Z, HTTP 200, SHA-256 56fe4308b53ca45c49186f208993095ee0eb2a345938d8846f661986ed4c81dd
+Private snapshot SHA-256 (uncompressed): 7fc786d42e2958033a88b51d3f5302c446f3d7341eb635a38d1abd98e3f6312a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2881
+GET https://api.twitter.com/2/users/315991624/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T17:52:08.597Z to 2026-12-22T17:52:09.114Z, HTTP 200, SHA-256 b2372f18b11e4cb221cbf7b0c08789115c745e86aa0c3b02fab7bd9655f21c9b
+Page 2: 2026-12-22T17:52:09.119Z to 2026-12-22T17:52:09.550Z, HTTP 200, SHA-256 3e173a5497e1d65c85e83108cd62d8e7d998288f61def5dad4b604a894a55b8e
+Page 3: 2026-12-22T17:52:09.557Z to 2026-12-22T17:52:09.960Z, HTTP 200, SHA-256 3865b50f720b0ea1b601ec95d151527b5a1e3a68a9e61cb4cefc90ea3141f665
+Private snapshot SHA-256 (uncompressed): fead38e828a1f061c6ae8427942addf0885e02cfb2f2cfeb43d78edf8b0ebd04
