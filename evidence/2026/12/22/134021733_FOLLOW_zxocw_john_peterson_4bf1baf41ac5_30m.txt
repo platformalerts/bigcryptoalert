@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 134021733_FOLLOW_zxocw_john_peterson_4bf1baf41ac5.txt
+Original SHA-256: 66dea1aab1abb6f43075e1a220e65b8fdbcf4f4785ccd6ea8de87679e1c4ea7b
+Change: FOLLOW @zxocw (ID 1312083283) -> @john_peterson (ID 1769731763381641217)
+Original observation (UTC): 2026-12-22T13:40:21.733Z
+Verified at (UTC): 2026-12-22T14:10:32.974Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T13:40:26.696Z
+Profile response SHA-256: accf24ef150878ce231676f6b3215cd2cddeac3ada258ad753c3f726888e78b4
+Latest visible post (UTC): 2026-12-21T15:16:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1230
+GET https://api.twitter.com/2/users/1312083283/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T14:10:23.472Z to 2026-12-22T14:10:23.858Z, HTTP 200, SHA-256 7a0fa0c9190c393e57c50e380186fc05ca6cecb6c9243ae0d86cc9b3a2f8079c
+Page 2: 2026-12-22T14:10:23.861Z to 2026-12-22T14:10:32.974Z, HTTP 200, SHA-256 0d1eae4e7fc6fdd31d3eebbf8341149f8b01c8df6ee3bed291e0b2cbd8718c6b
+Private snapshot SHA-256 (uncompressed): 8c82f37cad6dc6b0647427dc06c4735d0a8207ddb237bd9f614bd90171396b7f
