@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173129244_UNFOLLOW_bittorrent_Heatherlgreen_0c2d7c151b76.txt
+Original SHA-256: 02595fbc8fb0d2691d6742ec380a3f00a0a96f31631b5c307976422d0e9c6220
+Change: UNFOLLOW @bittorrent (ID 36208197) -> @Heatherlgreen (ID 1174241)
+Original observation (UTC): 2026-12-22T17:31:29.244Z
+Verified at (UTC): 2026-12-22T18:01:34.011Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T17:31:34.092Z
+Profile response SHA-256: 450ef7dccad4445ba38343c0b8b64067b437ca78140e3f43a30a0a267be6c1eb
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2280
+GET https://api.twitter.com/2/users/36208197/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T18:01:32.868Z to 2026-12-22T18:01:33.286Z, HTTP 200, SHA-256 4ced88e51729368ca158811c8f090e9b66198f02d8834f55565c85b549285650
+Page 2: 2026-12-22T18:01:33.289Z to 2026-12-22T18:01:33.711Z, HTTP 200, SHA-256 ba7892f1973a332d4f652b4062e2c30e0984faab36e0b4b2cb8e166565873b6b
+Page 3: 2026-12-22T18:01:33.713Z to 2026-12-22T18:01:34.011Z, HTTP 200, SHA-256 0dfeb7ff3263b56b81f48d50291dfef2bd6a8e3de5124893ca4b2582edcb1e58
+Private snapshot SHA-256 (uncompressed): a2f90783789681c402ddef6b69bcd3963dae970c4e66ab8ae534d135a8da55f7
