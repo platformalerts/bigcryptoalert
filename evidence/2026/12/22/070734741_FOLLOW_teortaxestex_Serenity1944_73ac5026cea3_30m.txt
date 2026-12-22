@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 070734741_FOLLOW_teortaxestex_Serenity1944_73ac5026cea3.txt
+Original SHA-256: 60813b7676660f33ec00069b186b81a3b793034b13a88eb9de1ffa2dc2af7390
+Change: FOLLOW @teortaxestex (ID 192201556) -> @Serenity1944 (ID 559333130)
+Original observation (UTC): 2026-12-22T07:07:34.741Z
+Verified at (UTC): 2026-12-22T07:37:46.305Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T07:07:41.211Z
+Profile response SHA-256: 6dd9e7c88ccc755cb28408e093f6a9d148a6b6b7d76126ef29205bc1f03bbced
+Latest visible post (UTC): 2026-12-22T06:27:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3550
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T07:37:44.841Z to 2026-12-22T07:37:45.202Z, HTTP 200, SHA-256 4005bf485e6d8411e71971b161d87d654bd6d71ff23daff90beed264165959a8
+Page 2: 2026-12-22T07:37:45.206Z to 2026-12-22T07:37:45.569Z, HTTP 200, SHA-256 5acc5d357d704171bb2a11136b8a344891938d51f662bde4b0977c29e671e5f3
+Page 3: 2026-12-22T07:37:45.585Z to 2026-12-22T07:37:45.963Z, HTTP 200, SHA-256 fff0d48568de8a6ba735221b243d9fa52546c304f97eac53429212d8080d2119
+Page 4: 2026-12-22T07:37:45.968Z to 2026-12-22T07:37:46.305Z, HTTP 200, SHA-256 aa6344f3b41fecaf8c5c64baa5eb3ae243ba4d575086b2d40805c0e3dd903cb8
+Private snapshot SHA-256 (uncompressed): a5fdd9b53c5afdeb6f5358fcbd6ebd92601d2754c8edab0f8450469249441308
