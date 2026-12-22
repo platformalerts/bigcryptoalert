@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005417586_FOLLOW_nomic_ai_sienna_rothery_de50c881dfe3.txt
+Original SHA-256: a3ec30d3995c72ac3475bf8660e4e8a8ea8d1f1561cbbaa4b0dadb41a19159f9
+Change: FOLLOW @nomic_ai (ID 1518517971190259715) -> @sienna_rothery (ID 3783983535)
+Original observation (UTC): 2026-12-22T00:54:17.586Z
+Verified at (UTC): 2026-12-22T01:24:28.134Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T00:54:25.857Z
+Profile response SHA-256: 448cd3e923e1d52bdca75183104bfaf13b0762671be0a09d3c3c800d47d21cad
+Latest visible post (UTC): 2026-12-21T18:35:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 271
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T01:24:27.858Z to 2026-12-22T01:24:28.134Z, HTTP 200, SHA-256 a7d704eeb841311ef3c4ee63f7ff7ec32392d78b0052ea341891166f90994669
+Private snapshot SHA-256 (uncompressed): 687297d99f8f7549daf7c8460ca7dd8e9d57b35c554d6959c60df2ca96c16a39
