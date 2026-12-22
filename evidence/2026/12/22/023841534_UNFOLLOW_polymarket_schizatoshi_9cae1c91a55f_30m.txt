@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 023841534_UNFOLLOW_polymarket_schizatoshi_9cae1c91a55f.txt
+Original SHA-256: caaa26bc713ddb44c6e4b1a0efcdf24b15d286e58ad2527fed7fbed452a2638c
+Change: UNFOLLOW @polymarket (ID 1261335549215989760) -> @schizatoshi (ID 281506649)
+Original observation (UTC): 2026-12-22T02:38:41.534Z
+Verified at (UTC): 2026-12-22T03:08:47.307Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T02:38:48.881Z
+Profile response SHA-256: c7744336c0b67f9e100aee58747dfb07dfb0e66ff038a171a4bf769280bd76d5
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5631
+GET https://api.twitter.com/2/users/1261335549215989760/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-22T03:08:45.101Z to 2026-12-22T03:08:45.404Z, HTTP 200, SHA-256 5632073c730b4dd01db803877766e09dc00a346a46ec0450a0629436c3aa7e23
+Page 2: 2026-12-22T03:08:45.406Z to 2026-12-22T03:08:45.796Z, HTTP 200, SHA-256 dcf70a5f6c5245a4ee41f77d4baf7ea23af709a8bb7f227ad0249000d84ca151
+Page 3: 2026-12-22T03:08:45.800Z to 2026-12-22T03:08:46.189Z, HTTP 200, SHA-256 ff6c1b3f997de7ae6be5be81898cdf86c68e1b1be3615e4d71f9f704ff9726ab
+Page 4: 2026-12-22T03:08:46.193Z to 2026-12-22T03:08:46.542Z, HTTP 200, SHA-256 cb2ad804acdbcf9892d5f6216cb8c18b165904c4421dcfb88d6da618c5ca2c24
+Page 5: 2026-12-22T03:08:46.552Z to 2026-12-22T03:08:46.940Z, HTTP 200, SHA-256 0acc94d02d1217d8af38d796c706a2490d7e3425ef3cc3cb332e2dc6d320ac56
+Page 6: 2026-12-22T03:08:46.945Z to 2026-12-22T03:08:47.307Z, HTTP 200, SHA-256 33c0282e9fc37e3e5b78613f166286bd2dfdb581cd85e35b825960a96b721260
+Private snapshot SHA-256 (uncompressed): e37c8dbab3802e9c222573803cc49803d0dcfed209fd6dc1a42d5f06a9639118
