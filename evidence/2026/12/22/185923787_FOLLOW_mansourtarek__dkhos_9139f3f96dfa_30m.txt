@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185923787_FOLLOW_mansourtarek__dkhos_9139f3f96dfa.txt
+Original SHA-256: 37dbefc67917172d3beb1f8d0682b918fa5a2455683d8215fd8a129254513f4e
+Change: FOLLOW @mansourtarek_ (ID 1362103982089531392) -> @dkhos (ID 41642329)
+Original observation (UTC): 2026-12-22T18:59:23.787Z
+Verified at (UTC): 2026-12-22T19:29:27.469Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T18:59:29.084Z
+Profile response SHA-256: 9124ce20d9c5c1fc532e1071fcb66966338df78b2ba7069cfaed91dd69892400
+Latest visible post (UTC): 2026-12-18T13:59:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2459
+GET https://api.twitter.com/2/users/1362103982089531392/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T19:29:26.441Z to 2026-12-22T19:29:26.793Z, HTTP 200, SHA-256 733c213367f2b3effd8a7bf8d2fb83721198620fe01e45e3d4b76047f9ad1c88
+Page 2: 2026-12-22T19:29:26.796Z to 2026-12-22T19:29:27.189Z, HTTP 200, SHA-256 37a5c33e2e33b733c649c9601b8e58790d11656eccddd9930f1f6715dc36fccb
+Page 3: 2026-12-22T19:29:27.193Z to 2026-12-22T19:29:27.469Z, HTTP 200, SHA-256 b46964b233015c113f46061d742097edb5edc1b6074d32ab6f0af659e2cb020d
+Private snapshot SHA-256 (uncompressed): b629de08702a95b2ab3bf7fa67faee37380f005904ea768592a9e872d0ba31b4
