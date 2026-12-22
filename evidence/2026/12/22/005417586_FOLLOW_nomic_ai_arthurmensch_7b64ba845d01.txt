@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 005417586_FOLLOW_nomic_ai_arthurmensch_7b64ba845d01
+Change: FOLLOW (inferred from account IDs)
+Source: @nomic_ai (ID 1518517971190259715) https://x.com/nomic_ai
+Target: @arthurmensch (ID 51091819) https://x.com/arthurmensch
+X account fields (JSON extract): {"id":"51091819","name":"Arthur Mensch","username":"arthurmensch"}
+Observed at (UTC): 2026-12-22T00:54:17.586Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 269
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T18:34:02.377Z to 2026-12-21T18:34:02.655Z, HTTP 200, SHA-256 20049f84ded3297eee4e02596063003102d98e53cb8e76852efd6df1df9a1eee
+Private snapshot SHA-256 (uncompressed): 930f62e9589bbbc84f13bf6d07193e6f9c558ccc09cb6f540e85ce1ff9658ef3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 271
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T00:54:17.343Z to 2026-12-22T00:54:17.586Z, HTTP 200, SHA-256 a7d704eeb841311ef3c4ee63f7ff7ec32392d78b0052ea341891166f90994669
+Private snapshot SHA-256 (uncompressed): a7fe4a8e2464c2f4f4808a24d819e30089f8a253c991ffc93957281b82c83d82
