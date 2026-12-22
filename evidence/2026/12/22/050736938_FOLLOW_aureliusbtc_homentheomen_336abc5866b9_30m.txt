@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 050736938_FOLLOW_aureliusbtc_homentheomen_336abc5866b9.txt
+Original SHA-256: 8e356fe839427c8de86f9811378321b51ba48620aed84a35e8179b68797ede86
+Change: FOLLOW @aureliusbtc (ID 998302896620953600) -> @homentheomen (ID 1783566121574047744)
+Original observation (UTC): 2026-12-22T05:07:36.938Z
+Verified at (UTC): 2026-12-22T05:37:46.680Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T05:07:48.049Z
+Profile response SHA-256: 268896e1de04722772287d4ef7c1ecf9a189d587b6ed0b8d2c65bbd6223436a2
+Latest visible post (UTC): 2026-12-21T21:15:08Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1984
+GET https://api.twitter.com/2/users/998302896620953600/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T05:37:46.047Z to 2026-12-22T05:37:46.355Z, HTTP 200, SHA-256 d9d945bd3437cb23875f48c1d773786177e2b788db3475f501f98f5af82602fc
+Page 2: 2026-12-22T05:37:46.357Z to 2026-12-22T05:37:46.680Z, HTTP 200, SHA-256 56599423700ced77aaf3cb68c25b5a1398e0cd34d752bac734678edd5babb66a
+Private snapshot SHA-256 (uncompressed): 2a31ad19f41e8711a02fa9cbf66318d62f072cfdda65612dcdd164cf7ea9fc77
