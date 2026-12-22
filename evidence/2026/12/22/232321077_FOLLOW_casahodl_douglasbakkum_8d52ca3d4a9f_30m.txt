@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 232321077_FOLLOW_casahodl_douglasbakkum_8d52ca3d4a9f.txt
+Original SHA-256: f6c7c8c06229e0575c5b97a5d53de613df82f7c617b3673952ead1f1288c5412
+Change: FOLLOW @casahodl (ID 789180648472797188) -> @douglasbakkum (ID 832965192556376064)
+Original observation (UTC): 2026-12-22T23:23:21.077Z
+Verified at (UTC): 2026-12-22T23:53:30.310Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T23:23:31.535Z
+Profile response SHA-256: a40dca854646373652eef7f8bfc1bea1b9667eb833e2833150cc89bef6d04e7c
+Latest visible post (UTC): 2026-12-22T19:33:35Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 479
+GET https://api.twitter.com/2/users/789180648472797188/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T23:53:29.868Z to 2026-12-22T23:53:30.310Z, HTTP 200, SHA-256 5498b523c06cb416cf1d0cde9de3bc0cb09a1ecc6ddc6f8ea2ef1aba8d2fe0c2
+Private snapshot SHA-256 (uncompressed): ec69aa53c2be3a36967b64590c4bb9fd57e11476e9c224199a67e1e366202204
