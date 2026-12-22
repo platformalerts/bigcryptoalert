@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 032020307_FOLLOW_haydenzadams_LuBtc888_bd7055fc1249.txt
+Original SHA-256: a6f583dfd1e341df36213fde84bea35534065cbd974e3344c3c2752207308b9f
+Change: FOLLOW @haydenzadams (ID 702654540387127296) -> @LuBtc888 (ID 1400390484967690241)
+Original observation (UTC): 2026-12-22T03:20:20.307Z
+Verified at (UTC): 2026-12-22T03:50:28.978Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T03:20:25.742Z
+Profile response SHA-256: 3735f055bd10ab12dd48f333ec5a9f7d5ae7b9499de4dd566230c91635d6785f
+Latest visible post (UTC): 2026-12-22T03:09:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 687
+GET https://api.twitter.com/2/users/702654540387127296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T03:50:28.608Z to 2026-12-22T03:50:28.978Z, HTTP 200, SHA-256 0f05d9e407fd6c75bb43a4b46c1c18f109db3ff94cf810e9b1f96f79b065b8b9
+Private snapshot SHA-256 (uncompressed): 6ddd397d0be45bc64dadf60024146a1bf1bf0fe66b125e530933ddd0744831db
