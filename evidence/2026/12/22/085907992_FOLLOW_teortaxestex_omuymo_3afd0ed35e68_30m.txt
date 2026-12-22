@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 085907992_FOLLOW_teortaxestex_omuymo_3afd0ed35e68.txt
+Original SHA-256: 8aeed6f3f1801d875cefeb5958cf99714d2f77f2ebdca08e885f1c765158e3ab
+Change: FOLLOW @teortaxestex (ID 192201556) -> @omuymo (ID 1581038038490152960)
+Original observation (UTC): 2026-12-22T08:59:07.992Z
+Verified at (UTC): 2026-12-22T09:29:10.402Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T08:59:10.176Z
+Profile response SHA-256: 5b16188227935b0eb8dc06147195cc266dff5d98265752659c8027c73982c4d0
+Latest visible post (UTC): 2026-12-22T08:58:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3550
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T09:29:08.873Z to 2026-12-22T09:29:09.195Z, HTTP 200, SHA-256 126eb62aa4425dc6cd5dabbf479a0c6522fb4f9f2faa38318842df32628b1362
+Page 2: 2026-12-22T09:29:09.198Z to 2026-12-22T09:29:09.579Z, HTTP 200, SHA-256 5acc5d357d704171bb2a11136b8a344891938d51f662bde4b0977c29e671e5f3
+Page 3: 2026-12-22T09:29:09.589Z to 2026-12-22T09:29:10.078Z, HTTP 200, SHA-256 fff0d48568de8a6ba735221b243d9fa52546c304f97eac53429212d8080d2119
+Page 4: 2026-12-22T09:29:10.083Z to 2026-12-22T09:29:10.402Z, HTTP 200, SHA-256 aa6344f3b41fecaf8c5c64baa5eb3ae243ba4d575086b2d40805c0e3dd903cb8
+Private snapshot SHA-256 (uncompressed): fbec72f5fb339fa3036e2df4bd8c6e3680c5201e18f7daadcbdee0a0bebfe71c
