@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022124093_UNFOLLOW_teortaxestex_fleshsimulator_3a795f415270.txt
+Original SHA-256: 9b964b919b105d411197197e9f6ad43076faaeb28823d5f6f81b9430909964b5
+Change: UNFOLLOW @teortaxestex (ID 192201556) -> @fleshsimulator (ID 1437324518515789825)
+Original observation (UTC): 2026-12-22T02:21:24.093Z
+Verified at (UTC): 2026-12-22T02:51:29.351Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-22T02:21:29.091Z
+Profile response SHA-256: 4f1f27356331b01d59339af6c7522aa95a71dde6dd2682b9318859def2898f23
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3547
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T02:51:27.841Z to 2026-12-22T02:51:28.283Z, HTTP 200, SHA-256 289a2e0ac5de0e960477a15114a706f0c43f6344478f793025540e88f01176a0
+Page 2: 2026-12-22T02:51:28.288Z to 2026-12-22T02:51:28.624Z, HTTP 200, SHA-256 f17ea211e0f19d8276ec368e24857a03bd9b6bf5772408dec0737a573f0e3bf8
+Page 3: 2026-12-22T02:51:28.630Z to 2026-12-22T02:51:29.022Z, HTTP 200, SHA-256 562c3057a10b9821e4a3d49b3fbb92bf2fca769f27edc69753077ddf3253d9f6
+Page 4: 2026-12-22T02:51:29.035Z to 2026-12-22T02:51:29.351Z, HTTP 200, SHA-256 ec5a1c374d4839fcd21bfde9859433ec0438a1ac90c3ffacd34c79b3f280bacd
+Private snapshot SHA-256 (uncompressed): 48cdf420871286e407bc48f01b30e8cff5bed66f23ada43fbf84c1d6378a72df
