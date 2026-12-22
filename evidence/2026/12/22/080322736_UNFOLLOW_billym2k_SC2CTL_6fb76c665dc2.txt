@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 080322736_UNFOLLOW_billym2k_SC2CTL_6fb76c665dc2
+Change: UNFOLLOW (inferred from account IDs)
+Source: @billym2k (ID 30699048) https://x.com/billym2k
+Target: @SC2CTL (ID 1571528414) https://x.com/SC2CTL
+X account fields (JSON extract): {"id":"1571528414","name":"SC2CTL","username":"SC2CTL"}
+Observed at (UTC): 2026-12-22T08:03:22.736Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T07:30:04.429Z to 2026-12-21T07:30:04.788Z, HTTP 200, SHA-256 eeb598377a88ffc980d5fd23d0c8bd205918f46f25c7711cd43daae2f563e76a
+Private snapshot SHA-256 (uncompressed): 9d279a3fd595c6025ed6931ee50dca55bc238eeb616a81dcb175afad5404aad1
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T08:03:22.464Z to 2026-12-22T08:03:22.736Z, HTTP 200, SHA-256 f66d50449d85baceb2996c98f7b48192393790c2dc781423ce77c9fad0599b25
+Private snapshot SHA-256 (uncompressed): 68ad1d17f4b45b63c569f430cf9fc32dfdad99e8fa714b647893c118ab48d05b
