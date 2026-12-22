@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 124607914_FOLLOW_billym2k_tinahelloworld_b0305ce506ff.txt
+Original SHA-256: 142a2b2237c306cf2f137c5443f601766ede60dbdb967892462c8f7898e2fab9
+Change: FOLLOW @billym2k (ID 30699048) -> @tinahelloworld (ID 1576227596534046720)
+Original observation (UTC): 2026-12-22T12:46:07.914Z
+Verified at (UTC): 2026-12-22T13:16:15.223Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T12:46:17.074Z
+Profile response SHA-256: d1c740613785f328b3b35dd1286ce8810c34eab3cbb375081492987520f8ea51
+Latest visible post (UTC): 2026-12-22T12:25:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T13:16:14.860Z to 2026-12-22T13:16:15.223Z, HTTP 200, SHA-256 53aecaee09f421431741ae6e0f07c8efb18101e9c3c502f8ff08a9b33bfee898
+Private snapshot SHA-256 (uncompressed): 14b49f7ca5c225027b28990634454f15db6f25ff685408a3e4d39a99f48ef0f4
