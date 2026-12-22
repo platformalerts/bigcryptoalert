@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 134021733_FOLLOW_zxocw_Cathedral_5a61b9190e72.txt
+Original SHA-256: 5c654066fa46ff0b45109c5dcc3090a066b725f1ffbc228c8839ca82120211b2
+Change: FOLLOW @zxocw (ID 1312083283) -> @Cathedral (ID 2113385602372534272)
+Original observation (UTC): 2026-12-22T13:40:21.733Z
+Verified at (UTC): 2026-12-22T14:10:32.974Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T13:40:26.106Z
+Profile response SHA-256: 8e058dbed78a31bd0dd6bb9c0d31bbeb3cccd395f394e08e10bb4c8872e03961
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1230
+GET https://api.twitter.com/2/users/1312083283/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T14:10:23.472Z to 2026-12-22T14:10:23.858Z, HTTP 200, SHA-256 7a0fa0c9190c393e57c50e380186fc05ca6cecb6c9243ae0d86cc9b3a2f8079c
+Page 2: 2026-12-22T14:10:23.861Z to 2026-12-22T14:10:32.974Z, HTTP 200, SHA-256 0d1eae4e7fc6fdd31d3eebbf8341149f8b01c8df6ee3bed291e0b2cbd8718c6b
+Private snapshot SHA-256 (uncompressed): 8c82f37cad6dc6b0647427dc06c4735d0a8207ddb237bd9f614bd90171396b7f
