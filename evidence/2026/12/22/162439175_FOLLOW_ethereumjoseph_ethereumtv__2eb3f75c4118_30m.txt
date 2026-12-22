@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 162439175_FOLLOW_ethereumjoseph_ethereumtv__2eb3f75c4118.txt
+Original SHA-256: 2129b6146cce4ecac64524c6c74bbd051835e9db4ddbaef22fa42475c5601f8d
+Change: FOLLOW @ethereumjoseph (ID 2362854624) -> @ethereumtv_ (ID 3296506527)
+Original observation (UTC): 2026-12-22T16:24:39.175Z
+Verified at (UTC): 2026-12-22T16:54:45.890Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T16:24:44.083Z
+Profile response SHA-256: 5202ccad7603cdc56540e72ca908325996593ac7b2abfb9d30262417164a3f3e
+Latest visible post (UTC): 2026-12-22T13:00:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4082
+GET https://api.twitter.com/2/users/2362854624/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T16:54:43.843Z to 2026-12-22T16:54:44.205Z, HTTP 200, SHA-256 2f3e441254e3accc4ba69d2caf9207e4198060a492080cbada83ae4876f8c724
+Page 2: 2026-12-22T16:54:44.209Z to 2026-12-22T16:54:44.669Z, HTTP 200, SHA-256 baedfc915ad507321d06912c71ae0c04dcda8fa04f306cb3887aa80fd6e45aca
+Page 3: 2026-12-22T16:54:44.673Z to 2026-12-22T16:54:45.079Z, HTTP 200, SHA-256 637744a88d697bc1a971823bcf962052ebe4e265a906816861ec022fe9502b8b
+Page 4: 2026-12-22T16:54:45.085Z to 2026-12-22T16:54:45.652Z, HTTP 200, SHA-256 8a54a0544cc5abe117d0875172b9041dc999f53d361c546d1560507b43695de2
+Page 5: 2026-12-22T16:54:45.655Z to 2026-12-22T16:54:45.890Z, HTTP 200, SHA-256 86d65220dd89683c86b77a35231af8185f74142fef9eef78df64c61c0f7cb73a
+Private snapshot SHA-256 (uncompressed): 9a05c2adf5cdf9758d4005ba5b126fc6b1b8c6dbca0c539b92780142f2f9df4e
