@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 110132594_FOLLOW_cdixon_KimChiSpicey_7ee2eb7d0db8
+Change: FOLLOW (inferred from account IDs)
+Source: @cdixon (ID 2529971) https://x.com/cdixon
+Target: @KimChiSpicey (ID 1879761086414835712) https://x.com/KimChiSpicey
+X account fields (JSON extract): {"id":"1879761086414835712","name":"Kim Chi","username":"KimChiSpicey"}
+Observed at (UTC): 2026-12-22T11:01:32.594Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4803
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-21T16:51:08.056Z to 2026-12-21T16:51:08.451Z, HTTP 200, SHA-256 ef87517874386312cafb9e5f1d6c52131a6f23c76ba2e0d222c1baf9e56e09eb
+Page 2: 2026-12-21T16:51:08.454Z to 2026-12-21T16:51:08.936Z, HTTP 200, SHA-256 33676b0959f010bc770dcc6eb8852c30705aecb9441ad4b8e954410c21c614da
+Page 3: 2026-12-21T16:51:08.940Z to 2026-12-21T16:51:09.400Z, HTTP 200, SHA-256 7232f2daae03423369c7dc39e21a45750e5efe7cdbe75f7cab8a8da85fd24b6d
+Page 4: 2026-12-21T16:51:09.406Z to 2026-12-21T16:51:09.822Z, HTTP 200, SHA-256 07d02aeebc5d591d6fd3854b134b8ca732d13e1925b2242c331ebe344dc801d3
+Page 5: 2026-12-21T16:51:09.825Z to 2026-12-21T16:51:10.159Z, HTTP 200, SHA-256 552a2a699df2d507157fc48a159366f53868bd287639a236999393ff3caffc6a
+Private snapshot SHA-256 (uncompressed): fe7380f0fdd4e765388445f62e59ffbe85e08a99b6d8523ea2d1bec879be1d16
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4806
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T11:01:30.566Z to 2026-12-22T11:01:30.964Z, HTTP 200, SHA-256 882fbdc1624305bb0ff798994bfa85ebd236aef94f85ceaafa8e7581735f820b
+Page 2: 2026-12-22T11:01:30.966Z to 2026-12-22T11:01:31.308Z, HTTP 200, SHA-256 5ab308330f4608daca4a3ec3450fe69226904a3e67871c0e827d23dd61fcfcc5
+Page 3: 2026-12-22T11:01:31.311Z to 2026-12-22T11:01:31.688Z, HTTP 200, SHA-256 b31b05fbdc9aa68b7ac932a14d76423c0dec23c355c7b551360a11850b35d9e8
+Page 4: 2026-12-22T11:01:31.692Z to 2026-12-22T11:01:32.137Z, HTTP 200, SHA-256 176d20b6b497eac1bddb6b1174dff17ca4f32c63c3214855df15c25a6e994078
+Page 5: 2026-12-22T11:01:32.141Z to 2026-12-22T11:01:32.594Z, HTTP 200, SHA-256 c0431a05be3c2cdab67598c9e6205b87a8511f9f19ca4d0280492ad8d731e711
+Private snapshot SHA-256 (uncompressed): 7ba59aefbcba4d843cd6d80a24359136b09a45c8cb9bd29e13525c166dba9abf
