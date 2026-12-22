@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024311419_FOLLOW_zxocw_patrickmro_93747649be2c.txt
+Original SHA-256: 53dc48b5e9414cc1dc6f052e6515b2455cb770f4ea3dba51389945e34bd8a465
+Change: FOLLOW @zxocw (ID 1312083283) -> @patrickmro (ID 1849891514136018944)
+Original observation (UTC): 2026-12-22T02:43:11.419Z
+Verified at (UTC): 2026-12-22T03:13:19.470Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T02:43:18.052Z
+Profile response SHA-256: d94fecffa343411d21f514111d275fff0d12403f5273eebdb9f26f71bfa46110
+Latest visible post (UTC): 2026-12-21T15:34:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1225
+GET https://api.twitter.com/2/users/1312083283/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T03:13:18.861Z to 2026-12-22T03:13:19.210Z, HTTP 200, SHA-256 13fd00c6b1305476598d5dba9e2215f70cabee937737a2d91d0c88c5a0fd9613
+Page 2: 2026-12-22T03:13:19.213Z to 2026-12-22T03:13:19.470Z, HTTP 200, SHA-256 2d15e64c639122780204dcc725fa9d0a91ce79bf3f799428b6d10969811a53b9
+Private snapshot SHA-256 (uncompressed): 502dd78f193da172dc764bdf98f59f066daa12f6ed6e0b59a675f11371512859
