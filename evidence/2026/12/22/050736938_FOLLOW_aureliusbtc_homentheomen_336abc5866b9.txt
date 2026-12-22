@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 050736938_FOLLOW_aureliusbtc_homentheomen_336abc5866b9
+Change: FOLLOW (inferred from account IDs)
+Source: @aureliusbtc (ID 998302896620953600) https://x.com/aureliusbtc
+Target: @homentheomen (ID 1783566121574047744) https://x.com/homentheomen
+X account fields (JSON extract): {"id":"1783566121574047744","name":"Joni","username":"homentheomen"}
+Observed at (UTC): 2026-12-22T05:07:36.938Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1983
+GET https://api.twitter.com/2/users/998302896620953600/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-21T06:16:05.468Z to 2026-12-21T06:16:05.961Z, HTTP 200, SHA-256 b8ea367926b59d1e1c6fb0f4327b0f9653650500dab2534cfefb0e0985b63631
+Page 2: 2026-12-21T06:16:05.966Z to 2026-12-21T06:16:06.344Z, HTTP 200, SHA-256 c773269b6b5f723f52644ab9daa4b7e30a0c8780867a22dad9661f7b21d6859b
+Private snapshot SHA-256 (uncompressed): 465eda5d9317875b60a9b34488aab5ac4b467918ef630c3183907ca00bfd8f43
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1984
+GET https://api.twitter.com/2/users/998302896620953600/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T05:07:36.109Z to 2026-12-22T05:07:36.565Z, HTTP 200, SHA-256 d9d945bd3437cb23875f48c1d773786177e2b788db3475f501f98f5af82602fc
+Page 2: 2026-12-22T05:07:36.570Z to 2026-12-22T05:07:36.938Z, HTTP 200, SHA-256 56599423700ced77aaf3cb68c25b5a1398e0cd34d752bac734678edd5babb66a
+Private snapshot SHA-256 (uncompressed): e7b717888a16f019aeba051929486c04de70c299be3000d73a9d24b2385da572
