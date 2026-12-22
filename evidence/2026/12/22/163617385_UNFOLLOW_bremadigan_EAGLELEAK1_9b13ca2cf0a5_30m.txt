@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 163617385_UNFOLLOW_bremadigan_EAGLELEAK1_9b13ca2cf0a5.txt
+Original SHA-256: ed49ccaa45d345407aacf12f26c10420dbdc97ca017ff401c27223a631307308
+Change: UNFOLLOW @bremadigan (ID 300662719) -> @EAGLELEAK1 (ID 1809121366039539713)
+Original observation (UTC): 2026-12-22T16:36:17.385Z
+Verified at (UTC): 2026-12-22T17:06:20.225Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-22T16:36:18.056Z
+Profile response SHA-256: b5fef72a32fb4eec365ffd2d37929e05b87cd7d43ad46506f6cac4b4e044fd55
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4669
+GET https://api.twitter.com/2/users/300662719/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-22T17:06:17.850Z to 2026-12-22T17:06:18.312Z, HTTP 200, SHA-256 45d057165d84ccf6a2677b2c5b724cded6babc7c1a1223412c3611be94327cf9
+Page 2: 2026-12-22T17:06:18.316Z to 2026-12-22T17:06:18.824Z, HTTP 200, SHA-256 68b855712caaaab36f9e49ad56a292685d10b6dade01dac9525a7680c9bd20da
+Page 3: 2026-12-22T17:06:18.827Z to 2026-12-22T17:06:19.244Z, HTTP 200, SHA-256 7bc488563e8b99a0cc6de2c22b31b2c9029443c577f24ec94b64525565761bc4
+Page 4: 2026-12-22T17:06:19.250Z to 2026-12-22T17:06:19.883Z, HTTP 200, SHA-256 284a77caef9af926dfb8d79a1c3dceef155e254e7b20c72c696786bb6044685d
+Page 5: 2026-12-22T17:06:19.886Z to 2026-12-22T17:06:20.225Z, HTTP 200, SHA-256 15c876f7f53d941083acb92260edf462510d4534c7dde9f306c82083d9a09b94
+Private snapshot SHA-256 (uncompressed): 4a69b990186dcb5f76de471b1cf65a0ca970c76704c0a1ae6ff26900522cd590
