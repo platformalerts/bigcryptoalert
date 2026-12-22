@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 071720589_FOLLOW_punk9277_ValsAI_acc1da43879f.txt
+Original SHA-256: 565dfcd0ca4eff29b984664878eedd578b2385ce46e30fece0d0c1a114c87c14
+Change: FOLLOW @punk9277 (ID 950486928784228352) -> @ValsAI (ID 1765633660588576768)
+Original observation (UTC): 2026-12-22T07:17:20.589Z
+Verified at (UTC): 2026-12-22T07:47:24.183Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T07:17:26.470Z
+Profile response SHA-256: 79b4eea961a56a8c074201505306c6aef8adcfdecb822fac31615b791134bd25
+Latest visible post (UTC): 2026-12-21T19:51:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5232
+GET https://api.twitter.com/2/users/950486928784228352/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-22T07:47:21.866Z to 2026-12-22T07:47:22.208Z, HTTP 200, SHA-256 f2c6abef563053b16f28f012809c5cdcd9f32c4adf28b829b3bcc755f31ef606
+Page 2: 2026-12-22T07:47:22.210Z to 2026-12-22T07:47:22.644Z, HTTP 200, SHA-256 401534e27bcf5dc3261d1fac7fe2a444f22476ac42b7a4c51cac3c6c35b05f51
+Page 3: 2026-12-22T07:47:22.649Z to 2026-12-22T07:47:22.999Z, HTTP 200, SHA-256 6b17df5284a3b0368cc4b9ec9662b9ddbbf392916cc4406bb1ad1fd79120542a
+Page 4: 2026-12-22T07:47:23.004Z to 2026-12-22T07:47:23.572Z, HTTP 200, SHA-256 7dacccda7374bdd14c53699f065db727d437993776a6d9cb16bdf139a2b271a9
+Page 5: 2026-12-22T07:47:23.579Z to 2026-12-22T07:47:23.916Z, HTTP 200, SHA-256 8fcc1d3c120f5b3ec171f8686b56f4e67a0ba030a0b06c0002d3c72705ed56ac
+Page 6: 2026-12-22T07:47:23.923Z to 2026-12-22T07:47:24.183Z, HTTP 200, SHA-256 ff48af847140b806ecbffb26dd28c340feab22b2403c6b404cdf48a4804e8ebb
+Private snapshot SHA-256 (uncompressed): 679a9fbd5ea575f54d925d02ee7428dc6ff5e5969e4c93e6d2ecc31842125c8a
