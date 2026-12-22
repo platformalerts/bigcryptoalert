@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 233011412_FOLLOW_cryptokitties_Amonrasu1_37cc869a1190.txt
+Original SHA-256: 22ca202dde9463114ef728dc8e17a02606312680fa148851fadbf2038d1a1dbd
+Change: FOLLOW @cryptokitties (ID 907638040377491457) -> @Amonrasu1 (ID 1316395276144386048)
+Original observation (UTC): 2026-12-21T23:30:11.412Z
+Verified at (UTC): 2026-12-22T00:00:17.035Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-21T23:30:19.466Z
+Profile response SHA-256: 6857fc3a0783048146b54ce993521bbf89e44c0b351895521a73005ff375b37c
+Latest visible post (UTC): 2026-11-25T16:39:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2979
+GET https://api.twitter.com/2/users/907638040377491457/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T00:00:15.863Z to 2026-12-22T00:00:16.203Z, HTTP 200, SHA-256 106ddf0bd99f2096e70bfc15dc97bffe3b90075849e7d7c8f46c0cdc4afbc930
+Page 2: 2026-12-22T00:00:16.208Z to 2026-12-22T00:00:16.565Z, HTTP 200, SHA-256 4cb64d797fe50d2fe5f364cdce9532d0227294f6bb8d5a43469899a9fb4da9dc
+Page 3: 2026-12-22T00:00:16.574Z to 2026-12-22T00:00:17.035Z, HTTP 200, SHA-256 5a2452d87a471afae4b27798cbda2ad533d121a62dcb84a8db47b6e19823e450
+Private snapshot SHA-256 (uncompressed): bb594fa0de2fc909917414d2a613bacf2a26dddd53b8819453d1cd1cc73a4d64
