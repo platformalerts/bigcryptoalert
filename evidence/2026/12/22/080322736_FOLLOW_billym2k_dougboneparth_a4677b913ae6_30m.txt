@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 080322736_FOLLOW_billym2k_dougboneparth_a4677b913ae6.txt
+Original SHA-256: af0a84d893289058561446ac36569ea8ec26cba0987256818c4f73b3061ab54e
+Change: FOLLOW @billym2k (ID 30699048) -> @dougboneparth (ID 158049457)
+Original observation (UTC): 2026-12-22T08:03:22.736Z
+Verified at (UTC): 2026-12-22T08:33:29.187Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T08:03:23.080Z
+Profile response SHA-256: 1b63d0e7acc5c8f525b0bfd93b576286103340fc46873941bc0321d7455f4995
+Latest visible post (UTC): 2026-12-22T02:19:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T08:33:28.861Z to 2026-12-22T08:33:29.187Z, HTTP 200, SHA-256 f66d50449d85baceb2996c98f7b48192393790c2dc781423ce77c9fad0599b25
+Private snapshot SHA-256 (uncompressed): 2a8b90ba7ea24280849d6558384489144eb77a544b7f6b055b1c43c2cd3cf6f1
