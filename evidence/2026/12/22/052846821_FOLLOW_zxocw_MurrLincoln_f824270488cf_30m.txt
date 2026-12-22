@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052846821_FOLLOW_zxocw_MurrLincoln_f824270488cf.txt
+Original SHA-256: 1d780dd5597278c40373a1445ae4b9b316539c74941b1c9085a643ed8a9a02b5
+Change: FOLLOW @zxocw (ID 1312083283) -> @MurrLincoln (ID 3352352914)
+Original observation (UTC): 2026-12-22T05:28:46.821Z
+Verified at (UTC): 2026-12-22T05:58:51.623Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T05:28:53.037Z
+Profile response SHA-256: d98e6070479a78fa30f3aa8f658b2a398b18f44f8c5bc68ff2385ddb8d155816
+Latest visible post (UTC): 2026-12-21T19:40:32Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1226
+GET https://api.twitter.com/2/users/1312083283/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T05:58:50.972Z to 2026-12-22T05:58:51.375Z, HTTP 200, SHA-256 4866bb6d5a854c54f0407e7a4588280b9d9330995aae32e627db7f741e32b0fc
+Page 2: 2026-12-22T05:58:51.377Z to 2026-12-22T05:58:51.623Z, HTTP 200, SHA-256 328bf90a7a7287bf47ec895b82a57ff9e90fd559cbe9502693ea1368ce859c9b
+Private snapshot SHA-256 (uncompressed): a53caead7436cffda531e2faa410c83e5103b3795d5480e6180ab698dbf81503
