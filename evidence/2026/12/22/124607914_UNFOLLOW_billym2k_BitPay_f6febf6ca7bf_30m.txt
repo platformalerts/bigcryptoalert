@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 124607914_UNFOLLOW_billym2k_BitPay_f6febf6ca7bf.txt
+Original SHA-256: b5f487af8e3bc014928e9eef1c3fa5beb0db2d2ad00f40aae8a4eb7e6a8e7c06
+Change: UNFOLLOW @billym2k (ID 30699048) -> @BitPay (ID 915465450)
+Original observation (UTC): 2026-12-22T12:46:07.914Z
+Verified at (UTC): 2026-12-22T13:16:15.223Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-22T12:46:17.268Z
+Profile response SHA-256: 900a0f86a14fc579a0ad9ad37b655b482b572ab6a310492c9163534156b69a38
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 420
+GET https://api.twitter.com/2/users/30699048/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T13:16:14.860Z to 2026-12-22T13:16:15.223Z, HTTP 200, SHA-256 53aecaee09f421431741ae6e0f07c8efb18101e9c3c502f8ff08a9b33bfee898
+Private snapshot SHA-256 (uncompressed): 14b49f7ca5c225027b28990634454f15db6f25ff685408a3e4d39a99f48ef0f4
