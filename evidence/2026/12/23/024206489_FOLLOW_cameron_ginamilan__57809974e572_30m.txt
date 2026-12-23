@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024206489_FOLLOW_cameron_ginamilan__57809974e572.txt
+Original SHA-256: 506f798b533c07095c836292fe2ec40c9a4a939bae32d3c08ac00927bda5c3fd
+Change: FOLLOW @cameron (ID 250980843) -> @ginamilan_ (ID 1281356403194699776)
+Original observation (UTC): 2026-12-23T02:42:06.489Z
+Verified at (UTC): 2026-12-23T03:12:15.143Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T02:42:16.034Z
+Profile response SHA-256: 340b72b3d6181307268cb14be8bedd8b26cb0c67ac909d005d4f76ec77bb4a9a
+Latest visible post (UTC): 2026-12-23T02:42:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2887
+GET https://api.twitter.com/2/users/250980843/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T03:12:13.937Z to 2026-12-23T03:12:14.398Z, HTTP 200, SHA-256 05cebc8bdb9b43ac46512b37708e4df31992bb6302fea7e9bb0faa31e55b4a0c
+Page 2: 2026-12-23T03:12:14.402Z to 2026-12-23T03:12:14.766Z, HTTP 200, SHA-256 8ef2041095e16704846619174d6145c5e6866d2c50044e832b2654fb531b43ab
+Page 3: 2026-12-23T03:12:14.768Z to 2026-12-23T03:12:15.143Z, HTTP 200, SHA-256 c77d3604c31feca7838cc01b754af86cc7f6aca79ead2f01eeeff7d84cde689c
+Private snapshot SHA-256 (uncompressed): 86114b102ef053a1f784e13788966fdb0ba8910a310ecb6fab047384769c5222
