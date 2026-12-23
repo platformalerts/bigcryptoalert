@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040406793_UNFOLLOW_decentraland_GeneDCL_05b9666de911.txt
+Original SHA-256: d371d1848ba05994c7ad4bc05aac895022ab2fb3f5727b2f4975d2cffe9684e0
+Change: UNFOLLOW @decentraland (ID 3291830170) -> @GeneDCL (ID 1367552114642321410)
+Original observation (UTC): 2026-12-23T04:04:06.793Z
+Verified at (UTC): 2026-12-23T04:34:11.616Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T04:04:14.037Z
+Profile response SHA-256: 08b1d9b7032bbc6065d6c6967bfb5308e39b47eaa1e49bbf6ad1a2db17d826ac
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3591
+GET https://api.twitter.com/2/users/3291830170/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T04:34:09.945Z to 2026-12-23T04:34:10.424Z, HTTP 200, SHA-256 6cfdde89f20ce8e0928673e51e0dcfc057b3c2e5e965e8f9c81ec0e1727117c9
+Page 2: 2026-12-23T04:34:10.428Z to 2026-12-23T04:34:10.832Z, HTTP 200, SHA-256 c312b386ffe3bb8a1949de074f57bf8f0c44d19600fc7c08dd52b4df8f70bf7c
+Page 3: 2026-12-23T04:34:10.838Z to 2026-12-23T04:34:11.249Z, HTTP 200, SHA-256 3844bdd050a6078b220f12f1d9458aaf1a1d261a0fa0d53276e4cbbef40ab993
+Page 4: 2026-12-23T04:34:11.257Z to 2026-12-23T04:34:11.616Z, HTTP 200, SHA-256 aa69bd686de890e3410984b05d0973ccdd34b2cbbda093027b140f851806eaa8
+Private snapshot SHA-256 (uncompressed): c649a166a808e2033aa0ab9e1b1a895b92d534a6e68cad56d7ffdc99a6d999e9
