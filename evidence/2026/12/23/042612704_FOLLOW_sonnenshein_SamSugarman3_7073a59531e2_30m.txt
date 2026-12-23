@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 042612704_FOLLOW_sonnenshein_SamSugarman3_7073a59531e2.txt
+Original SHA-256: 9ffeea957b6a5ab36fd60414e9ad2d484e9d15dc66dae162eec34e37364990f2
+Change: FOLLOW @sonnenshein (ID 19773268) -> @SamSugarman3 (ID 1499433430123175947)
+Original observation (UTC): 2026-12-23T04:26:12.704Z
+Verified at (UTC): 2026-12-23T04:56:17.222Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T04:26:18.026Z
+Profile response SHA-256: f63b3e1cac24ab9f27d022b690af3816061070ed68ace0d1eb26a02e9ea0b504
+Latest visible post (UTC): 2026-12-23T01:45:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1481
+GET https://api.twitter.com/2/users/19773268/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T04:56:16.485Z to 2026-12-23T04:56:16.938Z, HTTP 200, SHA-256 9a137715284e6c8b2e96ff1f5a34a923dd06dbe9e7afcc67a0bc55eeef9f1854
+Page 2: 2026-12-23T04:56:16.941Z to 2026-12-23T04:56:17.222Z, HTTP 200, SHA-256 fb83e4e9897630ea0c70d4f510471acab2b96dac9ed1e35841dda09887abb3a8
+Private snapshot SHA-256 (uncompressed): ec128e8d264eedcc4fd2343b6c31fc9c4e72e33caf2734be879a859e6df545ea
