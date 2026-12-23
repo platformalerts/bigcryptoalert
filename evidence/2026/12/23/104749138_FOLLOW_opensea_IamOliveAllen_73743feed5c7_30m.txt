@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 104749138_FOLLOW_opensea_IamOliveAllen_73743feed5c7.txt
+Original SHA-256: 87717e3001a3eb65fa73bc153b5aae5aac8244b25e9d40cf0780cf3395b91f2f
+Change: FOLLOW @opensea (ID 946213559213555712) -> @IamOliveAllen (ID 1649729148)
+Original observation (UTC): 2026-12-23T10:47:49.138Z
+Verified at (UTC): 2026-12-23T11:17:57.547Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T10:47:58.453Z
+Profile response SHA-256: 6e416be1997accf84056ea8c6c36e375f099ee5dae1101dd5ba5f2a19131619a
+Latest visible post (UTC): 2026-12-05T01:49:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3999
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T11:17:55.429Z to 2026-12-23T11:17:55.804Z, HTTP 200, SHA-256 ec3c1dcc8c7e4225f0de9c9af6e489b036c46d3090dc544840d91fc183aebc8b
+Page 2: 2026-12-23T11:17:55.806Z to 2026-12-23T11:17:56.173Z, HTTP 200, SHA-256 4425d0df2b9d4d9d5d508fe1441417d7d19c60c8c614efb82f6a3fb3acf1ac29
+Page 3: 2026-12-23T11:17:56.187Z to 2026-12-23T11:17:57.129Z, HTTP 200, SHA-256 8207845e5071ef1cbc749d53bdf9b7c3214b9433de2b049eb169c31cb577f3f1
+Page 4: 2026-12-23T11:17:57.137Z to 2026-12-23T11:17:57.547Z, HTTP 200, SHA-256 fc1706e42f1af0561effd5b5db435077b0255c4cf5ec11f4bed35282575b71bc
+Private snapshot SHA-256 (uncompressed): 85f889b9baa85318d2e3ae6017efb46898d9e910f50f1244438e13470b6ac3ca
