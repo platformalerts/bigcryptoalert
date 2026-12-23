@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 104749138_FOLLOW_opensea_IamOliveAllen_73743feed5c7
+Change: FOLLOW (inferred from account IDs)
+Source: @opensea (ID 946213559213555712) https://x.com/opensea
+Target: @IamOliveAllen (ID 1649729148) https://x.com/IamOliveAllen
+X account fields (JSON extract): {"id":"1649729148","name":"Olive Allen","username":"IamOliveAllen"}
+Observed at (UTC): 2026-12-23T10:47:49.138Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3998
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T04:10:10.654Z to 2026-12-23T04:10:11.095Z, HTTP 200, SHA-256 ec3c1dcc8c7e4225f0de9c9af6e489b036c46d3090dc544840d91fc183aebc8b
+Page 2: 2026-12-23T04:10:11.102Z to 2026-12-23T04:10:11.561Z, HTTP 200, SHA-256 4425d0df2b9d4d9d5d508fe1441417d7d19c60c8c614efb82f6a3fb3acf1ac29
+Page 3: 2026-12-23T04:10:11.570Z to 2026-12-23T04:10:11.941Z, HTTP 200, SHA-256 8207845e5071ef1cbc749d53bdf9b7c3214b9433de2b049eb169c31cb577f3f1
+Page 4: 2026-12-23T04:10:11.948Z to 2026-12-23T04:10:12.389Z, HTTP 200, SHA-256 e55af153ba1f501dc3d7f255c92bddcdb45054a0cbf111652cce228e17d2ce4f
+Private snapshot SHA-256 (uncompressed): 54b9ab29edfacf08063e181fd245ad84266cea44acc395f3ce356ed55c606539
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3999
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T10:47:47.537Z to 2026-12-23T10:47:47.902Z, HTTP 200, SHA-256 ec3c1dcc8c7e4225f0de9c9af6e489b036c46d3090dc544840d91fc183aebc8b
+Page 2: 2026-12-23T10:47:47.905Z to 2026-12-23T10:47:48.284Z, HTTP 200, SHA-256 4425d0df2b9d4d9d5d508fe1441417d7d19c60c8c614efb82f6a3fb3acf1ac29
+Page 3: 2026-12-23T10:47:48.287Z to 2026-12-23T10:47:48.679Z, HTTP 200, SHA-256 8207845e5071ef1cbc749d53bdf9b7c3214b9433de2b049eb169c31cb577f3f1
+Page 4: 2026-12-23T10:47:48.686Z to 2026-12-23T10:47:49.138Z, HTTP 200, SHA-256 fc1706e42f1af0561effd5b5db435077b0255c4cf5ec11f4bed35282575b71bc
+Private snapshot SHA-256 (uncompressed): b1b6d01f014d31210884defd55930383e20745d0b86da6ec4f28735ab1e70d4f
