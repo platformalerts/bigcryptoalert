@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 223916803_FOLLOW_chrisbarrett_IamOliveAllen_b17d39b2e2a0.txt
+Original SHA-256: f69c7ecc1ef9cb3d95bb5eaf01845a950aa2760afe237a1a28fa52f1a6fa627a
+Change: FOLLOW @chrisbarrett (ID 15510786) -> @IamOliveAllen (ID 1649729148)
+Original observation (UTC): 2026-12-23T22:39:16.803Z
+Verified at (UTC): 2026-12-23T23:09:24.613Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T22:39:24.191Z
+Profile response SHA-256: 6e416be1997accf84056ea8c6c36e375f099ee5dae1101dd5ba5f2a19131619a
+Latest visible post (UTC): 2026-12-05T01:49:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 549
+GET https://api.twitter.com/2/users/15510786/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T23:09:24.336Z to 2026-12-23T23:09:24.613Z, HTTP 200, SHA-256 c18d967ecac0e13ba94d1328631a7131e5ad34b844df328d41c3f0583859388e
+Private snapshot SHA-256 (uncompressed): 5383695ca629e238d3b9968e817e6061b5820feea472756363f6fabbc7f07676
