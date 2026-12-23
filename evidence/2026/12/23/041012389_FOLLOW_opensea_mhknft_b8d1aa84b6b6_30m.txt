@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 041012389_FOLLOW_opensea_mhknft_b8d1aa84b6b6.txt
+Original SHA-256: 17c4e50b5fad7d09126b3f14030144fdd8ff24ee9e3a83bec1990b4dfc2f519e
+Change: FOLLOW @opensea (ID 946213559213555712) -> @mhknft (ID 1288189191570862080)
+Original observation (UTC): 2026-12-23T04:10:12.389Z
+Verified at (UTC): 2026-12-23T04:40:19.522Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T04:10:19.806Z
+Profile response SHA-256: 66600467a14e6099c8ca638d2c89ac09a4dd4b79e9e1931ed829028b7b390545
+Latest visible post (UTC): 2026-12-23T00:54:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3998
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T04:40:17.655Z to 2026-12-23T04:40:18.094Z, HTTP 200, SHA-256 ec3c1dcc8c7e4225f0de9c9af6e489b036c46d3090dc544840d91fc183aebc8b
+Page 2: 2026-12-23T04:40:18.098Z to 2026-12-23T04:40:18.753Z, HTTP 200, SHA-256 4425d0df2b9d4d9d5d508fe1441417d7d19c60c8c614efb82f6a3fb3acf1ac29
+Page 3: 2026-12-23T04:40:18.758Z to 2026-12-23T04:40:19.108Z, HTTP 200, SHA-256 8207845e5071ef1cbc749d53bdf9b7c3214b9433de2b049eb169c31cb577f3f1
+Page 4: 2026-12-23T04:40:19.115Z to 2026-12-23T04:40:19.522Z, HTTP 200, SHA-256 e55af153ba1f501dc3d7f255c92bddcdb45054a0cbf111652cce228e17d2ce4f
+Private snapshot SHA-256 (uncompressed): 320585ac31b3ee042f7ac1c039bee76411ac79c007fe7604291d769ab5e8b628
