@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 195211421_FOLLOW_iohk_charles_ChrisPeikert_758957d4c4cd
+Change: FOLLOW (inferred from account IDs)
+Source: @iohk_charles (ID 1376161898) https://x.com/iohk_charles
+Target: @ChrisPeikert (ID 723515397207674880) https://x.com/ChrisPeikert
+X account fields (JSON extract): {"id":"723515397207674880","name":"Chris Peikert","username":"ChrisPeikert"}
+Observed at (UTC): 2026-12-23T19:52:11.421Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1664
+GET https://api.twitter.com/2/users/1376161898/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T15:04:09.762Z to 2026-12-22T15:04:10.260Z, HTTP 200, SHA-256 b6f3dd7133ae5fa8440f8c7f94ebd48978c2115e05dad8b52cc4e7808f941994
+Page 2: 2026-12-22T15:04:10.262Z to 2026-12-22T15:04:10.602Z, HTTP 200, SHA-256 5023814a3c1d75a195c098d69b457c6a51d52d9652dfed6131140e7c9f59ea9e
+Private snapshot SHA-256 (uncompressed): 8a176c10b56b4577b521c81297dda6cf8ca5b0c1fc1e406c5b1d4d99fa4b7593
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1665
+GET https://api.twitter.com/2/users/1376161898/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T19:52:10.623Z to 2026-12-23T19:52:11.007Z, HTTP 200, SHA-256 2bb228c118aaadb99f52cdb3974463b6c6d370f939620d9fca4ebec27985ce54
+Page 2: 2026-12-23T19:52:11.012Z to 2026-12-23T19:52:11.421Z, HTTP 200, SHA-256 87fa0621b35c8c3c0cd92e52876924a57ace935e0cc16d7b03fd031efc596cab
+Private snapshot SHA-256 (uncompressed): e174d82b2ed869e89053ee29411f556e62baea7ff5225e356066da71d95cad34
