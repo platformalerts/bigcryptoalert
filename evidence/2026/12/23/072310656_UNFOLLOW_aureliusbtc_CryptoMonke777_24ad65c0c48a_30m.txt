@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 072310656_UNFOLLOW_aureliusbtc_CryptoMonke777_24ad65c0c48a.txt
+Original SHA-256: 7256c3c40ecf28c7a9adf07e44e6abcee856c9960583ee75efe0aba95fa1e3df
+Change: UNFOLLOW @aureliusbtc (ID 998302896620953600) -> @CryptoMonke777 (ID 1346641659631644674)
+Original observation (UTC): 2026-12-23T07:23:10.656Z
+Verified at (UTC): 2026-12-23T07:53:19.605Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T07:23:15.906Z
+Profile response SHA-256: cd4efeb0c0a8474c080989ab9266df477692566988bb4829b50283ae522fcf69
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1983
+GET https://api.twitter.com/2/users/998302896620953600/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T07:53:18.807Z to 2026-12-23T07:53:19.242Z, HTTP 200, SHA-256 d86bf242be3b4d22eb98b7586bfd214f95caef6f8451a1e371869558b158def7
+Page 2: 2026-12-23T07:53:19.245Z to 2026-12-23T07:53:19.605Z, HTTP 200, SHA-256 c773269b6b5f723f52644ab9daa4b7e30a0c8780867a22dad9661f7b21d6859b
+Private snapshot SHA-256 (uncompressed): 63b41214de4ddbcdab8fb87d44b5f53cba35ef9a0cbbacceb885051f431fcb33
