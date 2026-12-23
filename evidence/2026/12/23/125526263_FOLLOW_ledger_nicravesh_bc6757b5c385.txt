@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 125526263_FOLLOW_ledger_nicravesh_bc6757b5c385
+Change: FOLLOW (inferred from account IDs)
+Source: @ledger (ID 2652239532) https://x.com/ledger
+Target: @nicravesh (ID 812964871) https://x.com/nicravesh
+X account fields (JSON extract): {"id":"812964871","name":"KIKI","username":"nicravesh"}
+Observed at (UTC): 2026-12-23T12:55:26.263Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 253
+GET https://api.twitter.com/2/users/2652239532/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T20:34:18.619Z to 2026-12-22T20:34:18.904Z, HTTP 200, SHA-256 8ac938ee8c7a6a9d3e46edc6984c33d09f248e000bb565367b468295edc6c02c
+Private snapshot SHA-256 (uncompressed): 2d8e7d51ba98bba813332696c1957307388f6756a32f85945985bc80705b6b80
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 256
+GET https://api.twitter.com/2/users/2652239532/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T12:55:26.019Z to 2026-12-23T12:55:26.263Z, HTTP 200, SHA-256 51f57b82064a933b7e2608990c25c39aac1f1aaecb344f061172aab3cc23a62b
+Private snapshot SHA-256 (uncompressed): 11cc3d3cc194d5a37b5e76f78b14b4cd5c3bfa0d200dc26579440d9509a1c682
