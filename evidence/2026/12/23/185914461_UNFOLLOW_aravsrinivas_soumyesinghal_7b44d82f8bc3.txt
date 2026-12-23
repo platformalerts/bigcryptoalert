@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 185914461_UNFOLLOW_aravsrinivas_soumyesinghal_7b44d82f8bc3
+Change: UNFOLLOW (inferred from account IDs)
+Source: @aravsrinivas (ID 759894532649545732) https://x.com/aravsrinivas
+Target: @soumyesinghal (ID 731068485795602433) https://x.com/soumyesinghal
+X account fields (JSON extract): {"id":"731068485795602433","name":"Soumye Singhal","username":"soumyesinghal"}
+Observed at (UTC): 2026-12-23T18:59:14.461Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1680
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T17:44:19.070Z to 2026-12-22T17:44:19.599Z, HTTP 200, SHA-256 6ea90cbc292c6048ae08214cc0a4e3cf4a60bbc67dede571113401baa0d9c379
+Page 2: 2026-12-22T17:44:19.602Z to 2026-12-22T17:44:20.022Z, HTTP 200, SHA-256 7c3a79f1dce90e5b3ad616c4ef951898f9a22dc04590ab84ab8ade668d93fc78
+Private snapshot SHA-256 (uncompressed): bdc88dc154e29de3470d1da4f02d18f48f4f3e49470e991758703d6fc8475f8b
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1680
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T18:59:13.679Z to 2026-12-23T18:59:14.106Z, HTTP 200, SHA-256 3f901453e4be92ef7c64e16d0b318d71987a4c4f94859aaa59390793a29b0252
+Page 2: 2026-12-23T18:59:14.111Z to 2026-12-23T18:59:14.461Z, HTTP 200, SHA-256 7c3a79f1dce90e5b3ad616c4ef951898f9a22dc04590ab84ab8ade668d93fc78
+Private snapshot SHA-256 (uncompressed): 1aa74364332e239b40b27948c098dfe44a3e39bd7518a56a6e564579909f47ca
