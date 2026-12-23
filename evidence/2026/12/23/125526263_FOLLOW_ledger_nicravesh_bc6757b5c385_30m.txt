@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 125526263_FOLLOW_ledger_nicravesh_bc6757b5c385.txt
+Original SHA-256: c03e7e35a991f0497dc8dc0661fa473107e2b5ed8cee346e53b10763ecb8a327
+Change: FOLLOW @ledger (ID 2652239532) -> @nicravesh (ID 812964871)
+Original observation (UTC): 2026-12-23T12:55:26.263Z
+Verified at (UTC): 2026-12-23T13:25:37.114Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T12:55:35.959Z
+Profile response SHA-256: 75f2e1a03ee262af702c1e13910c44f44120cb8f7257c56b2d91e7d8997d2fb7
+Latest visible post (UTC): 2026-12-23T11:56:49Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 256
+GET https://api.twitter.com/2/users/2652239532/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T13:25:36.868Z to 2026-12-23T13:25:37.114Z, HTTP 200, SHA-256 51f57b82064a933b7e2608990c25c39aac1f1aaecb344f061172aab3cc23a62b
+Private snapshot SHA-256 (uncompressed): 5cd278eea9887d7f6028ba49158aa4be973e927f1cce9c7227776a328cc284b9
