@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 165826339_FOLLOW_punk9277_PetiteSnowwww_466950665d0a.txt
+Original SHA-256: f200a2dccdb1b1d1ee7eb27c345af0adcf86b2d8c5d208c72cdce7d61a28d7a2
+Change: FOLLOW @punk9277 (ID 950486928784228352) -> @PetiteSnowwww (ID 1500085958284554247)
+Original observation (UTC): 2026-12-23T16:58:26.339Z
+Verified at (UTC): 2026-12-23T17:28:32.375Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-23T16:58:27.092Z
+Profile response SHA-256: d0c412580c09b49bb6ebb5c0284d745f8a832ad285ef70937ed7cd797e45792f
+Latest visible post (UTC): 2026-03-19T12:03:55Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5234
+GET https://api.twitter.com/2/users/950486928784228352/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-23T17:28:29.862Z to 2026-12-23T17:28:30.465Z, HTTP 200, SHA-256 2a99251e8d6670d373fa55a81d541e1e22419ca10fc835ecbdbd85e9e8e208d4
+Page 2: 2026-12-23T17:28:30.468Z to 2026-12-23T17:28:30.963Z, HTTP 200, SHA-256 2c6c6f2785bf76746273669004b354fbf3fc21ce10c2b85aecc8a6003149b6bf
+Page 3: 2026-12-23T17:28:30.972Z to 2026-12-23T17:28:31.338Z, HTTP 200, SHA-256 9df5c107899bd177a64ff96ca62e490cab44e14b3cd5e3b5562a5da655ea4b6f
+Page 4: 2026-12-23T17:28:31.346Z to 2026-12-23T17:28:31.719Z, HTTP 200, SHA-256 39c90a967c91d81b8ee268c0e17ab4483897db930b47192a74d2b6610c0c38e5
+Page 5: 2026-12-23T17:28:31.734Z to 2026-12-23T17:28:32.096Z, HTTP 200, SHA-256 12d62c44135d628ee4e5270f8ed7df671b07226c79ffcb3292370dff08a05517
+Page 6: 2026-12-23T17:28:32.107Z to 2026-12-23T17:28:32.375Z, HTTP 200, SHA-256 99dd7597b6e6546740d1d0a52ea3882ff8953d7e4e07280ce16af3b90f87e6cb
+Private snapshot SHA-256 (uncompressed): 7cacbb77cf7e11b40e787b67e526fcb7c475dfb79e353c3b6a390f0ceb2ac587
