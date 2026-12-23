@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 125526263_FOLLOW_ledger_mrdexlar_aef2a35cc3ef.txt
+Original SHA-256: b416f42e12677dc4999bb8f4743e78b74e795359c490adf88ea53704439fcb9b
+Change: FOLLOW @ledger (ID 2652239532) -> @mrdexlar (ID 1288112337338028033)
+Original observation (UTC): 2026-12-23T12:55:26.263Z
+Verified at (UTC): 2026-12-23T13:25:37.114Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T12:55:35.388Z
+Profile response SHA-256: fd8e6973402620493f88321b974078db55a78aad363a5dc86306ed7c561f9a99
+Latest visible post (UTC): 2026-12-23T12:05:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 256
+GET https://api.twitter.com/2/users/2652239532/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T13:25:36.868Z to 2026-12-23T13:25:37.114Z, HTTP 200, SHA-256 51f57b82064a933b7e2608990c25c39aac1f1aaecb344f061172aab3cc23a62b
+Private snapshot SHA-256 (uncompressed): 5cd278eea9887d7f6028ba49158aa4be973e927f1cce9c7227776a328cc284b9
