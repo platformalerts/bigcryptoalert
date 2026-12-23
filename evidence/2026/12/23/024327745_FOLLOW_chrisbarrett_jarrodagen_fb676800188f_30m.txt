@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024327745_FOLLOW_chrisbarrett_jarrodagen_fb676800188f.txt
+Original SHA-256: 1b0fa4bcf032720b2bbe68bfd7566f0d842775803e21dad091ac13e1567c5121
+Change: FOLLOW @chrisbarrett (ID 15510786) -> @jarrodagen (ID 16364678)
+Original observation (UTC): 2026-12-23T02:43:27.745Z
+Verified at (UTC): 2026-12-23T03:13:31.181Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T02:43:33.533Z
+Profile response SHA-256: 1017b7217ccb76a19c9b2e0be9a2e7958178ea7e33f372a1f4244f2941556652
+Latest visible post (UTC): 2026-12-23T02:02:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 548
+GET https://api.twitter.com/2/users/15510786/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T03:13:30.848Z to 2026-12-23T03:13:31.181Z, HTTP 200, SHA-256 95ea6ebbb210e96f8c20ce22523e23e5ce60fdff17bac2c4dad6817e20c77aa8
+Private snapshot SHA-256 (uncompressed): 79829aa8681f16d4413b3b40a91cda9070461550793b5ea97facc4467993edc0
