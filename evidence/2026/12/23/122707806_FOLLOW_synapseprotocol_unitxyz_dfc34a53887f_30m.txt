@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 122707806_FOLLOW_synapseprotocol_unitxyz_dfc34a53887f.txt
+Original SHA-256: b8530470f6d3b3cd9326e07804861f65ad10f41a08305755922058f6fb9525b9
+Change: FOLLOW @synapseprotocol (ID 1363885953929142278) -> @unitxyz (ID 1863957527529955328)
+Original observation (UTC): 2026-12-23T12:27:07.806Z
+Verified at (UTC): 2026-12-23T12:57:17.142Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T12:27:08.350Z
+Profile response SHA-256: cc76e48738bddc00a158a1064e07cf88ce395816f710576a7538ef94c462ca85
+Latest visible post (UTC): 2026-12-18T14:46:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 290
+GET https://api.twitter.com/2/users/1363885953929142278/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T12:57:16.872Z to 2026-12-23T12:57:17.142Z, HTTP 200, SHA-256 e4be611e3e899a6dbc7e3f3b7b7b6ae1f9ff5fb54ec23203d1cee7dcf6ea3ae2
+Private snapshot SHA-256 (uncompressed): 1a5f745edc60e5188a5a3d3658e7e96ee6e678248a7a5d1666e35198677a461f
