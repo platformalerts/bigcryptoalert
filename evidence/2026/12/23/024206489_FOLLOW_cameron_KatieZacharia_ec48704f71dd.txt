@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 024206489_FOLLOW_cameron_KatieZacharia_ec48704f71dd
+Change: FOLLOW (inferred from account IDs)
+Source: @cameron (ID 250980843) https://x.com/cameron
+Target: @KatieZacharia (ID 1589725007189458947) https://x.com/KatieZacharia
+X account fields (JSON extract): {"id":"1589725007189458947","name":"Katie Zacharia","username":"KatieZacharia"}
+Observed at (UTC): 2026-12-23T02:42:06.489Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2883
+GET https://api.twitter.com/2/users/250980843/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-22T02:39:10.603Z to 2026-12-22T02:39:10.987Z, HTTP 200, SHA-256 72601c05c8e1bdc888f4aa7de745a5d07155f1e2a7a3a6be75170f4c4a815f29
+Page 2: 2026-12-22T02:39:10.995Z to 2026-12-22T02:39:11.420Z, HTTP 200, SHA-256 3e7f8f2ac5f73798fbd39932f02068e7d93a8e9b3d971bf00ce4eab830a4018c
+Page 3: 2026-12-22T02:39:11.425Z to 2026-12-22T02:39:11.743Z, HTTP 200, SHA-256 b17eb2bc9306a1b6e752c22c7b4b8ddd1894c150337c8290f8278dee95947499
+Private snapshot SHA-256 (uncompressed): ac6c89e2b8192d168d93a038b0da1bcabe668380cf20cd5e1bcbf45000c3140e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2887
+GET https://api.twitter.com/2/users/250980843/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T02:42:05.023Z to 2026-12-23T02:42:05.601Z, HTTP 200, SHA-256 05cebc8bdb9b43ac46512b37708e4df31992bb6302fea7e9bb0faa31e55b4a0c
+Page 2: 2026-12-23T02:42:05.604Z to 2026-12-23T02:42:06.089Z, HTTP 200, SHA-256 8ef2041095e16704846619174d6145c5e6866d2c50044e832b2654fb531b43ab
+Page 3: 2026-12-23T02:42:06.093Z to 2026-12-23T02:42:06.489Z, HTTP 200, SHA-256 c77d3604c31feca7838cc01b754af86cc7f6aca79ead2f01eeeff7d84cde689c
+Private snapshot SHA-256 (uncompressed): df9cc71b843b28a7b2680e353d135f342239f4a7a870a5500a4929b9ef4f828e
