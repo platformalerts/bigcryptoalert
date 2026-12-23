@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 000811426_UNFOLLOW_solana_SolanaFloorES_7d1a59400f1f.txt
+Original SHA-256: 81048376dc9208975281205c939e0909aa292309b39816bbeccc7836337a41e6
+Change: UNFOLLOW @solana (ID 951329744804392960) -> @SolanaFloorES (ID 1924843042294431744)
+Original observation (UTC): 2026-12-23T00:08:11.426Z
+Verified at (UTC): 2026-12-23T00:38:21.470Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-23T00:08:19.050Z
+Profile response SHA-256: 35688cf3ae5d597da704cd6ae931a5bdf3e78b8226fc483282fe48ade758ff31
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3794
+GET https://api.twitter.com/2/users/951329744804392960/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T00:38:19.855Z to 2026-12-23T00:38:20.280Z, HTTP 200, SHA-256 2c7dad3529f48a0a17c3e6f71bf362fede850cf6802c8e3f2b15849c25051999
+Page 2: 2026-12-23T00:38:20.283Z to 2026-12-23T00:38:20.669Z, HTTP 200, SHA-256 fa2c89ebcd7e145ec334835b5544068d1439f7c70e88350ff7e47ab4663e0c74
+Page 3: 2026-12-23T00:38:20.686Z to 2026-12-23T00:38:21.122Z, HTTP 200, SHA-256 a8fad0d5da9d291563ea0e85ca71eae9a89f35c7bee3a97fa5d8c4da00caac8f
+Page 4: 2026-12-23T00:38:21.138Z to 2026-12-23T00:38:21.470Z, HTTP 200, SHA-256 8ad51daecacc254e6b54b11e51c1f62ec941bd9fb5da4ec90fdd6e5f613d7d08
+Private snapshot SHA-256 (uncompressed): 464d9d6e6a2f10e298767259a44e61f4e5ba292973f5c7d2989ccf717ca69532
