@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024206489_FOLLOW_cameron_JuiceXsports_cb9e901e7e87.txt
+Original SHA-256: 17be9f6d5257b77e0dd2d3955b66775bdd39404e67106ecbfe2ad75d5330dcf0
+Change: FOLLOW @cameron (ID 250980843) -> @JuiceXsports (ID 2060463579414003712)
+Original observation (UTC): 2026-12-23T02:42:06.489Z
+Verified at (UTC): 2026-12-23T03:12:15.143Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T02:42:13.114Z
+Profile response SHA-256: e230bf345626b76204ab7c40bc02168ef2c81057ff4d3e11460c50eb9fe12d44
+Latest visible post (UTC): 2026-12-22T16:31:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2887
+GET https://api.twitter.com/2/users/250980843/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T03:12:13.937Z to 2026-12-23T03:12:14.398Z, HTTP 200, SHA-256 05cebc8bdb9b43ac46512b37708e4df31992bb6302fea7e9bb0faa31e55b4a0c
+Page 2: 2026-12-23T03:12:14.402Z to 2026-12-23T03:12:14.766Z, HTTP 200, SHA-256 8ef2041095e16704846619174d6145c5e6866d2c50044e832b2654fb531b43ab
+Page 3: 2026-12-23T03:12:14.768Z to 2026-12-23T03:12:15.143Z, HTTP 200, SHA-256 c77d3604c31feca7838cc01b754af86cc7f6aca79ead2f01eeeff7d84cde689c
+Private snapshot SHA-256 (uncompressed): 86114b102ef053a1f784e13788966fdb0ba8910a310ecb6fab047384769c5222
