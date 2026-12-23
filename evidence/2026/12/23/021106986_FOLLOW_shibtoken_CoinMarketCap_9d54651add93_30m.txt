@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021106986_FOLLOW_shibtoken_CoinMarketCap_9d54651add93.txt
+Original SHA-256: 91c5ba8a9e97e77fd1d60d37ba2b8a98fb8256962ae27804b6d10d166ac408ab
+Change: FOLLOW @shibtoken (ID 1356248804899565569) -> @CoinMarketCap (ID 2260491445)
+Original observation (UTC): 2026-12-23T02:11:06.986Z
+Verified at (UTC): 2026-12-23T02:41:07.702Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T02:11:12.786Z
+Profile response SHA-256: 1fb075ac8b1c5a8b7750a7a9324d3301edf01efef46d8d82d285b8abe79951d6
+Latest visible post (UTC): 2026-12-23T01:59:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 60
+GET https://api.twitter.com/2/users/1356248804899565569/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T02:41:07.470Z to 2026-12-23T02:41:07.702Z, HTTP 200, SHA-256 8b567d538b6f80881efb402ad8e0f75068e1b05362c28065d3920183ab3d838b
+Private snapshot SHA-256 (uncompressed): 89532ae99b18eeea7a853cbf96ee19685f4d510a5351609cf572b92cecf04726
