@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185914461_UNFOLLOW_aravsrinivas_soumyesinghal_7b44d82f8bc3.txt
+Original SHA-256: c39b50cf91984469325fee31351e7ee083a3c0fff3921a4e231fef2ac41be006
+Change: UNFOLLOW @aravsrinivas (ID 759894532649545732) -> @soumyesinghal (ID 731068485795602433)
+Original observation (UTC): 2026-12-23T18:59:14.461Z
+Verified at (UTC): 2026-12-23T19:29:15.510Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T18:59:18.276Z
+Profile response SHA-256: b14395f939a9b274f469b8b513489bb89a0d578bd4208916bf51fe7aeac5e8c8
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1680
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T19:29:14.847Z to 2026-12-23T19:29:15.171Z, HTTP 200, SHA-256 3f901453e4be92ef7c64e16d0b318d71987a4c4f94859aaa59390793a29b0252
+Page 2: 2026-12-23T19:29:15.174Z to 2026-12-23T19:29:15.510Z, HTTP 200, SHA-256 7c3a79f1dce90e5b3ad616c4ef951898f9a22dc04590ab84ab8ade668d93fc78
+Private snapshot SHA-256 (uncompressed): d0316c0f2bad2c200f680ec190ecdd432763100132ae0ea8ea719e924bd16789
