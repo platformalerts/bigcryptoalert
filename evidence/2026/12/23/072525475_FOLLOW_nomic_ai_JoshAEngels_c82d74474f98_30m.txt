@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 072525475_FOLLOW_nomic_ai_JoshAEngels_c82d74474f98.txt
+Original SHA-256: 4cc56bc4a6229229ce6c165603f89ef812b683f4654d42ef22a0bbf62d26af51
+Change: FOLLOW @nomic_ai (ID 1518517971190259715) -> @JoshAEngels (ID 1471679067615342595)
+Original observation (UTC): 2026-12-23T07:25:25.475Z
+Verified at (UTC): 2026-12-23T07:55:32.086Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T07:25:36.202Z
+Profile response SHA-256: 1f2ee33d779cc8d6de1a21eec29259dd30f22344c57ca317fad1c1fb3bda1eb2
+Latest visible post (UTC): 2026-12-23T05:19:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 272
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T07:55:31.846Z to 2026-12-23T07:55:32.086Z, HTTP 200, SHA-256 725892dee35d4e672b9c1ff90a918fa1f27507bc29ade9d4d8c7d825ae149111
+Private snapshot SHA-256 (uncompressed): 6261354b1aee966b612cca507cbea455d7ebf0fb8c20923621e17d63b32ec1c6
