@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 213610831_FOLLOW_teortaxestex_peterbarnett__ce4dc4577d06
+Change: FOLLOW (inferred from account IDs)
+Source: @teortaxestex (ID 192201556) https://x.com/teortaxestex
+Target: @peterbarnett_ (ID 824553073976635394) https://x.com/peterbarnett_
+X account fields (JSON extract): {"id":"824553073976635394","name":"Peter Barnett","username":"peterbarnett_"}
+Observed at (UTC): 2026-12-23T21:36:10.831Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3552
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T21:05:18.145Z to 2026-12-23T21:05:18.595Z, HTTP 200, SHA-256 04c6869bd9d7412b95f17e3b2555120a841105a94af6348108346dabe1c9c8c6
+Page 2: 2026-12-23T21:05:18.601Z to 2026-12-23T21:05:18.974Z, HTTP 200, SHA-256 8d2248b24c5b08d38964c0474b6f2039bf571a6bf5eaa1e1fcd63172a04dffbe
+Page 3: 2026-12-23T21:05:18.981Z to 2026-12-23T21:05:19.488Z, HTTP 200, SHA-256 c407bfe675bae140dce166f410424869c9c31adb21ffc3e5eb6a39956f54d570
+Page 4: 2026-12-23T21:05:19.498Z to 2026-12-23T21:05:19.810Z, HTTP 200, SHA-256 a87e0a5566e61efec220518d4f5736cc7539526dd14903e092ae4d08d9f93075
+Private snapshot SHA-256 (uncompressed): 72e32a4fb1dbf9d89c3464b4ce993917413a30c6ac400dd7ca878a4e4e250187
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3553
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T21:36:09.236Z to 2026-12-23T21:36:09.633Z, HTTP 200, SHA-256 83eb1b4fe2c5428e76d103407c3cdc06d6c24dceb9763fac4e99f742d51cdb72
+Page 2: 2026-12-23T21:36:09.637Z to 2026-12-23T21:36:10.093Z, HTTP 200, SHA-256 b8416a1c0e0f4c28f34890efa2993474ebe626ce4c253e4cf8912cc7c253b21f
+Page 3: 2026-12-23T21:36:10.099Z to 2026-12-23T21:36:10.488Z, HTTP 200, SHA-256 00c4e9faca271e11122667b3414fec4cf94bfe381a5dc653121df551ff5182fe
+Page 4: 2026-12-23T21:36:10.495Z to 2026-12-23T21:36:10.831Z, HTTP 200, SHA-256 f020da0dd2f5812e2e10d511f466840692d3c6e6d54a66c287e76fa42adcece7
+Private snapshot SHA-256 (uncompressed): 4c0f03da1b4a78a97540862b300e0367ef26d5b04d959d6f46f32b554aa63345
