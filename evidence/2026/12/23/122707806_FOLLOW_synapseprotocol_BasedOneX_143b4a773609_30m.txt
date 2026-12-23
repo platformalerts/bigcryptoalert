@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 122707806_FOLLOW_synapseprotocol_BasedOneX_143b4a773609.txt
+Original SHA-256: 13bcfce9c64cc8d8d9359062e1945403ea3e34bdec1c542fd3810578df6291ad
+Change: FOLLOW @synapseprotocol (ID 1363885953929142278) -> @BasedOneX (ID 1650706408051195905)
+Original observation (UTC): 2026-12-23T12:27:07.806Z
+Verified at (UTC): 2026-12-23T12:57:17.142Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T12:27:08.108Z
+Profile response SHA-256: 6e9945ae418eb77cc2728754d8aa2907e01a781179f7e28adc25391cf8ea0728
+Latest visible post (UTC): 2026-12-22T06:16:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 290
+GET https://api.twitter.com/2/users/1363885953929142278/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T12:57:16.872Z to 2026-12-23T12:57:17.142Z, HTTP 200, SHA-256 e4be611e3e899a6dbc7e3f3b7b7b6ae1f9ff5fb54ec23203d1cee7dcf6ea3ae2
+Private snapshot SHA-256 (uncompressed): 1a5f745edc60e5188a5a3d3658e7e96ee6e678248a7a5d1666e35198677a461f
