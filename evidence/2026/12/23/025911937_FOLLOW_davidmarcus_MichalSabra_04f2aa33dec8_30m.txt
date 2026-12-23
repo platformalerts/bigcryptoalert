@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 025911937_FOLLOW_davidmarcus_MichalSabra_04f2aa33dec8.txt
+Original SHA-256: 781d18449d7294ebb7b70d07df7c010f4f5c92d80c6a555692ead979ec43fcbc
+Change: FOLLOW @davidmarcus (ID 1237411) -> @MichalSabra (ID 541084301)
+Original observation (UTC): 2026-12-23T02:59:11.937Z
+Verified at (UTC): 2026-12-23T03:29:19.465Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T02:59:23.484Z
+Profile response SHA-256: dc228fb541754d60be06dbe3fa14fd1f90efc0b70f6b2c0eac46eb3414003a09
+Latest visible post (UTC): 2026-12-23T01:02:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1482
+GET https://api.twitter.com/2/users/1237411/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T03:29:18.849Z to 2026-12-23T03:29:19.179Z, HTTP 200, SHA-256 bb06d2efdf24b3d4557597dc29b8dad5a21a104860330755cb7dea8528948c34
+Page 2: 2026-12-23T03:29:19.182Z to 2026-12-23T03:29:19.465Z, HTTP 200, SHA-256 3ead881d6f7771dfb33a29cfa19c9bcb14cd849bd503664bcb9d0fe631cb15ca
+Private snapshot SHA-256 (uncompressed): e495d23b55e126374f4b8339780fddbf8b56822d7d921c6a5c209b728e6564a2
