@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 213610831_FOLLOW_teortaxestex_peterbarnett__ce4dc4577d06.txt
+Original SHA-256: 29fb17c984039f230e11c36ec17a1d0429074267b8f81872d2ef412db95dc110
+Change: FOLLOW @teortaxestex (ID 192201556) -> @peterbarnett_ (ID 824553073976635394)
+Original observation (UTC): 2026-12-23T21:36:10.831Z
+Verified at (UTC): 2026-12-23T22:06:19.331Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T21:36:19.529Z
+Profile response SHA-256: d979577872c804cd9c1702c6df3f5b8c2549884f87550bc9fe6eb806e35e505d
+Latest visible post (UTC): 2026-12-23T18:53:31Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3553
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T22:06:17.842Z to 2026-12-23T22:06:18.168Z, HTTP 200, SHA-256 83eb1b4fe2c5428e76d103407c3cdc06d6c24dceb9763fac4e99f742d51cdb72
+Page 2: 2026-12-23T22:06:18.172Z to 2026-12-23T22:06:18.575Z, HTTP 200, SHA-256 b8416a1c0e0f4c28f34890efa2993474ebe626ce4c253e4cf8912cc7c253b21f
+Page 3: 2026-12-23T22:06:18.591Z to 2026-12-23T22:06:18.939Z, HTTP 200, SHA-256 00c4e9faca271e11122667b3414fec4cf94bfe381a5dc653121df551ff5182fe
+Page 4: 2026-12-23T22:06:18.952Z to 2026-12-23T22:06:19.331Z, HTTP 200, SHA-256 f020da0dd2f5812e2e10d511f466840692d3c6e6d54a66c287e76fa42adcece7
+Private snapshot SHA-256 (uncompressed): 33693f6bb5a5e538bed378b82310f037f4ed315d91e445aa1fd1eede4e8c4e64
