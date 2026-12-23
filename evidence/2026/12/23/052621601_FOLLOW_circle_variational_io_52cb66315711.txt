@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 052621601_FOLLOW_circle_variational_io_52cb66315711
+Change: FOLLOW (inferred from account IDs)
+Source: @circle (ID 2151686839) https://x.com/circle
+Target: @variational_io (ID 1745811159058448384) https://x.com/variational_io
+X account fields (JSON extract): {"id":"1745811159058448384","name":"Variational","username":"variational_io"}
+Observed at (UTC): 2026-12-23T05:26:21.601Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 469
+GET https://api.twitter.com/2/users/2151686839/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T20:00:48.753Z to 2026-12-22T20:00:49.070Z, HTTP 200, SHA-256 b81a7eba1fc9650ff5007807d791979dcb6969a1c447592d790a44c8da7cc87c
+Private snapshot SHA-256 (uncompressed): d8081761036a7dba7be5a5ff39e0b2f55ec7f3e99a5a00f38650b2d67841325d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 470
+GET https://api.twitter.com/2/users/2151686839/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T05:26:21.292Z to 2026-12-23T05:26:21.601Z, HTTP 200, SHA-256 af89105e4d049467765dec07f9fd0244cf59b2ba9ab561ef873ab4b3a27faef2
+Private snapshot SHA-256 (uncompressed): 964183add51cf0a2d36cdf1c957446a45aa4da5c6d253818efe5ddde8c797b1e
