@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 031220807_FOLLOW_cdixon_nanransohoff_fc42ef8360f8.txt
+Original SHA-256: d340c1ddd1330f898f81d3832a8b73038ff0ae1ab5b3b8688e2ded957aff9cd8
+Change: FOLLOW @cdixon (ID 2529971) -> @nanransohoff (ID 23633521)
+Original observation (UTC): 2026-12-23T03:12:20.807Z
+Verified at (UTC): 2026-12-23T03:42:29.004Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T03:12:27.955Z
+Profile response SHA-256: 991a6cffeae520b73d984e162d27bce6ec668a873f2d18c5ecd499f028ab1eeb
+Latest visible post (UTC): 2026-12-22T22:46:31Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4812
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T03:42:26.645Z to 2026-12-23T03:42:27.193Z, HTTP 200, SHA-256 5de026f36305f205ed2dc1d63e3b722c68c77766ae81b55dc62dc0769b7d4cb8
+Page 2: 2026-12-23T03:42:27.195Z to 2026-12-23T03:42:27.559Z, HTTP 200, SHA-256 a6853dc81dd8c513bb0218ae47c59378a73fa719821d373c33b3baea03a6c2cc
+Page 3: 2026-12-23T03:42:27.567Z to 2026-12-23T03:42:27.977Z, HTTP 200, SHA-256 b7c58d7f8140ed584fd64f23119bb4b81379018df78b336bb212a08d2ba3db5a
+Page 4: 2026-12-23T03:42:27.980Z to 2026-12-23T03:42:28.483Z, HTTP 200, SHA-256 1af337a606eac09fa2793478b3cf2092a8148b124d7cd3fc733d50803c2c5e9b
+Page 5: 2026-12-23T03:42:28.485Z to 2026-12-23T03:42:29.004Z, HTTP 200, SHA-256 871a87511f540c4ea676a0090eb8132d1ad14bf76ce804206cfb3a9f21f67c9e
+Private snapshot SHA-256 (uncompressed): 9529dc0f68f69ef1c83ff2c4d6a3ce7d91e57ff9dfd3a496e6e67c022990370d
