@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 041012389_FOLLOW_opensea_FatDiabeticCat_cd29a9cbc091
+Change: FOLLOW (inferred from account IDs)
+Source: @opensea (ID 946213559213555712) https://x.com/opensea
+Target: @FatDiabeticCat (ID 997065720981667840) https://x.com/FatDiabeticCat
+X account fields (JSON extract): {"id":"997065720981667840","name":"Fat Cat 🐱","username":"FatDiabeticCat"}
+Observed at (UTC): 2026-12-23T04:10:12.389Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3996
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-22T23:08:05.224Z to 2026-12-22T23:08:05.599Z, HTTP 200, SHA-256 4770aa0962d5d622e4c95ca88a90c8362400b29fd56a48c9bac897d8455a071d
+Page 2: 2026-12-22T23:08:05.605Z to 2026-12-22T23:08:06.069Z, HTTP 200, SHA-256 a3ac9264650cba22d774dbdcdf6009dfb513a2fb8faf05edd70e5d7cb14ea18f
+Page 3: 2026-12-22T23:08:06.079Z to 2026-12-22T23:08:06.474Z, HTTP 200, SHA-256 16469210a7b220a56fffa1aa96645278a7bf68341663d544983c331a5d8b7a5d
+Page 4: 2026-12-22T23:08:06.481Z to 2026-12-22T23:08:06.901Z, HTTP 200, SHA-256 8c769cb987293694a4320cd43b42a7a0557e0fa6cfaf2d3a565e4a1cdd58dad6
+Private snapshot SHA-256 (uncompressed): 4a02b25799c2cf9efaa175e226ac6f6dc4be2a612b9a0db9f7301e9758568807
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3998
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T04:10:10.654Z to 2026-12-23T04:10:11.095Z, HTTP 200, SHA-256 ec3c1dcc8c7e4225f0de9c9af6e489b036c46d3090dc544840d91fc183aebc8b
+Page 2: 2026-12-23T04:10:11.102Z to 2026-12-23T04:10:11.561Z, HTTP 200, SHA-256 4425d0df2b9d4d9d5d508fe1441417d7d19c60c8c614efb82f6a3fb3acf1ac29
+Page 3: 2026-12-23T04:10:11.570Z to 2026-12-23T04:10:11.941Z, HTTP 200, SHA-256 8207845e5071ef1cbc749d53bdf9b7c3214b9433de2b049eb169c31cb577f3f1
+Page 4: 2026-12-23T04:10:11.948Z to 2026-12-23T04:10:12.389Z, HTTP 200, SHA-256 e55af153ba1f501dc3d7f255c92bddcdb45054a0cbf111652cce228e17d2ce4f
+Private snapshot SHA-256 (uncompressed): 54b9ab29edfacf08063e181fd245ad84266cea44acc395f3ce356ed55c606539
