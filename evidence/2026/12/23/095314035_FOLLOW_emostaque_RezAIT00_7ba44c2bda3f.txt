@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 095314035_FOLLOW_emostaque_RezAIT00_7ba44c2bda3f
+Change: FOLLOW (inferred from account IDs)
+Source: @emostaque (ID 407800233) https://x.com/emostaque
+Target: @RezAIT00 (ID 2815562893) https://x.com/RezAIT00
+X account fields (JSON extract): {"id":"2815562893","name":"Rez","username":"RezAIT00"}
+Observed at (UTC): 2026-12-23T09:53:14.035Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 562
+GET https://api.twitter.com/2/users/407800233/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T02:23:10.380Z to 2026-12-23T02:23:10.676Z, HTTP 200, SHA-256 d72890218749c02810ae689255018d85077374f5c8175202093a0e2926526858
+Private snapshot SHA-256 (uncompressed): eee425e77b12a80538d9d7b8a2efc79f4e5d64c773dd17516067fa0c09b99fc5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 563
+GET https://api.twitter.com/2/users/407800233/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T09:53:13.742Z to 2026-12-23T09:53:14.035Z, HTTP 200, SHA-256 3c278d81f1a0c18366e1597db124ee9a0e38d35939a7105fd4076464aaf02ff5
+Private snapshot SHA-256 (uncompressed): 8ab0fe5d427c4ae63c60324a249a5e520647751c5cd2a86b4d37d47424971e21
