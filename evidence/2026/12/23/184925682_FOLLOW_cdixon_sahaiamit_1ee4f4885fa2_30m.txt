@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 184925682_FOLLOW_cdixon_sahaiamit_1ee4f4885fa2.txt
+Original SHA-256: 74fb990b98c63793d6598e1e810ea927c0ab108142b4fd0f6e2b0cef7bb986d1
+Change: FOLLOW @cdixon (ID 2529971) -> @sahaiamit (ID 82308916)
+Original observation (UTC): 2026-12-23T18:49:25.682Z
+Verified at (UTC): 2026-12-23T19:19:36.864Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T18:49:31.400Z
+Profile response SHA-256: 868dcf1def6b4dc2feed42430ac5b58c5c42bbdd8e9592655eb4947ba9db017f
+Latest visible post (UTC): 2026-12-23T00:12:16Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4818
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T19:19:34.851Z to 2026-12-23T19:19:35.236Z, HTTP 200, SHA-256 0815f41ecffaa6b522b4df2a8039785b250d0a9badca2132695319274ac687da
+Page 2: 2026-12-23T19:19:35.238Z to 2026-12-23T19:19:35.611Z, HTTP 200, SHA-256 53feadcf4d5bed33655837afbb9ecb8cd932ffb6e9cb5904ead7a3ffd86a22fb
+Page 3: 2026-12-23T19:19:35.620Z to 2026-12-23T19:19:36.147Z, HTTP 200, SHA-256 37257df57cccdd602369fa721864fef4718f0e5f41346d1261810b9462d7b14f
+Page 4: 2026-12-23T19:19:36.152Z to 2026-12-23T19:19:36.539Z, HTTP 200, SHA-256 f73758c2366fc4db92d90a3706b335ff59282ac751fa09ea2f48349bdc67d3a5
+Page 5: 2026-12-23T19:19:36.544Z to 2026-12-23T19:19:36.864Z, HTTP 200, SHA-256 0e26de8a91bd11dbda8e27a531479a7f807374cb445ffd2bfc52706dde86a8ed
+Private snapshot SHA-256 (uncompressed): 4e6111be10e4848fe82a27e8d02a0accc8a1c7b0a4a263bfbefd8658b16a1fab
