@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 122707806_FOLLOW_synapseprotocol_unitxyz_dfc34a53887f
+Change: FOLLOW (inferred from account IDs)
+Source: @synapseprotocol (ID 1363885953929142278) https://x.com/synapseprotocol
+Target: @unitxyz (ID 1863957527529955328) https://x.com/unitxyz
+X account fields (JSON extract): {"id":"1863957527529955328","name":"Unit","username":"unitxyz"}
+Observed at (UTC): 2026-12-23T12:27:07.806Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 288
+GET https://api.twitter.com/2/users/1363885953929142278/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T20:28:05.150Z to 2026-12-22T20:28:05.499Z, HTTP 200, SHA-256 a67108035f23bda568925b2d835d0c80c2b3b9ca76b59406e1eaae7ff349c90c
+Private snapshot SHA-256 (uncompressed): 0b264f649a18939a31f3ff2f39ab8630ae6da50a8371f6d52e4a2615cbcaa1fa
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 290
+GET https://api.twitter.com/2/users/1363885953929142278/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T12:27:07.498Z to 2026-12-23T12:27:07.806Z, HTTP 200, SHA-256 e4be611e3e899a6dbc7e3f3b7b7b6ae1f9ff5fb54ec23203d1cee7dcf6ea3ae2
+Private snapshot SHA-256 (uncompressed): 528274c129353cd7a9bfae30ca254665ced8a9927ceaf8856954099dd4a55255
