@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201108327_FOLLOW_tyler_IamOliveAllen_dace4af7604b.txt
+Original SHA-256: 800715f1a4d29428867dd1c0251040d809642acf0f5f28677cc08e0e291289eb
+Change: FOLLOW @tyler (ID 24222556) -> @IamOliveAllen (ID 1649729148)
+Original observation (UTC): 2026-12-23T20:11:08.327Z
+Verified at (UTC): 2026-12-23T20:41:19.728Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T20:11:17.030Z
+Profile response SHA-256: 6e416be1997accf84056ea8c6c36e375f099ee5dae1101dd5ba5f2a19131619a
+Latest visible post (UTC): 2026-12-05T01:49:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3664
+GET https://api.twitter.com/2/users/24222556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T20:41:18.121Z to 2026-12-23T20:41:18.590Z, HTTP 200, SHA-256 045c087a104e8b2f6156c06424f0b9000ebe3558655a8ec7a370ff47d2d10a69
+Page 2: 2026-12-23T20:41:18.593Z to 2026-12-23T20:41:18.984Z, HTTP 200, SHA-256 60222a7b81501eda6251586d8cc3345e3793feb55ca10961c445962795ddbbed
+Page 3: 2026-12-23T20:41:18.991Z to 2026-12-23T20:41:19.414Z, HTTP 200, SHA-256 24a65ab3ef3340738ecd570a9cbea16d83efbc17ccb6343ab161211e837ea803
+Page 4: 2026-12-23T20:41:19.419Z to 2026-12-23T20:41:19.728Z, HTTP 200, SHA-256 b35a936c70162dd8404ca9f29b47efdb9f638ba1382bfd43f4dcb84a3819cb2f
+Private snapshot SHA-256 (uncompressed): 57db59f211e3c226c9699b9edf9114414d80a7e4bfcf7cc5ddc5401bf8b3b4ba
