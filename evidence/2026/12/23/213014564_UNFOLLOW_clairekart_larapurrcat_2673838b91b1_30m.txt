@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 213014564_UNFOLLOW_clairekart_larapurrcat_2673838b91b1.txt
+Original SHA-256: afb5b8b88cf65650e56f183a1455f935c96139310b232ae43d9d31166aea1afb
+Change: UNFOLLOW @clairekart (ID 21838196) -> @larapurrcat (ID 1902169700383256577)
+Original observation (UTC): 2026-12-23T21:30:14.564Z
+Verified at (UTC): 2026-12-23T22:00:21.074Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-23T21:30:19.002Z
+Profile response SHA-256: 5033c97a75f85ff1ecc38b8e904fb4e93ad39db308700ea85684c5321f6566ae
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4989
+GET https://api.twitter.com/2/users/21838196/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T22:00:18.843Z to 2026-12-23T22:00:19.279Z, HTTP 200, SHA-256 eea6fbe2ddf0bf74765f7f33f00d346e5916d2f6ca4b7a513e9d0979b9f5918c
+Page 2: 2026-12-23T22:00:19.283Z to 2026-12-23T22:00:19.676Z, HTTP 200, SHA-256 381b95c50f1a187dfd83d590a4ab6a97c033555be155341b495e2a90a0080ea7
+Page 3: 2026-12-23T22:00:19.690Z to 2026-12-23T22:00:20.285Z, HTTP 200, SHA-256 03817304ae8a65627884b84f9203ff894dec1a8a943c6f6efa0498e457b0b026
+Page 4: 2026-12-23T22:00:20.293Z to 2026-12-23T22:00:20.651Z, HTTP 200, SHA-256 b53d5c45dd4c9ef799038281ba41af998ffb54dd320c0aefa501e59fc74271bc
+Page 5: 2026-12-23T22:00:20.655Z to 2026-12-23T22:00:21.074Z, HTTP 200, SHA-256 c3d73d1318a57422f8c83fae24718b84b7b89669255ce834c33034ceb1f6c79d
+Private snapshot SHA-256 (uncompressed): b32b9a280a740f82c2c3f37c7ab8743cb1080b67d752f0ba3f7c76c12af07d2c
