@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024327745_FOLLOW_chrisbarrett_Velourbit_8b5446f9c335.txt
+Original SHA-256: ee1b687a2e4fe863127a0c6111c5d7e390352768a99a5abff378f22c740ff240
+Change: FOLLOW @chrisbarrett (ID 15510786) -> @Velourbit (ID 2114118037787860993)
+Original observation (UTC): 2026-12-23T02:43:27.745Z
+Verified at (UTC): 2026-12-23T03:13:31.181Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T02:43:33.322Z
+Profile response SHA-256: c0051edf0da4ea1cf9fab9b9630ae9005628d69f892ecbf87e01d7f79519a984
+Latest visible post (UTC): 2026-12-22T17:20:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 548
+GET https://api.twitter.com/2/users/15510786/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T03:13:30.848Z to 2026-12-23T03:13:31.181Z, HTTP 200, SHA-256 95ea6ebbb210e96f8c20ce22523e23e5ce60fdff17bac2c4dad6817e20c77aa8
+Private snapshot SHA-256 (uncompressed): 79829aa8681f16d4413b3b40a91cda9070461550793b5ea97facc4467993edc0
