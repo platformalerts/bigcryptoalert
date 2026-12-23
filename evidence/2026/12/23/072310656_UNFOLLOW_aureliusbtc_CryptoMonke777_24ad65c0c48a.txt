@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 072310656_UNFOLLOW_aureliusbtc_CryptoMonke777_24ad65c0c48a
+Change: UNFOLLOW (inferred from account IDs)
+Source: @aureliusbtc (ID 998302896620953600) https://x.com/aureliusbtc
+Target: @CryptoMonke777 (ID 1346641659631644674) https://x.com/CryptoMonke777
+X account fields (JSON extract): {"id":"1346641659631644674","name":"Monke🎰","username":"CryptoMonke777"}
+Observed at (UTC): 2026-12-23T07:23:10.656Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1984
+GET https://api.twitter.com/2/users/998302896620953600/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T17:30:19.624Z to 2026-12-22T17:30:20.061Z, HTTP 200, SHA-256 03ca3fafdce491a8392e56601021f19d30c7414c8356741d0223e6c3a22db575
+Page 2: 2026-12-22T17:30:20.063Z to 2026-12-22T17:30:20.560Z, HTTP 200, SHA-256 56599423700ced77aaf3cb68c25b5a1398e0cd34d752bac734678edd5babb66a
+Private snapshot SHA-256 (uncompressed): 1c3a14d023a733fcf84e0d52e24ed7bd840bd74ff12729566eaf95e05433bba6
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1983
+GET https://api.twitter.com/2/users/998302896620953600/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T07:23:09.772Z to 2026-12-23T07:23:10.217Z, HTTP 200, SHA-256 d86bf242be3b4d22eb98b7586bfd214f95caef6f8451a1e371869558b158def7
+Page 2: 2026-12-23T07:23:10.220Z to 2026-12-23T07:23:10.656Z, HTTP 200, SHA-256 c773269b6b5f723f52644ab9daa4b7e30a0c8780867a22dad9661f7b21d6859b
+Private snapshot SHA-256 (uncompressed): 109bb4e5261070275be0529b2503596c79597ecc23a7d919465af4961deea132
