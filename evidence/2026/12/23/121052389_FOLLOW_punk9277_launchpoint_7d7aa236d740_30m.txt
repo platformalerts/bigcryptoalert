@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 121052389_FOLLOW_punk9277_launchpoint_7d7aa236d740.txt
+Original SHA-256: 608120bd4ca3aa303da146f662ae968504ef0c9532e0961b37992bd43b9f87ba
+Change: FOLLOW @punk9277 (ID 950486928784228352) -> @launchpoint (ID 40543229)
+Original observation (UTC): 2026-12-23T12:10:52.389Z
+Verified at (UTC): 2026-12-23T12:41:01.314Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T12:10:55.072Z
+Profile response SHA-256: 488c42e78735836aa7f1f09012d0ee3b97c3a19911b9eeb3c479e4e525b64d31
+Latest visible post (UTC): 2026-12-22T20:54:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5233
+GET https://api.twitter.com/2/users/950486928784228352/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-23T12:40:58.848Z to 2026-12-23T12:40:59.290Z, HTTP 200, SHA-256 79a150c3a0525c584d46afda755d693ab7ffd50980b0c22a3c664cd98b049d02
+Page 2: 2026-12-23T12:40:59.295Z to 2026-12-23T12:40:59.650Z, HTTP 200, SHA-256 8ebd153dd058c77b97c4d0faf6f714c7f53748ce718ed7eb33c91ba599c637b6
+Page 3: 2026-12-23T12:40:59.661Z to 2026-12-23T12:41:00.041Z, HTTP 200, SHA-256 054298491030c10ac19a3fce1cd224437db5f48607a2faf1d5d95987678b285a
+Page 4: 2026-12-23T12:41:00.051Z to 2026-12-23T12:41:00.548Z, HTTP 200, SHA-256 be53d4d1cb71dfc94f14c3bab07b3df910b1e64c57fbfab10b1333071a222398
+Page 5: 2026-12-23T12:41:00.554Z to 2026-12-23T12:41:00.992Z, HTTP 200, SHA-256 96e4922b6323456f9c7587d81e19d11f88f723fcea956b9fe2102509b9e37daf
+Page 6: 2026-12-23T12:41:01.001Z to 2026-12-23T12:41:01.314Z, HTTP 200, SHA-256 15e8111b7fa01f59ecc3405d98ff739bfb71d10bc923c5e9e2405375028d07f8
+Private snapshot SHA-256 (uncompressed): 6858c459101631d68193065c5c4b4bedffef4bb1b73b5161d6b76794b97ba5ae
