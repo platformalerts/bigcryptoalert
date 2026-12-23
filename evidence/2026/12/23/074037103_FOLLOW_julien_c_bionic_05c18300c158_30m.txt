@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 074037103_FOLLOW_julien_c_bionic_05c18300c158.txt
+Original SHA-256: 0a4dc68ce05daa8ede3e3e21c0374bba2e1c2e7eb7e43e16e80c61b386fc11e7
+Change: FOLLOW @julien_c (ID 16141659) -> @bionic (ID 1987406916478509061)
+Original observation (UTC): 2026-12-23T07:40:37.103Z
+Verified at (UTC): 2026-12-23T08:10:44.590Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T07:40:41.063Z
+Profile response SHA-256: 3e7b9e9b22023445fb1827c349bdd09d2646a88209688d86f6c9c779b8817255
+Latest visible post (UTC): 2026-12-22T19:48:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1265
+GET https://api.twitter.com/2/users/16141659/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T08:10:43.840Z to 2026-12-23T08:10:44.243Z, HTTP 200, SHA-256 64593bdccefab036c2b1a18e688dbff0044603b52fde9186e3e3bf09c93c55fb
+Page 2: 2026-12-23T08:10:44.247Z to 2026-12-23T08:10:44.590Z, HTTP 200, SHA-256 62ac7bf9ab087caf353ff7a9e87162eac33f99e8f723f38f2611151f9e566272
+Private snapshot SHA-256 (uncompressed): 9376fa85f5fcd6f454377d1cae0b451d8d82dc1d3042406c36167a63e93ef86e
