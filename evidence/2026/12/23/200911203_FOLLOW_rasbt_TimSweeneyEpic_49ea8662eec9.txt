@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 200911203_FOLLOW_rasbt_TimSweeneyEpic_49ea8662eec9
+Change: FOLLOW (inferred from account IDs)
+Source: @rasbt (ID 865622395) https://x.com/rasbt
+Target: @TimSweeneyEpic (ID 1686323288) https://x.com/TimSweeneyEpic
+X account fields (JSON extract): {"id":"1686323288","name":"Tim Sweeney","username":"TimSweeneyEpic"}
+Observed at (UTC): 2026-12-23T20:09:11.203Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1285
+GET https://api.twitter.com/2/users/865622395/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T07:50:07.467Z to 2026-12-22T07:50:07.840Z, HTTP 200, SHA-256 4eb59f01393fcb50f078c2e524589d7ea4ab62bce89c1f16848da17c37d89ec8
+Page 2: 2026-12-22T07:50:07.842Z to 2026-12-22T07:50:08.106Z, HTTP 200, SHA-256 d1e837ba51a38e7333472226313833238746ce75d2f6c2b3deeb1a904fc09c99
+Private snapshot SHA-256 (uncompressed): 73fb7580856ed497c26a9d0f26c0e5c21aca37b9cc0acce268868b54520e1e9c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1287
+GET https://api.twitter.com/2/users/865622395/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T20:09:10.437Z to 2026-12-23T20:09:10.897Z, HTTP 200, SHA-256 0599a8914335435c2078e81f79e158aa21318d5f5fcb824213595cb43de44318
+Page 2: 2026-12-23T20:09:10.903Z to 2026-12-23T20:09:11.203Z, HTTP 200, SHA-256 c19df1c24a9c2dc8d22d7c788f0c4f93e1e23cbaaeac1c7e74db709903664987
+Private snapshot SHA-256 (uncompressed): 01a605789470af41c724291c7ee948abd3662829a723baff465ff6db8013354f
