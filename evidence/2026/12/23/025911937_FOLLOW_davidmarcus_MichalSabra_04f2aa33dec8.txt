@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 025911937_FOLLOW_davidmarcus_MichalSabra_04f2aa33dec8
+Change: FOLLOW (inferred from account IDs)
+Source: @davidmarcus (ID 1237411) https://x.com/davidmarcus
+Target: @MichalSabra (ID 541084301) https://x.com/MichalSabra
+X account fields (JSON extract): {"id":"541084301","name":"Michal\/Michele -מיכל✡️ 🟦","username":"MichalSabra"}
+Observed at (UTC): 2026-12-23T02:59:11.937Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1480
+GET https://api.twitter.com/2/users/1237411/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T02:48:06.464Z to 2026-12-22T02:48:06.923Z, HTTP 200, SHA-256 a149de476ef31f7f6294da8d31095561fd080f779bac774b7d2208854bc43deb
+Page 2: 2026-12-22T02:48:06.929Z to 2026-12-22T02:48:07.210Z, HTTP 200, SHA-256 28e31670ecfce1ea531a30e1dd018954ead64d381ae9c79e0037551fc0769e17
+Private snapshot SHA-256 (uncompressed): ed485cc034adaabcdadb0d6190bd55148edcd94d71b0d954b13bc309e24848ea
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1482
+GET https://api.twitter.com/2/users/1237411/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T02:59:11.301Z to 2026-12-23T02:59:11.659Z, HTTP 200, SHA-256 bb06d2efdf24b3d4557597dc29b8dad5a21a104860330755cb7dea8528948c34
+Page 2: 2026-12-23T02:59:11.662Z to 2026-12-23T02:59:11.937Z, HTTP 200, SHA-256 3ead881d6f7771dfb33a29cfa19c9bcb14cd849bd503664bcb9d0fe631cb15ca
+Private snapshot SHA-256 (uncompressed): 0dfd45f88a6cc8eaa74e578c91a21314ed8cd38c94bbf7a70fb580f46ebf032f
