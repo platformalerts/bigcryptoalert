@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021106986_FOLLOW_shibtoken_zcashshib_de2f14d4a757.txt
+Original SHA-256: dcd143c47ab2ca7cd5faefec455c7ac7d1f8e1c0a5d9d0d64892598edecead61
+Change: FOLLOW @shibtoken (ID 1356248804899565569) -> @zcashshib (ID 2135487836245864448)
+Original observation (UTC): 2026-12-23T02:11:06.986Z
+Verified at (UTC): 2026-12-23T02:41:07.702Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T02:11:13.138Z
+Profile response SHA-256: 5b6329a0c0f60a20d93542060c8149128da0423d9f6f1e05ec2cbc59e5070a51
+Latest visible post (UTC): 2026-12-23T00:41:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 60
+GET https://api.twitter.com/2/users/1356248804899565569/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T02:41:07.470Z to 2026-12-23T02:41:07.702Z, HTTP 200, SHA-256 8b567d538b6f80881efb402ad8e0f75068e1b05362c28065d3920183ab3d838b
+Private snapshot SHA-256 (uncompressed): 89532ae99b18eeea7a853cbf96ee19685f4d510a5351609cf572b92cecf04726
