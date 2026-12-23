@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 110124858_FOLLOW_cameron_IamOliveAllen_7836a2bc5688.txt
+Original SHA-256: 05bb7ecd220f8b79bf444a142bdac720195e65da05194f237a501bbcb104ed41
+Change: FOLLOW @cameron (ID 250980843) -> @IamOliveAllen (ID 1649729148)
+Original observation (UTC): 2026-12-23T11:01:24.858Z
+Verified at (UTC): 2026-12-23T11:31:32.837Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T11:01:35.131Z
+Profile response SHA-256: 6e416be1997accf84056ea8c6c36e375f099ee5dae1101dd5ba5f2a19131619a
+Latest visible post (UTC): 2026-12-05T01:49:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2888
+GET https://api.twitter.com/2/users/250980843/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T11:31:30.865Z to 2026-12-23T11:31:31.734Z, HTTP 200, SHA-256 05cebc8bdb9b43ac46512b37708e4df31992bb6302fea7e9bb0faa31e55b4a0c
+Page 2: 2026-12-23T11:31:31.737Z to 2026-12-23T11:31:32.419Z, HTTP 200, SHA-256 8c531ae84de01af4b553d45da682779e63b68db56ede89d85ea6ea021375bfb0
+Page 3: 2026-12-23T11:31:32.421Z to 2026-12-23T11:31:32.837Z, HTTP 200, SHA-256 58cb0294fb35b93c3447ef5e7f98049d9d1ae9863735e070c80bcbdeb67c68d5
+Private snapshot SHA-256 (uncompressed): c650d6a7e454d7e8865adf39863c818cbb1c3d91701917a12b39f5952e45f015
