@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 021106986_FOLLOW_shibtoken_CoinMarketCap_9d54651add93
+Change: FOLLOW (inferred from account IDs)
+Source: @shibtoken (ID 1356248804899565569) https://x.com/shibtoken
+Target: @CoinMarketCap (ID 2260491445) https://x.com/CoinMarketCap
+X account fields (JSON extract): {"id":"2260491445","name":"CoinMarketCap","username":"CoinMarketCap"}
+Observed at (UTC): 2026-12-23T02:11:06.986Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 58
+GET https://api.twitter.com/2/users/1356248804899565569/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-22T21:23:20.742Z to 2026-12-22T21:23:21.012Z, HTTP 200, SHA-256 900b5d0ef8feaab5a63969cde89103e3e0aaa18f62579f4bbba3596ffd48efb0
+Private snapshot SHA-256 (uncompressed): 589daa3ca013c2d44999f10b41ae84e322b8e54a5c57646652ec5ad9547fd7f9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 60
+GET https://api.twitter.com/2/users/1356248804899565569/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T02:11:06.738Z to 2026-12-23T02:11:06.986Z, HTTP 200, SHA-256 8b567d538b6f80881efb402ad8e0f75068e1b05362c28065d3920183ab3d838b
+Private snapshot SHA-256 (uncompressed): 5ac20e30167cadd903fadf021045b71dee9a7d8474a469c7f4c1e884d4a32244
