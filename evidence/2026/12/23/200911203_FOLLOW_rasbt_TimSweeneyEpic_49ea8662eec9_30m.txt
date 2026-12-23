@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200911203_FOLLOW_rasbt_TimSweeneyEpic_49ea8662eec9.txt
+Original SHA-256: 0af124268c347e522fc1077d51751b5a220c7397092dcf717ca656dbf9c42c9b
+Change: FOLLOW @rasbt (ID 865622395) -> @TimSweeneyEpic (ID 1686323288)
+Original observation (UTC): 2026-12-23T20:09:11.203Z
+Verified at (UTC): 2026-12-23T20:39:20.876Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T20:09:16.809Z
+Profile response SHA-256: e8948b332a8ce3c9e7a18700c55e78cb9658c70e185e69568c925903091d9a2c
+Latest visible post (UTC): 2026-12-23T20:01:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1287
+GET https://api.twitter.com/2/users/865622395/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T20:39:20.299Z to 2026-12-23T20:39:20.623Z, HTTP 200, SHA-256 c7a9b2c8043f97384a22f61ef65b2985839d7b1467d38f8b518179420949b742
+Page 2: 2026-12-23T20:39:20.625Z to 2026-12-23T20:39:20.876Z, HTTP 200, SHA-256 c19df1c24a9c2dc8d22d7c788f0c4f93e1e23cbaaeac1c7e74db709903664987
+Private snapshot SHA-256 (uncompressed): 8e2dbda0878ff98e97523de7ce5caa5fbc409a4a289c83bff1d37824b0dc0ee9
