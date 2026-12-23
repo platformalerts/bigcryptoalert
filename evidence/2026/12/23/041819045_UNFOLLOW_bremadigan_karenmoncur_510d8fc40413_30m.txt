@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 041819045_UNFOLLOW_bremadigan_karenmoncur_510d8fc40413.txt
+Original SHA-256: 6fe5cf66c45aeff8a65076c80939b40adb41fa7ae2b967cae9b51749af908302
+Change: UNFOLLOW @bremadigan (ID 300662719) -> @karenmoncur (ID 2082555088912998400)
+Original observation (UTC): 2026-12-23T04:18:19.045Z
+Verified at (UTC): 2026-12-23T04:48:28.087Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T04:18:29.261Z
+Profile response SHA-256: 286660d454809966487ed5296a3967ed19685a76427943a5aadb38ac459a25c6
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4668
+GET https://api.twitter.com/2/users/300662719/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T04:48:26.075Z to 2026-12-23T04:48:26.417Z, HTTP 200, SHA-256 8a9fa37bf48648511979a131b0b08f32c21405c28cec294712b29b97b4179421
+Page 2: 2026-12-23T04:48:26.420Z to 2026-12-23T04:48:26.852Z, HTTP 200, SHA-256 8b9cdb0f44c68c6e28529896831d4e93022fb6b17f16df5139e26874c08c0ab1
+Page 3: 2026-12-23T04:48:26.855Z to 2026-12-23T04:48:27.402Z, HTTP 200, SHA-256 bda7bcc498a4c5d9feb55b176608c1220cb3fae7664cc74331cd539e7eb6020d
+Page 4: 2026-12-23T04:48:27.408Z to 2026-12-23T04:48:27.777Z, HTTP 200, SHA-256 199cc87305c03634a16019d80a052bad394cd5cccace05db81ec45b65a45e146
+Page 5: 2026-12-23T04:48:27.779Z to 2026-12-23T04:48:28.087Z, HTTP 200, SHA-256 e5a556e68b4f403d212637a8a9c886cbb92e76c8628ff973a5d5ea30303a8418
+Private snapshot SHA-256 (uncompressed): 4f8af509e00574599047efab5cfc9eef2ededd97e4a69c40645d885fbd91b53b
