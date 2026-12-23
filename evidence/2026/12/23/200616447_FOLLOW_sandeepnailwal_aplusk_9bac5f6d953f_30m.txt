@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200616447_FOLLOW_sandeepnailwal_aplusk_9bac5f6d953f.txt
+Original SHA-256: 4326f8b334b7360a7a91ed8e71140f7edd8c4f8864438254a1d7d1f2539aa2af
+Change: FOLLOW @sandeepnailwal (ID 100798845) -> @aplusk (ID 19058681)
+Original observation (UTC): 2026-12-23T20:06:16.447Z
+Verified at (UTC): 2026-12-23T20:36:28.872Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T20:06:26.069Z
+Profile response SHA-256: 80b746b9bb1bfaafa7f1ced08ab5b712cbda6d648fbd62ad82b1292dc28335ef
+Latest visible post (UTC): 2026-12-23T05:36:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4866
+GET https://api.twitter.com/2/users/100798845/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T20:36:26.851Z to 2026-12-23T20:36:27.289Z, HTTP 200, SHA-256 07d3a10728938ef1b67496439f8ad4132f1623943543fdd33d8612008d773b2c
+Page 2: 2026-12-23T20:36:27.292Z to 2026-12-23T20:36:27.671Z, HTTP 200, SHA-256 b409dae03f450caa73c3c65c973ffaab5e6fcd272dc13fff7eb979d383bdc2a2
+Page 3: 2026-12-23T20:36:27.682Z to 2026-12-23T20:36:28.019Z, HTTP 200, SHA-256 59ece959496cdb411326ec281e2d84f31e9765083414a18f064bf456146c83e1
+Page 4: 2026-12-23T20:36:28.024Z to 2026-12-23T20:36:28.547Z, HTTP 200, SHA-256 c04cf73e885fc2aaafaf3e0307b55f89c37de50acef80354b7c67f777cdabb27
+Page 5: 2026-12-23T20:36:28.560Z to 2026-12-23T20:36:28.872Z, HTTP 200, SHA-256 a2c1dcbaf2bf005b0b1b470b4e0320ed1e349e2c344b3cb9c1a8144fcdf0b499
+Private snapshot SHA-256 (uncompressed): 215b966cbaeee2c6069b962aaf2bc9c6b9394576726a1b22dfb3a52ce74ffa1b
