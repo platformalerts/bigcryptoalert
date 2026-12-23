@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 095314035_FOLLOW_emostaque_RezAIT00_7ba44c2bda3f.txt
+Original SHA-256: 6438ec2038b646c536bddab4805ce0f1ca0721128bd7149d9e465d10e70861a7
+Change: FOLLOW @emostaque (ID 407800233) -> @RezAIT00 (ID 2815562893)
+Original observation (UTC): 2026-12-23T09:53:14.035Z
+Verified at (UTC): 2026-12-23T10:23:16.184Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T09:53:25.317Z
+Profile response SHA-256: b406347caee8456350ec6f7e7ecfd911dfcced79d2372912c8304f9c695688c1
+Latest visible post (UTC): 2026-12-23T05:05:31Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 563
+GET https://api.twitter.com/2/users/407800233/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T10:23:15.868Z to 2026-12-23T10:23:16.184Z, HTTP 200, SHA-256 3c278d81f1a0c18366e1597db124ee9a0e38d35939a7105fd4076464aaf02ff5
+Private snapshot SHA-256 (uncompressed): 241e2aef57b33ef57373434fa1c816a8058ccec539ccb68d43a5f4132bcb0ac7
