@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 024327745_FOLLOW_chrisbarrett_Velourbit_8b5446f9c335
+Change: FOLLOW (inferred from account IDs)
+Source: @chrisbarrett (ID 15510786) https://x.com/chrisbarrett
+Target: @Velourbit (ID 2114118037787860993) https://x.com/Velourbit
+X account fields (JSON extract): {"id":"2114118037787860993","name":"Velourbit","username":"Velourbit"}
+Observed at (UTC): 2026-12-23T02:43:27.745Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 546
+GET https://api.twitter.com/2/users/15510786/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-21T21:03:08.305Z to 2026-12-21T21:03:08.658Z, HTTP 200, SHA-256 370e307bc5f112b930bf98e953e557673f7b1591f21cb3d8497969290ed85520
+Private snapshot SHA-256 (uncompressed): f80e3d3527775a0d4f56ce87aa57097f250ab21aa97cfb9c5c74c2a4145697cb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 548
+GET https://api.twitter.com/2/users/15510786/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T02:43:27.461Z to 2026-12-23T02:43:27.745Z, HTTP 200, SHA-256 95ea6ebbb210e96f8c20ce22523e23e5ce60fdff17bac2c4dad6817e20c77aa8
+Private snapshot SHA-256 (uncompressed): e57cb30a93b22da06c7d51deefb087535d162dc8555179feb3fa3e32fcf1c9f9
