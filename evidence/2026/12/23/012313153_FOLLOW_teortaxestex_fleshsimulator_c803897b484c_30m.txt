@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 012313153_FOLLOW_teortaxestex_fleshsimulator_c803897b484c.txt
+Original SHA-256: c04a1f8cf7de8ba65c0b9aa2aae6932a457dd685f830a37925a38a60f6a94eec
+Change: FOLLOW @teortaxestex (ID 192201556) -> @fleshsimulator (ID 1437324518515789825)
+Original observation (UTC): 2026-12-23T01:23:13.153Z
+Verified at (UTC): 2026-12-23T01:53:22.643Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T01:23:14.116Z
+Profile response SHA-256: 54a46e52b347ea28a7d5383badadb2334ba9b24623891e2307457eb8a91a7eb2
+Latest visible post (UTC): 2026-12-23T01:14:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3550
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T01:53:21.284Z to 2026-12-23T01:53:21.655Z, HTTP 200, SHA-256 ea50b9c2bec89f0f6ca14b78f374cedc98a0aa5520e7d6171e85cc4918bba738
+Page 2: 2026-12-23T01:53:21.657Z to 2026-12-23T01:53:21.977Z, HTTP 200, SHA-256 6387b0aeb9e3e99d488eb07c7df4f8cea9d923db30070e108a9a9f833356af5c
+Page 3: 2026-12-23T01:53:21.982Z to 2026-12-23T01:53:22.326Z, HTTP 200, SHA-256 fff0d48568de8a6ba735221b243d9fa52546c304f97eac53429212d8080d2119
+Page 4: 2026-12-23T01:53:22.333Z to 2026-12-23T01:53:22.643Z, HTTP 200, SHA-256 aa6344f3b41fecaf8c5c64baa5eb3ae243ba4d575086b2d40805c0e3dd903cb8
+Private snapshot SHA-256 (uncompressed): d4f908bf3a0494ae1de87a06038226d4cdc2f54748abcb00d72ea1290f2de41a
