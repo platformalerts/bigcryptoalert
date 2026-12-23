@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 233012638_FOLLOW_davidmarcus_vkw_2811b2bb7d99
+Change: FOLLOW (inferred from account IDs)
+Source: @davidmarcus (ID 1237411) https://x.com/davidmarcus
+Target: @vkw (ID 14917129) https://x.com/vkw
+X account fields (JSON extract): {"id":"14917129","name":"Victor Wong","username":"vkw"}
+Observed at (UTC): 2026-12-23T23:30:12.638Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1482
+GET https://api.twitter.com/2/users/1237411/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T20:38:04.318Z to 2026-12-23T20:38:04.742Z, HTTP 200, SHA-256 bb06d2efdf24b3d4557597dc29b8dad5a21a104860330755cb7dea8528948c34
+Page 2: 2026-12-23T20:38:04.745Z to 2026-12-23T20:38:05.030Z, HTTP 200, SHA-256 3ead881d6f7771dfb33a29cfa19c9bcb14cd849bd503664bcb9d0fe631cb15ca
+Private snapshot SHA-256 (uncompressed): c4f076335275c163f05d250c38b97895480794017a4d423ab0baef82f0b2c179
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1483
+GET https://api.twitter.com/2/users/1237411/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T23:30:11.909Z to 2026-12-23T23:30:12.322Z, HTTP 200, SHA-256 a476dac9a58a3db778811e4fbf9accba54aae4e188b334e78c323b1d1fe368e2
+Page 2: 2026-12-23T23:30:12.326Z to 2026-12-23T23:30:12.638Z, HTTP 200, SHA-256 8ba2b7df0e859e55289a2c995bde229a1c0d622d4c0435c8518669460a29690c
+Private snapshot SHA-256 (uncompressed): a202fb0665924b05d78dc3795c46d98948555f1526b62f49c7312a80e28a07a7
