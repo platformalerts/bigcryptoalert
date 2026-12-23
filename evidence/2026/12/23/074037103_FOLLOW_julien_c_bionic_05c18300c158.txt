@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 074037103_FOLLOW_julien_c_bionic_05c18300c158
+Change: FOLLOW (inferred from account IDs)
+Source: @julien_c (ID 16141659) https://x.com/julien_c
+Target: @bionic (ID 1987406916478509061) https://x.com/bionic
+X account fields (JSON extract): {"id":"1987406916478509061","name":"Bionic","username":"bionic"}
+Observed at (UTC): 2026-12-23T07:40:37.103Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1264
+GET https://api.twitter.com/2/users/16141659/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T00:46:27.394Z to 2026-12-22T00:46:27.803Z, HTTP 200, SHA-256 e7e95435e56d35440396dc58bb9ce62506ee8da599e713292bf22ea3fd28495f
+Page 2: 2026-12-22T00:46:27.808Z to 2026-12-22T00:46:28.080Z, HTTP 200, SHA-256 7abc518c4ca1c8e06e6ae9fc53138207ebf85c82cc93bb9b65bba85c72905cd9
+Private snapshot SHA-256 (uncompressed): 4d2892b9f27124bc4236da65790856f4287d1a23699bc01139f5bcea6ae83399
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1265
+GET https://api.twitter.com/2/users/16141659/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T07:40:36.435Z to 2026-12-23T07:40:36.796Z, HTTP 200, SHA-256 64593bdccefab036c2b1a18e688dbff0044603b52fde9186e3e3bf09c93c55fb
+Page 2: 2026-12-23T07:40:36.801Z to 2026-12-23T07:40:37.103Z, HTTP 200, SHA-256 62ac7bf9ab087caf353ff7a9e87162eac33f99e8f723f38f2611151f9e566272
+Private snapshot SHA-256 (uncompressed): 23fa44bb3c784f2c2c63f46936cbfdf30a5ded98a3b2155d06708eac16e03bdc
