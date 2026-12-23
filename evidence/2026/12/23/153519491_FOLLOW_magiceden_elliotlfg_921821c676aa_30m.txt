@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 153519491_FOLLOW_magiceden_elliotlfg_921821c676aa.txt
+Original SHA-256: 9cbf5905bf75aad84e78cf1be332ec4a985448b28fcdc24768d71a6539d3cc43
+Change: FOLLOW @magiceden (ID 1433121559057559555) -> @elliotlfg (ID 1482177303899684865)
+Original observation (UTC): 2026-12-23T15:35:19.491Z
+Verified at (UTC): 2026-12-23T16:05:28.389Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T15:35:27.842Z
+Profile response SHA-256: 3153671e147d40985dbe1f326ea5bce7925e03989c818a954e352f66c4673de7
+Latest visible post (UTC): 2026-12-19T22:38:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3343
+GET https://api.twitter.com/2/users/1433121559057559555/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T16:05:26.859Z to 2026-12-23T16:05:27.294Z, HTTP 200, SHA-256 6428fe359e4c7b4ec0057eff4104acaab14a375a3f9d87434831e553603fbace
+Page 2: 2026-12-23T16:05:27.298Z to 2026-12-23T16:05:27.718Z, HTTP 200, SHA-256 f7ee283a99f5a91d28d62f2beece4c5268f1c8375d0aa40a3e51b6a68c060c7c
+Page 3: 2026-12-23T16:05:27.723Z to 2026-12-23T16:05:28.057Z, HTTP 200, SHA-256 429885ba6c5d7396a7841a10091ddb80db329d6f41bd51298a5d614b033b2897
+Page 4: 2026-12-23T16:05:28.067Z to 2026-12-23T16:05:28.389Z, HTTP 200, SHA-256 64dc2245a19727db073e68136e03f791f990a0835a89e7393067b8ab61dccfa9
+Private snapshot SHA-256 (uncompressed): e5b68883ff415362975e3e954ec7bceb3dfec920e668821483197ba1e69fbdf5
