@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040929684_FOLLOW_cdixon_AlanLevinovitz_d72e8b5e1b3d.txt
+Original SHA-256: f4be6f2b84514fd7b4d02192bca2c6b8ae3fc51b1d6c953596d4832b94cca2d9
+Change: FOLLOW @cdixon (ID 2529971) -> @AlanLevinovitz (ID 1247549077)
+Original observation (UTC): 2026-12-23T04:09:29.684Z
+Verified at (UTC): 2026-12-23T04:39:35.637Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T04:09:36.425Z
+Profile response SHA-256: e28bf5cc1c6ac9e2835dda0d33e5fd7c910b008eb3afde00e0a94c27a93ac391
+Latest visible post (UTC): 2026-12-23T02:37:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4813
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-23T04:39:33.853Z to 2026-12-23T04:39:34.190Z, HTTP 200, SHA-256 3f0ca05d7d20ccc5a43e12ff22e326aebfca6a62d4cf29e23d86b6b78c054a20
+Page 2: 2026-12-23T04:39:34.193Z to 2026-12-23T04:39:34.545Z, HTTP 200, SHA-256 0bcb3ddc06c83d82417cb752ad0f516d4e287782c98c9c8160adedb080cf945c
+Page 3: 2026-12-23T04:39:34.549Z to 2026-12-23T04:39:34.951Z, HTTP 200, SHA-256 ee868950fa08d5cb3fd9afcc3bfd64fa5da7f624f551835ca7de2704fe9cf69b
+Page 4: 2026-12-23T04:39:34.956Z to 2026-12-23T04:39:35.306Z, HTTP 200, SHA-256 aa8503241f173e9c9acba9ac4134a4423608345625c681cc6c953b7fcb25d3e4
+Page 5: 2026-12-23T04:39:35.309Z to 2026-12-23T04:39:35.637Z, HTTP 200, SHA-256 1abfa36591d901a06b7c6d489de2842435808ec208887b18010a81b5809616b2
+Private snapshot SHA-256 (uncompressed): db0eeadd4185f0ac25bc9784ab1098115565dc2f2e9ff5b5de027f9f9319f89c
