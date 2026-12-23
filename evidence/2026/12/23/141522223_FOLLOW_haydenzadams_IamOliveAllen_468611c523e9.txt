@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 141522223_FOLLOW_haydenzadams_IamOliveAllen_468611c523e9
+Change: FOLLOW (inferred from account IDs)
+Source: @haydenzadams (ID 702654540387127296) https://x.com/haydenzadams
+Target: @IamOliveAllen (ID 1649729148) https://x.com/IamOliveAllen
+X account fields (JSON extract): {"id":"1649729148","name":"Olive Allen","username":"IamOliveAllen"}
+Observed at (UTC): 2026-12-23T14:15:22.223Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 687
+GET https://api.twitter.com/2/users/702654540387127296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T04:47:41.873Z to 2026-12-23T04:47:42.167Z, HTTP 200, SHA-256 0f05d9e407fd6c75bb43a4b46c1c18f109db3ff94cf810e9b1f96f79b065b8b9
+Private snapshot SHA-256 (uncompressed): febe05ee6e7e081d9bcf7f6085e7226c696ca9a83e2da42fd50bf8036b52d174
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 688
+GET https://api.twitter.com/2/users/702654540387127296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T14:15:21.790Z to 2026-12-23T14:15:22.223Z, HTTP 200, SHA-256 8f76523f87a5cb7052eb7917ac690af0b08363e127c6e66a24b3eac5f2b67e8a
+Private snapshot SHA-256 (uncompressed): 046c80cf02eb2a15144bc5214c22edabda89fab0d6ba7a81eb5e70565ebd8688
