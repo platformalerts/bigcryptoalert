@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 223916803_FOLLOW_chrisbarrett_IamOliveAllen_b17d39b2e2a0
+Change: FOLLOW (inferred from account IDs)
+Source: @chrisbarrett (ID 15510786) https://x.com/chrisbarrett
+Target: @IamOliveAllen (ID 1649729148) https://x.com/IamOliveAllen
+X account fields (JSON extract): {"id":"1649729148","name":"Olive Allen","username":"IamOliveAllen"}
+Observed at (UTC): 2026-12-23T22:39:16.803Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 548
+GET https://api.twitter.com/2/users/15510786/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T02:43:27.461Z to 2026-12-23T02:43:27.745Z, HTTP 200, SHA-256 95ea6ebbb210e96f8c20ce22523e23e5ce60fdff17bac2c4dad6817e20c77aa8
+Private snapshot SHA-256 (uncompressed): e57cb30a93b22da06c7d51deefb087535d162dc8555179feb3fa3e32fcf1c9f9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 549
+GET https://api.twitter.com/2/users/15510786/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T22:39:16.229Z to 2026-12-23T22:39:16.803Z, HTTP 200, SHA-256 c18d967ecac0e13ba94d1328631a7131e5ad34b844df328d41c3f0583859388e
+Private snapshot SHA-256 (uncompressed): ba9a6ec6cc746878355f9d7d17eb2ce943a9cd226650a17c4ca80f5c0a0f28bd
