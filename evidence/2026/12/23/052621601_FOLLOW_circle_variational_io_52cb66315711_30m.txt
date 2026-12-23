@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052621601_FOLLOW_circle_variational_io_52cb66315711.txt
+Original SHA-256: 6b60700d9fc07583ca7702dfb73f959526751663c769691e4bdabd7a067bdd66
+Change: FOLLOW @circle (ID 2151686839) -> @variational_io (ID 1745811159058448384)
+Original observation (UTC): 2026-12-23T05:26:21.601Z
+Verified at (UTC): 2026-12-23T05:56:22.107Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T05:26:26.060Z
+Profile response SHA-256: 3081565aeeb22a2e1c602bcd14a0f7d92698c1e2afc291e50e8c73aa3dd7c253
+Latest visible post (UTC): 2026-12-22T15:42:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 470
+GET https://api.twitter.com/2/users/2151686839/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T05:56:21.848Z to 2026-12-23T05:56:22.107Z, HTTP 200, SHA-256 af89105e4d049467765dec07f9fd0244cf59b2ba9ab561ef873ab4b3a27faef2
+Private snapshot SHA-256 (uncompressed): 3bb1f5aa2ed3bcd2e67ac5acfdd7d30dabcbe466c739ae4a9710f9d75b87b68b
