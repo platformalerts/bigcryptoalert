@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 110124858_FOLLOW_cameron_IamOliveAllen_7836a2bc5688
+Change: FOLLOW (inferred from account IDs)
+Source: @cameron (ID 250980843) https://x.com/cameron
+Target: @IamOliveAllen (ID 1649729148) https://x.com/IamOliveAllen
+X account fields (JSON extract): {"id":"1649729148","name":"Olive Allen","username":"IamOliveAllen"}
+Observed at (UTC): 2026-12-23T11:01:24.858Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2887
+GET https://api.twitter.com/2/users/250980843/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T08:14:06.387Z to 2026-12-23T08:14:06.856Z, HTTP 200, SHA-256 05cebc8bdb9b43ac46512b37708e4df31992bb6302fea7e9bb0faa31e55b4a0c
+Page 2: 2026-12-23T08:14:06.862Z to 2026-12-23T08:14:07.327Z, HTTP 200, SHA-256 8ef2041095e16704846619174d6145c5e6866d2c50044e832b2654fb531b43ab
+Page 3: 2026-12-23T08:14:07.331Z to 2026-12-23T08:14:07.803Z, HTTP 200, SHA-256 c77d3604c31feca7838cc01b754af86cc7f6aca79ead2f01eeeff7d84cde689c
+Private snapshot SHA-256 (uncompressed): ebf92f768554183616ad22476e8d3fcbadc9cadbb403993c4116216e3a3d21a5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2888
+GET https://api.twitter.com/2/users/250980843/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T11:01:23.583Z to 2026-12-23T11:01:23.926Z, HTTP 200, SHA-256 05cebc8bdb9b43ac46512b37708e4df31992bb6302fea7e9bb0faa31e55b4a0c
+Page 2: 2026-12-23T11:01:23.931Z to 2026-12-23T11:01:24.379Z, HTTP 200, SHA-256 8c531ae84de01af4b553d45da682779e63b68db56ede89d85ea6ea021375bfb0
+Page 3: 2026-12-23T11:01:24.386Z to 2026-12-23T11:01:24.858Z, HTTP 200, SHA-256 58cb0294fb35b93c3447ef5e7f98049d9d1ae9863735e070c80bcbdeb67c68d5
+Private snapshot SHA-256 (uncompressed): 159df23af0e4aaa4a349c129477c73c2eb8068c730c41916b2a41c6ea312ef1e
