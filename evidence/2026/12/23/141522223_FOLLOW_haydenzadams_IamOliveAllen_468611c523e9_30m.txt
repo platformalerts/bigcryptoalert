@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 141522223_FOLLOW_haydenzadams_IamOliveAllen_468611c523e9.txt
+Original SHA-256: b06b679bf4a94b2fa5b382355feb6db3fca33a7d24e269b1308339616937b78b
+Change: FOLLOW @haydenzadams (ID 702654540387127296) -> @IamOliveAllen (ID 1649729148)
+Original observation (UTC): 2026-12-23T14:15:22.223Z
+Verified at (UTC): 2026-12-23T14:45:32.268Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T14:15:33.166Z
+Profile response SHA-256: 6e416be1997accf84056ea8c6c36e375f099ee5dae1101dd5ba5f2a19131619a
+Latest visible post (UTC): 2026-12-05T01:49:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 688
+GET https://api.twitter.com/2/users/702654540387127296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T14:45:31.849Z to 2026-12-23T14:45:32.268Z, HTTP 200, SHA-256 8f76523f87a5cb7052eb7917ac690af0b08363e127c6e66a24b3eac5f2b67e8a
+Private snapshot SHA-256 (uncompressed): 0a7c4d9cd0280b6f481274d4d00ea67d36a25a49f5fc1ac3a8ebf6eb847d7ce8
