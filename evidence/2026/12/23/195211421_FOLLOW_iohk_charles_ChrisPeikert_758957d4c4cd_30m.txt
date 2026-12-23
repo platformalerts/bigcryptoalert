@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195211421_FOLLOW_iohk_charles_ChrisPeikert_758957d4c4cd.txt
+Original SHA-256: 20aa9e41a94ee5670e645be8ccda0d0ebae17378d0d706cd410129bc47aa1c05
+Change: FOLLOW @iohk_charles (ID 1376161898) -> @ChrisPeikert (ID 723515397207674880)
+Original observation (UTC): 2026-12-23T19:52:11.421Z
+Verified at (UTC): 2026-12-23T20:22:17.700Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T19:52:12.057Z
+Profile response SHA-256: 1f9b29d694e9f86b8fd7955ca38cd8d561ce372007d2e7a808b582b96d5249fb
+Latest visible post (UTC): 2026-12-23T06:04:56Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1665
+GET https://api.twitter.com/2/users/1376161898/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T20:22:16.974Z to 2026-12-23T20:22:17.403Z, HTTP 200, SHA-256 2bb228c118aaadb99f52cdb3974463b6c6d370f939620d9fca4ebec27985ce54
+Page 2: 2026-12-23T20:22:17.405Z to 2026-12-23T20:22:17.700Z, HTTP 200, SHA-256 87fa0621b35c8c3c0cd92e52876924a57ace935e0cc16d7b03fd031efc596cab
+Private snapshot SHA-256 (uncompressed): 773ad220ed8d4d1e3c0bcd3b4e3cb9a917e006d60a9b0467fe0a4b8b11e0bd67
