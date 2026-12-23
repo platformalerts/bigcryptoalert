@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 150312899_FOLLOW_teortaxestex_nagamyzuna_e4ba40f32a3c.txt
+Original SHA-256: d52ec9e1ebddad8275a8b6de33ecfe7e8a98f8d45e9c82ed0ef5cc1de3db1ec9
+Change: FOLLOW @teortaxestex (ID 192201556) -> @nagamyzuna (ID 1390755458512785417)
+Original observation (UTC): 2026-12-23T15:03:12.899Z
+Verified at (UTC): 2026-12-23T15:33:29.455Z
+Elapsed seconds: 1817
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T15:03:22.090Z
+Profile response SHA-256: ba9aea8ecf9eb342b16361918a11ab95245658da14f77241e821c01167d455f4
+Latest visible post (UTC): 2026-12-23T13:44:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3552
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T15:33:27.879Z to 2026-12-23T15:33:28.395Z, HTTP 200, SHA-256 04c6869bd9d7412b95f17e3b2555120a841105a94af6348108346dabe1c9c8c6
+Page 2: 2026-12-23T15:33:28.397Z to 2026-12-23T15:33:28.743Z, HTTP 200, SHA-256 8d2248b24c5b08d38964c0474b6f2039bf571a6bf5eaa1e1fcd63172a04dffbe
+Page 3: 2026-12-23T15:33:28.763Z to 2026-12-23T15:33:29.116Z, HTTP 200, SHA-256 a01946362ef2639e667d72a59f96b7745756895a59dccddadc96ccc5c0e4734c
+Page 4: 2026-12-23T15:33:29.131Z to 2026-12-23T15:33:29.455Z, HTTP 200, SHA-256 3f758f1de7db90976f32b72121e58d80d6cdec61a699107f88fd5a252755bf85
+Private snapshot SHA-256 (uncompressed): f404123f0e42eb4155d620f5a50ec339f88e15fabe15279bd5930a42daa9d8ee
