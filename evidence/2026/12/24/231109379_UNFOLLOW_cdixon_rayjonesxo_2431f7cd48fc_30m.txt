@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231109379_UNFOLLOW_cdixon_rayjonesxo_2431f7cd48fc.txt
+Original SHA-256: 4d7db0b10c4451a12a2286f70176edb9c4f7ae3254e2eb678aa327e83622e990
+Change: UNFOLLOW @cdixon (ID 2529971) -> @rayjonesxo (ID 19084020)
+Original observation (UTC): 2026-12-24T23:11:09.379Z
+Verified at (UTC): 2026-12-24T23:41:17.935Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T23:11:15.045Z
+Profile response SHA-256: b95ee08891d4c485da861511511c291ba71843759d3d54a5510420d6f19754a2
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4819
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T23:41:16.060Z to 2026-12-24T23:41:16.422Z, HTTP 200, SHA-256 03dea3717c654cbf8f59c818fddc34192a9b60dd75de62266f242324e0e1a6da
+Page 2: 2026-12-24T23:41:16.425Z to 2026-12-24T23:41:16.772Z, HTTP 200, SHA-256 41648bb52c1ee003ad246e6b1d9a57c1e08549c2dacca6cdbe56bb98ee3aef57
+Page 3: 2026-12-24T23:41:16.782Z to 2026-12-24T23:41:17.185Z, HTTP 200, SHA-256 d487187b5fdfcba23e1774eb15930a06a66b287d560f44ed53e7e62c8fcf2e00
+Page 4: 2026-12-24T23:41:17.190Z to 2026-12-24T23:41:17.562Z, HTTP 200, SHA-256 aeda59bc4f9e00ef3012f375a32f5e6434776f3c5068f103064110afe6160341
+Page 5: 2026-12-24T23:41:17.566Z to 2026-12-24T23:41:17.935Z, HTTP 200, SHA-256 52cb59a7152b10151ddc617c05bbe8d790df730fcf46a65c5a341633e5817d41
+Private snapshot SHA-256 (uncompressed): 13bad38cba47220e235d7066bea347a3eaa63f20aa6caf063cf59849c67d5012
