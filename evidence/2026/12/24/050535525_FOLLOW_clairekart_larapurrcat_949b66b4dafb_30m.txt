@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 050535525_FOLLOW_clairekart_larapurrcat_949b66b4dafb.txt
+Original SHA-256: a928995b87cf818199fff7e7421a814b515d362f21f68b4eb70a547a67a518cc
+Change: FOLLOW @clairekart (ID 21838196) -> @larapurrcat (ID 1902169700383256577)
+Original observation (UTC): 2026-12-24T05:05:35.525Z
+Verified at (UTC): 2026-12-24T05:35:39.922Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T05:05:42.991Z
+Profile response SHA-256: 5ad5e78ffd6db00e4ae041723925b9504aa9f604ea9b3c615de7fe81334655fb
+Latest visible post (UTC): 2026-12-23T23:34:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4990
+GET https://api.twitter.com/2/users/21838196/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T05:35:37.843Z to 2026-12-24T05:35:38.235Z, HTTP 200, SHA-256 ca8f1a5af88c213f6d78eab1aa4edbd95daf7bf9594522d9e01f8cddd41e142f
+Page 2: 2026-12-24T05:35:38.239Z to 2026-12-24T05:35:38.666Z, HTTP 200, SHA-256 d014692ef3a3e562aa58c5ea3584204e143cd7e1a26e530946ebb447b06a8630
+Page 3: 2026-12-24T05:35:38.674Z to 2026-12-24T05:35:39.137Z, HTTP 200, SHA-256 c5657b6f72f7af039442ce59a876f92c4cbfc86b67e25885620f9e46de7de0d2
+Page 4: 2026-12-24T05:35:39.143Z to 2026-12-24T05:35:39.546Z, HTTP 200, SHA-256 e8927b9651782093617a12d6854b864d7ef4d0782790ef04eb72a69c19889438
+Page 5: 2026-12-24T05:35:39.556Z to 2026-12-24T05:35:39.922Z, HTTP 200, SHA-256 693de0c7c25e3fbbe46f0a430287839c5cc72b5bd4066a96355705109bf594bf
+Private snapshot SHA-256 (uncompressed): 478c0f465be199de3592ad70cae8002a8c77ab3150f06e961b30281b38cdb24d
