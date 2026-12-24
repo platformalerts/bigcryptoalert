@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 082013918_UNFOLLOW_bremadigan_GMCNews24_f0131d9ea564.txt
+Original SHA-256: 82889d684f7623fb53b67c7e822a2f1c0e40adc77cb4f9d5d2d778ee2def75ce
+Change: UNFOLLOW @bremadigan (ID 300662719) -> @GMCNews24 (ID 2119399901905784832)
+Original observation (UTC): 2026-12-24T08:20:13.918Z
+Verified at (UTC): 2026-12-24T08:50:23.453Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-24T08:20:18.115Z
+Profile response SHA-256: afe8f9a1b3cfbb0a288c41a74d58ecbdaa4edc6bc2abedc621eb4c2d155fd0c6
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4667
+GET https://api.twitter.com/2/users/300662719/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T08:50:21.565Z to 2026-12-24T08:50:21.979Z, HTTP 200, SHA-256 9cd5c95decc0a3c9fd7d59554dd0f069e62abf210e96b00cd15057b774380527
+Page 2: 2026-12-24T08:50:21.982Z to 2026-12-24T08:50:22.429Z, HTTP 200, SHA-256 f057a682be4b2d7ac9dbea45460ff5ac4f04fa5d89b8b659c2d316397cbe4fa7
+Page 3: 2026-12-24T08:50:22.433Z to 2026-12-24T08:50:22.764Z, HTTP 200, SHA-256 40f64ec90a404e9d24e087728d180c45f69df7eaac03ad767c5282665287b9d5
+Page 4: 2026-12-24T08:50:22.770Z to 2026-12-24T08:50:23.161Z, HTTP 200, SHA-256 13ef38e786649f497478138dca29669ca0a04d0922ecb3d0bd5efe92eb62e10a
+Page 5: 2026-12-24T08:50:23.164Z to 2026-12-24T08:50:23.453Z, HTTP 200, SHA-256 a0f0ef1910200dde561228fbf93f020e922f1cdffb8f971190586bce97297faa
+Private snapshot SHA-256 (uncompressed): 30504cd280937f3c9ba2235ae1def6ece2b56691eca31c707c91b428938da299
