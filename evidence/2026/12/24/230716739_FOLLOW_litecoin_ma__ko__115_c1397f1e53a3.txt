@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 230716739_FOLLOW_litecoin_ma__ko__115_c1397f1e53a3
+Change: FOLLOW (inferred from account IDs)
+Source: @litecoin (ID 385562752) https://x.com/litecoin
+Target: @ma__ko__115 (ID 1015948890510589953) https://x.com/ma__ko__115
+X account fields (JSON extract): {"id":"1015948890510589953","name":"ガン突き♡まこっちゃん","username":"ma__ko__115"}
+Observed at (UTC): 2026-12-24T23:07:16.739Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1077
+GET https://api.twitter.com/2/users/385562752/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T10:46:21.485Z to 2026-12-24T10:46:21.895Z, HTTP 200, SHA-256 a81db7c26eb4c8e467e3508b38328bcb8cb34c015480af9ef572e0f7983c5b1c
+Page 2: 2026-12-24T10:46:21.898Z to 2026-12-24T10:46:22.118Z, HTTP 200, SHA-256 941148efe72a28cc363e513d8b25590bc1654af9947f647639830f2dee17d679
+Private snapshot SHA-256 (uncompressed): d62d2fdd5de3058955cbe40b465c28bfc9895246f0bb9e800a395a0c828dffa1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1078
+GET https://api.twitter.com/2/users/385562752/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T23:07:16.115Z to 2026-12-24T23:07:16.503Z, HTTP 200, SHA-256 80979933f2cab8bdc542b7428199a49f6d7d32d7585d3f1f59a0432abb5600dd
+Page 2: 2026-12-24T23:07:16.509Z to 2026-12-24T23:07:16.739Z, HTTP 200, SHA-256 b4b0d144ec3399bb5fbc3b4c422d145b32cdde9776ac3d79adba67aa8cd48e48
+Private snapshot SHA-256 (uncompressed): d89ec4ced87accf7e7792c7602d21ec6761554c826e41f18b58bbc6a77717bff
