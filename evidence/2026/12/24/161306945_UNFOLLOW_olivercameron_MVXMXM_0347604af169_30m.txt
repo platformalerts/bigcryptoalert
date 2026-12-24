@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 161306945_UNFOLLOW_olivercameron_MVXMXM_0347604af169.txt
+Original SHA-256: c4f168a29151b9c9e93a8f24b0f794eb4165bd489ce899e5c75939dddad6e6ca
+Change: UNFOLLOW @olivercameron (ID 13634322) -> @MVXMXM (ID 110500534)
+Original observation (UTC): 2026-12-24T16:13:06.945Z
+Verified at (UTC): 2026-12-24T16:43:08.297Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T16:13:13.103Z
+Profile response SHA-256: 9cf3e2efdba573fe431e205eab6f5e99a89af16e74c9e604bc32d11633e86cbf
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 500
+GET https://api.twitter.com/2/users/13634322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T16:43:07.952Z to 2026-12-24T16:43:08.297Z, HTTP 200, SHA-256 f971f8d22f11378d87faecc2bd7614217066eedb12e812fca1bb06a35693e402
+Private snapshot SHA-256 (uncompressed): a5c96754fb42ab78ab3b0cc1b6bdde05c589852409e084ac9904ef35845ef376
