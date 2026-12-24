@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222517260_UNFOLLOW_wsford_KyennMark_4b7f5a04bbc5.txt
+Original SHA-256: 5c6e02283773caf64f3785703d1da35eabb965ef499291074c44f968f61ab077
+Change: UNFOLLOW @wsford (ID 143489027) -> @KyennMark (ID 1725215205972439040)
+Original observation (UTC): 2026-12-24T22:25:17.260Z
+Verified at (UTC): 2026-12-24T22:55:21.543Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T22:25:18.035Z
+Profile response SHA-256: 7cf91dc103408dd59e700bcf136b6748259aa520617919dce6808f13dd7c07e3
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1725
+GET https://api.twitter.com/2/users/143489027/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T22:55:20.845Z to 2026-12-24T22:55:21.205Z, HTTP 200, SHA-256 e7de39d099d124e85dfbd2f6817d98e97e2d43396cf91a5cb97e6ac8411a86ac
+Page 2: 2026-12-24T22:55:21.207Z to 2026-12-24T22:55:21.543Z, HTTP 200, SHA-256 98885f5bf380574d89d1fae989c317e04dc5209f38e21a7470d148c9a9e2ae97
+Private snapshot SHA-256 (uncompressed): 4c0cc9a73733a3f4404f921d125eeae5a5726e9787ec6ca8f787494eab674b81
