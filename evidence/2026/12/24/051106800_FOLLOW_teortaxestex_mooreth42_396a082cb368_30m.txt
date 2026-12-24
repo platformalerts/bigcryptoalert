@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 051106800_FOLLOW_teortaxestex_mooreth42_396a082cb368.txt
+Original SHA-256: ccce3c291ec7566fec28b8af561e68202ceb6072aeebd2e717ae97fc93739be5
+Change: FOLLOW @teortaxestex (ID 192201556) -> @mooreth42 (ID 837668665789202434)
+Original observation (UTC): 2026-12-24T05:11:06.800Z
+Verified at (UTC): 2026-12-24T05:41:18.247Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T05:11:13.393Z
+Profile response SHA-256: 8bbf6e0c5c24c595704f576dd76a3085f74b99eeef9f2460153d8d88b917f57c
+Latest visible post (UTC): 2026-12-23T21:50:54Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3554
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-24T05:41:16.846Z to 2026-12-24T05:41:17.177Z, HTTP 200, SHA-256 37b750287f52f749828ff518ca58c7e4cbfe8ad597e26471849ab31737416977
+Page 2: 2026-12-24T05:41:17.181Z to 2026-12-24T05:41:17.549Z, HTTP 200, SHA-256 ced7d78cfb1ba70c612e10bd2d7c243134bd517e31b3d89ecf316602aa38048e
+Page 3: 2026-12-24T05:41:17.565Z to 2026-12-24T05:41:17.927Z, HTTP 200, SHA-256 a04d50a29cf67d4be36d1ecfbfae464317b2ffcd95c9c23670a309d19f2cdfa9
+Page 4: 2026-12-24T05:41:17.931Z to 2026-12-24T05:41:18.247Z, HTTP 200, SHA-256 7370c807a0e7a710d085a98b53934226af711bb65b721db71059f2db20e438b2
+Private snapshot SHA-256 (uncompressed): aec54da43d9e6950fd133509001edeefee7d6c408bc6afecac4520742a5ba44d
