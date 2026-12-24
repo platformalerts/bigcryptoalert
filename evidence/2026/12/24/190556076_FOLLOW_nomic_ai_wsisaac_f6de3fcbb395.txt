@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 190556076_FOLLOW_nomic_ai_wsisaac_f6de3fcbb395
+Change: FOLLOW (inferred from account IDs)
+Source: @nomic_ai (ID 1518517971190259715) https://x.com/nomic_ai
+Target: @wsisaac (ID 14351515) https://x.com/wsisaac
+X account fields (JSON extract): {"id":"14351515","name":"William Isaac","username":"wsisaac"}
+Observed at (UTC): 2026-12-24T19:05:56.076Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 273
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T15:17:11.864Z to 2026-12-24T15:17:12.150Z, HTTP 200, SHA-256 033ff3665aae4413544113b08fab3656efe7c4a49e246b1ca94c36b8c11cce67
+Private snapshot SHA-256 (uncompressed): 79be8b78da8569ff230b19b33f2fe97d7907347ce2034d69003cf4f403368b81
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 274
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T19:05:55.721Z to 2026-12-24T19:05:56.076Z, HTTP 200, SHA-256 0471c7fd574678004aeaa7acfe089f3168e8b57cb48f834125cb30e63e06ebe4
+Private snapshot SHA-256 (uncompressed): 7301ed9b2b60c34b2ba1d3b4db5f65e9d4c018fb4f01a6b50de46fff11e609b2
