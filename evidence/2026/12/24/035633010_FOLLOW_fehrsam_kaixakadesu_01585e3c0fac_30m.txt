@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 035633010_FOLLOW_fehrsam_kaixakadesu_01585e3c0fac.txt
+Original SHA-256: 1718f7077b08b9d4419f257c9a403fad26406e42c105a8203022860a7aaf949f
+Change: FOLLOW @fehrsam (ID 315991624) -> @kaixakadesu (ID 1950054737052565504)
+Original observation (UTC): 2026-12-24T03:56:33.010Z
+Verified at (UTC): 2026-12-24T04:26:40.118Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T03:56:40.235Z
+Profile response SHA-256: a80be896da4dc9ac24fe03adff8b9d99b0492c16a2598befc91fbee2277867af
+Latest visible post (UTC): 2026-12-24T03:48:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2882
+GET https://api.twitter.com/2/users/315991624/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T04:26:38.846Z to 2026-12-24T04:26:39.170Z, HTTP 200, SHA-256 339ed831a0c344785412d8e94580ef36f71c240c1b2a2f695b1509ec00ad48e7
+Page 2: 2026-12-24T04:26:39.174Z to 2026-12-24T04:26:39.605Z, HTTP 200, SHA-256 294dfc03f61453e91c26279f1681fc0cf3d8fa888530548b2192bb0b24e4c55b
+Page 3: 2026-12-24T04:26:39.609Z to 2026-12-24T04:26:40.118Z, HTTP 200, SHA-256 2bc06e895fb74393b15791626829c8770b509a4e74299c1b4f65a0e50eef8f05
+Private snapshot SHA-256 (uncompressed): 97503b39736f07d5304f7a54f86e1f1371b86b51419b6e4086ea84db73a12629
