@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230716739_FOLLOW_litecoin_ma__ko__115_c1397f1e53a3.txt
+Original SHA-256: 6f16390adfd5c3a0196ea0759eb20f23b68072c0d79a232ff3c980c7f93bb080
+Change: FOLLOW @litecoin (ID 385562752) -> @ma__ko__115 (ID 1015948890510589953)
+Original observation (UTC): 2026-12-24T23:07:16.739Z
+Verified at (UTC): 2026-12-24T23:37:26.977Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T23:07:27.095Z
+Profile response SHA-256: bcd162153dee7911e3a9027404602941b965cc7d5ff3f9ddbfa89d3e7f25e204
+Latest visible post (UTC): 2026-11-10T03:24:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1078
+GET https://api.twitter.com/2/users/385562752/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T23:37:26.338Z to 2026-12-24T23:37:26.726Z, HTTP 200, SHA-256 80979933f2cab8bdc542b7428199a49f6d7d32d7585d3f1f59a0432abb5600dd
+Page 2: 2026-12-24T23:37:26.729Z to 2026-12-24T23:37:26.977Z, HTTP 200, SHA-256 b4b0d144ec3399bb5fbc3b4c422d145b32cdde9776ac3d79adba67aa8cd48e48
+Private snapshot SHA-256 (uncompressed): dde1a6913bea997d595e75d2cc97f2428ca8219afb300f91a28f13ac182170f9
