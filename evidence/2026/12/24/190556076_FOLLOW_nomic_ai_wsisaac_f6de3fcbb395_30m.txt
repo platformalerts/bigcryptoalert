@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190556076_FOLLOW_nomic_ai_wsisaac_f6de3fcbb395.txt
+Original SHA-256: a8236afac1c72e8ed38b880e6097df435ac2c91b7c19b50e223d9791c2134434
+Change: FOLLOW @nomic_ai (ID 1518517971190259715) -> @wsisaac (ID 14351515)
+Original observation (UTC): 2026-12-24T19:05:56.076Z
+Verified at (UTC): 2026-12-24T19:36:02.393Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T19:06:07.248Z
+Profile response SHA-256: 85fafd362d8072fe961b05bbb2fdf7958445b98f15b2ec5240380a7fef9fd30e
+Latest visible post (UTC): 2026-12-24T12:16:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 274
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T19:36:01.983Z to 2026-12-24T19:36:02.393Z, HTTP 200, SHA-256 0471c7fd574678004aeaa7acfe089f3168e8b57cb48f834125cb30e63e06ebe4
+Private snapshot SHA-256 (uncompressed): 21b078235ae9d1ec2e562e029e6847780f19a9583a9d3979f356436dae0b39e1
