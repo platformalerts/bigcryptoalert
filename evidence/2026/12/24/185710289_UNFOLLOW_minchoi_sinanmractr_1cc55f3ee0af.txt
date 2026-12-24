@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 185710289_UNFOLLOW_minchoi_sinanmractr_1cc55f3ee0af
+Change: UNFOLLOW (inferred from account IDs)
+Source: @minchoi (ID 23113993) https://x.com/minchoi
+Target: @sinanmractr (ID 1340642274754129921) https://x.com/sinanmractr
+X account fields (JSON extract): {"id":"1340642274754129921","name":"Sinan Ceviker","username":"sinanmractr"}
+Observed at (UTC): 2026-12-24T18:57:10.289Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1268
+GET https://api.twitter.com/2/users/23113993/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T07:14:09.693Z to 2026-12-24T07:14:10.223Z, HTTP 200, SHA-256 5df7a793881816cc676bbd8e7930e8ccd75a19c79e77dc139aaaef35729da215
+Page 2: 2026-12-24T07:14:10.228Z to 2026-12-24T07:14:10.461Z, HTTP 200, SHA-256 515e0ab67dfc65de3e91292721048e62b7b4a087cb0a55b630440184332ac17b
+Private snapshot SHA-256 (uncompressed): 0b330ef3e79dfead053ced7627b1818a4f243e35c03904ace3edd73bd366ce95
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1267
+GET https://api.twitter.com/2/users/23113993/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T18:57:09.550Z to 2026-12-24T18:57:09.983Z, HTTP 200, SHA-256 028c17a7f89ca3b00cff7a9c6bbdd1e8db342fcb606ab4a5afa207a27a54a3aa
+Page 2: 2026-12-24T18:57:09.985Z to 2026-12-24T18:57:10.289Z, HTTP 200, SHA-256 dbd93a9e91b0474e9a476c5a6a2383beda2722d115f168dd673098cceca2f02d
+Private snapshot SHA-256 (uncompressed): 6c077beae221cbb09b212452922ea13119583b913d6fe8c0bba33f02c4ac69fd
