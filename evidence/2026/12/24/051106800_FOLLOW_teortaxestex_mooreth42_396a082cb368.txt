@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 051106800_FOLLOW_teortaxestex_mooreth42_396a082cb368
+Change: FOLLOW (inferred from account IDs)
+Source: @teortaxestex (ID 192201556) https://x.com/teortaxestex
+Target: @mooreth42 (ID 837668665789202434) https://x.com/mooreth42
+X account fields (JSON extract): {"id":"837668665789202434","name":"Tom Moore","username":"mooreth42"}
+Observed at (UTC): 2026-12-24T05:11:06.800Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3553
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T21:36:09.236Z to 2026-12-23T21:36:09.633Z, HTTP 200, SHA-256 83eb1b4fe2c5428e76d103407c3cdc06d6c24dceb9763fac4e99f742d51cdb72
+Page 2: 2026-12-23T21:36:09.637Z to 2026-12-23T21:36:10.093Z, HTTP 200, SHA-256 b8416a1c0e0f4c28f34890efa2993474ebe626ce4c253e4cf8912cc7c253b21f
+Page 3: 2026-12-23T21:36:10.099Z to 2026-12-23T21:36:10.488Z, HTTP 200, SHA-256 00c4e9faca271e11122667b3414fec4cf94bfe381a5dc653121df551ff5182fe
+Page 4: 2026-12-23T21:36:10.495Z to 2026-12-23T21:36:10.831Z, HTTP 200, SHA-256 f020da0dd2f5812e2e10d511f466840692d3c6e6d54a66c287e76fa42adcece7
+Private snapshot SHA-256 (uncompressed): 4c0f03da1b4a78a97540862b300e0367ef26d5b04d959d6f46f32b554aa63345
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3554
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-24T05:11:05.324Z to 2026-12-24T05:11:05.714Z, HTTP 200, SHA-256 37b750287f52f749828ff518ca58c7e4cbfe8ad597e26471849ab31737416977
+Page 2: 2026-12-24T05:11:05.718Z to 2026-12-24T05:11:06.089Z, HTTP 200, SHA-256 ced7d78cfb1ba70c612e10bd2d7c243134bd517e31b3d89ecf316602aa38048e
+Page 3: 2026-12-24T05:11:06.096Z to 2026-12-24T05:11:06.457Z, HTTP 200, SHA-256 a04d50a29cf67d4be36d1ecfbfae464317b2ffcd95c9c23670a309d19f2cdfa9
+Page 4: 2026-12-24T05:11:06.463Z to 2026-12-24T05:11:06.800Z, HTTP 200, SHA-256 7370c807a0e7a710d085a98b53934226af711bb65b721db71059f2db20e438b2
+Private snapshot SHA-256 (uncompressed): 4159e3a0ede1e5d0403f79798f6b738594302445fc1c240ae5f8b0b8e98bc14b
