@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 220916560_FOLLOW_aravsrinivas_stromdotcom_f3d3bbb66cda
+Change: FOLLOW (inferred from account IDs)
+Source: @aravsrinivas (ID 759894532649545732) https://x.com/aravsrinivas
+Target: @stromdotcom (ID 15733780) https://x.com/stromdotcom
+X account fields (JSON extract): {"id":"15733780","name":"Rick Strøm","username":"stromdotcom"}
+Observed at (UTC): 2026-12-24T22:09:16.560Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1681
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T17:55:11.657Z to 2026-12-24T17:55:12.253Z, HTTP 200, SHA-256 3e1a04053e3e5fd516dc07df2549d6111cd6dd9848baaabe5d76ea9e006ddab1
+Page 2: 2026-12-24T17:55:12.257Z to 2026-12-24T17:55:12.619Z, HTTP 200, SHA-256 ef91bf39e114d6e5f8872f1e264868cfcaa3e315b2bb1f85216a05f23e1669c7
+Private snapshot SHA-256 (uncompressed): bcedb2c9f271c9b6e2ec93eff491982ac71c66671c83c82830d711cb00f24b82
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1682
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T22:09:15.877Z to 2026-12-24T22:09:16.201Z, HTTP 200, SHA-256 1e8e648fccd0ffaf00757ec2f340260fc0785d51cde4b556d8801df272c28f46
+Page 2: 2026-12-24T22:09:16.205Z to 2026-12-24T22:09:16.560Z, HTTP 200, SHA-256 ff8243496c5b0b2bc32a4a25e08d1255bde24633572a5ed3139a330261102160
+Private snapshot SHA-256 (uncompressed): 42575c3f329514c32c11766b33529e727e0c8f8f7f8732ef922db54583f868ce
