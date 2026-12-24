@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 192527066_FOLLOW_wsford_Bethenny_40f88247f2c7.txt
+Original SHA-256: 8d22c009f606a1f1a84cdb77287b1e455413c87c84c191f964fdebfe47ecdbff
+Change: FOLLOW @wsford (ID 143489027) -> @Bethenny (ID 12701412)
+Original observation (UTC): 2026-12-24T19:25:27.066Z
+Verified at (UTC): 2026-12-24T19:55:33.649Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T19:25:32.082Z
+Profile response SHA-256: df52a0f8a3db32e02e33b8a04239368d4adbb46011107a11d477db9dc021888d
+Latest visible post (UTC): 2026-12-23T23:27:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1726
+GET https://api.twitter.com/2/users/143489027/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T19:55:32.965Z to 2026-12-24T19:55:33.284Z, HTTP 200, SHA-256 7e4941b7719d9d326413a07de2ece2ebc9079ce79e3c6f2d0d76c42996a8996b
+Page 2: 2026-12-24T19:55:33.288Z to 2026-12-24T19:55:33.649Z, HTTP 200, SHA-256 5a25201b04a6bb9c2bf954b9e9055246ff3d5476a2cb5bf2fa698cf73f8f1e9a
+Private snapshot SHA-256 (uncompressed): 9a04e16c8fd12bc7ce92bac3e03b5d0eb5cb0049018c26f85a88fe927b7e0304
