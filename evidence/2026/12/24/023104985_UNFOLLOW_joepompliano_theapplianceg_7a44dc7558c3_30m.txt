@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 023104985_UNFOLLOW_joepompliano_theapplianceg_7a44dc7558c3.txt
+Original SHA-256: aa7a047f2db700cb5faa5b36df5a5de9f23cfad07b07b0c70efe698bbe85f759
+Change: UNFOLLOW @joepompliano (ID 1230676218770579456) -> @theapplianceg (ID 2125942246205804544)
+Original observation (UTC): 2026-12-24T02:31:04.985Z
+Verified at (UTC): 2026-12-24T03:01:15.596Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T02:31:09.009Z
+Profile response SHA-256: c28008e70453efec567020a9bb6c7d98e07c7557bfcef559deb12c3af72c7ea2
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1637
+GET https://api.twitter.com/2/users/1230676218770579456/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T03:01:14.765Z to 2026-12-24T03:01:15.162Z, HTTP 200, SHA-256 8529e676b79e57ea405ee133982bdc60f0ee512ca0512454ac0121e53df2d3ae
+Page 2: 2026-12-24T03:01:15.164Z to 2026-12-24T03:01:15.596Z, HTTP 200, SHA-256 99bbf6199a31f6e3c364eb69f3a9333f299cc6534d9f1dfb5a5b984e8ee31427
+Private snapshot SHA-256 (uncompressed): f52584b04057de8dd0a83733cc3d727bdc0c6a23bd38736ae469d1bd1e99468b
