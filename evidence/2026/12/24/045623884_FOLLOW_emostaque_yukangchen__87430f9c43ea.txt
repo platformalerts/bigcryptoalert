@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 045623884_FOLLOW_emostaque_yukangchen__87430f9c43ea
+Change: FOLLOW (inferred from account IDs)
+Source: @emostaque (ID 407800233) https://x.com/emostaque
+Target: @yukangchen_ (ID 1871113398726901760) https://x.com/yukangchen_
+X account fields (JSON extract): {"id":"1871113398726901760","name":"Yukang Chen","username":"yukangchen_"}
+Observed at (UTC): 2026-12-24T04:56:23.884Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 563
+GET https://api.twitter.com/2/users/407800233/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T10:41:08.225Z to 2026-12-23T10:41:08.572Z, HTTP 200, SHA-256 3c278d81f1a0c18366e1597db124ee9a0e38d35939a7105fd4076464aaf02ff5
+Private snapshot SHA-256 (uncompressed): f73e622521c2845a9dd1468105c47a187252e54de14132d1b3fad44c83d1e71e
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 564
+GET https://api.twitter.com/2/users/407800233/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T04:56:23.619Z to 2026-12-24T04:56:23.884Z, HTTP 200, SHA-256 f8c0203d2fdf044d185132d59d61333bc3c2422448593179b430ca90c6926e8a
+Private snapshot SHA-256 (uncompressed): 49a9208220f5a47c516e64d7ce3b7350f47676c6409ee747b1e6cd77036619e0
