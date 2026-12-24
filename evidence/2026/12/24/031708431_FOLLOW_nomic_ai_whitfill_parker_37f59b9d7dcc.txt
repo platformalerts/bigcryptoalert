@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 031708431_FOLLOW_nomic_ai_whitfill_parker_37f59b9d7dcc
+Change: FOLLOW (inferred from account IDs)
+Source: @nomic_ai (ID 1518517971190259715) https://x.com/nomic_ai
+Target: @whitfill_parker (ID 1798517249281785856) https://x.com/whitfill_parker
+X account fields (JSON extract): {"id":"1798517249281785856","name":"Parker Whitfill","username":"whitfill_parker"}
+Observed at (UTC): 2026-12-24T03:17:08.431Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 272
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T12:19:23.633Z to 2026-12-23T12:19:23.873Z, HTTP 200, SHA-256 725892dee35d4e672b9c1ff90a918fa1f27507bc29ade9d4d8c7d825ae149111
+Private snapshot SHA-256 (uncompressed): 5e28a52baca1223a081a22345f655b822969abc2d881e04be7b42ef390a12fb1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 273
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T03:17:08.185Z to 2026-12-24T03:17:08.431Z, HTTP 200, SHA-256 033ff3665aae4413544113b08fab3656efe7c4a49e246b1ca94c36b8c11cce67
+Private snapshot SHA-256 (uncompressed): a4f75191735d602771841fb33bf0d168a8242e04f776e675359de939dcacfd8b
