@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 051807685_FOLLOW_olivercameron_alexpondaven_d4096ca06201
+Change: FOLLOW (inferred from account IDs)
+Source: @olivercameron (ID 13634322) https://x.com/olivercameron
+Target: @alexpondaven (ID 1716963572289347584) https://x.com/alexpondaven
+X account fields (JSON extract): {"id":"1716963572289347584","name":"Alexander Pondaven","username":"alexpondaven"}
+Observed at (UTC): 2026-12-24T05:18:07.685Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 500
+GET https://api.twitter.com/2/users/13634322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T10:45:08.709Z to 2026-12-23T10:45:09.043Z, HTTP 200, SHA-256 31644a285120c749beae79b2fdff81999739aca3b19e60e7b0de31e1ba5c709e
+Private snapshot SHA-256 (uncompressed): de90d5427fc5c024bc0c04b9950543220740f49aa2e6b24e8bc5652f701100a6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 501
+GET https://api.twitter.com/2/users/13634322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T05:18:07.406Z to 2026-12-24T05:18:07.685Z, HTTP 200, SHA-256 139ed9f8d0fe41d3dc0add7304b022074f7a794c7073046ba9bc4a1ca8870707
+Private snapshot SHA-256 (uncompressed): 8d6a0c34ea948789f491fec2a1c861d462099c750d25e756fe2383eeb1f3330e
