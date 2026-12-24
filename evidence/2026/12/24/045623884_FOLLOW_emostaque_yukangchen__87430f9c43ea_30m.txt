@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 045623884_FOLLOW_emostaque_yukangchen__87430f9c43ea.txt
+Original SHA-256: c84994f4af7bad31e1591882388b01f377cd4f83fb50cfabac33836a2c61e03a
+Change: FOLLOW @emostaque (ID 407800233) -> @yukangchen_ (ID 1871113398726901760)
+Original observation (UTC): 2026-12-24T04:56:23.884Z
+Verified at (UTC): 2026-12-24T05:26:33.194Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T04:56:28.089Z
+Profile response SHA-256: ad0be6e9a3b5b0c13c72cc3b407722e5ed1b2035dd80361bc7d000466bcf153f
+Latest visible post (UTC): 2026-12-24T00:53:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 564
+GET https://api.twitter.com/2/users/407800233/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T05:26:32.891Z to 2026-12-24T05:26:33.194Z, HTTP 200, SHA-256 f8c0203d2fdf044d185132d59d61333bc3c2422448593179b430ca90c6926e8a
+Private snapshot SHA-256 (uncompressed): ee7a2008058e8206a7f3429d268452627834cd21d390acadc76d54458b4e0f7e
