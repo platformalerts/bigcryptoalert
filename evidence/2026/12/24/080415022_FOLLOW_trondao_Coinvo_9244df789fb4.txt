@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 080415022_FOLLOW_trondao_Coinvo_9244df789fb4
+Change: FOLLOW (inferred from account IDs)
+Source: @trondao (ID 894231710065446912) https://x.com/trondao
+Target: @Coinvo (ID 1147323428392902657) https://x.com/Coinvo
+X account fields (JSON extract): {"id":"1147323428392902657","name":"Coinvo","username":"Coinvo"}
+Observed at (UTC): 2026-12-24T08:04:15.022Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 429
+GET https://api.twitter.com/2/users/894231710065446912/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-23T06:56:08.529Z to 2026-12-23T06:56:08.906Z, HTTP 200, SHA-256 f71d74a505e33e0d43e6b7d43d27c860047678f678c221f5162474909264d0c9
+Private snapshot SHA-256 (uncompressed): d2a0ce435ba21f8c9566cbb579ed70192f22acb157a339efba3475f788a9c08d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 430
+GET https://api.twitter.com/2/users/894231710065446912/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T08:04:14.764Z to 2026-12-24T08:04:15.022Z, HTTP 200, SHA-256 c5f398b6c271aad60529538aeccc2be6b84e66cf89e39005b421a3e98247f1ad
+Private snapshot SHA-256 (uncompressed): bb7d92d19e1080daf53710b00ca0761763f42f64e0776223306fc606944a93e9
