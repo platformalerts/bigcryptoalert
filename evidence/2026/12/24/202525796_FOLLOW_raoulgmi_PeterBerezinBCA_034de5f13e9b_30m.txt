@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202525796_FOLLOW_raoulgmi_PeterBerezinBCA_034de5f13e9b.txt
+Original SHA-256: 8290030c0c19d95f77720a2697a9a501fb6e5ab8f2149a633530d0523ffbd347
+Change: FOLLOW @raoulgmi (ID 2453385626) -> @PeterBerezinBCA (ID 845390237308243968)
+Original observation (UTC): 2026-12-24T20:25:25.796Z
+Verified at (UTC): 2026-12-24T20:55:30.743Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T20:25:33.554Z
+Profile response SHA-256: 735493f58e9c3979c29018d1acadcfe82036400494091fa841cc793c7f4f05d2
+Latest visible post (UTC): 2026-12-24T18:34:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1803
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T20:55:29.856Z to 2026-12-24T20:55:30.387Z, HTTP 200, SHA-256 dff08a681a40c4904e151898418eb1487ffe15569ff5ec6fe765f6ca7789a41a
+Page 2: 2026-12-24T20:55:30.389Z to 2026-12-24T20:55:30.743Z, HTTP 200, SHA-256 29ac12f2ae7837a5b5b2a1bd3adfe4dfc5f0be20caa5175ba3d4e1b91de188dd
+Private snapshot SHA-256 (uncompressed): 024167e4ee01ce01fe18a735c0267f281f802593568061b31864ab20db5348ec
