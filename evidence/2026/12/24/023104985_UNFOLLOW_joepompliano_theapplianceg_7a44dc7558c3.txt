@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 023104985_UNFOLLOW_joepompliano_theapplianceg_7a44dc7558c3
+Change: UNFOLLOW (inferred from account IDs)
+Source: @joepompliano (ID 1230676218770579456) https://x.com/joepompliano
+Target: @theapplianceg (ID 2125942246205804544) https://x.com/theapplianceg
+X account fields (JSON extract): {"id":"2125942246205804544","name":"The Appliance Guy","username":"theapplianceg"}
+Observed at (UTC): 2026-12-24T02:31:04.985Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1638
+GET https://api.twitter.com/2/users/1230676218770579456/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-22T20:12:05.694Z to 2026-12-22T20:12:06.104Z, HTTP 200, SHA-256 6d690448463f41bca090281c80698345626367f95019ff3bbc04cacab30f4f55
+Page 2: 2026-12-22T20:12:06.107Z to 2026-12-22T20:12:06.471Z, HTTP 200, SHA-256 b4feb5b94d0db7545d85550e1adba924c0867073f1ab1d35be2238a100ecb64f
+Private snapshot SHA-256 (uncompressed): 94a67fea5d4341a12b87a228b315cc561cc5f9c56ac8665f809cb05c499893c6
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1637
+GET https://api.twitter.com/2/users/1230676218770579456/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T02:31:04.296Z to 2026-12-24T02:31:04.669Z, HTTP 200, SHA-256 8529e676b79e57ea405ee133982bdc60f0ee512ca0512454ac0121e53df2d3ae
+Page 2: 2026-12-24T02:31:04.672Z to 2026-12-24T02:31:04.985Z, HTTP 200, SHA-256 99bbf6199a31f6e3c364eb69f3a9333f299cc6534d9f1dfb5a5b984e8ee31427
+Private snapshot SHA-256 (uncompressed): 8a2b62e9e92707d5fdb6564fdb7f881acd51db2a43cf56144a10743bc7fb62ee
