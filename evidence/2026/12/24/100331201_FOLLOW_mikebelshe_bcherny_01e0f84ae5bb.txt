@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 100331201_FOLLOW_mikebelshe_bcherny_01e0f84ae5bb
+Change: FOLLOW (inferred from account IDs)
+Source: @mikebelshe (ID 141145166) https://x.com/mikebelshe
+Target: @bcherny (ID 159337660) https://x.com/bcherny
+X account fields (JSON extract): {"id":"159337660","name":"Boris Cherny","username":"bcherny"}
+Observed at (UTC): 2026-12-24T10:03:31.201Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1414
+GET https://api.twitter.com/2/users/141145166/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-23T14:05:15.155Z to 2026-12-23T14:05:15.531Z, HTTP 200, SHA-256 e301929b358ed727ffcffc4ee50238eab53ffef835019a893f28e33789e19ee2
+Page 2: 2026-12-23T14:05:15.536Z to 2026-12-23T14:05:15.865Z, HTTP 200, SHA-256 45c228bd74b1ddb1b8df486f0238531bed6f0108e73eb5dfceee350505a1b9da
+Private snapshot SHA-256 (uncompressed): 19e8f8fcde3ce45d45b17fdef69d0e839b771ab9c01937b7ac3d09ae7d954384
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1415
+GET https://api.twitter.com/2/users/141145166/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T10:03:30.375Z to 2026-12-24T10:03:30.897Z, HTTP 200, SHA-256 c8aae4bdbac4835aec1ecf498e3bd3a8eeaa6efc3a1275b618cf3fad9ae44473
+Page 2: 2026-12-24T10:03:30.900Z to 2026-12-24T10:03:31.201Z, HTTP 200, SHA-256 cb3e7bef8dd5f19385c372fd6b8d6c2d4b79e394b55bfbc0092e184848b9bff1
+Private snapshot SHA-256 (uncompressed): 5545046e38fc81b040dcf2b39df427a5242d40960881a3c47cde15b88e60a3c5
