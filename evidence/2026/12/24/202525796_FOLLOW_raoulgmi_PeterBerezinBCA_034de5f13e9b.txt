@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 202525796_FOLLOW_raoulgmi_PeterBerezinBCA_034de5f13e9b
+Change: FOLLOW (inferred from account IDs)
+Source: @raoulgmi (ID 2453385626) https://x.com/raoulgmi
+Target: @PeterBerezinBCA (ID 845390237308243968) https://x.com/PeterBerezinBCA
+X account fields (JSON extract): {"id":"845390237308243968","name":"Peter Berezin","username":"PeterBerezinBCA"}
+Observed at (UTC): 2026-12-24T20:25:25.796Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1798
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T00:11:42.259Z to 2026-12-24T00:11:42.682Z, HTTP 200, SHA-256 08096d1bbfce126c21abbe846a160704a9e15c8b787cc893ab7c763826d4be8a
+Page 2: 2026-12-24T00:11:42.687Z to 2026-12-24T00:11:43.073Z, HTTP 200, SHA-256 5782f73803ec08815d4f84eef213b08028b7b4294d7340f248d53993da9ca5b0
+Private snapshot SHA-256 (uncompressed): 2067ba8d57c4424b8f644c5c98d4c77c8331e0dff7cc12e0c5355ddf034678cf
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1803
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T20:25:25.044Z to 2026-12-24T20:25:25.427Z, HTTP 200, SHA-256 dff08a681a40c4904e151898418eb1487ffe15569ff5ec6fe765f6ca7789a41a
+Page 2: 2026-12-24T20:25:25.429Z to 2026-12-24T20:25:25.796Z, HTTP 200, SHA-256 29ac12f2ae7837a5b5b2a1bd3adfe4dfc5f0be20caa5175ba3d4e1b91de188dd
+Private snapshot SHA-256 (uncompressed): d4ccfcd913d30ecc1a1dd896dab0ffa3f19e58405517ac98dcc2137f03b05edb
