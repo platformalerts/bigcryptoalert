@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 031708431_FOLLOW_nomic_ai_whitfill_parker_37f59b9d7dcc.txt
+Original SHA-256: 3e58cbe3e858a409402f998a8be1145a777ada2733f8e1882cb0551c1b847ca2
+Change: FOLLOW @nomic_ai (ID 1518517971190259715) -> @whitfill_parker (ID 1798517249281785856)
+Original observation (UTC): 2026-12-24T03:17:08.431Z
+Verified at (UTC): 2026-12-24T03:47:18.091Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T03:17:22.186Z
+Profile response SHA-256: a86d33c0de5681dbe10a32e878f3d6a267a03a5c74192b50763eff948d60398d
+Latest visible post (UTC): 2026-12-23T16:45:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 273
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T03:47:17.859Z to 2026-12-24T03:47:18.091Z, HTTP 200, SHA-256 033ff3665aae4413544113b08fab3656efe7c4a49e246b1ca94c36b8c11cce67
+Private snapshot SHA-256 (uncompressed): c211239a2c099f6bf3e9c9b63957717ce1058c86e6ce49f7abea3c8d55ec41cc
