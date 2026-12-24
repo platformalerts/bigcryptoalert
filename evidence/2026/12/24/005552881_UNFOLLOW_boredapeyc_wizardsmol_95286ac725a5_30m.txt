@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 005552881_UNFOLLOW_boredapeyc_wizardsmol_95286ac725a5.txt
+Original SHA-256: 468b46c7d9fa2ff8616549ff3ea0a3ec7f6605b8b529dc9c73da084d3ddbb090
+Change: UNFOLLOW @boredapeyc (ID 1381699264011771906) -> @wizardsmol (ID 1479597382606151689)
+Original observation (UTC): 2026-12-24T00:55:52.881Z
+Verified at (UTC): 2026-12-24T01:26:05.858Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-24T00:56:04.117Z
+Profile response SHA-256: 59458955a1a7d35a5d19ba2a924294f72b65a558940f0fbd16a78530aa39d202
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 7513
+GET https://api.twitter.com/2/users/1381699264011771906/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2026-12-24T01:26:02.847Z to 2026-12-24T01:26:03.211Z, HTTP 200, SHA-256 c5a6d78c7401fdd8842d35a7a8a2a17d30fcce92ca236554bd9237d21ad5c3fb
+Page 2: 2026-12-24T01:26:03.217Z to 2026-12-24T01:26:03.636Z, HTTP 200, SHA-256 aad0e84eadd56eefc9393bb678f456d61ac852bc73206e1faafbfe8086bbef14
+Page 3: 2026-12-24T01:26:03.645Z to 2026-12-24T01:26:03.985Z, HTTP 200, SHA-256 cfe43a832957080e56d226a5f257b061517b09a8bd84d0a143c769a0c38c575d
+Page 4: 2026-12-24T01:26:03.993Z to 2026-12-24T01:26:04.352Z, HTTP 200, SHA-256 4582ad5d91bc382edd18a6d45d835418766c43dd25b7c7349eb3c231a4ef1614
+Page 5: 2026-12-24T01:26:04.358Z to 2026-12-24T01:26:04.803Z, HTTP 200, SHA-256 23d32163c6cad6b9b987ae8893abd59be9d0887c67a84b2fac55614abb7d9bf5
+Page 6: 2026-12-24T01:26:04.808Z to 2026-12-24T01:26:05.174Z, HTTP 200, SHA-256 9c7e649889f99c04a804ca6b4b0d109178e062e4d4e76facf554dca919f9f22c
+Page 7: 2026-12-24T01:26:05.178Z to 2026-12-24T01:26:05.575Z, HTTP 200, SHA-256 1f10c2762d27cfc02b30dd6a6909813a8b1efc7d0801cc388c033ff5ad45e731
+Page 8: 2026-12-24T01:26:05.585Z to 2026-12-24T01:26:05.858Z, HTTP 200, SHA-256 93df6d669832481b5d6aa8adc276fd637e8d493d306771a1adcdf7f93e7e01b5
+Private snapshot SHA-256 (uncompressed): 7e85103cb9d9ab0864f9e0da305f2a8e53e54164422c080a55b31535ec8f8d09
