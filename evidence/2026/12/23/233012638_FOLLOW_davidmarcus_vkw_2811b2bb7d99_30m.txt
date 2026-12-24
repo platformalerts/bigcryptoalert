@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 233012638_FOLLOW_davidmarcus_vkw_2811b2bb7d99.txt
+Original SHA-256: 7639c24f8feca2e820b95dae22d065caaaa9877567a42bc577d45e7d729602c5
+Change: FOLLOW @davidmarcus (ID 1237411) -> @vkw (ID 14917129)
+Original observation (UTC): 2026-12-23T23:30:12.638Z
+Verified at (UTC): 2026-12-24T00:00:19.500Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-23T23:30:17.246Z
+Profile response SHA-256: 75863d5cd8b2187fa36d51e85816b62a37654c42458c0eefe2eb0329eb2f29c3
+Latest visible post (UTC): 2026-12-23T20:46:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1483
+GET https://api.twitter.com/2/users/1237411/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T00:00:18.853Z to 2026-12-24T00:00:19.212Z, HTTP 200, SHA-256 a476dac9a58a3db778811e4fbf9accba54aae4e188b334e78c323b1d1fe368e2
+Page 2: 2026-12-24T00:00:19.216Z to 2026-12-24T00:00:19.500Z, HTTP 200, SHA-256 8ba2b7df0e859e55289a2c995bde229a1c0d622d4c0435c8518669460a29690c
+Private snapshot SHA-256 (uncompressed): ba81609f20137d12d91655f67bdeef3bd80d93349f0ef686a1261a9907a2b869
