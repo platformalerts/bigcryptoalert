@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175512619_FOLLOW_aravsrinivas_DrTomsLens_0e1f4568fb2b.txt
+Original SHA-256: f120a1d2518c75a50c89a2186c49d6eea0c6bcf1debd1a89e4a0c915a8dde79e
+Change: FOLLOW @aravsrinivas (ID 759894532649545732) -> @DrTomsLens (ID 1916068344987586566)
+Original observation (UTC): 2026-12-24T17:55:12.619Z
+Verified at (UTC): 2026-12-24T18:25:17.635Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T17:55:13.101Z
+Profile response SHA-256: 4487f6492e8a99237502df77598541acb6a80a47645fca28167bab639723b31b
+Latest visible post (UTC): 2026-12-24T16:20:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1682
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T18:25:16.880Z to 2026-12-24T18:25:17.302Z, HTTP 200, SHA-256 1e8e648fccd0ffaf00757ec2f340260fc0785d51cde4b556d8801df272c28f46
+Page 2: 2026-12-24T18:25:17.305Z to 2026-12-24T18:25:17.635Z, HTTP 200, SHA-256 ff8243496c5b0b2bc32a4a25e08d1255bde24633572a5ed3139a330261102160
+Private snapshot SHA-256 (uncompressed): 62cf19727234b65871f3d4435afdb5956ffe2426fe24dcbe4767a459e136d132
