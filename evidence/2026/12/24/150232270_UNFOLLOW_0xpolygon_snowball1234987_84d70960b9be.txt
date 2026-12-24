@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 150232270_UNFOLLOW_0xpolygon_snowball1234987_84d70960b9be
+Change: UNFOLLOW (inferred from account IDs)
+Source: @0xpolygon (ID 914738730740715521) https://x.com/0xpolygon
+Target: @snowball1234987 (ID 1539901494530809856) https://x.com/snowball1234987
+X account fields (JSON extract): {"id":"1539901494530809856","name":"Snowball🔶 BNB","username":"snowball1234987"}
+Observed at (UTC): 2026-12-24T15:02:32.270Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2220
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-23T17:20:16.419Z to 2026-12-23T17:20:16.837Z, HTTP 200, SHA-256 f0604279484d629b456460ec91416543baac667edc397703d20e14a23c151d0a
+Page 2: 2026-12-23T17:20:16.842Z to 2026-12-23T17:20:17.233Z, HTTP 200, SHA-256 4b7183f746fca673feb189c1230e631e7fabcc020d06274d7f956431d2d7651f
+Page 3: 2026-12-23T17:20:17.243Z to 2026-12-23T17:20:17.507Z, HTTP 200, SHA-256 8282c9b44766e5ac1ec5f79ceaf10a249b77eaeaa154478f33a7a6a2dbffb5a0
+Private snapshot SHA-256 (uncompressed): 0bae27f60699e10dd184f17e7d7b64462811b3f638b792afd7d4020677eb4e3a
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2219
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T15:02:31.115Z to 2026-12-24T15:02:31.494Z, HTTP 200, SHA-256 c0c6178e97ae54818df556c51f037f0c55c4ea721454b48ee01780caede15b84
+Page 2: 2026-12-24T15:02:31.497Z to 2026-12-24T15:02:31.985Z, HTTP 200, SHA-256 2082b22a3ba6226eaf4c5cdf103d1787631c7b172ec0275f54c3f3ea73b1e8d6
+Page 3: 2026-12-24T15:02:31.999Z to 2026-12-24T15:02:32.270Z, HTTP 200, SHA-256 af400c201067f6a181a1f51484243ed89539b1db02e524295799b078d7dd13e6
+Private snapshot SHA-256 (uncompressed): f50e91ac1d01ef0b32f72fc8f1f8da968061c1f203f560cc0591a7ea0b38925d
