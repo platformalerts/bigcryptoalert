@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 175512619_FOLLOW_aravsrinivas_DrTomsLens_0e1f4568fb2b
+Change: FOLLOW (inferred from account IDs)
+Source: @aravsrinivas (ID 759894532649545732) https://x.com/aravsrinivas
+Target: @DrTomsLens (ID 1916068344987586566) https://x.com/DrTomsLens
+X account fields (JSON extract): {"id":"1916068344987586566","name":"Tomislav Marinovic","username":"DrTomsLens"}
+Observed at (UTC): 2026-12-24T17:55:12.619Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1680
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T06:53:09.588Z to 2026-12-24T06:53:10.053Z, HTTP 200, SHA-256 aa74674c593ee71b4e61d9a8bc4c4b4dbb7a8c9906c08a75027ce6ab67bd922b
+Page 2: 2026-12-24T06:53:10.057Z to 2026-12-24T06:53:10.367Z, HTTP 200, SHA-256 8f445a47bef550b5f7ef84d81735a9c7bc1e92e298ffb1e5e39734f4b9303bc7
+Private snapshot SHA-256 (uncompressed): 33fe7a6bc025025025199bc5f6ba621cc5860c161534948081bc96efa08c11d2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1681
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T17:55:11.657Z to 2026-12-24T17:55:12.253Z, HTTP 200, SHA-256 3e1a04053e3e5fd516dc07df2549d6111cd6dd9848baaabe5d76ea9e006ddab1
+Page 2: 2026-12-24T17:55:12.257Z to 2026-12-24T17:55:12.619Z, HTTP 200, SHA-256 ef91bf39e114d6e5f8872f1e264868cfcaa3e315b2bb1f85216a05f23e1669c7
+Private snapshot SHA-256 (uncompressed): bcedb2c9f271c9b6e2ec93eff491982ac71c66671c83c82830d711cb00f24b82
