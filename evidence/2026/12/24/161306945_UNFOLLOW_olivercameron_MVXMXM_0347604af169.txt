@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 161306945_UNFOLLOW_olivercameron_MVXMXM_0347604af169
+Change: UNFOLLOW (inferred from account IDs)
+Source: @olivercameron (ID 13634322) https://x.com/olivercameron
+Target: @MVXMXM (ID 110500534) https://x.com/MVXMXM
+X account fields (JSON extract): {"id":"110500534","name":"Maximillian Piras","username":"MVXMXM"}
+Observed at (UTC): 2026-12-24T16:13:06.945Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 501
+GET https://api.twitter.com/2/users/13634322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T14:47:19.237Z to 2026-12-24T14:47:19.514Z, HTTP 200, SHA-256 139ed9f8d0fe41d3dc0add7304b022074f7a794c7073046ba9bc4a1ca8870707
+Private snapshot SHA-256 (uncompressed): c1dfb173ebdbeea6f9388dc4e1637d75ac6e0c7de11867c59f0b4beb12c36550
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 500
+GET https://api.twitter.com/2/users/13634322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T16:13:06.661Z to 2026-12-24T16:13:06.945Z, HTTP 200, SHA-256 f971f8d22f11378d87faecc2bd7614217066eedb12e812fca1bb06a35693e402
+Private snapshot SHA-256 (uncompressed): 824fc03feb6e90bb3a13c43e04ae4e9368c5a5572c99d394d68f58379cebc388
