@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 222517260_UNFOLLOW_wsford_KyennMark_4b7f5a04bbc5
+Change: UNFOLLOW (inferred from account IDs)
+Source: @wsford (ID 143489027) https://x.com/wsford
+Target: @KyennMark (ID 1725215205972439040) https://x.com/KyennMark
+X account fields (JSON extract): {"id":"1725215205972439040","name":"Papa_Kyenn🤝","username":"KyennMark"}
+Observed at (UTC): 2026-12-24T22:25:17.260Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1726
+GET https://api.twitter.com/2/users/143489027/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T19:25:26.356Z to 2026-12-24T19:25:26.729Z, HTTP 200, SHA-256 7e4941b7719d9d326413a07de2ece2ebc9079ce79e3c6f2d0d76c42996a8996b
+Page 2: 2026-12-24T19:25:26.735Z to 2026-12-24T19:25:27.066Z, HTTP 200, SHA-256 5a25201b04a6bb9c2bf954b9e9055246ff3d5476a2cb5bf2fa698cf73f8f1e9a
+Private snapshot SHA-256 (uncompressed): e1ce802a52d151dd5d6c388038bbaf4258133d80bc5808be1e4dc47adb35edd4
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1725
+GET https://api.twitter.com/2/users/143489027/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T22:25:16.434Z to 2026-12-24T22:25:16.798Z, HTTP 200, SHA-256 e7de39d099d124e85dfbd2f6817d98e97e2d43396cf91a5cb97e6ac8411a86ac
+Page 2: 2026-12-24T22:25:16.804Z to 2026-12-24T22:25:17.260Z, HTTP 200, SHA-256 98885f5bf380574d89d1fae989c317e04dc5209f38e21a7470d148c9a9e2ae97
+Private snapshot SHA-256 (uncompressed): 2baf5f33ddc9d4356a6fc21890c856e586eab68edd5438268b7784832ba8a677
