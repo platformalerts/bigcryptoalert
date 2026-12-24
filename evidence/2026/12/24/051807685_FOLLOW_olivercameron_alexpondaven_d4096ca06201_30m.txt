@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 051807685_FOLLOW_olivercameron_alexpondaven_d4096ca06201.txt
+Original SHA-256: c41c319175ff14ded44e4a0f53919fa704c3279db7c1492dddc285b9b34092ca
+Change: FOLLOW @olivercameron (ID 13634322) -> @alexpondaven (ID 1716963572289347584)
+Original observation (UTC): 2026-12-24T05:18:07.685Z
+Verified at (UTC): 2026-12-24T05:48:12.160Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T05:18:17.472Z
+Profile response SHA-256: 8b1655b2763764fcaf4d62ce2df48dfbd743a5285405f11b281662bf85d86926
+Latest visible post (UTC): 2026-12-24T00:06:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 501
+GET https://api.twitter.com/2/users/13634322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T05:48:11.850Z to 2026-12-24T05:48:12.160Z, HTTP 200, SHA-256 139ed9f8d0fe41d3dc0add7304b022074f7a794c7073046ba9bc4a1ca8870707
+Private snapshot SHA-256 (uncompressed): f3b99cc326cad94e15b896c3e1bd400aed733f2ddd53259e9530958c755d85ed
