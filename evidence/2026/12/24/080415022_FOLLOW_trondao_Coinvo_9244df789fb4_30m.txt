@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 080415022_FOLLOW_trondao_Coinvo_9244df789fb4.txt
+Original SHA-256: 229bd3e8363bc59b3b0db26930f24a521af9cab3c6731e2badf0a80d743c8cd6
+Change: FOLLOW @trondao (ID 894231710065446912) -> @Coinvo (ID 1147323428392902657)
+Original observation (UTC): 2026-12-24T08:04:15.022Z
+Verified at (UTC): 2026-12-24T08:34:19.167Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T08:04:21.017Z
+Profile response SHA-256: dadb8682715031b028f26acc18b21953a8a06093a98238a924aa5ebf75e98909
+Latest visible post (UTC): 2026-12-23T22:42:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 430
+GET https://api.twitter.com/2/users/894231710065446912/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T08:34:18.867Z to 2026-12-24T08:34:19.167Z, HTTP 200, SHA-256 c5f398b6c271aad60529538aeccc2be6b84e66cf89e39005b421a3e98247f1ad
+Private snapshot SHA-256 (uncompressed): b5122efd734ff21f78566b053725319a65be187fa93fb070e50b6a34619b0ea0
