@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220916560_FOLLOW_aravsrinivas_stromdotcom_f3d3bbb66cda.txt
+Original SHA-256: 095260ac27bf9054f8e30705e764cbf5586ee94ff1203c1f3cadeb7437a0a6e3
+Change: FOLLOW @aravsrinivas (ID 759894532649545732) -> @stromdotcom (ID 15733780)
+Original observation (UTC): 2026-12-24T22:09:16.560Z
+Verified at (UTC): 2026-12-24T22:39:20.533Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T22:09:26.551Z
+Profile response SHA-256: 4e6b70bf5fb1619777e31f34757a7077cb2ed7a3ac72f685b9b765b95f4663b4
+Latest visible post (UTC): 2026-12-24T18:30:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1683
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T22:39:19.845Z to 2026-12-24T22:39:20.225Z, HTTP 200, SHA-256 c4c75a3e4d71df02d835c7f09963b06e51bad8b3275bb37a26cd9f7a88851e3c
+Page 2: 2026-12-24T22:39:20.228Z to 2026-12-24T22:39:20.533Z, HTTP 200, SHA-256 6d14ddaacf3ecd59e844ca74b268999badc8491c58b4efca9830de4fbbd0b46c
+Private snapshot SHA-256 (uncompressed): 4bb62eb7baafd6a7b679801bf0e4e61b3570baca759c8e4cddc4b22d32a085a3
