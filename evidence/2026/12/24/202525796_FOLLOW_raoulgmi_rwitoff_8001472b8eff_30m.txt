@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202525796_FOLLOW_raoulgmi_rwitoff_8001472b8eff.txt
+Original SHA-256: daf53d5306b4b10ecee106105f9ec5ddebe1d43deef8b41f3874afc380f44fcb
+Change: FOLLOW @raoulgmi (ID 2453385626) -> @rwitoff (ID 14982112)
+Original observation (UTC): 2026-12-24T20:25:25.796Z
+Verified at (UTC): 2026-12-24T20:55:30.743Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T20:25:34.167Z
+Profile response SHA-256: 2ebfeec4e557f0be4918bf0e2174b31f5040cceda6ced18cf1eee4ec1a4889d9
+Latest visible post (UTC): 2026-12-24T17:43:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1803
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T20:55:29.856Z to 2026-12-24T20:55:30.387Z, HTTP 200, SHA-256 dff08a681a40c4904e151898418eb1487ffe15569ff5ec6fe765f6ca7789a41a
+Page 2: 2026-12-24T20:55:30.389Z to 2026-12-24T20:55:30.743Z, HTTP 200, SHA-256 29ac12f2ae7837a5b5b2a1bd3adfe4dfc5f0be20caa5175ba3d4e1b91de188dd
+Private snapshot SHA-256 (uncompressed): 024167e4ee01ce01fe18a735c0267f281f802593568061b31864ab20db5348ec
