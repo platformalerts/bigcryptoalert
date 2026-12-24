@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 092634153_UNFOLLOW_huobiglobal_snowball1234987_144f541afad1
+Change: UNFOLLOW (inferred from account IDs)
+Source: @huobiglobal (ID 1546055871955800065) https://x.com/huobiglobal
+Target: @snowball1234987 (ID 1539901494530809856) https://x.com/snowball1234987
+X account fields (JSON extract): {"id":"1539901494530809856","name":"Snowball🔶 BNB","username":"snowball1234987"}
+Observed at (UTC): 2026-12-24T09:26:34.153Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 571
+GET https://api.twitter.com/2/users/1546055871955800065/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T01:44:38.737Z to 2026-12-24T01:44:39.035Z, HTTP 200, SHA-256 cc3b6caef70be460cd9a711101e09ba8a79c481280d51112899c9baf52d1ea52
+Private snapshot SHA-256 (uncompressed): 0fe3b315fa90c2bd5326421bba11353f3b2e5381f5bcec897ad93e2d55e5bac3
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 570
+GET https://api.twitter.com/2/users/1546055871955800065/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T09:26:33.814Z to 2026-12-24T09:26:34.153Z, HTTP 200, SHA-256 c9e08bf453336efebfab1ef325cef6cac90f8b2fe28836e1ed0068cfed83743c
+Private snapshot SHA-256 (uncompressed): 4015e30a6649dbaf563b38df87997087c667daf48bf976e3735e5ecbd9266562
