@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 001525128_FOLLOW_decentraland_GamesBeat_b78cd8f6a79f.txt
+Original SHA-256: ddcab25db44b8ef5d5dac637d47df5fd80a9773aa8dafd831748722a5432f0d7
+Change: FOLLOW @decentraland (ID 3291830170) -> @GamesBeat (ID 20396481)
+Original observation (UTC): 2026-12-24T00:15:25.128Z
+Verified at (UTC): 2026-12-24T00:45:29.416Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T00:15:29.048Z
+Profile response SHA-256: 05f91df3d9b41594493a328182eee18c24d647af3ad940b894bd509bf3fb89df
+Latest visible post (UTC): 2026-12-23T19:27:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3594
+GET https://api.twitter.com/2/users/3291830170/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-24T00:45:27.891Z to 2026-12-24T00:45:28.299Z, HTTP 200, SHA-256 64cce163c4543a95e6a521e9712dbd2df5b6a1e9149f0dcba9b072caf0e1f72d
+Page 2: 2026-12-24T00:45:28.303Z to 2026-12-24T00:45:28.694Z, HTTP 200, SHA-256 b76bab06dc37eaf71c24f7c9cd70321dba37fe52665397c3c129a74aeb95e140
+Page 3: 2026-12-24T00:45:28.703Z to 2026-12-24T00:45:29.059Z, HTTP 200, SHA-256 0e2ff24f72faa7b86b9630f771df9a3f25a15d20bd4ee05ea17f42fa187d6f25
+Page 4: 2026-12-24T00:45:29.065Z to 2026-12-24T00:45:29.416Z, HTTP 200, SHA-256 4b6ad09f98b3704af2f7838d799ec7350bc2021ed98c620252ab97e00ca057f6
+Private snapshot SHA-256 (uncompressed): 77ddeb61d7acc1936c4ef1e9228a6119bad25f0d419b92a7fb0199bbd3c7b924
