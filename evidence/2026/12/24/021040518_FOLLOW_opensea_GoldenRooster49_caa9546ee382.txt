@@ -1,0 +1,31 @@
+Platform Alerts | X following list observation
+Evidence ID: 021040518_FOLLOW_opensea_GoldenRooster49_caa9546ee382
+Change: FOLLOW (inferred from account IDs)
+Source: @opensea (ID 946213559213555712) https://x.com/opensea
+Target: @GoldenRooster49 (ID 1722867561682145280) https://x.com/GoldenRooster49
+X account fields (JSON extract): {"id":"1722867561682145280","name":"goldenrooster.eth","username":"GoldenRooster49"}
+Observed at (UTC): 2026-12-24T02:10:40.518Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3999
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-23T10:47:47.537Z to 2026-12-23T10:47:47.902Z, HTTP 200, SHA-256 ec3c1dcc8c7e4225f0de9c9af6e489b036c46d3090dc544840d91fc183aebc8b
+Page 2: 2026-12-23T10:47:47.905Z to 2026-12-23T10:47:48.284Z, HTTP 200, SHA-256 4425d0df2b9d4d9d5d508fe1441417d7d19c60c8c614efb82f6a3fb3acf1ac29
+Page 3: 2026-12-23T10:47:48.287Z to 2026-12-23T10:47:48.679Z, HTTP 200, SHA-256 8207845e5071ef1cbc749d53bdf9b7c3214b9433de2b049eb169c31cb577f3f1
+Page 4: 2026-12-23T10:47:48.686Z to 2026-12-23T10:47:49.138Z, HTTP 200, SHA-256 fc1706e42f1af0561effd5b5db435077b0255c4cf5ec11f4bed35282575b71bc
+Private snapshot SHA-256 (uncompressed): b1b6d01f014d31210884defd55930383e20745d0b86da6ec4f28735ab1e70d4f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4001
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T02:10:38.500Z to 2026-12-24T02:10:38.896Z, HTTP 200, SHA-256 68628279ad63556f9346551bbdfce7526a378a896d4bb098e980d2dc8f2f414e
+Page 2: 2026-12-24T02:10:38.901Z to 2026-12-24T02:10:39.257Z, HTTP 200, SHA-256 cbb28e440402828530975572b10cf28758c5972c3ca57d3b89022ce3b776fa6f
+Page 3: 2026-12-24T02:10:39.265Z to 2026-12-24T02:10:39.752Z, HTTP 200, SHA-256 07e54a839edc06b700bfed520c296f62726f775f6531a489a29458b414c7420a
+Page 4: 2026-12-24T02:10:39.760Z to 2026-12-24T02:10:40.271Z, HTTP 200, SHA-256 1e0afaf0f879d8a051f8837bf83aaaf08012762a80710f911b2a32c4c141c2c6
+Page 5: 2026-12-24T02:10:40.281Z to 2026-12-24T02:10:40.518Z, HTTP 200, SHA-256 58ba167d4ea6df489deee3500774b4e5e404c6536fd203bded6da474ba5f98ae
+Private snapshot SHA-256 (uncompressed): cf3db93c89e14c9640dc1b1dfaa81304db3b3399a2d05673fb1d90ac24f95ae5
