@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 231109379_UNFOLLOW_cdixon_rayjonesxo_2431f7cd48fc
+Change: UNFOLLOW (inferred from account IDs)
+Source: @cdixon (ID 2529971) https://x.com/cdixon
+Target: @rayjonesxo (ID 19084020) https://x.com/rayjonesxo
+X account fields (JSON extract): {"id":"19084020","name":"Ray Jones","username":"rayjonesxo"}
+Observed at (UTC): 2026-12-24T23:11:09.379Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4820
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T18:51:05.754Z to 2026-12-24T18:51:06.093Z, HTTP 200, SHA-256 03dea3717c654cbf8f59c818fddc34192a9b60dd75de62266f242324e0e1a6da
+Page 2: 2026-12-24T18:51:06.095Z to 2026-12-24T18:51:06.591Z, HTTP 200, SHA-256 41648bb52c1ee003ad246e6b1d9a57c1e08549c2dacca6cdbe56bb98ee3aef57
+Page 3: 2026-12-24T18:51:06.596Z to 2026-12-24T18:51:07.029Z, HTTP 200, SHA-256 d487187b5fdfcba23e1774eb15930a06a66b287d560f44ed53e7e62c8fcf2e00
+Page 4: 2026-12-24T18:51:07.034Z to 2026-12-24T18:51:07.390Z, HTTP 200, SHA-256 2b657411d4a34d09053d3da1ce20e004ae5765e36c9859d6ea39d9f4bb4bb434
+Page 5: 2026-12-24T18:51:07.392Z to 2026-12-24T18:51:07.814Z, HTTP 200, SHA-256 ebaaaf319af3ba550b77f19f8e0005f1bd476596ddc8d792c0905ba9ed39c85c
+Private snapshot SHA-256 (uncompressed): e1559351d2398a7c2619c757a341e76b8f5abcbcb194c38407c7906767724e30
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4819
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T23:11:07.364Z to 2026-12-24T23:11:07.719Z, HTTP 200, SHA-256 03dea3717c654cbf8f59c818fddc34192a9b60dd75de62266f242324e0e1a6da
+Page 2: 2026-12-24T23:11:07.723Z to 2026-12-24T23:11:08.193Z, HTTP 200, SHA-256 41648bb52c1ee003ad246e6b1d9a57c1e08549c2dacca6cdbe56bb98ee3aef57
+Page 3: 2026-12-24T23:11:08.199Z to 2026-12-24T23:11:08.589Z, HTTP 200, SHA-256 d487187b5fdfcba23e1774eb15930a06a66b287d560f44ed53e7e62c8fcf2e00
+Page 4: 2026-12-24T23:11:08.596Z to 2026-12-24T23:11:09.029Z, HTTP 200, SHA-256 aeda59bc4f9e00ef3012f375a32f5e6434776f3c5068f103064110afe6160341
+Page 5: 2026-12-24T23:11:09.034Z to 2026-12-24T23:11:09.379Z, HTTP 200, SHA-256 52cb59a7152b10151ddc617c05bbe8d790df730fcf46a65c5a341633e5817d41
+Private snapshot SHA-256 (uncompressed): a5958496ba7cf27e0fbf19e11160aef45f864c996190b763df4702901ca0f8c4
