@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 192527066_FOLLOW_wsford_Bethenny_40f88247f2c7
+Change: FOLLOW (inferred from account IDs)
+Source: @wsford (ID 143489027) https://x.com/wsford
+Target: @Bethenny (ID 12701412) https://x.com/Bethenny
+X account fields (JSON extract): {"id":"12701412","name":"Bethenny Frankel","username":"Bethenny"}
+Observed at (UTC): 2026-12-24T19:25:27.066Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1725
+GET https://api.twitter.com/2/users/143489027/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T05:19:57.222Z to 2026-12-24T05:19:57.647Z, HTTP 200, SHA-256 ae29524d38f3d258bc9c20f8f53a9dc3f8200f3f1eb66dbe8b6c12be96cf90fe
+Page 2: 2026-12-24T05:19:57.649Z to 2026-12-24T05:19:58.001Z, HTTP 200, SHA-256 98885f5bf380574d89d1fae989c317e04dc5209f38e21a7470d148c9a9e2ae97
+Private snapshot SHA-256 (uncompressed): a33e19689f1b859d64702834423b1f4d3380f43c88ed1a0e4729a3bfa7385110
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1726
+GET https://api.twitter.com/2/users/143489027/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T19:25:26.356Z to 2026-12-24T19:25:26.729Z, HTTP 200, SHA-256 7e4941b7719d9d326413a07de2ece2ebc9079ce79e3c6f2d0d76c42996a8996b
+Page 2: 2026-12-24T19:25:26.735Z to 2026-12-24T19:25:27.066Z, HTTP 200, SHA-256 5a25201b04a6bb9c2bf954b9e9055246ff3d5476a2cb5bf2fa698cf73f8f1e9a
+Private snapshot SHA-256 (uncompressed): e1ce802a52d151dd5d6c388038bbaf4258133d80bc5808be1e4dc47adb35edd4
