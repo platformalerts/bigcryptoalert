@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 100331201_FOLLOW_mikebelshe_bcherny_01e0f84ae5bb.txt
+Original SHA-256: 5db217dc4f1576db70f3c81b4b5a623cf67bcf4dfd4ac7dd016344c4091efce4
+Change: FOLLOW @mikebelshe (ID 141145166) -> @bcherny (ID 159337660)
+Original observation (UTC): 2026-12-24T10:03:31.201Z
+Verified at (UTC): 2026-12-24T10:33:32.439Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T10:03:34.050Z
+Profile response SHA-256: 06c06e5f112a83363b746b5fa88a12f43ea3b85dec0bd7c659576b5b6aacd04b
+Latest visible post (UTC): 2026-12-23T23:47:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1415
+GET https://api.twitter.com/2/users/141145166/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T10:33:31.857Z to 2026-12-24T10:33:32.169Z, HTTP 200, SHA-256 c8aae4bdbac4835aec1ecf498e3bd3a8eeaa6efc3a1275b618cf3fad9ae44473
+Page 2: 2026-12-24T10:33:32.173Z to 2026-12-24T10:33:32.439Z, HTTP 200, SHA-256 cb3e7bef8dd5f19385c372fd6b8d6c2d4b79e394b55bfbc0092e184848b9bff1
+Private snapshot SHA-256 (uncompressed): 7b7819b611d5f113d1833299731ce4ee0904bfc55fdd183f29c80a7b5bc0d27b
