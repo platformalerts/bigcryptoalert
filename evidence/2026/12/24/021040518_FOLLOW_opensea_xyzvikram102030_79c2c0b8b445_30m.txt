@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 021040518_FOLLOW_opensea_xyzvikram102030_79c2c0b8b445.txt
+Original SHA-256: a88f6eff29e877adcd03ccb5046972f601ab1c6e06b37a9fca702a4f952adeaf
+Change: FOLLOW @opensea (ID 946213559213555712) -> @xyzvikram102030 (ID 1546006266987700225)
+Original observation (UTC): 2026-12-24T02:10:40.518Z
+Verified at (UTC): 2026-12-24T02:40:48.870Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-24T02:10:43.810Z
+Profile response SHA-256: 09ca0c87b61cb234a665dc4fecbc0b01cc4c5e0ed99d7a85f51fa9dd02afcebd
+Latest visible post (UTC): 2026-12-24T01:14:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4001
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T02:40:46.870Z to 2026-12-24T02:40:47.221Z, HTTP 200, SHA-256 68628279ad63556f9346551bbdfce7526a378a896d4bb098e980d2dc8f2f414e
+Page 2: 2026-12-24T02:40:47.224Z to 2026-12-24T02:40:47.647Z, HTTP 200, SHA-256 cbb28e440402828530975572b10cf28758c5972c3ca57d3b89022ce3b776fa6f
+Page 3: 2026-12-24T02:40:47.660Z to 2026-12-24T02:40:48.092Z, HTTP 200, SHA-256 07e54a839edc06b700bfed520c296f62726f775f6531a489a29458b414c7420a
+Page 4: 2026-12-24T02:40:48.100Z to 2026-12-24T02:40:48.648Z, HTTP 200, SHA-256 1e0afaf0f879d8a051f8837bf83aaaf08012762a80710f911b2a32c4c141c2c6
+Page 5: 2026-12-24T02:40:48.659Z to 2026-12-24T02:40:48.870Z, HTTP 200, SHA-256 58ba167d4ea6df489deee3500774b4e5e404c6536fd203bded6da474ba5f98ae
+Private snapshot SHA-256 (uncompressed): 0058f7735bd3920b4def8178d3e02154e626871d5e85840aca894984e19025a2
