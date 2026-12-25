@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 175324595_FOLLOW_bremadigan_JerryMoran_a3e10d880f79
+Change: FOLLOW (inferred from account IDs)
+Source: @bremadigan (ID 300662719) https://x.com/bremadigan
+Target: @JerryMoran (ID 18632666) https://x.com/JerryMoran
+X account fields (JSON extract): {"id":"18632666","name":"Senator Jerry Moran","username":"JerryMoran"}
+Observed at (UTC): 2026-12-25T17:53:24.595Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4667
+GET https://api.twitter.com/2/users/300662719/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-24T08:20:11.925Z to 2026-12-24T08:20:12.461Z, HTTP 200, SHA-256 9cd5c95decc0a3c9fd7d59554dd0f069e62abf210e96b00cd15057b774380527
+Page 2: 2026-12-24T08:20:12.466Z to 2026-12-24T08:20:12.871Z, HTTP 200, SHA-256 f057a682be4b2d7ac9dbea45460ff5ac4f04fa5d89b8b659c2d316397cbe4fa7
+Page 3: 2026-12-24T08:20:12.874Z to 2026-12-24T08:20:13.191Z, HTTP 200, SHA-256 40f64ec90a404e9d24e087728d180c45f69df7eaac03ad767c5282665287b9d5
+Page 4: 2026-12-24T08:20:13.197Z to 2026-12-24T08:20:13.577Z, HTTP 200, SHA-256 13ef38e786649f497478138dca29669ca0a04d0922ecb3d0bd5efe92eb62e10a
+Page 5: 2026-12-24T08:20:13.582Z to 2026-12-24T08:20:13.918Z, HTTP 200, SHA-256 a0f0ef1910200dde561228fbf93f020e922f1cdffb8f971190586bce97297faa
+Private snapshot SHA-256 (uncompressed): 68adba040ed802c17149d5cacabb5b68cbd71231cdff1ec61c1792b2587bd054
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4671
+GET https://api.twitter.com/2/users/300662719/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-25T17:53:22.569Z to 2026-12-25T17:53:22.966Z, HTTP 200, SHA-256 3a457ae9ea9976fdca58880be11e09d462823a6a8b6c2f1e276af049c0182d11
+Page 2: 2026-12-25T17:53:22.968Z to 2026-12-25T17:53:23.356Z, HTTP 200, SHA-256 cd3a885ce8cddca8f2273a94383d95882d56e1b8b2fd84fbd3afd690eaa47821
+Page 3: 2026-12-25T17:53:23.359Z to 2026-12-25T17:53:23.724Z, HTTP 200, SHA-256 20552219f3e0d697a64f874b2953e6e8bd819c5c21a978426688105680ade71a
+Page 4: 2026-12-25T17:53:23.729Z to 2026-12-25T17:53:24.288Z, HTTP 200, SHA-256 35bb07bdb65050a6c2ece21adf82531940ab6a24de922933ea136f32ca4f2476
+Page 5: 2026-12-25T17:53:24.294Z to 2026-12-25T17:53:24.595Z, HTTP 200, SHA-256 c4208df817998b3de78c273aef59d0a8816a654caf7b10bfde32cd3356dbb13e
+Private snapshot SHA-256 (uncompressed): 13de2c923c87cefbc8a63edbe47982a15a185f0e293c920701efada4eea83f08
