@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 054523399_UNFOLLOW_tyler_Benioff_1c4ecef5c94b
+Change: UNFOLLOW (inferred from account IDs)
+Source: @tyler (ID 24222556) https://x.com/tyler
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-25T05:45:23.399Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3664
+GET https://api.twitter.com/2/users/24222556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-24T10:18:24.567Z to 2026-12-24T10:18:24.921Z, HTTP 200, SHA-256 045c087a104e8b2f6156c06424f0b9000ebe3558655a8ec7a370ff47d2d10a69
+Page 2: 2026-12-24T10:18:24.926Z to 2026-12-24T10:18:25.442Z, HTTP 200, SHA-256 a19832c05d30d5d1f1c9ad363058d747c475024112c59aad6feb6a32cd1905c4
+Page 3: 2026-12-24T10:18:25.447Z to 2026-12-24T10:18:25.824Z, HTTP 200, SHA-256 24a65ab3ef3340738ecd570a9cbea16d83efbc17ccb6343ab161211e837ea803
+Page 4: 2026-12-24T10:18:25.829Z to 2026-12-24T10:18:26.111Z, HTTP 200, SHA-256 b35a936c70162dd8404ca9f29b47efdb9f638ba1382bfd43f4dcb84a3819cb2f
+Private snapshot SHA-256 (uncompressed): 686fdcbe37f85ba29ed2fdf32f55edaf7e3c8c741944305b51a1ebe0a649ec93
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3663
+GET https://api.twitter.com/2/users/24222556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-25T05:45:21.797Z to 2026-12-25T05:45:22.162Z, HTTP 200, SHA-256 5cb25a97a0b4006dbd7bea8b7c8edba2f73f132e72f976befaa5f9d4203b12a6
+Page 2: 2026-12-25T05:45:22.166Z to 2026-12-25T05:45:22.686Z, HTTP 200, SHA-256 a19832c05d30d5d1f1c9ad363058d747c475024112c59aad6feb6a32cd1905c4
+Page 3: 2026-12-25T05:45:22.689Z to 2026-12-25T05:45:23.084Z, HTTP 200, SHA-256 f667aa28cd7952002754a2914e06c3f51e68a1250595d5d3dbd48b7aef8a9693
+Page 4: 2026-12-25T05:45:23.087Z to 2026-12-25T05:45:23.399Z, HTTP 200, SHA-256 81a7b665c3f0a496fe5f8b6c79ffd00eab25ab987e2f88c1f4d64e2657612d5a
+Private snapshot SHA-256 (uncompressed): 5f44e0922db059015d4ebc9db9869d8ec8c0b708692f8c869187b71d5f91d278
