@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 111009457_UNFOLLOW_solana_aibaldking_0fbecbf525e3.txt
+Original SHA-256: 4c94001f88113c8ad8477f686b4a7dd13e0e13daa85d5789b33917bddde7bf2a
+Change: UNFOLLOW @solana (ID 951329744804392960) -> @aibaldking (ID 1462554968792215555)
+Original observation (UTC): 2026-12-25T11:10:09.457Z
+Verified at (UTC): 2026-12-25T11:40:19.352Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T11:10:18.874Z
+Profile response SHA-256: 315dd8bf665d6d3a74dba6b6c92065056faf240b5a721032439e308b122783b8
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3794
+GET https://api.twitter.com/2/users/951329744804392960/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-25T11:40:17.847Z to 2026-12-25T11:40:18.251Z, HTTP 200, SHA-256 4f0acf0d95e07c2c3f7d0af2184907fec26717a89f102f6b05fd126f07473c6f
+Page 2: 2026-12-25T11:40:18.257Z to 2026-12-25T11:40:18.599Z, HTTP 200, SHA-256 12f1c29a1d9bfd2618383fb995e3144598fa85c59bbc871d8fee374515f3bca4
+Page 3: 2026-12-25T11:40:18.615Z to 2026-12-25T11:40:18.957Z, HTTP 200, SHA-256 4539e357d9c8af941a1e60d0e7c8f49788a1c304b4fcbfc836f70026e2cdb92b
+Page 4: 2026-12-25T11:40:18.971Z to 2026-12-25T11:40:19.352Z, HTTP 200, SHA-256 9785572676d156e52e2f88402375d00aac36d9c5ed89f61de092ecdbb2734741
+Private snapshot SHA-256 (uncompressed): 22665bafdae565e6374f0f239fd0503d2765f9d05b912a40460d6e7364b856c7
