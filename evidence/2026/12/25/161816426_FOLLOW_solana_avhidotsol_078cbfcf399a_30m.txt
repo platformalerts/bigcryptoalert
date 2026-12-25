@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 161816426_FOLLOW_solana_avhidotsol_078cbfcf399a.txt
+Original SHA-256: ba4cc7b2919fe04db9ebb21539f9a1924ccee385189fb8368cbff346d19f8fee
+Change: FOLLOW @solana (ID 951329744804392960) -> @avhidotsol (ID 882034338703040512)
+Original observation (UTC): 2026-12-25T16:18:16.426Z
+Verified at (UTC): 2026-12-25T16:48:20.662Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T16:18:24.057Z
+Profile response SHA-256: 38dada0dff656e8cf095b020102f5ce2ce225f384d3db19e08bb6f9540db5c43
+Latest visible post (UTC): 2026-12-25T15:31:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3795
+GET https://api.twitter.com/2/users/951329744804392960/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-25T16:48:19.022Z to 2026-12-25T16:48:19.414Z, HTTP 200, SHA-256 fe1169a36a68c90b3df08b18311a5aea56161bc835174d62664590498aed2bf4
+Page 2: 2026-12-25T16:48:19.419Z to 2026-12-25T16:48:19.790Z, HTTP 200, SHA-256 0677c8282a22411af304d7b6eca9a9c3ed59ad0ececdec6e53444b9b6364ce7f
+Page 3: 2026-12-25T16:48:19.808Z to 2026-12-25T16:48:20.257Z, HTTP 200, SHA-256 6ed00996454c834572074bfde2b943f894ae16ed31a2e2002aba93aca401a1bd
+Page 4: 2026-12-25T16:48:20.265Z to 2026-12-25T16:48:20.662Z, HTTP 200, SHA-256 82ec5d31d296bdff7a6bb281ae4b63fd3aef4e1bf5f341985f57ef190be28e3f
+Private snapshot SHA-256 (uncompressed): 7a2e2166a95c919287d28ec168bb2022d9931e5b9665825269c8c0032eb52713
