@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 235415183_FOLLOW_rasbt_byRishi__45c837276f23
+Change: FOLLOW (inferred from account IDs)
+Source: @rasbt (ID 865622395) https://x.com/rasbt
+Target: @byRishi_ (ID 915607993466552320) https://x.com/byRishi_
+X account fields (JSON extract): {"id":"915607993466552320","name":"𝙍𝙞𝙎𝙃𝙞","username":"byRishi_"}
+Observed at (UTC): 2026-12-25T23:54:15.183Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1287
+GET https://api.twitter.com/2/users/865622395/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T00:23:31.325Z to 2026-12-25T00:23:31.702Z, HTTP 200, SHA-256 162253a31a667b2f6d09f1f79b8a9180b30cbaaed33fa20aa65734f89a8914fd
+Page 2: 2026-12-25T00:23:31.707Z to 2026-12-25T00:23:31.989Z, HTTP 200, SHA-256 c57d96bdb03c5841e2bdf555ad05b9481d955e50c4713cacbf2382697de6e249
+Private snapshot SHA-256 (uncompressed): d5959673440d6cd199a1564b34aa4ce5654a84effad6c4283b5638c69f15b1a9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1288
+GET https://api.twitter.com/2/users/865622395/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T23:54:14.493Z to 2026-12-25T23:54:14.905Z, HTTP 200, SHA-256 6fdf4197de7fc97e01b9226311eb206948606f8fd78fb5bb708e67519d44d3c2
+Page 2: 2026-12-25T23:54:14.907Z to 2026-12-25T23:54:15.183Z, HTTP 200, SHA-256 8e30c8a21eee76ecb34a3df9f7df1bb5b28414843c699a49321abdae3e88e62e
+Private snapshot SHA-256 (uncompressed): 3c27bfaee2d9c0d7178573a7e89148b1b87ca937c8b42d1dd8199eb7533383c1
