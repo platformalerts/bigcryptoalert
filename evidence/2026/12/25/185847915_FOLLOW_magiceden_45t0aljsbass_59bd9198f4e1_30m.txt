@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185847915_FOLLOW_magiceden_45t0aljsbass_59bd9198f4e1.txt
+Original SHA-256: 09b056151f04efce7ae9c3b4f62c6fb166c73009ad0bddfc1f48d80c41574330
+Change: FOLLOW @magiceden (ID 1433121559057559555) -> @45t0aljsbass (ID 1191240507013255169)
+Original observation (UTC): 2026-12-25T18:58:47.915Z
+Verified at (UTC): 2026-12-25T19:28:59.319Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-25T18:58:59.104Z
+Profile response SHA-256: 3f8184709aa7d56e8ebe12f0631ba41e27be13b12e32b843a4aee0d5f0e847cb
+Latest visible post (UTC): 2025-11-21T07:00:33Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3343
+GET https://api.twitter.com/2/users/1433121559057559555/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-25T19:28:57.854Z to 2026-12-25T19:28:58.241Z, HTTP 200, SHA-256 74500a8b3f706e2916a462b9be81fb72518575229d02742b111b32ddbd8f3906
+Page 2: 2026-12-25T19:28:58.245Z to 2026-12-25T19:28:58.626Z, HTTP 200, SHA-256 f7ee283a99f5a91d28d62f2beece4c5268f1c8375d0aa40a3e51b6a68c060c7c
+Page 3: 2026-12-25T19:28:58.632Z to 2026-12-25T19:28:59.032Z, HTTP 200, SHA-256 254042c52ed5a4882981fb91a01f410323097c42b6d10e9a2e0a0ee365288755
+Page 4: 2026-12-25T19:28:59.041Z to 2026-12-25T19:28:59.319Z, HTTP 200, SHA-256 64dc2245a19727db073e68136e03f791f990a0835a89e7393067b8ab61dccfa9
+Private snapshot SHA-256 (uncompressed): b498057b8a2bd8686c1a8307d21d80da9d9fb26b3954679bcd99c0d71257fd15
