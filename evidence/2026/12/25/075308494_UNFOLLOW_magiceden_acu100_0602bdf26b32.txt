@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 075308494_UNFOLLOW_magiceden_acu100_0602bdf26b32
+Change: UNFOLLOW (inferred from account IDs)
+Source: @magiceden (ID 1433121559057559555) https://x.com/magiceden
+Target: @acu100 (ID 1191240507013255169) https://x.com/acu100
+X account fields (JSON extract): {"id":"1191240507013255169","name":"🟩 Acu","username":"acu100"}
+Observed at (UTC): 2026-12-25T07:53:08.494Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3343
+GET https://api.twitter.com/2/users/1433121559057559555/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-25T07:32:50.119Z to 2026-12-25T07:32:50.484Z, HTTP 200, SHA-256 20e4a6cea60def270c0092ff0fd68b9a86dd15dfa63570424062f4e0ac1f5018
+Page 2: 2026-12-25T07:32:50.490Z to 2026-12-25T07:32:50.914Z, HTTP 200, SHA-256 f7ee283a99f5a91d28d62f2beece4c5268f1c8375d0aa40a3e51b6a68c060c7c
+Page 3: 2026-12-25T07:32:50.920Z to 2026-12-25T07:32:51.350Z, HTTP 200, SHA-256 254042c52ed5a4882981fb91a01f410323097c42b6d10e9a2e0a0ee365288755
+Page 4: 2026-12-25T07:32:51.356Z to 2026-12-25T07:32:51.634Z, HTTP 200, SHA-256 64dc2245a19727db073e68136e03f791f990a0835a89e7393067b8ab61dccfa9
+Private snapshot SHA-256 (uncompressed): 0039d87c2953bb3fde1c4b3cff425432d4a38db43af5e539b48a79f3991b2214
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3342
+GET https://api.twitter.com/2/users/1433121559057559555/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-25T07:53:07.096Z to 2026-12-25T07:53:07.460Z, HTTP 200, SHA-256 c7768b91eff662dc18c5afbf321d30ac4d1e8838ed82e8f45a404a3e7e898164
+Page 2: 2026-12-25T07:53:07.465Z to 2026-12-25T07:53:07.906Z, HTTP 200, SHA-256 2dd3a130b42a189ad0647d28cd64607195c1fb0fc07c1e1b332ef66fec86cf3a
+Page 3: 2026-12-25T07:53:07.910Z to 2026-12-25T07:53:08.251Z, HTTP 200, SHA-256 7b2ee56d02f79a5dcdf9c3ebfe932ce80c55bfae864e5ca99667c8b15dd20db1
+Page 4: 2026-12-25T07:53:08.256Z to 2026-12-25T07:53:08.494Z, HTTP 200, SHA-256 40fd1d59d2494fb58dad44d1729732a141443f43633c2ed4bb571e19f06bd3c8
+Private snapshot SHA-256 (uncompressed): 30c5981ea201e69d265ca2f720cef0b101cfd40548f4d20c4546e73aa2ae9e84
