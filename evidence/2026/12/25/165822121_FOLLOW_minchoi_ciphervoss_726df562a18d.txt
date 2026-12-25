@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 165822121_FOLLOW_minchoi_ciphervoss_726df562a18d
+Change: FOLLOW (inferred from account IDs)
+Source: @minchoi (ID 23113993) https://x.com/minchoi
+Target: @ciphervoss (ID 1878141474727948289) https://x.com/ciphervoss
+X account fields (JSON extract): {"id":"1878141474727948289","name":"Cipher Voss","username":"ciphervoss"}
+Observed at (UTC): 2026-12-25T16:58:22.121Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1267
+GET https://api.twitter.com/2/users/23113993/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T16:12:08.833Z to 2026-12-25T16:12:09.250Z, HTTP 200, SHA-256 3df772053a1824dd9072a5592022337590431eaac469fa1ddca3577195f966d5
+Page 2: 2026-12-25T16:12:09.252Z to 2026-12-25T16:12:09.506Z, HTTP 200, SHA-256 dbd93a9e91b0474e9a476c5a6a2383beda2722d115f168dd673098cceca2f02d
+Private snapshot SHA-256 (uncompressed): 8fd8c670ca5cdd216cfd76462152c4e8ef82e5a9de9e662a622887cb18be364b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1268
+GET https://api.twitter.com/2/users/23113993/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T16:58:21.425Z to 2026-12-25T16:58:21.836Z, HTTP 200, SHA-256 b81e00a505a2f4d8e65ce3f25d9d4da4d92b0ff041b9f20916a103a4042cd8e1
+Page 2: 2026-12-25T16:58:21.839Z to 2026-12-25T16:58:22.121Z, HTTP 200, SHA-256 515e0ab67dfc65de3e91292721048e62b7b4a087cb0a55b630440184332ac17b
+Private snapshot SHA-256 (uncompressed): 40154c159d40513b9c616d5b8994d8fe01620158d817a25495eae36dd47e9f54
