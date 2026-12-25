@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173913317_UNFOLLOW_polymarket_CryptoBonsai33_721ad9b7073f.txt
+Original SHA-256: 2c93373e09e0a0ab3e33a07810ffdc720af5868645502e0bf50012b4e69b8c0d
+Change: UNFOLLOW @polymarket (ID 1261335549215989760) -> @CryptoBonsai33 (ID 1362807118303141888)
+Original observation (UTC): 2026-12-25T17:39:13.317Z
+Verified at (UTC): 2026-12-25T18:09:19.291Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-25T17:39:21.042Z
+Profile response SHA-256: fa1db78e0e58ab04a73ed642349c465be13c0ad0032691d39221335f21cef1c9
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5628
+GET https://api.twitter.com/2/users/1261335549215989760/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-25T18:09:16.918Z to 2026-12-25T18:09:17.238Z, HTTP 200, SHA-256 188e0f291d64969794d6a0b144066eb02fadcb9c00e70d136d8189e519145c3b
+Page 2: 2026-12-25T18:09:17.242Z to 2026-12-25T18:09:17.608Z, HTTP 200, SHA-256 5190fba35108e43b48a2170a938afccde9fea45fe005065d3c0a4044da204171
+Page 3: 2026-12-25T18:09:17.619Z to 2026-12-25T18:09:18.196Z, HTTP 200, SHA-256 20e7835033f0105ea6e7bd85ab5adf7465bdb53d999e68d1c774c74af1261881
+Page 4: 2026-12-25T18:09:18.204Z to 2026-12-25T18:09:18.573Z, HTTP 200, SHA-256 2983c9226e70ce0568b514225cd64467903e73f11d65be2ce1033e7f8cd0ae9f
+Page 5: 2026-12-25T18:09:18.577Z to 2026-12-25T18:09:18.965Z, HTTP 200, SHA-256 3f37ff28f86f38e5012dec0e74edc7eae4a36bc442318944dee78f3eea8d8caf
+Page 6: 2026-12-25T18:09:18.974Z to 2026-12-25T18:09:19.291Z, HTTP 200, SHA-256 dfbe28208ce670e98e47a29f72a5a9249e6e09ab084a387b2b533021efab1e95
+Private snapshot SHA-256 (uncompressed): 6ca57b46bef7a177758a237f098c1ce6058c60b19a0f0c92ef9b367ffc409ac2
