@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 124023041_UNFOLLOW_arjunblj_top_jeet__8db9737429c2.txt
+Original SHA-256: 8bff9857a779a5a8acf3850f03c843637e0c5078493bf13ebb2d29e34dbc1da1
+Change: UNFOLLOW @arjunblj (ID 25552514) -> @top_jeet_ (ID 1462995548496179200)
+Original observation (UTC): 2026-12-25T12:40:23.041Z
+Verified at (UTC): 2026-12-25T13:10:33.998Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-25T12:40:25.474Z
+Profile response SHA-256: bdc83d1d34b72a502d7d1b73ced66b0b98923a45d2da3a5a8773df1237b0e0d5
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4335
+GET https://api.twitter.com/2/users/25552514/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-25T13:10:31.861Z to 2026-12-25T13:10:32.238Z, HTTP 200, SHA-256 e759b4c063ec17353d78e2694eae9c6935c15ed1f8e07aa24aad1fbf74d93298
+Page 2: 2026-12-25T13:10:32.242Z to 2026-12-25T13:10:32.802Z, HTTP 200, SHA-256 46a22db8eeed588913d7a4345453421d27ffefc767dc751108940165d97950e0
+Page 3: 2026-12-25T13:10:32.813Z to 2026-12-25T13:10:33.166Z, HTTP 200, SHA-256 b03418927eb30b0613f588ac52d63839c2a1667cbc014585e2f49794df47c904
+Page 4: 2026-12-25T13:10:33.179Z to 2026-12-25T13:10:33.667Z, HTTP 200, SHA-256 aa159ff1757b4c7ba5388f0e1f34ede4353dc3e3c7fcedf309b68ebe9e771424
+Page 5: 2026-12-25T13:10:33.670Z to 2026-12-25T13:10:33.998Z, HTTP 200, SHA-256 631edc6a39e1499be007e11c0f4f6d8b49b567e5098540f79c3e50e511aafbe7
+Private snapshot SHA-256 (uncompressed): cc215dc8cf0e11ae1d7c534469d15a5ee9a9b7e37bb3fe0aab7241894916ad85
