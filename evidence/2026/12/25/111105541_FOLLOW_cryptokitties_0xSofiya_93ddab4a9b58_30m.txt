@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 111105541_FOLLOW_cryptokitties_0xSofiya_93ddab4a9b58.txt
+Original SHA-256: 437c7867902022669323839f9dc6532559598786dd9761205f3b20efadfd2b33
+Change: FOLLOW @cryptokitties (ID 907638040377491457) -> @0xSofiya (ID 1221075469895983105)
+Original observation (UTC): 2026-12-25T11:11:05.541Z
+Verified at (UTC): 2026-12-25T11:41:14.094Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T11:11:13.987Z
+Profile response SHA-256: 7f809924c4c5929430afe07e6b6b33a4c60a351a0a90f64e3ed8bbb05e9e62f4
+Latest visible post (UTC): 2026-12-25T10:58:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2981
+GET https://api.twitter.com/2/users/907638040377491457/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T11:41:12.855Z to 2026-12-25T11:41:13.291Z, HTTP 200, SHA-256 b081f70534bec1726d5d18e628d50cba05ded033c0607b6472188664575255a0
+Page 2: 2026-12-25T11:41:13.293Z to 2026-12-25T11:41:13.710Z, HTTP 200, SHA-256 31358f81733eddb83af5376f406975e1b00cd3ec067654caa64f93930ca3bdce
+Page 3: 2026-12-25T11:41:13.716Z to 2026-12-25T11:41:14.094Z, HTTP 200, SHA-256 55919b718d57c7fac96212a3c63179b90b46cad6b681f997159ec57515dd2ca1
+Private snapshot SHA-256 (uncompressed): 942ec3e0d1312e768df64076dc3047d0ce01f9013f185a180af017cccd90f500
