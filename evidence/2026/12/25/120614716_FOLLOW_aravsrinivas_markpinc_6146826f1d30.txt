@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 120614716_FOLLOW_aravsrinivas_markpinc_6146826f1d30
+Change: FOLLOW (inferred from account IDs)
+Source: @aravsrinivas (ID 759894532649545732) https://x.com/aravsrinivas
+Target: @markpinc (ID 13198) https://x.com/markpinc
+X account fields (JSON extract): {"id":"13198","name":"mark pincus","username":"markpinc"}
+Observed at (UTC): 2026-12-25T12:06:14.716Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1682
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T22:09:15.877Z to 2026-12-24T22:09:16.201Z, HTTP 200, SHA-256 1e8e648fccd0ffaf00757ec2f340260fc0785d51cde4b556d8801df272c28f46
+Page 2: 2026-12-24T22:09:16.205Z to 2026-12-24T22:09:16.560Z, HTTP 200, SHA-256 ff8243496c5b0b2bc32a4a25e08d1255bde24633572a5ed3139a330261102160
+Private snapshot SHA-256 (uncompressed): 42575c3f329514c32c11766b33529e727e0c8f8f7f8732ef922db54583f868ce
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1683
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T12:06:13.950Z to 2026-12-25T12:06:14.378Z, HTTP 200, SHA-256 c4c75a3e4d71df02d835c7f09963b06e51bad8b3275bb37a26cd9f7a88851e3c
+Page 2: 2026-12-25T12:06:14.386Z to 2026-12-25T12:06:14.716Z, HTTP 200, SHA-256 6d14ddaacf3ecd59e844ca74b268999badc8491c58b4efca9830de4fbbd0b46c
+Private snapshot SHA-256 (uncompressed): ee9bff9897739f3d89617435352cd68c9ac3dce92bd004ffaf4106fe2bed2956
