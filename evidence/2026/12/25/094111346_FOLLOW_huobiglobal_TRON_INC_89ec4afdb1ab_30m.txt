@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 094111346_FOLLOW_huobiglobal_TRON_INC_89ec4afdb1ab.txt
+Original SHA-256: da45c456c7173c2ac025165428654b6258723c7e894cab923874f96267ae0022
+Change: FOLLOW @huobiglobal (ID 1546055871955800065) -> @TRON_INC (ID 1945728262505988096)
+Original observation (UTC): 2026-12-25T09:41:11.346Z
+Verified at (UTC): 2026-12-25T10:11:16.134Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T09:41:17.805Z
+Profile response SHA-256: 4079324fb9e7a6d8792e9901d6daf03ec69a35f0415f26ce55df1f962d8b087d
+Latest visible post (UTC): 2026-12-25T05:25:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 571
+GET https://api.twitter.com/2/users/1546055871955800065/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T10:11:15.856Z to 2026-12-25T10:11:16.134Z, HTTP 200, SHA-256 1672a94e718b8a4fffe9f17cf68173cffa5b0ce61c3c50240b1a8e02eb99775b
+Private snapshot SHA-256 (uncompressed): 79c3deb9dfa3ab7d19b4bf72a542a13355515dce80c02337144a69ce27553336
