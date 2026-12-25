@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 071021263_FOLLOW_cdixon_toncijukic_b5d9501a313b.txt
+Original SHA-256: 435f7ae7101524a0a40d5ca0d08eec79b8577359e6d7db35a9c0d58bc5535fdc
+Change: FOLLOW @cdixon (ID 2529971) -> @toncijukic (ID 43873444)
+Original observation (UTC): 2026-12-25T07:10:21.263Z
+Verified at (UTC): 2026-12-25T07:40:23.889Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T07:10:24.912Z
+Profile response SHA-256: 02b4351398a136eae648fbc14d6c0dffdc2bd7081e15f10b89463fc85c4da589
+Latest visible post (UTC): 2026-12-24T21:03:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4820
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-25T07:40:21.883Z to 2026-12-25T07:40:22.334Z, HTTP 200, SHA-256 b37969581d72192c4c49f7c34766d37282118a303cda7cbba5f4efcb36289263
+Page 2: 2026-12-25T07:40:22.338Z to 2026-12-25T07:40:22.745Z, HTTP 200, SHA-256 6bb331b3967819c09e930fe06397940419b525e54f367d2f91b6fc6ad4260fb2
+Page 3: 2026-12-25T07:40:22.751Z to 2026-12-25T07:40:23.175Z, HTTP 200, SHA-256 f15baaa442bb927af6f8310b01b0ac424c4331963657086c0c2d140e2f409633
+Page 4: 2026-12-25T07:40:23.178Z to 2026-12-25T07:40:23.546Z, HTTP 200, SHA-256 39d11f17d945d81f236c2095badcc28f48b09d04bee2b506b23c73a687205042
+Page 5: 2026-12-25T07:40:23.549Z to 2026-12-25T07:40:23.889Z, HTTP 200, SHA-256 8a509ad2a3f9555283fe0a58613b5b969bf060b42ce9996f52be6b84eda87ecd
+Private snapshot SHA-256 (uncompressed): 1ed05e0042587f2bdb56ec8b338ed4704728cdac6e093d0d3c1dd4b84026f433
