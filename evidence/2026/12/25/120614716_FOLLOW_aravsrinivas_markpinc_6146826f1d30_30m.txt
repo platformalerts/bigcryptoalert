@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 120614716_FOLLOW_aravsrinivas_markpinc_6146826f1d30.txt
+Original SHA-256: 00afd6b370a75772735c11ba9375cb90d2261d4af6af49a333f9c5828bc3b1aa
+Change: FOLLOW @aravsrinivas (ID 759894532649545732) -> @markpinc (ID 13198)
+Original observation (UTC): 2026-12-25T12:06:14.716Z
+Verified at (UTC): 2026-12-25T12:36:16.484Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T12:06:20.192Z
+Profile response SHA-256: 025e00ba117ceb3d4913de1ad64e90f6cb58b2d4858903bc157f6d1052c52b64
+Latest visible post (UTC): 2026-12-25T08:28:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1683
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T12:36:15.695Z to 2026-12-25T12:36:16.042Z, HTTP 200, SHA-256 c4c75a3e4d71df02d835c7f09963b06e51bad8b3275bb37a26cd9f7a88851e3c
+Page 2: 2026-12-25T12:36:16.044Z to 2026-12-25T12:36:16.484Z, HTTP 200, SHA-256 6d14ddaacf3ecd59e844ca74b268999badc8491c58b4efca9830de4fbbd0b46c
+Private snapshot SHA-256 (uncompressed): f93864635742082e78077d1fbba60107c01e9a4299b2602a655ac5159c602c50
