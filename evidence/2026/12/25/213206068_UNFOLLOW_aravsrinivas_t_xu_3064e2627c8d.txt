@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 213206068_UNFOLLOW_aravsrinivas_t_xu_3064e2627c8d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @aravsrinivas (ID 759894532649545732) https://x.com/aravsrinivas
+Target: @t_xu (ID 39055217) https://x.com/t_xu
+X account fields (JSON extract): {"id":"39055217","name":"Tony Xu","username":"t_xu"}
+Observed at (UTC): 2026-12-25T21:32:06.068Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1683
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T12:06:13.950Z to 2026-12-25T12:06:14.378Z, HTTP 200, SHA-256 c4c75a3e4d71df02d835c7f09963b06e51bad8b3275bb37a26cd9f7a88851e3c
+Page 2: 2026-12-25T12:06:14.386Z to 2026-12-25T12:06:14.716Z, HTTP 200, SHA-256 6d14ddaacf3ecd59e844ca74b268999badc8491c58b4efca9830de4fbbd0b46c
+Private snapshot SHA-256 (uncompressed): ee9bff9897739f3d89617435352cd68c9ac3dce92bd004ffaf4106fe2bed2956
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1682
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T21:32:05.311Z to 2026-12-25T21:32:05.737Z, HTTP 200, SHA-256 c4c75a3e4d71df02d835c7f09963b06e51bad8b3275bb37a26cd9f7a88851e3c
+Page 2: 2026-12-25T21:32:05.740Z to 2026-12-25T21:32:06.068Z, HTTP 200, SHA-256 000f7a08aa8bf02b150ee64316965a167b7c769c10664654abaaf0811f61f1b8
+Private snapshot SHA-256 (uncompressed): fd7d794463765e7575e4fea1f8cc94c366762ddf44a8903b01625571411f83c0
