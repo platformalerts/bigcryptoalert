@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 003048184_UNFOLLOW_candydigital_Legacyt02_5ff07f2da6e8
+Change: UNFOLLOW (inferred from account IDs)
+Source: @candydigital (ID 3752066973) https://x.com/candydigital
+Target: @Legacyt02 (ID 753098564960710656) https://x.com/Legacyt02
+X account fields (JSON extract): {"id":"753098564960710656","name":"LegacyT","username":"Legacyt02"}
+Observed at (UTC): 2026-12-25T00:30:48.184Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1044
+GET https://api.twitter.com/2/users/3752066973/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-24T14:11:10.812Z to 2026-12-24T14:11:11.203Z, HTTP 200, SHA-256 8cd38f4e4321a48ffda6d0ce2c91782057fb622ad61413521c5a10257cdf8c69
+Page 2: 2026-12-24T14:11:11.206Z to 2026-12-24T14:11:11.423Z, HTTP 200, SHA-256 168277490e865009b7557c95adac9e9d4325f22c0f1593c4893a2f5631e0bf50
+Private snapshot SHA-256 (uncompressed): 426c45888f7cd48e7c7eb7fc5ddb54fb40e564b264cec12d2b9cf7c840325d30
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1043
+GET https://api.twitter.com/2/users/3752066973/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T00:30:47.559Z to 2026-12-25T00:30:47.946Z, HTTP 200, SHA-256 4f8f1680ce4f6a9551306bde9c14eef618acce8a6fa83a79df3db3bb3cacf347
+Page 2: 2026-12-25T00:30:47.950Z to 2026-12-25T00:30:48.184Z, HTTP 200, SHA-256 072aec0f06916688d5ce3c458c15c5b2dc176e16721736700cf68c97fd8bb859
+Private snapshot SHA-256 (uncompressed): 762f909a5a98e9d5e01dd9635c1f8f915c60cfb82293a61196830a145aa4007c
