@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 224218210_FOLLOW_ethereumjoseph_WhatMathMeans_2fab50451809.txt
+Original SHA-256: 1895b070922d8367abbade08c3914620812685059bb90ec21ac87e911e12104e
+Change: FOLLOW @ethereumjoseph (ID 2362854624) -> @WhatMathMeans (ID 2103150365969383424)
+Original observation (UTC): 2026-12-25T22:42:18.210Z
+Verified at (UTC): 2026-12-25T23:12:27.805Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T22:42:24.928Z
+Profile response SHA-256: 6c01a69130fe809abc56dc6b83c12704c6d2ccfba3570d863d66f9fae7aabe16
+Latest visible post (UTC): 2026-12-25T21:12:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4098
+GET https://api.twitter.com/2/users/2362854624/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-25T23:12:25.867Z to 2026-12-25T23:12:26.211Z, HTTP 200, SHA-256 183646d01826b7263f03ead265e390f68e3cc9837291451415c6ea66bc721490
+Page 2: 2026-12-25T23:12:26.215Z to 2026-12-25T23:12:26.578Z, HTTP 200, SHA-256 f620ada5a86b8a4d2014d89bd384818ff8e62af23585f501f92c98f701a87b3a
+Page 3: 2026-12-25T23:12:26.583Z to 2026-12-25T23:12:27.112Z, HTTP 200, SHA-256 8f463a33ca6e503e991718f9a8f1d702308f5969fbc0e4a20f02a9bd7851fcb8
+Page 4: 2026-12-25T23:12:27.117Z to 2026-12-25T23:12:27.534Z, HTTP 200, SHA-256 70bc468d2a531ad067d7c0814d51b5ffa5dbbd5ee0358ed2746cf07c26d48d43
+Page 5: 2026-12-25T23:12:27.536Z to 2026-12-25T23:12:27.805Z, HTTP 200, SHA-256 eb8c74e83062d7eba8a34242d072b64ade7b19d88ebe10bd8b90306ea7a13022
+Private snapshot SHA-256 (uncompressed): 25d61aae35a09f1b0b789ce5986368b0cf2e99a4c7e0bd365b778ba285626800
