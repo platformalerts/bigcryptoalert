@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 091526324_UNFOLLOW_gordonliao_KyennMark_0c7022baaf6f.txt
+Original SHA-256: ab83a9aa05971264ca0af60621b3a2497019473b43b252a735dbec925b2f2a54
+Change: UNFOLLOW @gordonliao (ID 43579221) -> @KyennMark (ID 1725215205972439040)
+Original observation (UTC): 2026-12-25T09:15:26.324Z
+Verified at (UTC): 2026-12-25T09:45:33.470Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-25T09:15:29.379Z
+Profile response SHA-256: 7cf91dc103408dd59e700bcf136b6748259aa520617919dce6808f13dd7c07e3
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1123
+GET https://api.twitter.com/2/users/43579221/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T09:45:32.866Z to 2026-12-25T09:45:33.228Z, HTTP 200, SHA-256 e45792548a84c14af1704e5f506e666a56347bab2af533fcce7366f87f4b188e
+Page 2: 2026-12-25T09:45:33.230Z to 2026-12-25T09:45:33.470Z, HTTP 200, SHA-256 159658b3d47fc43b315c9581d70b546030959cb8aed5d38cdc1d56f17d4331b1
+Private snapshot SHA-256 (uncompressed): 333546f52dc6f7b4693abe84f97098fff0d6555610baf8e600d28fa5e4639d8f
