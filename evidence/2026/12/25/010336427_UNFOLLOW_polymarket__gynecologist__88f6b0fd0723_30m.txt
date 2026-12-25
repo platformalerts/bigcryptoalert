@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010336427_UNFOLLOW_polymarket__gynecologist__88f6b0fd0723.txt
+Original SHA-256: df6bcd293e0286f3a0455bfebab6bb2c5afdcfa8573a83306a943a4379f6be77
+Change: UNFOLLOW @polymarket (ID 1261335549215989760) -> @_gynecologist_ (ID 1061890728593424392)
+Original observation (UTC): 2026-12-25T01:03:36.427Z
+Verified at (UTC): 2026-12-25T01:33:49.250Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-25T01:03:47.102Z
+Profile response SHA-256: 11bf453ecc2542459cbfad97bbc10e281ef7284209c3fe3c155f76ffe34f9db7
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5629
+GET https://api.twitter.com/2/users/1261335549215989760/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-25T01:33:46.836Z to 2026-12-25T01:33:47.169Z, HTTP 200, SHA-256 5632073c730b4dd01db803877766e09dc00a346a46ec0450a0629436c3aa7e23
+Page 2: 2026-12-25T01:33:47.171Z to 2026-12-25T01:33:47.694Z, HTTP 200, SHA-256 7380a773c797f899c4f3709e172f89714e2b6218029bdf517fd985d99f438e7d
+Page 3: 2026-12-25T01:33:47.699Z to 2026-12-25T01:33:48.189Z, HTTP 200, SHA-256 cd5920085f634d24389c9e30c8575982573258c6dff861ce119b295fd76c006b
+Page 4: 2026-12-25T01:33:48.198Z to 2026-12-25T01:33:48.528Z, HTTP 200, SHA-256 d2ea83652b94c962c5817e9019bc0411d0e78963e5401cd5c6334b8c05b6341f
+Page 5: 2026-12-25T01:33:48.540Z to 2026-12-25T01:33:48.871Z, HTTP 200, SHA-256 0670b58337090171ef9cbb93b8853f956cf050db507cfb0878daaafef42a897f
+Page 6: 2026-12-25T01:33:48.876Z to 2026-12-25T01:33:49.250Z, HTTP 200, SHA-256 a02f5ce105936b02d258cdd830d7c4cf9bec379e394a3c539e670036906b5971
+Private snapshot SHA-256 (uncompressed): 8ba74ab27d12638fc3aacdf2b39542a2c1bb760774c5db9d3240d4cf06f71a2f
