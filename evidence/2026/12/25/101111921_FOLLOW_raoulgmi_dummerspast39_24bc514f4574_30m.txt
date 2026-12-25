@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 101111921_FOLLOW_raoulgmi_dummerspast39_24bc514f4574.txt
+Original SHA-256: e7f208a00438bb633f0a205ab334146685d01e713f875e467532986a37723977
+Change: FOLLOW @raoulgmi (ID 2453385626) -> @dummerspast39 (ID 1823248660601212928)
+Original observation (UTC): 2026-12-25T10:11:11.921Z
+Verified at (UTC): 2026-12-25T10:41:21.732Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T10:11:16.348Z
+Profile response SHA-256: 32af9fb16a1f71acabe81b9b6a50d3df32ae5e0c720e3b9f55b4096d07481d60
+Latest visible post (UTC): 2026-12-25T07:50:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1804
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T10:41:20.854Z to 2026-12-25T10:41:21.366Z, HTTP 200, SHA-256 f2a98965805a73aacc737fea46a4c1545f36e3e07d1342a9ea43b8161bdc276c
+Page 2: 2026-12-25T10:41:21.369Z to 2026-12-25T10:41:21.732Z, HTTP 200, SHA-256 d82e9def41662d8ef8d40a631d773f14157b7a22b803b88474c5ee7d1ab45a9a
+Private snapshot SHA-256 (uncompressed): 7b482bca7913fbe500a46be892f043fd7c5b60a27b3392ddc268965f00be88ae
