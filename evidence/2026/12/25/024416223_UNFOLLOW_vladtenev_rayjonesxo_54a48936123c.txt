@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 024416223_UNFOLLOW_vladtenev_rayjonesxo_54a48936123c
+Change: UNFOLLOW (inferred from account IDs)
+Source: @vladtenev (ID 605700792) https://x.com/vladtenev
+Target: @rayjonesxo (ID 19084020) https://x.com/rayjonesxo
+X account fields (JSON extract): {"id":"19084020","name":"Ray Jones","username":"rayjonesxo"}
+Observed at (UTC): 2026-12-25T02:44:16.223Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 899
+GET https://api.twitter.com/2/users/605700792/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T20:14:26.370Z to 2026-12-24T20:14:26.795Z, HTTP 200, SHA-256 be757a820ce73929949bd781f0fc409f725878c25d792a1a68a300ed1855715a
+Private snapshot SHA-256 (uncompressed): 5881dad2a9da4e342c794e149a15e554d5a711cfaecb89928e36b7f9cd27b622
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 898
+GET https://api.twitter.com/2/users/605700792/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T02:44:15.812Z to 2026-12-25T02:44:16.223Z, HTTP 200, SHA-256 9f7b597a06ba6be2cdddce5ded93514dd3181d7eb2c85a0bdf26a693240b5ac2
+Private snapshot SHA-256 (uncompressed): 700e25f9251894713c25cb16a0f3eab891480b98f0ea6a9bd8c3f3a4fa288bbb
