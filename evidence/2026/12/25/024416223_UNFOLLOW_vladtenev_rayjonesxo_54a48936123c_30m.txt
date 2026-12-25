@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024416223_UNFOLLOW_vladtenev_rayjonesxo_54a48936123c.txt
+Original SHA-256: ef3f8c97b4235a8bba1ddbb7df4da9fa481010187d463d2ce557720850ba1f22
+Change: UNFOLLOW @vladtenev (ID 605700792) -> @rayjonesxo (ID 19084020)
+Original observation (UTC): 2026-12-25T02:44:16.223Z
+Verified at (UTC): 2026-12-25T03:14:23.179Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-25T02:44:27.107Z
+Profile response SHA-256: b95ee08891d4c485da861511511c291ba71843759d3d54a5510420d6f19754a2
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 898
+GET https://api.twitter.com/2/users/605700792/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T03:14:22.836Z to 2026-12-25T03:14:23.179Z, HTTP 200, SHA-256 9f7b597a06ba6be2cdddce5ded93514dd3181d7eb2c85a0bdf26a693240b5ac2
+Private snapshot SHA-256 (uncompressed): 381528f39f44f1bca545cda8734374351c1b72989eaaef33939ce5febae6379c
