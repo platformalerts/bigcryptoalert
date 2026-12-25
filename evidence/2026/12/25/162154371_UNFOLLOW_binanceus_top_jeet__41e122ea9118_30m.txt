@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 162154371_UNFOLLOW_binanceus_top_jeet__41e122ea9118.txt
+Original SHA-256: f19f59343a45664826ccbc19a813805016aa257426b05eaf9a9318887bd9508a
+Change: UNFOLLOW @binanceus (ID 1115465940831891457) -> @top_jeet_ (ID 1462995548496179200)
+Original observation (UTC): 2026-12-25T16:21:54.371Z
+Verified at (UTC): 2026-12-25T16:51:59.127Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-25T16:22:00.062Z
+Profile response SHA-256: bdc83d1d34b72a502d7d1b73ced66b0b98923a45d2da3a5a8773df1237b0e0d5
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 328
+GET https://api.twitter.com/2/users/1115465940831891457/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T16:51:58.853Z to 2026-12-25T16:51:59.127Z, HTTP 200, SHA-256 c7813ff7aae41b72045c4b489d2c8751bb4b9e3d059df07c4ec71c85c5537c05
+Private snapshot SHA-256 (uncompressed): 52864b235e37e7ec92191ad11cea0f608c0727f04ca70cefdd848f0e3b7fb800
