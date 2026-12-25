@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 213206068_UNFOLLOW_aravsrinivas_t_xu_3064e2627c8d.txt
+Original SHA-256: b087e0a72e2c0ed5b0fccfd8726024273c44b8ea2438c91b34609145950b7732
+Change: UNFOLLOW @aravsrinivas (ID 759894532649545732) -> @t_xu (ID 39055217)
+Original observation (UTC): 2026-12-25T21:32:06.068Z
+Verified at (UTC): 2026-12-25T22:02:15.064Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T21:32:16.140Z
+Profile response SHA-256: 8bdc27c481b73141cc2a2c3eeec5504d55f35c13454d07a9435cb385f0a05b14
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1686
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T22:02:14.357Z to 2026-12-25T22:02:14.726Z, HTTP 200, SHA-256 69fd2783e5dee658299c31af0eedcfe18a013787eb8c33fe799ec04463bc3e5d
+Page 2: 2026-12-25T22:02:14.728Z to 2026-12-25T22:02:15.064Z, HTTP 200, SHA-256 cf8d8f1e3df0e0f4faf752395507595dc3ccacd3881dc2dec2e44a8f1c56daf2
+Private snapshot SHA-256 (uncompressed): 30cb8f78273080542c7ef0f2f60cb582a56a05196e6d927bb6b885c020b85028
