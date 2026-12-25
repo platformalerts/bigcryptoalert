@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 080315598_UNFOLLOW_jerallaire_Benioff_98c194bdff5f.txt
+Original SHA-256: 23b87d5c9adcb1ad1533f9f934449db7503cc1d1c6de9652230dd61f4907731c
+Change: UNFOLLOW @jerallaire (ID 2478756618) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-25T08:03:15.598Z
+Verified at (UTC): 2026-12-25T08:33:20.146Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T08:03:23.355Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1607
+GET https://api.twitter.com/2/users/2478756618/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T08:33:19.384Z to 2026-12-25T08:33:19.783Z, HTTP 200, SHA-256 64ec933802b4c7ae18a8c4934e3e92b5af0ca75662385b321f28635f034b5fa9
+Page 2: 2026-12-25T08:33:19.787Z to 2026-12-25T08:33:20.146Z, HTTP 200, SHA-256 9c0f9839476f1de4c5ce6c87e19c113e59d8cb94fe8aab6ff3beb2d7d698701b
+Private snapshot SHA-256 (uncompressed): 7c680fdd1f582111177be43e1c69a647b76bec61d506fb0f99046526a2a0a77d
