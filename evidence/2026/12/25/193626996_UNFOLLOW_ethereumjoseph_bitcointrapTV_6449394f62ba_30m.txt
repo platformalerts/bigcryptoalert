@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 193626996_UNFOLLOW_ethereumjoseph_bitcointrapTV_6449394f62ba.txt
+Original SHA-256: aac91bdc12cb73c45ac0ad73f50f01a97e5da443aa0bdb6d68542d7992ed0cfd
+Change: UNFOLLOW @ethereumjoseph (ID 2362854624) -> @bitcointrapTV (ID 1899294228599234560)
+Original observation (UTC): 2026-12-25T19:36:26.996Z
+Verified at (UTC): 2026-12-25T20:06:33.215Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-25T19:36:34.306Z
+Profile response SHA-256: a3661df5518109591b3fc612af7eb5c9481b45a52138a67679ce2f362f4b2214
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4097
+GET https://api.twitter.com/2/users/2362854624/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-25T20:06:31.476Z to 2026-12-25T20:06:31.822Z, HTTP 200, SHA-256 022a65735fb9180d16fdfdca6ac3586fe7e7168fb489557d0233dad9728bf71f
+Page 2: 2026-12-25T20:06:31.824Z to 2026-12-25T20:06:32.165Z, HTTP 200, SHA-256 0052fff683d439e0ddd9dccf9a374dda243c3a2812387782f8c883f1a75f0500
+Page 3: 2026-12-25T20:06:32.171Z to 2026-12-25T20:06:32.519Z, HTTP 200, SHA-256 025ec72f3969355d0ea329a91422f63ff35d1601432aeeeb4391ddf17c09c493
+Page 4: 2026-12-25T20:06:32.523Z to 2026-12-25T20:06:32.991Z, HTTP 200, SHA-256 92eb1d52d1ed067aceb8f9212889ede4d5d0fe6e662b1d412bcc2455eb68e404
+Page 5: 2026-12-25T20:06:32.992Z to 2026-12-25T20:06:33.215Z, HTTP 200, SHA-256 75811253fe4f86967ecfa6bf0eeb04e701b29ed40f5fce72dbf3906e817227b5
+Private snapshot SHA-256 (uncompressed): 5a783d3a0f5965ef0c43ebee24f5a4630c05679402f6e7469ebcab476586d514
