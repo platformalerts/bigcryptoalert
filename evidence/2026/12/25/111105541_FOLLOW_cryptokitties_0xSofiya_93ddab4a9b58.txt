@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 111105541_FOLLOW_cryptokitties_0xSofiya_93ddab4a9b58
+Change: FOLLOW (inferred from account IDs)
+Source: @cryptokitties (ID 907638040377491457) https://x.com/cryptokitties
+Target: @0xSofiya (ID 1221075469895983105) https://x.com/0xSofiya
+X account fields (JSON extract): {"id":"1221075469895983105","name":"Sofiya🇺🇦","username":"0xSofiya"}
+Observed at (UTC): 2026-12-25T11:11:05.541Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2980
+GET https://api.twitter.com/2/users/907638040377491457/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T12:10:22.799Z to 2026-12-24T12:10:23.388Z, HTTP 200, SHA-256 fe97cc6579ed9f184f589ad9cab3c55ac3c274595965fc0587b4954806f9112c
+Page 2: 2026-12-24T12:10:23.390Z to 2026-12-24T12:10:23.838Z, HTTP 200, SHA-256 35c685a09425db889da8dd07b2f37efedea86b28835150c9cc1209ad121997ee
+Page 3: 2026-12-24T12:10:23.842Z to 2026-12-24T12:10:24.290Z, HTTP 200, SHA-256 db10823e59cd899080e1fad11a135224e70e1e053f54ca9809c4ec2496d48932
+Private snapshot SHA-256 (uncompressed): 08a333b996e658f5cfd19c14120378c3d27e04ac8c75d1f11be5746020f84e37
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2981
+GET https://api.twitter.com/2/users/907638040377491457/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T11:11:04.371Z to 2026-12-25T11:11:04.713Z, HTTP 200, SHA-256 b081f70534bec1726d5d18e628d50cba05ded033c0607b6472188664575255a0
+Page 2: 2026-12-25T11:11:04.722Z to 2026-12-25T11:11:05.112Z, HTTP 200, SHA-256 31358f81733eddb83af5376f406975e1b00cd3ec067654caa64f93930ca3bdce
+Page 3: 2026-12-25T11:11:05.120Z to 2026-12-25T11:11:05.541Z, HTTP 200, SHA-256 55919b718d57c7fac96212a3c63179b90b46cad6b681f997159ec57515dd2ca1
+Private snapshot SHA-256 (uncompressed): a52571d0718136ddcd72c6039388b9d09fc706bfaad75de53641bdbea0e9fc62
