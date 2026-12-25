@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 185847915_FOLLOW_magiceden_45t0aljsbass_59bd9198f4e1
+Change: FOLLOW (inferred from account IDs)
+Source: @magiceden (ID 1433121559057559555) https://x.com/magiceden
+Target: @45t0aljsbass (ID 1191240507013255169) https://x.com/45t0aljsbass
+X account fields (JSON extract): {"id":"1191240507013255169","name":"Rj","username":"45t0aljsbass"}
+Observed at (UTC): 2026-12-25T18:58:47.915Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3342
+GET https://api.twitter.com/2/users/1433121559057559555/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-25T16:33:12.058Z to 2026-12-25T16:33:12.516Z, HTTP 200, SHA-256 23593d76e9cd9b06f5a7ae659d77f74dbb389a834ee8430b8c666bd2fb6966d8
+Page 2: 2026-12-25T16:33:12.520Z to 2026-12-25T16:33:12.960Z, HTTP 200, SHA-256 2dd3a130b42a189ad0647d28cd64607195c1fb0fc07c1e1b332ef66fec86cf3a
+Page 3: 2026-12-25T16:33:12.966Z to 2026-12-25T16:33:13.346Z, HTTP 200, SHA-256 7b2ee56d02f79a5dcdf9c3ebfe932ce80c55bfae864e5ca99667c8b15dd20db1
+Page 4: 2026-12-25T16:33:13.352Z to 2026-12-25T16:33:13.609Z, HTTP 200, SHA-256 40fd1d59d2494fb58dad44d1729732a141443f43633c2ed4bb571e19f06bd3c8
+Private snapshot SHA-256 (uncompressed): cb56c00d21607cb90e7af8970b085208abb83866d7f74dd360af20e2c8ed5e13
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3343
+GET https://api.twitter.com/2/users/1433121559057559555/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-25T18:58:41.381Z to 2026-12-25T18:58:46.844Z, HTTP 200, SHA-256 74500a8b3f706e2916a462b9be81fb72518575229d02742b111b32ddbd8f3906
+Page 2: 2026-12-25T18:58:46.851Z to 2026-12-25T18:58:47.211Z, HTTP 200, SHA-256 f7ee283a99f5a91d28d62f2beece4c5268f1c8375d0aa40a3e51b6a68c060c7c
+Page 3: 2026-12-25T18:58:47.222Z to 2026-12-25T18:58:47.579Z, HTTP 200, SHA-256 254042c52ed5a4882981fb91a01f410323097c42b6d10e9a2e0a0ee365288755
+Page 4: 2026-12-25T18:58:47.588Z to 2026-12-25T18:58:47.915Z, HTTP 200, SHA-256 64dc2245a19727db073e68136e03f791f990a0835a89e7393067b8ab61dccfa9
+Private snapshot SHA-256 (uncompressed): f58d5b6246cf9a5305a7b051ede90d8cb80c4d5b24ee051aed1a6c570d6dec9d
