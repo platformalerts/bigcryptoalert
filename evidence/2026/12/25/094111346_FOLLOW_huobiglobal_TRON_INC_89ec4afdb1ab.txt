@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 094111346_FOLLOW_huobiglobal_TRON_INC_89ec4afdb1ab
+Change: FOLLOW (inferred from account IDs)
+Source: @huobiglobal (ID 1546055871955800065) https://x.com/huobiglobal
+Target: @TRON_INC (ID 1945728262505988096) https://x.com/TRON_INC
+X account fields (JSON extract): {"id":"1945728262505988096","name":"Tron Inc.","username":"TRON_INC"}
+Observed at (UTC): 2026-12-25T09:41:11.346Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 570
+GET https://api.twitter.com/2/users/1546055871955800065/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T11:14:19.498Z to 2026-12-24T11:14:19.829Z, HTTP 200, SHA-256 c9e08bf453336efebfab1ef325cef6cac90f8b2fe28836e1ed0068cfed83743c
+Private snapshot SHA-256 (uncompressed): fed0634c8f610a93914e52a20f3d4b3604a3850c5b72f7ce56bc35dbe78de3f8
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 571
+GET https://api.twitter.com/2/users/1546055871955800065/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T09:41:11.071Z to 2026-12-25T09:41:11.346Z, HTTP 200, SHA-256 1672a94e718b8a4fffe9f17cf68173cffa5b0ce61c3c50240b1a8e02eb99775b
+Private snapshot SHA-256 (uncompressed): b37bcf58fd53dccfde9c0a0c3b2db52d623de7363d7afe53c18fb21ff188588a
