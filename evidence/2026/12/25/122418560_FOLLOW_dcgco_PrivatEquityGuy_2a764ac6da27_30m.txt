@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 122418560_FOLLOW_dcgco_PrivatEquityGuy_2a764ac6da27.txt
+Original SHA-256: 42694b712366b623de98c28868e083e688629132f5f14b9749cc1d7cbcbbb2fd
+Change: FOLLOW @dcgco (ID 2803852087) -> @PrivatEquityGuy (ID 1204002849069420552)
+Original observation (UTC): 2026-12-25T12:24:18.560Z
+Verified at (UTC): 2026-12-25T12:54:28.291Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T12:24:22.209Z
+Profile response SHA-256: 74acd8a35d134c32a0544b364b075082d87d951d5c5021058e82b89652dcec84
+Latest visible post (UTC): 2026-12-25T10:28:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 657
+GET https://api.twitter.com/2/users/2803852087/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T12:54:27.986Z to 2026-12-25T12:54:28.291Z, HTTP 200, SHA-256 3024ae5a33228897dbd22e51719961e5990156bb2bef853abb56d393bab23fec
+Private snapshot SHA-256 (uncompressed): eda590cb4134c708f0b573aa086d406f84d5bf6c692ad0e6adac68dd18bc84aa
