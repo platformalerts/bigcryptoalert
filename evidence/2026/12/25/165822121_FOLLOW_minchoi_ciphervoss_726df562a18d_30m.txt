@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 165822121_FOLLOW_minchoi_ciphervoss_726df562a18d.txt
+Original SHA-256: 182f067e538c323817ee555770dd6696614f0e468feffdb483a4b7693ec30273
+Change: FOLLOW @minchoi (ID 23113993) -> @ciphervoss (ID 1878141474727948289)
+Original observation (UTC): 2026-12-25T16:58:22.121Z
+Verified at (UTC): 2026-12-25T17:28:26.687Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T16:58:29.076Z
+Profile response SHA-256: 48e0bcbd16f7b301db7669509d7d5c4610173e33c77c76653f2db397953a6a70
+Latest visible post (UTC): 2026-12-17T06:02:52Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1268
+GET https://api.twitter.com/2/users/23113993/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T17:28:26.006Z to 2026-12-25T17:28:26.415Z, HTTP 200, SHA-256 b81e00a505a2f4d8e65ce3f25d9d4da4d92b0ff041b9f20916a103a4042cd8e1
+Page 2: 2026-12-25T17:28:26.419Z to 2026-12-25T17:28:26.687Z, HTTP 200, SHA-256 515e0ab67dfc65de3e91292721048e62b7b4a087cb0a55b630440184332ac17b
+Private snapshot SHA-256 (uncompressed): c9778f08ee1d6a03ad480b4dae9a65cd6d9704ae4f8998e11da901e4fb6c7a86
