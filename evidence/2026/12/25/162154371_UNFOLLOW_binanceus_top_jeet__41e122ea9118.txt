@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 162154371_UNFOLLOW_binanceus_top_jeet__41e122ea9118
+Change: UNFOLLOW (inferred from account IDs)
+Source: @binanceus (ID 1115465940831891457) https://x.com/binanceus
+Target: @top_jeet_ (ID 1462995548496179200) https://x.com/top_jeet_
+X account fields (JSON extract): {"id":"1462995548496179200","name":"Krish Shah","username":"top_jeet_"}
+Observed at (UTC): 2026-12-25T16:21:54.371Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 329
+GET https://api.twitter.com/2/users/1115465940831891457/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T00:14:33.238Z to 2026-12-25T00:14:33.528Z, HTTP 200, SHA-256 0fe81e3dff65cfbcdbce15fb7bf254ee0c72b973cf3b00b5526925483467804b
+Private snapshot SHA-256 (uncompressed): d9e81557ba423a9e8f9ac5405c6c0197738f1bae066a969df17069355aa1d77f
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 328
+GET https://api.twitter.com/2/users/1115465940831891457/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T16:21:54.097Z to 2026-12-25T16:21:54.371Z, HTTP 200, SHA-256 c7813ff7aae41b72045c4b489d2c8751bb4b9e3d059df07c4ec71c85c5537c05
+Private snapshot SHA-256 (uncompressed): c2da48700bc8d788137f81c9229509129359e7160d7e9e3ad3fd4b963a12a20d
