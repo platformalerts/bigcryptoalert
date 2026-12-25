@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 003048184_UNFOLLOW_candydigital_Legacyt02_5ff07f2da6e8.txt
+Original SHA-256: ec0e3d882dca48a2683e205474f434a18c38074e6921731d3b00ce6c3d803971
+Change: UNFOLLOW @candydigital (ID 3752066973) -> @Legacyt02 (ID 753098564960710656)
+Original observation (UTC): 2026-12-25T00:30:48.184Z
+Verified at (UTC): 2026-12-25T01:00:49.130Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T00:30:53.071Z
+Profile response SHA-256: d86713d644889f29f5b1874bc7056663f0564680a09932be4c42483340bdb386
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1043
+GET https://api.twitter.com/2/users/3752066973/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T01:00:48.519Z to 2026-12-25T01:00:48.890Z, HTTP 200, SHA-256 4f8f1680ce4f6a9551306bde9c14eef618acce8a6fa83a79df3db3bb3cacf347
+Page 2: 2026-12-25T01:00:48.893Z to 2026-12-25T01:00:49.130Z, HTTP 200, SHA-256 072aec0f06916688d5ce3c458c15c5b2dc176e16721736700cf68c97fd8bb859
+Private snapshot SHA-256 (uncompressed): 8784062f4ede3c4e73995928543e46b09e93f69930852a4a704a0c605804435c
