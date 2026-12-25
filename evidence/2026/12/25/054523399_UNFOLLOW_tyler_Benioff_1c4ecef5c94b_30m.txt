@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 054523399_UNFOLLOW_tyler_Benioff_1c4ecef5c94b.txt
+Original SHA-256: eb5cf6dfbcd4ec4c489d5f39a21a440b07bbadd85da5b849e551b5042724794b
+Change: UNFOLLOW @tyler (ID 24222556) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-25T05:45:23.399Z
+Verified at (UTC): 2026-12-25T06:15:32.623Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T05:45:35.084Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3663
+GET https://api.twitter.com/2/users/24222556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-25T06:15:30.856Z to 2026-12-25T06:15:31.269Z, HTTP 200, SHA-256 5cb25a97a0b4006dbd7bea8b7c8edba2f73f132e72f976befaa5f9d4203b12a6
+Page 2: 2026-12-25T06:15:31.272Z to 2026-12-25T06:15:31.653Z, HTTP 200, SHA-256 a19832c05d30d5d1f1c9ad363058d747c475024112c59aad6feb6a32cd1905c4
+Page 3: 2026-12-25T06:15:31.658Z to 2026-12-25T06:15:32.273Z, HTTP 200, SHA-256 f667aa28cd7952002754a2914e06c3f51e68a1250595d5d3dbd48b7aef8a9693
+Page 4: 2026-12-25T06:15:32.276Z to 2026-12-25T06:15:32.623Z, HTTP 200, SHA-256 81a7b665c3f0a496fe5f8b6c79ffd00eab25ab987e2f88c1f4d64e2657612d5a
+Private snapshot SHA-256 (uncompressed): d0f74d74a46d7b03eab8efd1559ff47f3a8853a7f0bfd1f73439d8d167198272
