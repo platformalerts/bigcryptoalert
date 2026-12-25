@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 050454891_FOLLOW_cameron_sentdefender_6db2b6346aca.txt
+Original SHA-256: 8855f9241d13b662b006095afcf85bb83d5be97427c44aa8742f77b0949906c1
+Change: FOLLOW @cameron (ID 250980843) -> @sentdefender (ID 1457867047334031360)
+Original observation (UTC): 2026-12-25T05:04:54.891Z
+Verified at (UTC): 2026-12-25T05:35:03.446Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T05:05:05.665Z
+Profile response SHA-256: a3fcce8bd7e29b2088819b468f2ce3607f8d4da0fa6251b2e9c41d4655be7451
+Latest visible post (UTC): 2026-12-25T04:43:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2888
+GET https://api.twitter.com/2/users/250980843/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T05:35:01.869Z to 2026-12-25T05:35:02.313Z, HTTP 200, SHA-256 4a0d73dc041d55b5b5b39782d93cebe981064f188d5b93ac2e6a9a28922d55ed
+Page 2: 2026-12-25T05:35:02.316Z to 2026-12-25T05:35:02.949Z, HTTP 200, SHA-256 1acb1910a436c4c8212e07f12f6765d852b03fc479fc96de99ffd56ec65a04ae
+Page 3: 2026-12-25T05:35:02.952Z to 2026-12-25T05:35:03.446Z, HTTP 200, SHA-256 3afcabab41b7332eed7ed16b229811ef66255d97df348d3c64a7816f53e76e6c
+Private snapshot SHA-256 (uncompressed): 26bb3077102ea93c71201b3f38db2fe3cbc3f81c7d38175fa62047bd38005f83
