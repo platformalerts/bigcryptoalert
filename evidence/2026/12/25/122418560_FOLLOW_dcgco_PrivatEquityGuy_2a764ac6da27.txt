@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 122418560_FOLLOW_dcgco_PrivatEquityGuy_2a764ac6da27
+Change: FOLLOW (inferred from account IDs)
+Source: @dcgco (ID 2803852087) https://x.com/dcgco
+Target: @PrivatEquityGuy (ID 1204002849069420552) https://x.com/PrivatEquityGuy
+X account fields (JSON extract): {"id":"1204002849069420552","name":"PrivateEquityGuy (Mikk Markus)","username":"PrivatEquityGuy"}
+Observed at (UTC): 2026-12-25T12:24:18.560Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 656
+GET https://api.twitter.com/2/users/2803852087/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-24T12:29:06.120Z to 2026-12-24T12:29:06.538Z, HTTP 200, SHA-256 f58fac45166be056d3c5f3f29a98946e70aed0f5174f6bd1e1e1f4c460b0dc00
+Private snapshot SHA-256 (uncompressed): 48e1055a450e1d2c0eec77f0e80489943435de062a830a9e313b7f8a2e6af5e0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 657
+GET https://api.twitter.com/2/users/2803852087/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-25T12:24:18.209Z to 2026-12-25T12:24:18.560Z, HTTP 200, SHA-256 3024ae5a33228897dbd22e51719961e5990156bb2bef853abb56d393bab23fec
+Private snapshot SHA-256 (uncompressed): c1b3b55ac0cbffdc2690cdf2211174932360b9d8b03cf37c666891dcdcaf1e0b
