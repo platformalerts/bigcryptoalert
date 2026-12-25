@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 081216682_UNFOLLOW_fehrsam_WhatMathMeans_2da8d9e5a337
+Change: UNFOLLOW (inferred from account IDs)
+Source: @fehrsam (ID 315991624) https://x.com/fehrsam
+Target: @WhatMathMeans (ID 2103150365969383424) https://x.com/WhatMathMeans
+X account fields (JSON extract): {"id":"2103150365969383424","name":"Ryan Hendrix","username":"WhatMathMeans"}
+Observed at (UTC): 2026-12-25T08:12:16.682Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2882
+GET https://api.twitter.com/2/users/315991624/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-24T21:17:11.018Z to 2026-12-24T21:17:11.396Z, HTTP 200, SHA-256 339ed831a0c344785412d8e94580ef36f71c240c1b2a2f695b1509ec00ad48e7
+Page 2: 2026-12-24T21:17:11.402Z to 2026-12-24T21:17:11.894Z, HTTP 200, SHA-256 294dfc03f61453e91c26279f1681fc0cf3d8fa888530548b2192bb0b24e4c55b
+Page 3: 2026-12-24T21:17:11.901Z to 2026-12-24T21:17:12.270Z, HTTP 200, SHA-256 2bc06e895fb74393b15791626829c8770b509a4e74299c1b4f65a0e50eef8f05
+Private snapshot SHA-256 (uncompressed): 6a70eab4bee11de62ced872190522c0381fdf5c27384c7f7eee500419135b528
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2881
+GET https://api.twitter.com/2/users/315991624/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T08:12:15.540Z to 2026-12-25T08:12:15.894Z, HTTP 200, SHA-256 0185fded252e7d445e247b577bc16465ad1ffcf7578867876a91a2a8619d9cf3
+Page 2: 2026-12-25T08:12:15.897Z to 2026-12-25T08:12:16.220Z, HTTP 200, SHA-256 3e173a5497e1d65c85e83108cd62d8e7d998288f61def5dad4b604a894a55b8e
+Page 3: 2026-12-25T08:12:16.225Z to 2026-12-25T08:12:16.682Z, HTTP 200, SHA-256 3865b50f720b0ea1b601ec95d151527b5a1e3a68a9e61cb4cefc90ea3141f665
+Private snapshot SHA-256 (uncompressed): e2e0d3fe0755d09b0723eefc13ba625282345d036b964baff4c8809d165b312c
