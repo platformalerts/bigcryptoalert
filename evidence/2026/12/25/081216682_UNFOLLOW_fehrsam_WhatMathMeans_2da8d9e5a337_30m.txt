@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 081216682_UNFOLLOW_fehrsam_WhatMathMeans_2da8d9e5a337.txt
+Original SHA-256: e566cb318103211d8f748a468e10a7328f2904bbd08a854c087ff55a820a6bda
+Change: UNFOLLOW @fehrsam (ID 315991624) -> @WhatMathMeans (ID 2103150365969383424)
+Original observation (UTC): 2026-12-25T08:12:16.682Z
+Verified at (UTC): 2026-12-25T08:42:20.961Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-25T08:12:26.015Z
+Profile response SHA-256: 4a4c7d40a728b4d3950894d8a613b123a133d272484560d49ab028e8ae1fa005
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2881
+GET https://api.twitter.com/2/users/315991624/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-25T08:42:19.858Z to 2026-12-25T08:42:20.234Z, HTTP 200, SHA-256 0185fded252e7d445e247b577bc16465ad1ffcf7578867876a91a2a8619d9cf3
+Page 2: 2026-12-25T08:42:20.237Z to 2026-12-25T08:42:20.588Z, HTTP 200, SHA-256 3e173a5497e1d65c85e83108cd62d8e7d998288f61def5dad4b604a894a55b8e
+Page 3: 2026-12-25T08:42:20.595Z to 2026-12-25T08:42:20.961Z, HTTP 200, SHA-256 3865b50f720b0ea1b601ec95d151527b5a1e3a68a9e61cb4cefc90ea3141f665
+Private snapshot SHA-256 (uncompressed): 1f99c04ca0b6450f813f7cb21748d10013f119f4ad495210d7e15f45a0c2aeaa
