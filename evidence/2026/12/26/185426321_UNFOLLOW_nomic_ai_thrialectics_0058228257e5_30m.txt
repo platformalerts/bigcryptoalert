@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185426321_UNFOLLOW_nomic_ai_thrialectics_0058228257e5.txt
+Original SHA-256: a7fb2d5bb7585c21559d05767580548ad24467a7d0654554faeb585e5bda93b6
+Change: UNFOLLOW @nomic_ai (ID 1518517971190259715) -> @thrialectics (ID 1590439399002701832)
+Original observation (UTC): 2026-12-26T18:54:26.321Z
+Verified at (UTC): 2026-12-26T19:24:27.115Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T18:54:36.100Z
+Profile response SHA-256: 4a2b74a0548c0f9992e5750c42d8c0a60020584b79a8725e47230ae8c30468ca
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 273
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T19:24:26.838Z to 2026-12-26T19:24:27.115Z, HTTP 200, SHA-256 081d8d136d8f6a4057702fc8b36757d9029d8ad6fb469911e40f34ba2af3f936
+Private snapshot SHA-256 (uncompressed): bcd5d737b37b057c31c8adaac67b273a2fbd016d1f15350d7b694c63c60d5a59
