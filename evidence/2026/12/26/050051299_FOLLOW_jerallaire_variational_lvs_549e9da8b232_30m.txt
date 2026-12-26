@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 050051299_FOLLOW_jerallaire_variational_lvs_549e9da8b232.txt
+Original SHA-256: 973f153ea6a7677950b6a69984e70e7f8ac465aa7c58632ee57acebe28173bcb
+Change: FOLLOW @jerallaire (ID 2478756618) -> @variational_lvs (ID 1745815271250567169)
+Original observation (UTC): 2026-12-26T05:00:51.299Z
+Verified at (UTC): 2026-12-26T05:30:52.608Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T05:00:56.287Z
+Profile response SHA-256: ef0f36d74c9d4c6c2c32590d3403796cc0ad073845df889e2d6b2a8d9fe166f3
+Latest visible post (UTC): 2026-12-23T21:00:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1608
+GET https://api.twitter.com/2/users/2478756618/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T05:30:51.851Z to 2026-12-26T05:30:52.296Z, HTTP 200, SHA-256 00413ce98e347d636301136323ddb3dd7a284ae9915d23cf1b6473025e8622b3
+Page 2: 2026-12-26T05:30:52.298Z to 2026-12-26T05:30:52.608Z, HTTP 200, SHA-256 8e49ba45117b5d5dd4f66e020900affaf5793c7673b0fc3ac9960c30caaad6e8
+Private snapshot SHA-256 (uncompressed): 0d1fadd8b76bcaa423258616bb0f9fbf42c2b68b6a5006e6409b40550822cc58
