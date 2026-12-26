@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 034342501_FOLLOW_aravsrinivas_SyntribosStable_d295c43928b3.txt
+Original SHA-256: f29c6b4c9c58e90ce9ff360817e66a72ab45352ceafa4df191f35cf85dfffd8d
+Change: FOLLOW @aravsrinivas (ID 759894532649545732) -> @SyntribosStable (ID 1145318075144609794)
+Original observation (UTC): 2026-12-26T03:43:42.501Z
+Verified at (UTC): 2026-12-26T04:13:44.787Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T03:43:51.594Z
+Profile response SHA-256: fb0d276a1c5c1f259dfe31369f6159accfe2d00614ac01b72582a34f2619955f
+Latest visible post (UTC): 2026-12-26T01:37:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1687
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T04:13:44.052Z to 2026-12-26T04:13:44.487Z, HTTP 200, SHA-256 4f4f1a3f688e8b80c04cc0a720a9f672a967f09ef10f56d9f83243c328cb9bca
+Page 2: 2026-12-26T04:13:44.490Z to 2026-12-26T04:13:44.787Z, HTTP 200, SHA-256 b26f4cbfc5fda097abb182b84de21acd1922d9cd4b66e6286cd52c92aabd142d
+Private snapshot SHA-256 (uncompressed): 0c02b1420bf158f216059a6a81ff6f344de70d81f52b9f84d6e2943b3b22f4a6
