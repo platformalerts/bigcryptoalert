@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 015611284_UNFOLLOW_opensea_nftbotx_c886190c1bcb.txt
+Original SHA-256: 979daf3eed64e2799c1a7c809795d77084dcff88e556450b1d3ca92e83f24843
+Change: UNFOLLOW @opensea (ID 946213559213555712) -> @nftbotx (ID 1394562711137230849)
+Original observation (UTC): 2026-12-26T01:56:11.284Z
+Verified at (UTC): 2026-12-26T02:26:13.610Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-26T01:56:17.266Z
+Profile response SHA-256: 7a661457e12e3b1b2622ddc819d12b3b7901335b43ddf2ba1f8ef077a45277f7
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4000
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-26T02:26:11.859Z to 2026-12-26T02:26:12.264Z, HTTP 200, SHA-256 e322b7918d5e38fe41266f20d941a094b1b0911d0b663b5abdad51468e5053e2
+Page 2: 2026-12-26T02:26:12.267Z to 2026-12-26T02:26:12.673Z, HTTP 200, SHA-256 cd6674a3a9b5ad69649af00e3eb09134972d6840bea288250228b9bf6106fe58
+Page 3: 2026-12-26T02:26:12.686Z to 2026-12-26T02:26:13.256Z, HTTP 200, SHA-256 a685a76183fbe2b4a63a1994ba7af506033f68e973088a4a2d2c5fe654c73dea
+Page 4: 2026-12-26T02:26:13.259Z to 2026-12-26T02:26:13.610Z, HTTP 200, SHA-256 90028d9d0b83207b6675b30585b5f1e8f22f983a8b9d89ac5eca5bf532ccc8df
+Private snapshot SHA-256 (uncompressed): 2dc71ceefa2745c09bd1a821d90406356c7be1358b8f45d857d7ee4bcbdf4f60
