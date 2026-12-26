@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 034342501_FOLLOW_aravsrinivas_SyntribosStable_d295c43928b3
+Change: FOLLOW (inferred from account IDs)
+Source: @aravsrinivas (ID 759894532649545732) https://x.com/aravsrinivas
+Target: @SyntribosStable (ID 1145318075144609794) https://x.com/SyntribosStable
+X account fields (JSON extract): {"id":"1145318075144609794","name":"Syn @ Neurips 🇦🇺🦘","username":"SyntribosStable"}
+Observed at (UTC): 2026-12-26T03:43:42.501Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1682
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T21:32:05.311Z to 2026-12-25T21:32:05.737Z, HTTP 200, SHA-256 c4c75a3e4d71df02d835c7f09963b06e51bad8b3275bb37a26cd9f7a88851e3c
+Page 2: 2026-12-25T21:32:05.740Z to 2026-12-25T21:32:06.068Z, HTTP 200, SHA-256 000f7a08aa8bf02b150ee64316965a167b7c769c10664654abaaf0811f61f1b8
+Private snapshot SHA-256 (uncompressed): fd7d794463765e7575e4fea1f8cc94c366762ddf44a8903b01625571411f83c0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1687
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T03:43:41.668Z to 2026-12-26T03:43:42.175Z, HTTP 200, SHA-256 4f4f1a3f688e8b80c04cc0a720a9f672a967f09ef10f56d9f83243c328cb9bca
+Page 2: 2026-12-26T03:43:42.178Z to 2026-12-26T03:43:42.501Z, HTTP 200, SHA-256 b26f4cbfc5fda097abb182b84de21acd1922d9cd4b66e6286cd52c92aabd142d
+Private snapshot SHA-256 (uncompressed): 6c1bf632c3aa7de3ffb9038724b8f0359335f21c987d53eef05b421f29c06174
