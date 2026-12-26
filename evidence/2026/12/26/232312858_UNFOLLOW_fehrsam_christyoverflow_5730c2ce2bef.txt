@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 232312858_UNFOLLOW_fehrsam_christyoverflow_5730c2ce2bef
+Change: UNFOLLOW (inferred from account IDs)
+Source: @fehrsam (ID 315991624) https://x.com/fehrsam
+Target: @christyoverflow (ID 1901817340565901312) https://x.com/christyoverflow
+X account fields (JSON extract): {"id":"1901817340565901312","name":"Christy Lam","username":"christyoverflow"}
+Observed at (UTC): 2026-12-26T23:23:12.858Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2882
+GET https://api.twitter.com/2/users/315991624/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T17:17:08.207Z to 2026-12-26T17:17:08.676Z, HTTP 200, SHA-256 339ed831a0c344785412d8e94580ef36f71c240c1b2a2f695b1509ec00ad48e7
+Page 2: 2026-12-26T17:17:08.680Z to 2026-12-26T17:17:09.077Z, HTTP 200, SHA-256 294dfc03f61453e91c26279f1681fc0cf3d8fa888530548b2192bb0b24e4c55b
+Page 3: 2026-12-26T17:17:09.081Z to 2026-12-26T17:17:09.406Z, HTTP 200, SHA-256 2bc06e895fb74393b15791626829c8770b509a4e74299c1b4f65a0e50eef8f05
+Private snapshot SHA-256 (uncompressed): 61d1fa1ec6d5f7d88fd5e71a478030fd3d584fb22e3ac9f5ed91b4748d29b1d0
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2881
+GET https://api.twitter.com/2/users/315991624/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T23:23:11.701Z to 2026-12-26T23:23:12.104Z, HTTP 200, SHA-256 af370026a1b7ed2be058e7ab930550521f90f7b48a2d4f53aef9b6a07af53656
+Page 2: 2026-12-26T23:23:12.108Z to 2026-12-26T23:23:12.518Z, HTTP 200, SHA-256 3e173a5497e1d65c85e83108cd62d8e7d998288f61def5dad4b604a894a55b8e
+Page 3: 2026-12-26T23:23:12.521Z to 2026-12-26T23:23:12.858Z, HTTP 200, SHA-256 662a639fad637f918cd3b82394ae46c5926df000a60ad260765fd73f677f1d3c
+Private snapshot SHA-256 (uncompressed): 41168a7546b7a3ae962e7d1013cb20cf1dcd86bb465a7492e27406c73182936f
