@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200924097_UNFOLLOW_mikebelshe_BehizyTweets_563a0c3a71dc.txt
+Original SHA-256: e6726ea2b328d396656bcdef545cd55b6063485aee8ed78ad4ad2c2633c0d5cf
+Change: UNFOLLOW @mikebelshe (ID 141145166) -> @BehizyTweets (ID 1403784319122907136)
+Original observation (UTC): 2026-12-26T20:09:24.097Z
+Verified at (UTC): 2026-12-26T20:39:29.260Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T20:09:36.104Z
+Profile response SHA-256: ba0598eb93fa1ddb5cd281736b65b549321f48dc4179017142d4450a761d2e8f
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1415
+GET https://api.twitter.com/2/users/141145166/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T20:39:28.594Z to 2026-12-26T20:39:28.939Z, HTTP 200, SHA-256 404cafaa822d6e2135ef402a76ddac4d2892fc6073ff729e2d2a067fdeebc68d
+Page 2: 2026-12-26T20:39:28.942Z to 2026-12-26T20:39:29.260Z, HTTP 200, SHA-256 cb3e7bef8dd5f19385c372fd6b8d6c2d4b79e394b55bfbc0092e184848b9bff1
+Private snapshot SHA-256 (uncompressed): c5ec56fd604d80d34e125ff01a3b333ee97f1a272433588e66139b17edd7de69
