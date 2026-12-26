@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020313292_FOLLOW_teortaxestex_pigeon__s_007dd1275d79.txt
+Original SHA-256: da2fe7879c58b31446f0c694535f10d71c45dc8499fe54ba4e1d2604d9630c11
+Change: FOLLOW @teortaxestex (ID 192201556) -> @pigeon__s (ID 1312430180510597122)
+Original observation (UTC): 2026-12-26T02:03:13.292Z
+Verified at (UTC): 2026-12-26T02:33:18.369Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T02:03:19.981Z
+Profile response SHA-256: 2b5d1e7ccbe1769b889e451fb77f0dc71c9d432fc64048a383efff783cd0653d
+Latest visible post (UTC): 2026-12-25T23:32:16Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3558
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-26T02:33:16.893Z to 2026-12-26T02:33:17.269Z, HTTP 200, SHA-256 0e50045ca8c52ea08838cf7ee91719db1f3c465182b23272cc5eb12f579f96e8
+Page 2: 2026-12-26T02:33:17.272Z to 2026-12-26T02:33:17.676Z, HTTP 200, SHA-256 919d2a194898fa6a5791fd0cffa7aef54f21c8fc959a957f121303327552639b
+Page 3: 2026-12-26T02:33:17.681Z to 2026-12-26T02:33:18.063Z, HTTP 200, SHA-256 a4cce7bc394f38e4eaaf411a04f203ad8e7a8fda7a7ee46e4482151d86c50b84
+Page 4: 2026-12-26T02:33:18.077Z to 2026-12-26T02:33:18.369Z, HTTP 200, SHA-256 4466452afe376e3260ba268998398350c62db02c532cd9aef0f79cbd7855044c
+Private snapshot SHA-256 (uncompressed): d6e2f849a4d9a50415c2141eef8114ec2d2d14243de3c022bd3e487ba69156f0
