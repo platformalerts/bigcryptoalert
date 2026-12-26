@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 080856711_FOLLOW_punk9277_wufang386_34a8f9c6a9a3.txt
+Original SHA-256: dcd06c48083e03d660d25ef249ccf72c8f6a50649ba9e4c5a5f7b466d920515a
+Change: FOLLOW @punk9277 (ID 950486928784228352) -> @wufang386 (ID 1958803666204598272)
+Original observation (UTC): 2026-12-26T08:08:56.711Z
+Verified at (UTC): 2026-12-26T08:39:04.027Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T08:09:07.628Z
+Profile response SHA-256: e31f05ff5f97fd776c0310f0eaf22e1d6be6c024960468508a5e428f60971e03
+Latest visible post (UTC): 2026-12-26T07:52:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5237
+GET https://api.twitter.com/2/users/950486928784228352/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-26T08:39:01.583Z to 2026-12-26T08:39:02.198Z, HTTP 200, SHA-256 7615cc8756af5956ca21d3f1606ce7ed89e5272ce9399370031a18f8a317fc69
+Page 2: 2026-12-26T08:39:02.201Z to 2026-12-26T08:39:02.555Z, HTTP 200, SHA-256 9f2eca8bdacb080080632373b21d2643f06c9bb4f23f092aca1d9e17d53fad52
+Page 3: 2026-12-26T08:39:02.560Z to 2026-12-26T08:39:02.957Z, HTTP 200, SHA-256 0abc6b27d1a8c9536b9ea2049477c193914613ea89fe80f8e6db046096708199
+Page 4: 2026-12-26T08:39:02.969Z to 2026-12-26T08:39:03.310Z, HTTP 200, SHA-256 9a40a6e928ffdb0a8d9598c146a31563cae0b90c87c903dc0730a9f7f663d29e
+Page 5: 2026-12-26T08:39:03.319Z to 2026-12-26T08:39:03.736Z, HTTP 200, SHA-256 205cc8516a733c8cdf0e2a1b82e51e31ac01a298aadcb2e79b39e446798488b3
+Page 6: 2026-12-26T08:39:03.748Z to 2026-12-26T08:39:04.027Z, HTTP 200, SHA-256 6cbb9d47fa1124d89b4a8b4afcf70344bfbc8ba5732080d981d7c8f944403df3
+Private snapshot SHA-256 (uncompressed): 40fc06a22648d9969de0f38d65457a0498d3dc6675e82c89b8483f7348d68de8
