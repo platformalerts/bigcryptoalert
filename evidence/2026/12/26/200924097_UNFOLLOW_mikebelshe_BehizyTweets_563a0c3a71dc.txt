@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 200924097_UNFOLLOW_mikebelshe_BehizyTweets_563a0c3a71dc
+Change: UNFOLLOW (inferred from account IDs)
+Source: @mikebelshe (ID 141145166) https://x.com/mikebelshe
+Target: @BehizyTweets (ID 1403784319122907136) https://x.com/BehizyTweets
+X account fields (JSON extract): {"id":"1403784319122907136","name":"George","username":"BehizyTweets"}
+Observed at (UTC): 2026-12-26T20:09:24.097Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1416
+GET https://api.twitter.com/2/users/141145166/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T06:00:10.497Z to 2026-12-26T06:00:10.893Z, HTTP 200, SHA-256 4e287f89b185370668ab42d5767250a9fa2c9c18f53867106f234f59201cb12f
+Page 2: 2026-12-26T06:00:10.895Z to 2026-12-26T06:00:11.231Z, HTTP 200, SHA-256 fed39e85b71bbd5a9ac996d695a769c1a2741f0dee347e7faa23c7779060688f
+Private snapshot SHA-256 (uncompressed): ba5e5d09f533e1442d4b99eaed71643ff009a631cb7fbb47042d1044b68e90fb
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1415
+GET https://api.twitter.com/2/users/141145166/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T20:09:23.345Z to 2026-12-26T20:09:23.792Z, HTTP 200, SHA-256 404cafaa822d6e2135ef402a76ddac4d2892fc6073ff729e2d2a067fdeebc68d
+Page 2: 2026-12-26T20:09:23.800Z to 2026-12-26T20:09:24.097Z, HTTP 200, SHA-256 cb3e7bef8dd5f19385c372fd6b8d6c2d4b79e394b55bfbc0092e184848b9bff1
+Private snapshot SHA-256 (uncompressed): 03539b2b74b426bcccc869e795cdfeaf9f1d87ad9d6611c3d9b4dfeadd962f5f
