@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 054826136_UNFOLLOW_fchollet_Benioff_9408cab8967a.txt
+Original SHA-256: c4064a1197c785f79f952a2b6c806a99287c47ee1de008503d20497b26989e4a
+Change: UNFOLLOW @fchollet (ID 68746721) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-26T05:48:26.136Z
+Verified at (UTC): 2026-12-26T06:18:31.329Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T05:48:34.190Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 831
+GET https://api.twitter.com/2/users/68746721/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T06:18:30.832Z to 2026-12-26T06:18:31.329Z, HTTP 200, SHA-256 1c15ffac8b94791af837970bb7e7ac75b39df39eb917e2075a32d54594b507db
+Private snapshot SHA-256 (uncompressed): fae6ffb326c8ec3c87f14489e057db3ccf684b3e9b1183e0d7d855c8c58cfe75
