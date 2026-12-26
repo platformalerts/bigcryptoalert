@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 082630393_UNFOLLOW_magiceden_45t0aljsbass_3561087954f8.txt
+Original SHA-256: 48ca426b5e851d10cbfe5fa04732cd81bb31409e891a1477b8806f89fe10d00d
+Change: UNFOLLOW @magiceden (ID 1433121559057559555) -> @45t0aljsbass (ID 1191240507013255169)
+Original observation (UTC): 2026-12-26T08:26:30.393Z
+Verified at (UTC): 2026-12-26T08:56:34.142Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T08:26:35.059Z
+Profile response SHA-256: 0ad8ad31266b311a293c09a36d9e8cf43a277f50b3aaaff1a3c907b93aabe311
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3342
+GET https://api.twitter.com/2/users/1433121559057559555/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-26T08:56:32.613Z to 2026-12-26T08:56:33.017Z, HTTP 200, SHA-256 23593d76e9cd9b06f5a7ae659d77f74dbb389a834ee8430b8c666bd2fb6966d8
+Page 2: 2026-12-26T08:56:33.020Z to 2026-12-26T08:56:33.384Z, HTTP 200, SHA-256 7923c9afcda270a3a64364daa5889b758f58f97cc05b39d70937c67f681916da
+Page 3: 2026-12-26T08:56:33.392Z to 2026-12-26T08:56:33.870Z, HTTP 200, SHA-256 7b2ee56d02f79a5dcdf9c3ebfe932ce80c55bfae864e5ca99667c8b15dd20db1
+Page 4: 2026-12-26T08:56:33.874Z to 2026-12-26T08:56:34.142Z, HTTP 200, SHA-256 40fd1d59d2494fb58dad44d1729732a141443f43633c2ed4bb571e19f06bd3c8
+Private snapshot SHA-256 (uncompressed): fdb9b218b5aee6984ae0c2939f7cd4331a54b51ac063e9a44af22d5bbb651477
