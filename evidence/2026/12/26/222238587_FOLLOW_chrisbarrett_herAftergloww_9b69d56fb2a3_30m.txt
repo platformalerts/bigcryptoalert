@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222238587_FOLLOW_chrisbarrett_herAftergloww_9b69d56fb2a3.txt
+Original SHA-256: 578e49864cb1e2fab3b3f958982f787b8c70ee9e8756a169d5fd304f68ad7c2f
+Change: FOLLOW @chrisbarrett (ID 15510786) -> @herAftergloww (ID 1499550861256642561)
+Original observation (UTC): 2026-12-26T22:22:38.587Z
+Verified at (UTC): 2026-12-26T22:52:48.118Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T22:22:46.046Z
+Profile response SHA-256: 94da0cff6c134b9ac370b9ab27b07e625f3fb84b801e10ef83d09af1f881eefb
+Latest visible post (UTC): 2026-12-26T14:40:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 550
+GET https://api.twitter.com/2/users/15510786/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T22:52:47.773Z to 2026-12-26T22:52:48.118Z, HTTP 200, SHA-256 dcebbfa42091d7d09f8700530302bb006da22b6f961a6d23db6c4d618c2a3b99
+Private snapshot SHA-256 (uncompressed): 9aeb6982cd3147d5f98659b339a8cf8a322cde086732d4a48b9b16d1cc57abd1
