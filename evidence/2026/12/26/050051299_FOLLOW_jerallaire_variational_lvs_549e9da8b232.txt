@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 050051299_FOLLOW_jerallaire_variational_lvs_549e9da8b232
+Change: FOLLOW (inferred from account IDs)
+Source: @jerallaire (ID 2478756618) https://x.com/jerallaire
+Target: @variational_lvs (ID 1745815271250567169) https://x.com/variational_lvs
+X account fields (JSON extract): {"id":"1745815271250567169","name":"lucas.var","username":"variational_lvs"}
+Observed at (UTC): 2026-12-26T05:00:51.299Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1607
+GET https://api.twitter.com/2/users/2478756618/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T14:54:32.160Z to 2026-12-25T14:54:33.566Z, HTTP 200, SHA-256 64ec933802b4c7ae18a8c4934e3e92b5af0ca75662385b321f28635f034b5fa9
+Page 2: 2026-12-25T14:54:33.569Z to 2026-12-25T14:54:33.894Z, HTTP 200, SHA-256 9c0f9839476f1de4c5ce6c87e19c113e59d8cb94fe8aab6ff3beb2d7d698701b
+Private snapshot SHA-256 (uncompressed): edbd71eb9fca989e4d4924e37d71183ba374a58c6973aecc8435e417964c030b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1608
+GET https://api.twitter.com/2/users/2478756618/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T05:00:50.601Z to 2026-12-26T05:00:50.963Z, HTTP 200, SHA-256 00413ce98e347d636301136323ddb3dd7a284ae9915d23cf1b6473025e8622b3
+Page 2: 2026-12-26T05:00:50.967Z to 2026-12-26T05:00:51.299Z, HTTP 200, SHA-256 8e49ba45117b5d5dd4f66e020900affaf5793c7673b0fc3ac9960c30caaad6e8
+Private snapshot SHA-256 (uncompressed): 66e74132da902a4d403f623817e39ebb584f8e9286c909c1f8a34654d29bac8b
