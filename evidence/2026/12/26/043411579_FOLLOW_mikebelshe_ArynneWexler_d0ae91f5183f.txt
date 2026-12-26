@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 043411579_FOLLOW_mikebelshe_ArynneWexler_d0ae91f5183f
+Change: FOLLOW (inferred from account IDs)
+Source: @mikebelshe (ID 141145166) https://x.com/mikebelshe
+Target: @ArynneWexler (ID 860963254998323200) https://x.com/ArynneWexler
+X account fields (JSON extract): {"id":"860963254998323200","name":"Arynne Wexler","username":"ArynneWexler"}
+Observed at (UTC): 2026-12-26T04:34:11.579Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1415
+GET https://api.twitter.com/2/users/141145166/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T00:47:44.754Z to 2026-12-25T00:47:45.579Z, HTTP 200, SHA-256 3cdc0dca7b7ffd9aced534e7f4e76ef42d731835b864f8801cdb282bbaeb1099
+Page 2: 2026-12-25T00:47:45.586Z to 2026-12-25T00:47:46.091Z, HTTP 200, SHA-256 cb3e7bef8dd5f19385c372fd6b8d6c2d4b79e394b55bfbc0092e184848b9bff1
+Private snapshot SHA-256 (uncompressed): 202ecd3c657cece45e5d62370950ec6b8538e3df772465153cdba650d92a59ec
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1416
+GET https://api.twitter.com/2/users/141145166/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T04:34:10.865Z to 2026-12-26T04:34:11.268Z, HTTP 200, SHA-256 4e287f89b185370668ab42d5767250a9fa2c9c18f53867106f234f59201cb12f
+Page 2: 2026-12-26T04:34:11.270Z to 2026-12-26T04:34:11.579Z, HTTP 200, SHA-256 fed39e85b71bbd5a9ac996d695a769c1a2741f0dee347e7faa23c7779060688f
+Private snapshot SHA-256 (uncompressed): 84082ef1cf9ef061dbf2a1fb8c2ac90b5e5cc4b0d8b3b7648faccda2562cc6a6
