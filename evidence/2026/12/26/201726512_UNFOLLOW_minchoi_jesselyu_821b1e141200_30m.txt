@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201726512_UNFOLLOW_minchoi_jesselyu_821b1e141200.txt
+Original SHA-256: 3e19f1dee9aa6607786d93dbc2c993575d21455f98c1617a7e33289919715ddf
+Change: UNFOLLOW @minchoi (ID 23113993) -> @jesselyu (ID 1454334880679010309)
+Original observation (UTC): 2026-12-26T20:17:26.512Z
+Verified at (UTC): 2026-12-26T20:47:36.519Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T20:17:29.786Z
+Profile response SHA-256: ced9beaaa84183bed313230194f8a9fd469aa1803d69298d68e0341ed884e191
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1267
+GET https://api.twitter.com/2/users/23113993/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T20:47:35.840Z to 2026-12-26T20:47:36.220Z, HTTP 200, SHA-256 e192bfa8ef6113d77a0e19031c1cdb057fc96cc2e01993b5bf05ef5df0506821
+Page 2: 2026-12-26T20:47:36.224Z to 2026-12-26T20:47:36.519Z, HTTP 200, SHA-256 8d0b6df8a3e3227e7339f043dc46548f975abaf8bd2c9841ab1a744ba844904b
+Private snapshot SHA-256 (uncompressed): 9f6f7685e554af34f29b246a9655585e0fba6be92f513d356ce99322cd7341a6
