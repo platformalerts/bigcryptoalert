@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 222238587_FOLLOW_chrisbarrett_herAftergloww_9b69d56fb2a3
+Change: FOLLOW (inferred from account IDs)
+Source: @chrisbarrett (ID 15510786) https://x.com/chrisbarrett
+Target: @herAftergloww (ID 1499550861256642561) https://x.com/herAftergloww
+X account fields (JSON extract): {"id":"1499550861256642561","name":"♡𝓟𝓲𝓾𝓾~🎀","username":"herAftergloww"}
+Observed at (UTC): 2026-12-26T22:22:38.587Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 549
+GET https://api.twitter.com/2/users/15510786/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T18:52:22.287Z to 2026-12-26T18:52:22.573Z, HTTP 200, SHA-256 c0ea130485e067adbe1f60626206fd7ad6439012e73b7431014d8cdd2843b728
+Private snapshot SHA-256 (uncompressed): 3cf188b39f7ea9320d756e24ea71b0ed40498d323a0fe2330d047372c6b7ad83
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 550
+GET https://api.twitter.com/2/users/15510786/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T22:22:38.271Z to 2026-12-26T22:22:38.587Z, HTTP 200, SHA-256 dcebbfa42091d7d09f8700530302bb006da22b6f961a6d23db6c4d618c2a3b99
+Private snapshot SHA-256 (uncompressed): d6c3e313e1c50e7c2bc5249fbd146d82fdb49040092cc4aa47daeeac35c6cae4
