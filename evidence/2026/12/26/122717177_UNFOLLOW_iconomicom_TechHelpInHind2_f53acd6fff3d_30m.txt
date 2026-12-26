@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 122717177_UNFOLLOW_iconomicom_TechHelpInHind2_f53acd6fff3d.txt
+Original SHA-256: 2e14917856bcea9443d73ea252a1e54c38e067edb99bd46cf13fd890f82fb848
+Change: UNFOLLOW @iconomicom (ID 725253338640617472) -> @TechHelpInHind2 (ID 965601646410571778)
+Original observation (UTC): 2026-12-26T12:27:17.177Z
+Verified at (UTC): 2026-12-26T12:57:21.505Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-26T12:27:22.288Z
+Profile response SHA-256: 6092116408e047057fec997340749bd06d01f24a5c29de5ee6174a8119044a33
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5080
+GET https://api.twitter.com/2/users/725253338640617472/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-26T12:57:18.877Z to 2026-12-26T12:57:19.509Z, HTTP 200, SHA-256 6b07679c7cb11f8b1d13633416c792c17e6fe53065af37b60e86c3fcc2aadef8
+Page 2: 2026-12-26T12:57:19.513Z to 2026-12-26T12:57:20.038Z, HTTP 200, SHA-256 4bd0d48e5f178c010a19a2fa87fe0d738d6a84f7c44b0a169c38b4e8ced90825
+Page 3: 2026-12-26T12:57:20.047Z to 2026-12-26T12:57:20.484Z, HTTP 200, SHA-256 ec84f761900fb57ba18c3b1b831e2bf6f1977a87a82d696daece4892570cb413
+Page 4: 2026-12-26T12:57:20.491Z to 2026-12-26T12:57:20.882Z, HTTP 200, SHA-256 6326aca7a24c96253dc57ed33076aecf45c743622ec749d9a092492f7233ac73
+Page 5: 2026-12-26T12:57:20.891Z to 2026-12-26T12:57:21.243Z, HTTP 200, SHA-256 8690ae047aa5374a3ee3b94bde1b43b93f782437ae7ab54f294f55742ae955b7
+Page 6: 2026-12-26T12:57:21.249Z to 2026-12-26T12:57:21.505Z, HTTP 200, SHA-256 e62d450edad327b3c4650d3f9e222d69028bbb284a00f2480adae1418a529325
+Private snapshot SHA-256 (uncompressed): 0383defff77cd4d193ab3ccf0168a3b0eebea74b9d05ff6eff6560af617f1081
