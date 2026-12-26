@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 102612840_FOLLOW_davidmarcus_gilabublick_605561297c5f
+Change: FOLLOW (inferred from account IDs)
+Source: @davidmarcus (ID 1237411) https://x.com/davidmarcus
+Target: @gilabublick (ID 35314302) https://x.com/gilabublick
+X account fields (JSON extract): {"id":"35314302","name":"Gila Bublick","username":"gilabublick"}
+Observed at (UTC): 2026-12-26T10:26:12.840Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1483
+GET https://api.twitter.com/2/users/1237411/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T15:38:17.578Z to 2026-12-25T15:38:18.040Z, HTTP 200, SHA-256 a476dac9a58a3db778811e4fbf9accba54aae4e188b334e78c323b1d1fe368e2
+Page 2: 2026-12-25T15:38:18.044Z to 2026-12-25T15:38:18.396Z, HTTP 200, SHA-256 8ba2b7df0e859e55289a2c995bde229a1c0d622d4c0435c8518669460a29690c
+Private snapshot SHA-256 (uncompressed): 31a143dca291e92f7ae8a075895967a84da8d1f1c750993c1180035013354474
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1484
+GET https://api.twitter.com/2/users/1237411/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T10:26:12.143Z to 2026-12-26T10:26:12.544Z, HTTP 200, SHA-256 0b4fbb892c0d6c8f6c3e8cb4fbf699cbd7d3e1e16f9f85200ade9c53915ea91d
+Page 2: 2026-12-26T10:26:12.545Z to 2026-12-26T10:26:12.840Z, HTTP 200, SHA-256 535fa0c2f27c7f1f970c97db4ad050b21a13982401c814c1a87c438e192a4f61
+Private snapshot SHA-256 (uncompressed): 794b4ed8e69948b1bd3540db896e0e21b88ac1789c2ca8ebfb8ec99e9c490c1a
