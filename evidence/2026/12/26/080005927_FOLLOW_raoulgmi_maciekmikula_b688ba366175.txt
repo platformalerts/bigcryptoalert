@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 080005927_FOLLOW_raoulgmi_maciekmikula_b688ba366175
+Change: FOLLOW (inferred from account IDs)
+Source: @raoulgmi (ID 2453385626) https://x.com/raoulgmi
+Target: @maciekmikula (ID 1399043732205363204) https://x.com/maciekmikula
+X account fields (JSON extract): {"id":"1399043732205363204","name":"Maciej Mikuła","username":"maciekmikula"}
+Observed at (UTC): 2026-12-26T08:00:05.927Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1804
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T10:11:11.104Z to 2026-12-25T10:11:11.500Z, HTTP 200, SHA-256 f2a98965805a73aacc737fea46a4c1545f36e3e07d1342a9ea43b8161bdc276c
+Page 2: 2026-12-25T10:11:11.506Z to 2026-12-25T10:11:11.921Z, HTTP 200, SHA-256 d82e9def41662d8ef8d40a631d773f14157b7a22b803b88474c5ee7d1ab45a9a
+Private snapshot SHA-256 (uncompressed): 1e0e02ef193d541e47b749e0e2f5a0ac4183cb92823ceacb4b27a791945b0b13
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1805
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T08:00:05.119Z to 2026-12-26T08:00:05.601Z, HTTP 200, SHA-256 0eb253486a3b748ef02536177c67c4a7edc4fa2e1cd3b913954943d641ba5019
+Page 2: 2026-12-26T08:00:05.604Z to 2026-12-26T08:00:05.927Z, HTTP 200, SHA-256 f4719e5da85478109261a3922bd4582efd23079acf3d3a947e219f3ce554e71b
+Private snapshot SHA-256 (uncompressed): 912a8cdb74eaf50e7a95e03f6ff6652585d26ee26f7607e313a8cc15eba91b81
