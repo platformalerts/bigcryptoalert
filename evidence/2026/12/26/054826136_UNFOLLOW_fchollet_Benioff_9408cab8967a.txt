@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 054826136_UNFOLLOW_fchollet_Benioff_9408cab8967a
+Change: UNFOLLOW (inferred from account IDs)
+Source: @fchollet (ID 68746721) https://x.com/fchollet
+Target: @Benioff (ID 22330739) https://x.com/Benioff
+X account fields (JSON extract): {"id":"22330739","name":"Marc Benioff","username":"Benioff"}
+Observed at (UTC): 2026-12-26T05:48:26.136Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 832
+GET https://api.twitter.com/2/users/68746721/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T01:51:00.177Z to 2026-12-26T01:51:00.529Z, HTTP 200, SHA-256 62afaf1a3c3eb7c3767c892f7a07dcf9ade9ec2b2157066f6418b08d86b9e64f
+Private snapshot SHA-256 (uncompressed): 8ca540cb3cf31f110d7e4e79c240feb18ddc42518361a86bf65a31ec28dee55e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 831
+GET https://api.twitter.com/2/users/68746721/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T05:48:25.703Z to 2026-12-26T05:48:26.136Z, HTTP 200, SHA-256 1c15ffac8b94791af837970bb7e7ac75b39df39eb917e2075a32d54594b507db
+Private snapshot SHA-256 (uncompressed): 5bd0c3a8a59ee8b2d772c0e8c8bd3af2d499fd6014b745ecc7454fee8f0e3c6d
