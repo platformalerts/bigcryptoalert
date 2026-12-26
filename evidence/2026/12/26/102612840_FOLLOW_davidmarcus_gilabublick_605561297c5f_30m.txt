@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 102612840_FOLLOW_davidmarcus_gilabublick_605561297c5f.txt
+Original SHA-256: 2f44c1cd43a6ae2ec3ce5fa589f0e5152db880f431837a50c52e21cea9294bf5
+Change: FOLLOW @davidmarcus (ID 1237411) -> @gilabublick (ID 35314302)
+Original observation (UTC): 2026-12-26T10:26:12.840Z
+Verified at (UTC): 2026-12-26T10:56:17.746Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T10:26:21.513Z
+Profile response SHA-256: efd51ccd473d79a63a1c859b81a8fca6d84e8ababb23a5c95d5a2da79ccb759c
+Latest visible post (UTC): 2026-12-25T14:54:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1484
+GET https://api.twitter.com/2/users/1237411/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T10:56:17.134Z to 2026-12-26T10:56:17.469Z, HTTP 200, SHA-256 0b4fbb892c0d6c8f6c3e8cb4fbf699cbd7d3e1e16f9f85200ade9c53915ea91d
+Page 2: 2026-12-26T10:56:17.472Z to 2026-12-26T10:56:17.746Z, HTTP 200, SHA-256 535fa0c2f27c7f1f970c97db4ad050b21a13982401c814c1a87c438e192a4f61
+Private snapshot SHA-256 (uncompressed): e3cb76323d49577e1685af82fde03a3046abd421e13f8f7d51dd61531faf8d1e
