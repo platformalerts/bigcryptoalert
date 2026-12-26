@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 080005927_FOLLOW_raoulgmi_maciekmikula_b688ba366175.txt
+Original SHA-256: b598721d3924482db726c536d8cd3b94e9748552fb3417de060368114ae6e53d
+Change: FOLLOW @raoulgmi (ID 2453385626) -> @maciekmikula (ID 1399043732205363204)
+Original observation (UTC): 2026-12-26T08:00:05.927Z
+Verified at (UTC): 2026-12-26T08:30:12.057Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T08:00:09.068Z
+Profile response SHA-256: 0c21829bd7e54641aa886ce192b640414a4289b72993104736ea5edbf329904e
+Latest visible post (UTC): 2026-12-25T21:52:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1805
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T08:30:10.973Z to 2026-12-26T08:30:11.608Z, HTTP 200, SHA-256 0eb253486a3b748ef02536177c67c4a7edc4fa2e1cd3b913954943d641ba5019
+Page 2: 2026-12-26T08:30:11.610Z to 2026-12-26T08:30:12.057Z, HTTP 200, SHA-256 f4719e5da85478109261a3922bd4582efd23079acf3d3a947e219f3ce554e71b
+Private snapshot SHA-256 (uncompressed): 09d3d1660c889fbb99eba53ac433d5df2a1debf7955d7c5e47df5753a64ada24
