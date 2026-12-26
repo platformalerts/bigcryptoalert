@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 043411579_FOLLOW_mikebelshe_ArynneWexler_d0ae91f5183f.txt
+Original SHA-256: fa9ada964d89a2d925ef5ab6dd1b873fdfbb6839832d700c393c5928f13d5942
+Change: FOLLOW @mikebelshe (ID 141145166) -> @ArynneWexler (ID 860963254998323200)
+Original observation (UTC): 2026-12-26T04:34:11.579Z
+Verified at (UTC): 2026-12-26T05:04:16.924Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T04:34:23.041Z
+Profile response SHA-256: ba07a3d7e3908cc9ee912e9db1d3ab459cb5419e202f5b6d89b7e29db63bd6c0
+Latest visible post (UTC): 2026-12-25T17:28:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1416
+GET https://api.twitter.com/2/users/141145166/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T05:04:16.225Z to 2026-12-26T05:04:16.610Z, HTTP 200, SHA-256 4e287f89b185370668ab42d5767250a9fa2c9c18f53867106f234f59201cb12f
+Page 2: 2026-12-26T05:04:16.612Z to 2026-12-26T05:04:16.924Z, HTTP 200, SHA-256 fed39e85b71bbd5a9ac996d695a769c1a2741f0dee347e7faa23c7779060688f
+Private snapshot SHA-256 (uncompressed): fac7d35315614756a457f31ca96bef5f742dd3c84356baeaeb31dea0f5747791
