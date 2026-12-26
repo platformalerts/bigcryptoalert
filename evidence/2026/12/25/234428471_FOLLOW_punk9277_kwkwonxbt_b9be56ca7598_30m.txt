@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 234428471_FOLLOW_punk9277_kwkwonxbt_b9be56ca7598.txt
+Original SHA-256: 3f1fa7c71438a09376bc500680e4624da4b41a7d18c719cd0f7aa0c8bb4466d4
+Change: FOLLOW @punk9277 (ID 950486928784228352) -> @kwkwonxbt (ID 1520461176806998016)
+Original observation (UTC): 2026-12-25T23:44:28.471Z
+Verified at (UTC): 2026-12-26T00:14:35.125Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T23:44:33.084Z
+Profile response SHA-256: f7703438526b3f6de45f0b910e16d2a4dc067a99d78af59f7158c1e3325fddc8
+Latest visible post (UTC): 2026-12-25T23:42:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5234
+GET https://api.twitter.com/2/users/950486928784228352/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-26T00:14:32.845Z to 2026-12-26T00:14:33.172Z, HTTP 200, SHA-256 2129a69eb0e274e43b7e05ede5396c3bdf4027ebe0d413fdd7051b1aa82374dc
+Page 2: 2026-12-26T00:14:33.174Z to 2026-12-26T00:14:33.581Z, HTTP 200, SHA-256 eab3f73dffcd38eab4d2275997c733ed18df7cceafd06255ef1fbf3576f3d649
+Page 3: 2026-12-26T00:14:33.593Z to 2026-12-26T00:14:34.026Z, HTTP 200, SHA-256 699e2b46d26685947bdfe6198af6543681346aec643da8a7445f3a6b0ad61922
+Page 4: 2026-12-26T00:14:34.039Z to 2026-12-26T00:14:34.457Z, HTTP 200, SHA-256 769417c0b421c7bea037254e39e5f944380419a6af5a4888ea792154026ea883
+Page 5: 2026-12-26T00:14:34.473Z to 2026-12-26T00:14:34.848Z, HTTP 200, SHA-256 12d62c44135d628ee4e5270f8ed7df671b07226c79ffcb3292370dff08a05517
+Page 6: 2026-12-26T00:14:34.860Z to 2026-12-26T00:14:35.125Z, HTTP 200, SHA-256 99dd7597b6e6546740d1d0a52ea3882ff8953d7e4e07280ce16af3b90f87e6cb
+Private snapshot SHA-256 (uncompressed): 076d753f2aacc4935d83cf125508bbbd76d400ed64e71b46355557f0e370e415
