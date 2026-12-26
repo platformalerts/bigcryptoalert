@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 235415183_FOLLOW_rasbt_byRishi__45c837276f23.txt
+Original SHA-256: 251b953fb4c62cb13c74a14fbf19a4e9f79a5767621adc9dee922cf412fbd54a
+Change: FOLLOW @rasbt (ID 865622395) -> @byRishi_ (ID 915607993466552320)
+Original observation (UTC): 2026-12-25T23:54:15.183Z
+Verified at (UTC): 2026-12-26T00:24:25.572Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-25T23:54:24.076Z
+Profile response SHA-256: 68ec510d7982c7bc5581cf4fb5a8faae8d8226dee77fea51991ec833cffbd598
+Latest visible post (UTC): 2026-12-25T19:07:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1288
+GET https://api.twitter.com/2/users/865622395/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T00:24:24.868Z to 2026-12-26T00:24:25.310Z, HTTP 200, SHA-256 6fdf4197de7fc97e01b9226311eb206948606f8fd78fb5bb708e67519d44d3c2
+Page 2: 2026-12-26T00:24:25.312Z to 2026-12-26T00:24:25.572Z, HTTP 200, SHA-256 8e30c8a21eee76ecb34a3df9f7df1bb5b28414843c699a49321abdae3e88e62e
+Private snapshot SHA-256 (uncompressed): 664088a0d04c55ba55a65a8d71ab21796bf5ef5df383d261749214351783493e
