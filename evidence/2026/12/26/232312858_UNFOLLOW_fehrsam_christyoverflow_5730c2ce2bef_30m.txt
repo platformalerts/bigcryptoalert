@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 232312858_UNFOLLOW_fehrsam_christyoverflow_5730c2ce2bef.txt
+Original SHA-256: 93c6f6645c4ba0d075411d56c469ae2dd421c1ede9112acadd07f0871547cf59
+Change: UNFOLLOW @fehrsam (ID 315991624) -> @christyoverflow (ID 1901817340565901312)
+Original observation (UTC): 2026-12-26T23:23:12.858Z
+Verified at (UTC): 2026-12-26T23:53:19.553Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T23:23:18.963Z
+Profile response SHA-256: 95c9d18d4b3d93f9b789b1383b733b15cba82ec3457f240540d59d3aff432ee3
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2881
+GET https://api.twitter.com/2/users/315991624/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T23:53:18.499Z to 2026-12-26T23:53:18.855Z, HTTP 200, SHA-256 af370026a1b7ed2be058e7ab930550521f90f7b48a2d4f53aef9b6a07af53656
+Page 2: 2026-12-26T23:53:18.857Z to 2026-12-26T23:53:19.195Z, HTTP 200, SHA-256 3e173a5497e1d65c85e83108cd62d8e7d998288f61def5dad4b604a894a55b8e
+Page 3: 2026-12-26T23:53:19.201Z to 2026-12-26T23:53:19.553Z, HTTP 200, SHA-256 662a639fad637f918cd3b82394ae46c5926df000a60ad260765fd73f677f1d3c
+Private snapshot SHA-256 (uncompressed): 96c4a5869c40fe9b3939d3fe48e6eee88ad97d3209481059540f2463b83f1640
