@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 062113509_FOLLOW_punk9277_VirgoLydia_479e7bdda4a2.txt
+Original SHA-256: 1616f0f2997bc57568769c905c07b6068c37b81e659cac5bd1d1cca08bee0e64
+Change: FOLLOW @punk9277 (ID 950486928784228352) -> @VirgoLydia (ID 3068064799)
+Original observation (UTC): 2026-12-26T06:21:13.509Z
+Verified at (UTC): 2026-12-26T06:51:17.995Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T06:21:14.191Z
+Profile response SHA-256: 76f13de3a9f13a8501f8c4514005728e76fa8b0693bfdc6a8d615348038d7e34
+Latest visible post (UTC): 2026-12-26T06:02:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5235
+GET https://api.twitter.com/2/users/950486928784228352/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-26T06:51:15.848Z to 2026-12-26T06:51:16.232Z, HTTP 200, SHA-256 bf4d59b51e8ad68699c6804714badff39c364e2934b1d41721692a263d04590c
+Page 2: 2026-12-26T06:51:16.235Z to 2026-12-26T06:51:16.596Z, HTTP 200, SHA-256 45a60e2530991edca60345763fa52120d0fb131d5fc1bddd2ede8d884afd72b1
+Page 3: 2026-12-26T06:51:16.604Z to 2026-12-26T06:51:16.969Z, HTTP 200, SHA-256 e4a20fe611eb51332929128b3196d602e96c121e6e28609f2d5d55c245d1a006
+Page 4: 2026-12-26T06:51:16.977Z to 2026-12-26T06:51:17.343Z, HTTP 200, SHA-256 1d27d7232d4f1dd36e39f1c89d6cf11d941030b1851f251fff09179c555d56f8
+Page 5: 2026-12-26T06:51:17.362Z to 2026-12-26T06:51:17.714Z, HTTP 200, SHA-256 a05881d8af6c98102cfb91937407bac286984a6d2ab92dfce5ed9ac00f23e1e6
+Page 6: 2026-12-26T06:51:17.725Z to 2026-12-26T06:51:17.995Z, HTTP 200, SHA-256 baa335f693af31709d3689a6d0118e6e118159c30ced90a448799134afb0bd96
+Private snapshot SHA-256 (uncompressed): 84794049b85b05365cdde1c2f7977c22e4c6b145526b7cfa52df98e093fb4e73
