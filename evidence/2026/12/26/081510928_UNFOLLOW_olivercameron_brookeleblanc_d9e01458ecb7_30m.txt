@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 081510928_UNFOLLOW_olivercameron_brookeleblanc_d9e01458ecb7.txt
+Original SHA-256: 63d917b8a7dea9200190b8711d99a88bf733c486fcea6b2cfd86b1ac60c8f2b7
+Change: UNFOLLOW @olivercameron (ID 13634322) -> @brookeleblanc (ID 331382754)
+Original observation (UTC): 2026-12-26T08:15:10.928Z
+Verified at (UTC): 2026-12-26T08:45:16.139Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-26T08:15:16.031Z
+Profile response SHA-256: b4289473c623c8bac7d62d959f4147eb4e0c8182c8022a1e975b2a17294905ea
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 500
+GET https://api.twitter.com/2/users/13634322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-26T08:45:15.846Z to 2026-12-26T08:45:16.139Z, HTTP 200, SHA-256 f971f8d22f11378d87faecc2bd7614217066eedb12e812fca1bb06a35693e402
+Private snapshot SHA-256 (uncompressed): c08e8c3aedaaa192c1b7b0d3a6e5f9b8229dca91be8f847fac900655a54a908d
