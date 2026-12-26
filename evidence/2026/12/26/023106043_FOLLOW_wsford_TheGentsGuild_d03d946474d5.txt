@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 023106043_FOLLOW_wsford_TheGentsGuild_d03d946474d5
+Change: FOLLOW (inferred from account IDs)
+Source: @wsford (ID 143489027) https://x.com/wsford
+Target: @TheGentsGuild (ID 2056393668177559552) https://x.com/TheGentsGuild
+X account fields (JSON extract): {"id":"2056393668177559552","name":"The Gentlemen's Guild","username":"TheGentsGuild"}
+Observed at (UTC): 2026-12-26T02:31:06.043Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1725
+GET https://api.twitter.com/2/users/143489027/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-25T08:57:18.573Z to 2026-12-25T08:57:18.944Z, HTTP 200, SHA-256 e7de39d099d124e85dfbd2f6817d98e97e2d43396cf91a5cb97e6ac8411a86ac
+Page 2: 2026-12-25T08:57:18.949Z to 2026-12-25T08:57:19.285Z, HTTP 200, SHA-256 98885f5bf380574d89d1fae989c317e04dc5209f38e21a7470d148c9a9e2ae97
+Private snapshot SHA-256 (uncompressed): fc72bac8afe066417e8ae62f44bcffc98cd293aa6469189b7535b4c74b78c570
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1727
+GET https://api.twitter.com/2/users/143489027/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T02:31:05.213Z to 2026-12-26T02:31:05.710Z, HTTP 200, SHA-256 34ceef4c61a6d79cfebd7dc709f459e7925f1006e2f6c300ca32bb935f481dd1
+Page 2: 2026-12-26T02:31:05.714Z to 2026-12-26T02:31:06.043Z, HTTP 200, SHA-256 82154256f198e2ffa11e8620ed1063ae1a1a67d0019ce148d9ca3af7d1e40864
+Private snapshot SHA-256 (uncompressed): 9224d6723f911a6564fdfc22497aa4d85f1d172d2d94d11c4236d0b289d72f85
