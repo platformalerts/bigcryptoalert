@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 102714079_FOLLOW_tyler_sentdefender_dfb67a856cb7.txt
+Original SHA-256: 4e27d0c5dad897a2b37835c7a55a452ed87a3704cc7a1ff5e26fd3c92a7cbc63
+Change: FOLLOW @tyler (ID 24222556) -> @sentdefender (ID 1457867047334031360)
+Original observation (UTC): 2026-12-26T10:27:14.079Z
+Verified at (UTC): 2026-12-26T10:57:24.388Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T10:27:17.053Z
+Profile response SHA-256: cc634b2410186f14216f0bb9a6ce97869752989b566c3c7af9419eeaf13bb694
+Latest visible post (UTC): 2026-12-26T05:28:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3664
+GET https://api.twitter.com/2/users/24222556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-26T10:57:22.856Z to 2026-12-26T10:57:23.285Z, HTTP 200, SHA-256 b879665d17788e81a23b30a16d76ef7805b95a875aadb2ee8f21b626807a1dd5
+Page 2: 2026-12-26T10:57:23.288Z to 2026-12-26T10:57:23.651Z, HTTP 200, SHA-256 079cf45ede193c053522d91f457b411c2856e5a8db36307502bb0ad0b8537bd9
+Page 3: 2026-12-26T10:57:23.655Z to 2026-12-26T10:57:24.094Z, HTTP 200, SHA-256 3c60394cba10ef7c6bc5d049498526f25088df2d00af0fe474ec8e573824c24f
+Page 4: 2026-12-26T10:57:24.096Z to 2026-12-26T10:57:24.388Z, HTTP 200, SHA-256 b35a936c70162dd8404ca9f29b47efdb9f638ba1382bfd43f4dcb84a3819cb2f
+Private snapshot SHA-256 (uncompressed): e95a7efb82cc292326b5dc4ba6d57458853ab47f6c717dfa2a2a285347ced216
