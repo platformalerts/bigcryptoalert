@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 081308958_UNFOLLOW_decentraland_TrueWords3xii_6ef0d6e1292f.txt
+Original SHA-256: dc129d9315154152a80c1d3cbfeb952dd3efe57fd914f98de198a122786e60ff
+Change: UNFOLLOW @decentraland (ID 3291830170) -> @TrueWords3xii (ID 1534860594733584384)
+Original observation (UTC): 2026-12-26T08:13:08.958Z
+Verified at (UTC): 2026-12-26T08:43:17.623Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-26T08:13:17.041Z
+Profile response SHA-256: 1378787e38617d00f69e135fe3d85a384375dcc2fc95f653b32c7849f202534e
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3593
+GET https://api.twitter.com/2/users/3291830170/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-26T08:43:15.838Z to 2026-12-26T08:43:16.247Z, HTTP 200, SHA-256 67c3d22c5bc6c6b9a07864f6c910ef69a1b9edfba99a36d7ea3854ba5827baf5
+Page 2: 2026-12-26T08:43:16.250Z to 2026-12-26T08:43:16.813Z, HTTP 200, SHA-256 cec5538c3acc7c95891a5330b09a35f57c4b69cd8044d8466643e15cb3b57d1c
+Page 3: 2026-12-26T08:43:16.824Z to 2026-12-26T08:43:17.208Z, HTTP 200, SHA-256 937430df803a2970f136d1b99f4717425cfc9da96097a6ac7e74e1aa80f1b193
+Page 4: 2026-12-26T08:43:17.211Z to 2026-12-26T08:43:17.623Z, HTTP 200, SHA-256 7b0e0848493b19b59b81480102ba836e4c78e4ba246921e2d225e1fd86e75a02
+Private snapshot SHA-256 (uncompressed): 554f3b841b7521c9dbb3e6a49056d65cf87a2decd969c48ef9a38812e833cc5c
