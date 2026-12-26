@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 061508627_FOLLOW_drjimfan_bercankilic_cb72fb4da9a9.txt
+Original SHA-256: 208d5c1fb15c73dfcaf6930d42c038b5f97b6cc963ead2db8c02bd557c8a5ffd
+Change: FOLLOW @drjimfan (ID 1007413134) -> @bercankilic (ID 604418091)
+Original observation (UTC): 2026-12-26T06:15:08.627Z
+Verified at (UTC): 2026-12-26T06:45:15.213Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T06:15:16.319Z
+Profile response SHA-256: 621811602a5b20dbd2c12ff10a165bfa76d80917f720f3d0cda442057ec1ffcf
+Latest visible post (UTC): 2026-12-25T19:03:05Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3156
+GET https://api.twitter.com/2/users/1007413134/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-26T06:45:13.837Z to 2026-12-26T06:45:14.231Z, HTTP 200, SHA-256 d43917223e62e8aa8c21eb75fb835e0ed0fc7ae07c9f64bbe924955a861637d9
+Page 2: 2026-12-26T06:45:14.234Z to 2026-12-26T06:45:14.589Z, HTTP 200, SHA-256 5933a2715261b9afb4861362ec5f6aff8cad2330e4ceebe3c552766fdd847417
+Page 3: 2026-12-26T06:45:14.593Z to 2026-12-26T06:45:14.954Z, HTTP 200, SHA-256 26f453c039db51846f65842215298fed27a885d21e6925c86875a0ae49fb8f41
+Page 4: 2026-12-26T06:45:14.960Z to 2026-12-26T06:45:15.213Z, HTTP 200, SHA-256 6e90a0b9df126d1955679129e9f9cb6f2fc8d50d733887a68a82485743e80137
+Private snapshot SHA-256 (uncompressed): 5519a361d222a4c52f801dcdfa5484f43a54f8a2c3a733b21b9cce6098a89e53
