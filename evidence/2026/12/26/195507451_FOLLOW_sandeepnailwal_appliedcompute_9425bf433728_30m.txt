@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195507451_FOLLOW_sandeepnailwal_appliedcompute_9425bf433728.txt
+Original SHA-256: 5f7da8227c7affa3760765b6b533c8063fbd19df22807d06854ad09a9646c2b8
+Change: FOLLOW @sandeepnailwal (ID 100798845) -> @appliedcompute (ID 704978558)
+Original observation (UTC): 2026-12-26T19:55:07.451Z
+Verified at (UTC): 2026-12-26T20:25:11.884Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-26T19:55:18.299Z
+Profile response SHA-256: 7c465dba56e3f8a77e03b65d992f3b1c9870d3830558ee693d3d0460d6c83253
+Latest visible post (UTC): 2026-12-23T19:03:25Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4867
+GET https://api.twitter.com/2/users/100798845/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-26T20:25:09.843Z to 2026-12-26T20:25:10.209Z, HTTP 200, SHA-256 0f60d0537b908a1242b751183c7faef273ccc9e01c82e1dd3f0b8c3c080627dc
+Page 2: 2026-12-26T20:25:10.211Z to 2026-12-26T20:25:10.589Z, HTTP 200, SHA-256 37b6b40bcfd7ab269c9f50e68bc660cff7e0d1d39a838dea92903aa0f949a9a4
+Page 3: 2026-12-26T20:25:10.592Z to 2026-12-26T20:25:10.957Z, HTTP 200, SHA-256 23864fbc8364a4a46f84f5827dcd10646a244a3b387b2c340c313b7b6e7b84da
+Page 4: 2026-12-26T20:25:10.964Z to 2026-12-26T20:25:11.518Z, HTTP 200, SHA-256 5c44f7cf443f4109c301aacd96d17f164ec417978db7ff7a6d60d7083e943299
+Page 5: 2026-12-26T20:25:11.523Z to 2026-12-26T20:25:11.884Z, HTTP 200, SHA-256 cbdccd70e927a519e33d73b021cd2f104fe0886649af5c73af46470d107eec93
+Private snapshot SHA-256 (uncompressed): fc00e714ecc833d4fc649c740bca3cc64188ca09bfd42c39b5c6c869bc111176
