@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 203307585_UNFOLLOW_mercinatd_yoshi_NYC_137e0acffb22.txt
+Original SHA-256: 43f9c3d97c72fe46ad7e8436cc2920c6af30d2ff51df23b3385f499b20013c7a
+Change: UNFOLLOW @mercinatd (ID 748600700) -> @yoshi_NYC (ID 63927805)
+Original observation (UTC): 2026-12-27T20:33:07.585Z
+Verified at (UTC): 2026-12-27T21:03:15.578Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-27T20:33:16.087Z
+Profile response SHA-256: b7c99297bbe6863ee7d528f22370c12c86e0779bb063a9ff973583dad342ffea
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1186
+GET https://api.twitter.com/2/users/748600700/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T21:03:14.869Z to 2026-12-27T21:03:15.307Z, HTTP 200, SHA-256 59940b10b73451bad70e4c8ee75850268e1de47fcc942843a06e869dd9d8d603
+Page 2: 2026-12-27T21:03:15.309Z to 2026-12-27T21:03:15.578Z, HTTP 200, SHA-256 26230867207e6ac682f0f491f58e8ceb00e6e74899fa97667713f28f24b079ac
+Private snapshot SHA-256 (uncompressed): 04c3defd036a4c219b33eac2285bca706103b729a13e3646050b09bf4cadde8a
