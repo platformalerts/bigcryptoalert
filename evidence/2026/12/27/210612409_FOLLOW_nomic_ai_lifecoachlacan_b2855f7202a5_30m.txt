@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210612409_FOLLOW_nomic_ai_lifecoachlacan_b2855f7202a5.txt
+Original SHA-256: 34f6f80b28a61d5651128a09013a819d7a65200aa2f139c89c805a8127871bc5
+Change: FOLLOW @nomic_ai (ID 1518517971190259715) -> @lifecoachlacan (ID 760442510)
+Original observation (UTC): 2026-12-27T21:06:12.409Z
+Verified at (UTC): 2026-12-27T21:36:22.826Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T21:06:20.910Z
+Profile response SHA-256: b175fc8a2faaf033cf41f39ef4fcefa6098c7253b8bac093281f5350da8341b3
+Latest visible post (UTC): 2026-12-27T21:00:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 277
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T21:36:22.549Z to 2026-12-27T21:36:22.826Z, HTTP 200, SHA-256 0f71f61cd9812a237ca33abeeebc8ebb023a2a411638a296a0b7945efeb564f7
+Private snapshot SHA-256 (uncompressed): 557bcc952db3691ae7ea1ee73c2598201b370d0422a24c6479dbf035c584a46f
