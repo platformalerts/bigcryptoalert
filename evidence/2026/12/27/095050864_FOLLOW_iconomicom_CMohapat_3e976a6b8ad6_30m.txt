@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 095050864_FOLLOW_iconomicom_CMohapat_3e976a6b8ad6.txt
+Original SHA-256: c380200fdc3eb531d988538f08b8274d75810be686bb40ce7a34c98494d80578
+Change: FOLLOW @iconomicom (ID 725253338640617472) -> @CMohapat (ID 466308858)
+Original observation (UTC): 2026-12-27T09:50:50.864Z
+Verified at (UTC): 2026-12-27T10:20:58.305Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T09:50:52.048Z
+Profile response SHA-256: 30a270885700cf2e0d32698bc09a54d0843e25df422c74eaaede037f35308ac8
+Latest visible post (UTC): 2026-12-24T22:56:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5081
+GET https://api.twitter.com/2/users/725253338640617472/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-27T10:20:55.847Z to 2026-12-27T10:20:56.342Z, HTTP 200, SHA-256 6b07679c7cb11f8b1d13633416c792c17e6fe53065af37b60e86c3fcc2aadef8
+Page 2: 2026-12-27T10:20:56.345Z to 2026-12-27T10:20:56.701Z, HTTP 200, SHA-256 4bd0d48e5f178c010a19a2fa87fe0d738d6a84f7c44b0a169c38b4e8ced90825
+Page 3: 2026-12-27T10:20:56.713Z to 2026-12-27T10:20:57.056Z, HTTP 200, SHA-256 ec84f761900fb57ba18c3b1b831e2bf6f1977a87a82d696daece4892570cb413
+Page 4: 2026-12-27T10:20:57.067Z to 2026-12-27T10:20:57.477Z, HTTP 200, SHA-256 6326aca7a24c96253dc57ed33076aecf45c743622ec749d9a092492f7233ac73
+Page 5: 2026-12-27T10:20:57.486Z to 2026-12-27T10:20:58.060Z, HTTP 200, SHA-256 0e1c806d23c6b7068f9fb36d508e5014b4b1a7dd2c0ce0526487ee797b1b5d6a
+Page 6: 2026-12-27T10:20:58.069Z to 2026-12-27T10:20:58.305Z, HTTP 200, SHA-256 09707399778134822fa03ef70c89c8881f449036e813c1e87dfd331a0c56f8d5
+Private snapshot SHA-256 (uncompressed): 629f5ddf0371cc5998e8ac025158ae2604fbc707d5d8acc72f83c6571fd0d553
