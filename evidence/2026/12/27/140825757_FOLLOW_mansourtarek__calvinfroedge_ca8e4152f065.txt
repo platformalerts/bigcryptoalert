@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 140825757_FOLLOW_mansourtarek__calvinfroedge_ca8e4152f065
+Change: FOLLOW (inferred from account IDs)
+Source: @mansourtarek_ (ID 1362103982089531392) https://x.com/mansourtarek_
+Target: @calvinfroedge (ID 1183775406018695168) https://x.com/calvinfroedge
+X account fields (JSON extract): {"id":"1183775406018695168","name":"🏴‍☠️","username":"calvinfroedge"}
+Observed at (UTC): 2026-12-27T14:08:25.757Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2459
+GET https://api.twitter.com/2/users/1362103982089531392/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-26T06:56:47.573Z to 2026-12-26T06:56:47.960Z, HTTP 200, SHA-256 889f01366217e73819c07cd8dfe31a2e97471a21af1142a14d5db8cc127ba5ee
+Page 2: 2026-12-26T06:56:47.964Z to 2026-12-26T06:56:48.335Z, HTTP 200, SHA-256 815785fbd00d73a2e8180344daa972277a8e63fef59377f6c7950bc930418426
+Page 3: 2026-12-26T06:56:48.339Z to 2026-12-26T06:56:48.618Z, HTTP 200, SHA-256 2de57ab8dd3eed3d276f7c7610bb5bce9dd8a3e991f7b0a575c02d6af9fab34b
+Private snapshot SHA-256 (uncompressed): 4444911b11bc187e2645a7952afd9c5a7c47b349d2a64b9078d72031b9c5306c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2460
+GET https://api.twitter.com/2/users/1362103982089531392/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T14:08:24.695Z to 2026-12-27T14:08:25.095Z, HTTP 200, SHA-256 889f01366217e73819c07cd8dfe31a2e97471a21af1142a14d5db8cc127ba5ee
+Page 2: 2026-12-27T14:08:25.098Z to 2026-12-27T14:08:25.447Z, HTTP 200, SHA-256 d02a340ca08e8a44298511cd292de8a11204aee5e6edbbd74ec3dc878957971a
+Page 3: 2026-12-27T14:08:25.451Z to 2026-12-27T14:08:25.757Z, HTTP 200, SHA-256 1dc7b62fd0c99568d53608f0a8ce1aa8cb73e1ffb5cc379f7d49738f557f21e3
+Private snapshot SHA-256 (uncompressed): 58b30425449507ede68c21acaed582553229c3f1f9aa2dde1df1d0597876ffbd
