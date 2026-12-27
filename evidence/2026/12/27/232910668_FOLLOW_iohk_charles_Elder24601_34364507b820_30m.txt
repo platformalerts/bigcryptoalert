@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 232910668_FOLLOW_iohk_charles_Elder24601_34364507b820.txt
+Original SHA-256: 080d7c8a99dbbce0ff7acfb13ad4cd9fb733fc5e4f4a7af5c0e3c1d54b96ee61
+Change: FOLLOW @iohk_charles (ID 1376161898) -> @Elder24601 (ID 37176645)
+Original observation (UTC): 2026-12-27T23:29:10.668Z
+Verified at (UTC): 2026-12-27T23:59:13.639Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T23:29:11.252Z
+Profile response SHA-256: af8275b3c9a62f0b91c5bdedd478e71a70677b8c739189ea18a199c8c60feed2
+Latest visible post (UTC): 2026-12-27T20:21:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1667
+GET https://api.twitter.com/2/users/1376161898/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T23:59:12.967Z to 2026-12-27T23:59:13.342Z, HTTP 200, SHA-256 4b4f3566535ccc7816796d461f03590a45719604177de66f5238bafcf6284632
+Page 2: 2026-12-27T23:59:13.343Z to 2026-12-27T23:59:13.639Z, HTTP 200, SHA-256 47900078dc6a3fce5eab158d922a3ab1735b3415df69e198cc1bec6347aa8477
+Private snapshot SHA-256 (uncompressed): 873fd1044df22e8d6ea240b6244efe571778017907555cb1e1cb9fc822034ae7
