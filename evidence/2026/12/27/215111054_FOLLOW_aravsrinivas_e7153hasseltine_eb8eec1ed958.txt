@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 215111054_FOLLOW_aravsrinivas_e7153hasseltine_eb8eec1ed958
+Change: FOLLOW (inferred from account IDs)
+Source: @aravsrinivas (ID 759894532649545732) https://x.com/aravsrinivas
+Target: @e7153hasseltine (ID 1738275519345332224) https://x.com/e7153hasseltine
+X account fields (JSON extract): {"id":"1738275519345332224","name":"Elise Hasseltine","username":"e7153hasseltine"}
+Observed at (UTC): 2026-12-27T21:51:11.054Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1688
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T19:36:14.050Z to 2026-12-27T19:36:14.457Z, HTTP 200, SHA-256 48a2b427f8e80fcf269fa14a7c424e568e71d97e9b3f86003202d8033e514e94
+Page 2: 2026-12-27T19:36:14.459Z to 2026-12-27T19:36:14.836Z, HTTP 200, SHA-256 b44b9398414edb55737146352b9ae2c04d61b5eb8ffe779a9468dd8ae889396f
+Private snapshot SHA-256 (uncompressed): d28bc90b3d8d93d2ecdd9965bab48ca98b31219f5bcc0d4949496b58ffca6246
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1689
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T21:51:10.015Z to 2026-12-27T21:51:10.650Z, HTTP 200, SHA-256 47261b814dade70e6378b8c78269f841864e8af092354eda9ff4e9f5e1e8df8e
+Page 2: 2026-12-27T21:51:10.657Z to 2026-12-27T21:51:11.054Z, HTTP 200, SHA-256 c665ff90fa982dadb085553ab9a4a0d48534b82e717ed255528aa190c55c1297
+Private snapshot SHA-256 (uncompressed): 7b314e30de82d08e985410b54a65f2050083678697197e6d9c1c6369b6af1405
