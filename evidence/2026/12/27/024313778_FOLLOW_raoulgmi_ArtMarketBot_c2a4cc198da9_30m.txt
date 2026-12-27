@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024313778_FOLLOW_raoulgmi_ArtMarketBot_c2a4cc198da9.txt
+Original SHA-256: a9c630705540c1105cd32fd82736865ef241c213948b42659c985189f96c0499
+Change: FOLLOW @raoulgmi (ID 2453385626) -> @ArtMarketBot (ID 1986792243861327872)
+Original observation (UTC): 2026-12-27T02:43:13.778Z
+Verified at (UTC): 2026-12-27T03:13:19.616Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T02:43:21.209Z
+Profile response SHA-256: b9e7be1a3c54b1fd36970316b45852c0fafbb1db30f4d3b4cdd5369db6a0741d
+Latest visible post (UTC): 2026-12-27T01:54:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1806
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T03:13:18.863Z to 2026-12-27T03:13:19.245Z, HTTP 200, SHA-256 c79766ea0b1ef5e91466be901b93f7371086f220b86e95782b86d64a1bae7127
+Page 2: 2026-12-27T03:13:19.247Z to 2026-12-27T03:13:19.616Z, HTTP 200, SHA-256 6c75f6ff561e92c963d319a75cafef88f709d8f77db7504bbb03e2b17805febb
+Private snapshot SHA-256 (uncompressed): e08e584e25234320b66594ae9e633608e5fd6e499c0b8bf7bef48ffc2e6c5508
