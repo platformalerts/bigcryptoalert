@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 152826462_FOLLOW_raoulgmi_awilkinson_06c8bc067823.txt
+Original SHA-256: 59fd30f8613c7804d64231cedf0b4756631dc9108964c366414d7c65effbe06c
+Change: FOLLOW @raoulgmi (ID 2453385626) -> @awilkinson (ID 3302)
+Original observation (UTC): 2026-12-27T15:28:26.462Z
+Verified at (UTC): 2026-12-27T15:58:28.350Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T15:28:37.043Z
+Profile response SHA-256: bf57d600f6330b9f56582d6706e889b96f922893d233113fe435709ba9e93794
+Latest visible post (UTC): 2026-12-27T07:43:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1807
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T15:58:27.614Z to 2026-12-27T15:58:27.981Z, HTTP 200, SHA-256 ad82d583eaddef774465307bd13e7836840c4d08da53238b59045bd8531dff24
+Page 2: 2026-12-27T15:58:27.984Z to 2026-12-27T15:58:28.350Z, HTTP 200, SHA-256 7bc32cc71c1f4a56133c6b842dff85bfefb4541326e30f49cb0141a3a7702281
+Private snapshot SHA-256 (uncompressed): 349e04ba6993a683fcae615dd062ac777d930ebdbaf335cd7a6ccc12ae30d096
