@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 034513653_FOLLOW_polymarket_fracti0nica_9f942ecde834.txt
+Original SHA-256: cd495cf2da98affdec2a758a830f6a4da4f95a4d5166ae40f1fc5f5180a9dbf0
+Change: FOLLOW @polymarket (ID 1261335549215989760) -> @fracti0nica (ID 497967534)
+Original observation (UTC): 2026-12-27T03:45:13.653Z
+Verified at (UTC): 2026-12-27T04:15:25.271Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-27T03:45:22.203Z
+Profile response SHA-256: b04966dffbe8a649a6564c6e434cbe4f106559c4a2d9f5caddb1da5c5aa51509
+Latest visible post (UTC): 2024-11-20T23:01:35Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5629
+GET https://api.twitter.com/2/users/1261335549215989760/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-27T04:15:22.860Z to 2026-12-27T04:15:23.289Z, HTTP 200, SHA-256 09d1b74ba3b769e2873d5bbe2ddb35e1581b635a033ec52ed75b60a645cce8e9
+Page 2: 2026-12-27T04:15:23.292Z to 2026-12-27T04:15:23.695Z, HTTP 200, SHA-256 2eab1e58e63eb0122ebc7a82a1c06f944f31c4af37a07a513871c9302126623a
+Page 3: 2026-12-27T04:15:23.703Z to 2026-12-27T04:15:24.058Z, HTTP 200, SHA-256 416c700829e8c8f0b0832d70b038cb58bfe6d1842a55620da52e6b7408380592
+Page 4: 2026-12-27T04:15:24.062Z to 2026-12-27T04:15:24.410Z, HTTP 200, SHA-256 2983c9226e70ce0568b514225cd64467903e73f11d65be2ce1033e7f8cd0ae9f
+Page 5: 2026-12-27T04:15:24.417Z to 2026-12-27T04:15:24.938Z, HTTP 200, SHA-256 67a22c4b94849905efc4576670be523f19c804485e8135283267b44f80b6ee59
+Page 6: 2026-12-27T04:15:24.943Z to 2026-12-27T04:15:25.271Z, HTTP 200, SHA-256 a02f5ce105936b02d258cdd830d7c4cf9bec379e394a3c539e670036906b5971
+Private snapshot SHA-256 (uncompressed): 213b98a499bacee76f2cad8c0a791bef7464b51c8056013e6c0f16bfe8ca660e
