@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 150427499_FOLLOW_nomic_ai_echulshin_29cb5a68362f.txt
+Original SHA-256: da4b72f7a7e2bd425ae19469ee1614e3c1f00cb4b3487eb867360914823b222a
+Change: FOLLOW @nomic_ai (ID 1518517971190259715) -> @echulshin (ID 1957813607472984064)
+Original observation (UTC): 2026-12-27T15:04:27.499Z
+Verified at (UTC): 2026-12-27T15:34:33.082Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T15:04:34.032Z
+Profile response SHA-256: 6c54f5365a3b0d1f9a1dc2aac80b8a7cc55f9eb10dda1489538fb30bea4409ad
+Latest visible post (UTC): 2026-12-27T13:16:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 274
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T15:34:32.817Z to 2026-12-27T15:34:33.082Z, HTTP 200, SHA-256 6b1fa5cb907af090f4d0792912b39a992d05747072a8706baeb25c68b303a701
+Private snapshot SHA-256 (uncompressed): 8574ee076db43b054a414bd479dc91d535542762dd5572012240a121f3422b5b
