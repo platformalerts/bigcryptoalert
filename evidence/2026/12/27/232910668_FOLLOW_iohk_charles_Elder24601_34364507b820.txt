@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 232910668_FOLLOW_iohk_charles_Elder24601_34364507b820
+Change: FOLLOW (inferred from account IDs)
+Source: @iohk_charles (ID 1376161898) https://x.com/iohk_charles
+Target: @Elder24601 (ID 37176645) https://x.com/Elder24601
+X account fields (JSON extract): {"id":"37176645","name":"Ryan Kung","username":"Elder24601"}
+Observed at (UTC): 2026-12-27T23:29:10.668Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1666
+GET https://api.twitter.com/2/users/1376161898/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T19:30:08.216Z to 2026-12-27T19:30:08.589Z, HTTP 200, SHA-256 4d97304422b7c966f2c1ba67660b375929374407d6e3422f5d19b50aa243eb12
+Page 2: 2026-12-27T19:30:08.592Z to 2026-12-27T19:30:08.940Z, HTTP 200, SHA-256 b47a6936ba358ea39025902663c3cbf16638da3115f7ba8d7a18d6e8f7d83698
+Private snapshot SHA-256 (uncompressed): 8a4b374ef538b163477084230ded78db2808caf0dfeda1376cffac4a31425832
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1667
+GET https://api.twitter.com/2/users/1376161898/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T23:29:09.837Z to 2026-12-27T23:29:10.242Z, HTTP 200, SHA-256 4b4f3566535ccc7816796d461f03590a45719604177de66f5238bafcf6284632
+Page 2: 2026-12-27T23:29:10.245Z to 2026-12-27T23:29:10.668Z, HTTP 200, SHA-256 47900078dc6a3fce5eab158d922a3ab1735b3415df69e198cc1bec6347aa8477
+Private snapshot SHA-256 (uncompressed): be6d364440efd173c92a1fddc1fc2d4d52d683c5b6558e73e11d9d8490847e43
