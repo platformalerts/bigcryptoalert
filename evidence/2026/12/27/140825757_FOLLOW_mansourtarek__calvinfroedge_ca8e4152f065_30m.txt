@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 140825757_FOLLOW_mansourtarek__calvinfroedge_ca8e4152f065.txt
+Original SHA-256: 3a5cd9ec546e06d00576414a422c2d8b9fa93cacd4b7fd337517d7d75b54a6f0
+Change: FOLLOW @mansourtarek_ (ID 1362103982089531392) -> @calvinfroedge (ID 1183775406018695168)
+Original observation (UTC): 2026-12-27T14:08:25.757Z
+Verified at (UTC): 2026-12-27T14:38:30.066Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T14:08:28.052Z
+Profile response SHA-256: 4d049300373e26483c5140a9682557d00eff889728f1ba1a4fb5e7f09c3ec4d8
+Latest visible post (UTC): 2026-12-27T11:13:54Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2460
+GET https://api.twitter.com/2/users/1362103982089531392/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T14:38:28.855Z to 2026-12-27T14:38:29.293Z, HTTP 200, SHA-256 889f01366217e73819c07cd8dfe31a2e97471a21af1142a14d5db8cc127ba5ee
+Page 2: 2026-12-27T14:38:29.296Z to 2026-12-27T14:38:29.748Z, HTTP 200, SHA-256 d02a340ca08e8a44298511cd292de8a11204aee5e6edbbd74ec3dc878957971a
+Page 3: 2026-12-27T14:38:29.761Z to 2026-12-27T14:38:30.066Z, HTTP 200, SHA-256 1dc7b62fd0c99568d53608f0a8ce1aa8cb73e1ffb5cc379f7d49738f557f21e3
+Private snapshot SHA-256 (uncompressed): 7dbbaba53f2fbb69399aac450ae12ccf596e5edf1edd436042dd59abb88d9dad
