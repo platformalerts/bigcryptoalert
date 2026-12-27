@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 113725332_FOLLOW_teortaxestex_Ash_Eriga_53efb64e0f5c.txt
+Original SHA-256: bb452a5fd88db69846976f2384bfd04648c44935d25a017ecd7de57943128ee8
+Change: FOLLOW @teortaxestex (ID 192201556) -> @Ash_Eriga (ID 2102780896692621312)
+Original observation (UTC): 2026-12-27T11:37:25.332Z
+Verified at (UTC): 2026-12-27T12:07:30.118Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T11:37:30.736Z
+Profile response SHA-256: 8354f783fc98ca6c4c544967eca1584bb718bc4713321128e12865963413b5d0
+Latest visible post (UTC): 2026-12-27T11:34:53Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3557
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T12:07:28.338Z to 2026-12-27T12:07:28.703Z, HTTP 200, SHA-256 3f7ae01d7e8879a56a2574632fc5e60dfb66f3fd1acdef86f00e84b3a459f3c2
+Page 2: 2026-12-27T12:07:28.707Z to 2026-12-27T12:07:29.263Z, HTTP 200, SHA-256 c6aaf69550eedb88280ec1ce7aebcfcdf2b95a971a377601c44113251bfda611
+Page 3: 2026-12-27T12:07:29.270Z to 2026-12-27T12:07:29.739Z, HTTP 200, SHA-256 8a9c6dbc9a46b449270d52e79da7a48a463f9ac8035d55ff673c07a8c7be1743
+Page 4: 2026-12-27T12:07:29.744Z to 2026-12-27T12:07:30.118Z, HTTP 200, SHA-256 b30ac5ab664d1a80b63260e36aa802fa078f7e075573e6f04aa60e3701243a92
+Private snapshot SHA-256 (uncompressed): 5811261c4eb8a92a5027bfd8e63e0bef7650ca6801db03ad09ba989507f5e022
