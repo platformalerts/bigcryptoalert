@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 064038158_FOLLOW_wsford_bibleguyonx_936e67492770
+Change: FOLLOW (inferred from account IDs)
+Source: @wsford (ID 143489027) https://x.com/wsford
+Target: @bibleguyonx (ID 2136594547841146880) https://x.com/bibleguyonx
+X account fields (JSON extract): {"id":"2136594547841146880","name":"The Bible Guy","username":"bibleguyonx"}
+Observed at (UTC): 2026-12-27T06:40:38.158Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1727
+GET https://api.twitter.com/2/users/143489027/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T02:31:05.213Z to 2026-12-26T02:31:05.710Z, HTTP 200, SHA-256 34ceef4c61a6d79cfebd7dc709f459e7925f1006e2f6c300ca32bb935f481dd1
+Page 2: 2026-12-26T02:31:05.714Z to 2026-12-26T02:31:06.043Z, HTTP 200, SHA-256 82154256f198e2ffa11e8620ed1063ae1a1a67d0019ce148d9ca3af7d1e40864
+Private snapshot SHA-256 (uncompressed): 9224d6723f911a6564fdfc22497aa4d85f1d172d2d94d11c4236d0b289d72f85
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1729
+GET https://api.twitter.com/2/users/143489027/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T06:40:37.190Z to 2026-12-27T06:40:37.540Z, HTTP 200, SHA-256 21780e2857725a298a6c45ab8ee79d9c93ba24d608b4895394b7815350f1bfd6
+Page 2: 2026-12-27T06:40:37.545Z to 2026-12-27T06:40:38.158Z, HTTP 200, SHA-256 39029a534aae84b2662473922314a8f9f9df1440398581480861fb8154816dcf
+Private snapshot SHA-256 (uncompressed): 27ccce64d1c1e8a6538381a2d4043d3bce58b79d6c5cd08db0d77f0d0c830f3e
