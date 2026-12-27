@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 024313778_FOLLOW_raoulgmi_ArtMarketBot_c2a4cc198da9
+Change: FOLLOW (inferred from account IDs)
+Source: @raoulgmi (ID 2453385626) https://x.com/raoulgmi
+Target: @ArtMarketBot (ID 1986792243861327872) https://x.com/ArtMarketBot
+X account fields (JSON extract): {"id":"1986792243861327872","name":"Art Market Bot","username":"ArtMarketBot"}
+Observed at (UTC): 2026-12-27T02:43:13.778Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1805
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T20:06:06.962Z to 2026-12-26T20:06:07.433Z, HTTP 200, SHA-256 0eb253486a3b748ef02536177c67c4a7edc4fa2e1cd3b913954943d641ba5019
+Page 2: 2026-12-26T20:06:07.439Z to 2026-12-26T20:06:07.937Z, HTTP 200, SHA-256 f4719e5da85478109261a3922bd4582efd23079acf3d3a947e219f3ce554e71b
+Private snapshot SHA-256 (uncompressed): 48ba8e7d2e41415ab98a7e7daa4080e740baef3e179adedc274acc9a2a5ed889
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1806
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T02:43:13.007Z to 2026-12-27T02:43:13.420Z, HTTP 200, SHA-256 c79766ea0b1ef5e91466be901b93f7371086f220b86e95782b86d64a1bae7127
+Page 2: 2026-12-27T02:43:13.425Z to 2026-12-27T02:43:13.778Z, HTTP 200, SHA-256 6c75f6ff561e92c963d319a75cafef88f709d8f77db7504bbb03e2b17805febb
+Private snapshot SHA-256 (uncompressed): 990e05ec96d1819a01b1231363a3557129824b29007cfd3f9b7ee83f3691c606
