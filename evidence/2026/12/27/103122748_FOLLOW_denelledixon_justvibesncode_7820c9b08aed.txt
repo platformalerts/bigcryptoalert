@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 103122748_FOLLOW_denelledixon_justvibesncode_7820c9b08aed
+Change: FOLLOW (inferred from account IDs)
+Source: @denelledixon (ID 3820356254) https://x.com/denelledixon
+Target: @justvibesncode (ID 1143999470444646405) https://x.com/justvibesncode
+X account fields (JSON extract): {"id":"1143999470444646405","name":"David Nandwa 🍯💛","username":"justvibesncode"}
+Observed at (UTC): 2026-12-27T10:31:22.748Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 293
+GET https://api.twitter.com/2/users/3820356254/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T07:50:15.121Z to 2026-12-27T07:50:15.449Z, HTTP 200, SHA-256 f0235cf15cf963cec697ea0e79ea398d739df9824c5f03b5343c5bbbac086e8f
+Private snapshot SHA-256 (uncompressed): a6c16ee814023d4827874839984ad6da09612a09abc467203dec110bed422282
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 294
+GET https://api.twitter.com/2/users/3820356254/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T10:31:22.283Z to 2026-12-27T10:31:22.748Z, HTTP 200, SHA-256 4a890843b1f5f1fe876270be740e09212038891a10baf910a3de3fce700f779e
+Private snapshot SHA-256 (uncompressed): a6d23530a369353db313a4b58d4a59168f868025f9fdea68b85ef8e50d4c50d9
