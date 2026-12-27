@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 030007863_FOLLOW_aravsrinivas_apartovi_79ca7dac7a20
+Change: FOLLOW (inferred from account IDs)
+Source: @aravsrinivas (ID 759894532649545732) https://x.com/aravsrinivas
+Target: @apartovi (ID 14485678) https://x.com/apartovi
+X account fields (JSON extract): {"id":"14485678","name":"Ali Partovi","username":"apartovi"}
+Observed at (UTC): 2026-12-27T03:00:07.863Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1687
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-26T18:51:17.590Z to 2026-12-26T18:51:17.976Z, HTTP 200, SHA-256 57a40e02cf5069938414fef583455f4f5dd10b8037b6a7f2682173f9e1cf4b1d
+Page 2: 2026-12-26T18:51:17.978Z to 2026-12-26T18:51:18.350Z, HTTP 200, SHA-256 185b40b8842036025af9a50d2956670f93474a3c18e74d5266b21f2f9157554e
+Private snapshot SHA-256 (uncompressed): 9267fa9f5dcbf460db045fa7007e78f2d8c38a93073a2015ab769c673e394463
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1688
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T03:00:07.122Z to 2026-12-27T03:00:07.510Z, HTTP 200, SHA-256 48a2b427f8e80fcf269fa14a7c424e568e71d97e9b3f86003202d8033e514e94
+Page 2: 2026-12-27T03:00:07.515Z to 2026-12-27T03:00:07.863Z, HTTP 200, SHA-256 12d86114558ee7144730f624fc2b9aee034a9dfc396ca7800a016173e46be7b6
+Private snapshot SHA-256 (uncompressed): 212c3a4568e8aa641d2340baf0555f9429fca21dc424ffcb396b59cdb611d532
