@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210612409_FOLLOW_nomic_ai_CMcdazzle_345ba647dd52.txt
+Original SHA-256: 6af7d8786aacc3357a627dfcd008817cc4563f46c84e334f9adc75f595cf0a58
+Change: FOLLOW @nomic_ai (ID 1518517971190259715) -> @CMcdazzle (ID 1006012101482110976)
+Original observation (UTC): 2026-12-27T21:06:12.409Z
+Verified at (UTC): 2026-12-27T21:36:22.826Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T21:06:20.626Z
+Profile response SHA-256: 250de0f843a59714061b4cd8da770bf06ff540814edd9101defca9e56833881d
+Latest visible post (UTC): 2026-12-27T20:19:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 277
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T21:36:22.549Z to 2026-12-27T21:36:22.826Z, HTTP 200, SHA-256 0f71f61cd9812a237ca33abeeebc8ebb023a2a411638a296a0b7945efeb564f7
+Private snapshot SHA-256 (uncompressed): 557bcc952db3691ae7ea1ee73c2598201b370d0422a24c6479dbf035c584a46f
