@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 212016591_FOLLOW_vladtenev_lilyofashwood_c640c40638e5.txt
+Original SHA-256: e0235c087db80013159a90b9c8203fbbb54a93dc166f5959c5da7a62c9f6bd7c
+Change: FOLLOW @vladtenev (ID 605700792) -> @lilyofashwood (ID 1822803493771431936)
+Original observation (UTC): 2026-12-27T21:20:16.591Z
+Verified at (UTC): 2026-12-27T21:50:24.241Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T21:20:24.648Z
+Profile response SHA-256: faadb738ac2210f5c2c5713236aa07751e623612ae39b0ac303a9d1a1ed9e6fb
+Latest visible post (UTC): 2026-12-27T20:53:08Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 899
+GET https://api.twitter.com/2/users/605700792/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T21:50:23.872Z to 2026-12-27T21:50:24.241Z, HTTP 200, SHA-256 6292d37accd604ea01ce2bc776bc92e4c4604ef517e0badf3f3365eeec2a19f4
+Private snapshot SHA-256 (uncompressed): ad89f771cd220ae65710dc4e812850ffb4fabd2dd539f6c74452ffc27b329953
