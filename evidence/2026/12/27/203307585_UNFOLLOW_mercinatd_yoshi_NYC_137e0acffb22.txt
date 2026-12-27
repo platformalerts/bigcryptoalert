@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 203307585_UNFOLLOW_mercinatd_yoshi_NYC_137e0acffb22
+Change: UNFOLLOW (inferred from account IDs)
+Source: @mercinatd (ID 748600700) https://x.com/mercinatd
+Target: @yoshi_NYC (ID 63927805) https://x.com/yoshi_NYC
+X account fields (JSON extract): {"id":"63927805","name":"YOSHI","username":"yoshi_NYC"}
+Observed at (UTC): 2026-12-27T20:33:07.585Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1187
+GET https://api.twitter.com/2/users/748600700/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T00:01:12.603Z to 2026-12-27T00:01:13.000Z, HTTP 200, SHA-256 dc7b97dab0fded5ff47bc9ae407498da574b5f3b37c93d2f1743a6df9ded58d9
+Page 2: 2026-12-27T00:01:13.004Z to 2026-12-27T00:01:13.282Z, HTTP 200, SHA-256 a5a1ed9ed35e9e837164a0181ea6f7419e98aeb7da4ae73da701944c59f1fe83
+Private snapshot SHA-256 (uncompressed): 8b9bbc1440e1eac8b40f64039c6ff557c20876a435ef15edabf1c2a7faa22d6c
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1186
+GET https://api.twitter.com/2/users/748600700/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T20:33:06.900Z to 2026-12-27T20:33:07.312Z, HTTP 200, SHA-256 59940b10b73451bad70e4c8ee75850268e1de47fcc942843a06e869dd9d8d603
+Page 2: 2026-12-27T20:33:07.316Z to 2026-12-27T20:33:07.585Z, HTTP 200, SHA-256 26230867207e6ac682f0f491f58e8ceb00e6e74899fa97667713f28f24b079ac
+Private snapshot SHA-256 (uncompressed): dabb1faa350cd41b6e213d7c4de1ccefc4473ef1a2e9277c88d6152f467693ff
