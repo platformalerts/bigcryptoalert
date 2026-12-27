@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 152826462_FOLLOW_raoulgmi_awilkinson_06c8bc067823
+Change: FOLLOW (inferred from account IDs)
+Source: @raoulgmi (ID 2453385626) https://x.com/raoulgmi
+Target: @awilkinson (ID 3302) https://x.com/awilkinson
+X account fields (JSON extract): {"id":"3302","name":"Andrew Wilkinson","username":"awilkinson"}
+Observed at (UTC): 2026-12-27T15:28:26.462Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1806
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T12:18:16.195Z to 2026-12-27T12:18:16.580Z, HTTP 200, SHA-256 c79766ea0b1ef5e91466be901b93f7371086f220b86e95782b86d64a1bae7127
+Page 2: 2026-12-27T12:18:16.585Z to 2026-12-27T12:18:16.954Z, HTTP 200, SHA-256 6c75f6ff561e92c963d319a75cafef88f709d8f77db7504bbb03e2b17805febb
+Private snapshot SHA-256 (uncompressed): 987c2cfef3c6edc87781644a75669b7431575e419cca6694894c4797af8d69f7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1807
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T15:28:25.577Z to 2026-12-27T15:28:25.992Z, HTTP 200, SHA-256 ad82d583eaddef774465307bd13e7836840c4d08da53238b59045bd8531dff24
+Page 2: 2026-12-27T15:28:25.994Z to 2026-12-27T15:28:26.462Z, HTTP 200, SHA-256 7bc32cc71c1f4a56133c6b842dff85bfefb4541326e30f49cb0141a3a7702281
+Private snapshot SHA-256 (uncompressed): 49ac89683f4a86c89cfa5f091f2057ca0832e589d5f01641f4d2bd1463ea8519
