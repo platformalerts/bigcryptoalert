@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 044722170_FOLLOW_emostaque_3merillon_05502f68032a.txt
+Original SHA-256: d7193f96fce950b3cc6c6bf78c7f2678db7d140d03524553042c21fba24d883d
+Change: FOLLOW @emostaque (ID 407800233) -> @3merillon (ID 1691216645312618496)
+Original observation (UTC): 2026-12-27T04:47:22.170Z
+Verified at (UTC): 2026-12-27T05:17:31.112Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T04:47:25.064Z
+Profile response SHA-256: c88b0d8c62cc6310f917c761cd15496f1c9dd6951fc9abf0dee7a851d7a61598
+Latest visible post (UTC): 2026-12-26T15:54:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 565
+GET https://api.twitter.com/2/users/407800233/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T05:17:30.808Z to 2026-12-27T05:17:31.112Z, HTTP 200, SHA-256 a88b35a64a5bd8e53bf0cf91bc5e9162a184f31ca513212b16f88cc7cd38902f
+Private snapshot SHA-256 (uncompressed): fe07dc0fb23ec6a907e5314345ecc5f6f5119037e8b5494d869afdfa88e7248e
