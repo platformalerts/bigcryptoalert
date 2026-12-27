@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 113725332_UNFOLLOW_teortaxestex_KarlRadl_a83b83b0642e
+Change: UNFOLLOW (inferred from account IDs)
+Source: @teortaxestex (ID 192201556) https://x.com/teortaxestex
+Target: @KarlRadl (ID 2654555875) https://x.com/KarlRadl
+X account fields (JSON extract): {"id":"2654555875","name":"Karl Radl","username":"KarlRadl"}
+Observed at (UTC): 2026-12-27T11:37:25.332Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3558
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-26T14:14:07.074Z to 2026-12-26T14:14:07.441Z, HTTP 200, SHA-256 d91e87be8b3f94214826f980019425b097d91d65891ae086fd3d42954492a014
+Page 2: 2026-12-26T14:14:07.443Z to 2026-12-26T14:14:07.833Z, HTTP 200, SHA-256 919d2a194898fa6a5791fd0cffa7aef54f21c8fc959a957f121303327552639b
+Page 3: 2026-12-26T14:14:07.839Z to 2026-12-26T14:14:08.325Z, HTTP 200, SHA-256 a4cce7bc394f38e4eaaf411a04f203ad8e7a8fda7a7ee46e4482151d86c50b84
+Page 4: 2026-12-26T14:14:08.332Z to 2026-12-26T14:14:08.620Z, HTTP 200, SHA-256 4466452afe376e3260ba268998398350c62db02c532cd9aef0f79cbd7855044c
+Private snapshot SHA-256 (uncompressed): c8a3d1bd6ae59e896ea6ce8ca51794bfce1dcc1a69fd068babf005a89d220d80
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3557
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T11:37:23.914Z to 2026-12-27T11:37:24.276Z, HTTP 200, SHA-256 3f7ae01d7e8879a56a2574632fc5e60dfb66f3fd1acdef86f00e84b3a459f3c2
+Page 2: 2026-12-27T11:37:24.282Z to 2026-12-27T11:37:24.663Z, HTTP 200, SHA-256 c6aaf69550eedb88280ec1ce7aebcfcdf2b95a971a377601c44113251bfda611
+Page 3: 2026-12-27T11:37:24.670Z to 2026-12-27T11:37:25.010Z, HTTP 200, SHA-256 8a9c6dbc9a46b449270d52e79da7a48a463f9ac8035d55ff673c07a8c7be1743
+Page 4: 2026-12-27T11:37:25.027Z to 2026-12-27T11:37:25.332Z, HTTP 200, SHA-256 b30ac5ab664d1a80b63260e36aa802fa078f7e075573e6f04aa60e3701243a92
+Private snapshot SHA-256 (uncompressed): b6935af7f4886c737aa05fce0d3bcd81bdd22276c54cffb0f96ec65fda573b7f
