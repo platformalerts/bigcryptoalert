@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230611045_UNFOLLOW_ryanfang95_sashachapin_a2fd86ef6b14.txt
+Original SHA-256: 4bf30dfb8a1ac3d16834b097c3a0d621fc1f8bb78c6def235d7ee70f2d6ebd62
+Change: UNFOLLOW @ryanfang95 (ID 1355618043976589312) -> @sashachapin (ID 2568851817)
+Original observation (UTC): 2026-12-27T23:06:11.045Z
+Verified at (UTC): 2026-12-27T23:36:19.005Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T23:06:14.846Z
+Profile response SHA-256: 58085b8e948cd0c226476193818c1b48ec63d132d53bc04cfb4c0caba98c01f2
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4982
+GET https://api.twitter.com/2/users/1355618043976589312/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-27T23:36:16.850Z to 2026-12-27T23:36:17.245Z, HTTP 200, SHA-256 f375f077a15a221177ac67e9ea4d900b1a7832cbfadf4310e551bd0540d1085d
+Page 2: 2026-12-27T23:36:17.249Z to 2026-12-27T23:36:17.630Z, HTTP 200, SHA-256 ad9677f7853bac0bffa1b40ee32bc64a77501abdd306928aa77de78fdf0dc366
+Page 3: 2026-12-27T23:36:17.638Z to 2026-12-27T23:36:18.042Z, HTTP 200, SHA-256 20587b5f94bf10c1dda8eea6ceec7e9b28a474ff50c8eb7f84aed801bbb13cce
+Page 4: 2026-12-27T23:36:18.047Z to 2026-12-27T23:36:18.494Z, HTTP 200, SHA-256 006d91951e5888029c00e8e83317fa2e821abe2bb5b1a5abd5f16d405af9724c
+Page 5: 2026-12-27T23:36:18.500Z to 2026-12-27T23:36:19.005Z, HTTP 200, SHA-256 e9311371a53e73359d2d67618a2e64f702d6181b175675e2181cb2b1b5c703a8
+Private snapshot SHA-256 (uncompressed): baab250d84b08f1918dadb194aab7fc6bcd89621f9af21f51a3cb40fb4f2ca80
