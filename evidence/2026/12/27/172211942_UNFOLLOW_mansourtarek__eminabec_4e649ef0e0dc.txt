@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 172211942_UNFOLLOW_mansourtarek__eminabec_4e649ef0e0dc
+Change: UNFOLLOW (inferred from account IDs)
+Source: @mansourtarek_ (ID 1362103982089531392) https://x.com/mansourtarek_
+Target: @eminabec (ID 2435447570) https://x.com/eminabec
+X account fields (JSON extract): {"id":"2435447570","name":"eminabec","username":"eminabec"}
+Observed at (UTC): 2026-12-27T17:22:11.942Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2460
+GET https://api.twitter.com/2/users/1362103982089531392/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T14:08:24.695Z to 2026-12-27T14:08:25.095Z, HTTP 200, SHA-256 889f01366217e73819c07cd8dfe31a2e97471a21af1142a14d5db8cc127ba5ee
+Page 2: 2026-12-27T14:08:25.098Z to 2026-12-27T14:08:25.447Z, HTTP 200, SHA-256 d02a340ca08e8a44298511cd292de8a11204aee5e6edbbd74ec3dc878957971a
+Page 3: 2026-12-27T14:08:25.451Z to 2026-12-27T14:08:25.757Z, HTTP 200, SHA-256 1dc7b62fd0c99568d53608f0a8ce1aa8cb73e1ffb5cc379f7d49738f557f21e3
+Private snapshot SHA-256 (uncompressed): 58b30425449507ede68c21acaed582553229c3f1f9aa2dde1df1d0597876ffbd
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2459
+GET https://api.twitter.com/2/users/1362103982089531392/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T17:22:10.870Z to 2026-12-27T17:22:11.248Z, HTTP 200, SHA-256 889f01366217e73819c07cd8dfe31a2e97471a21af1142a14d5db8cc127ba5ee
+Page 2: 2026-12-27T17:22:11.251Z to 2026-12-27T17:22:11.647Z, HTTP 200, SHA-256 db92a65e7cbe417f6cc0969395c58580b6205ed98e4c12a5ac0e30c31f93f363
+Page 3: 2026-12-27T17:22:11.650Z to 2026-12-27T17:22:11.942Z, HTTP 200, SHA-256 2de57ab8dd3eed3d276f7c7610bb5bce9dd8a3e991f7b0a575c02d6af9fab34b
+Private snapshot SHA-256 (uncompressed): 868e4cbc571312553ff3583fdfc21ecc3530be6b00a2eea1ee7c772e63c94fe2
