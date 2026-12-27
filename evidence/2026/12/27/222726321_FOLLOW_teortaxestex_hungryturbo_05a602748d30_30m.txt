@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222726321_FOLLOW_teortaxestex_hungryturbo_05a602748d30.txt
+Original SHA-256: 23c6ef7a71e100ef3a03896b2c9c0b081ecb276e77d205e97995d560caf2eeee
+Change: FOLLOW @teortaxestex (ID 192201556) -> @hungryturbo (ID 1125056504816553985)
+Original observation (UTC): 2026-12-27T22:27:26.321Z
+Verified at (UTC): 2026-12-27T22:57:37.445Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T22:27:36.087Z
+Profile response SHA-256: ec181d064d83dadc4f17156492878c9e0fbaf48739d4709041667f67b74e959d
+Latest visible post (UTC): 2026-12-27T16:26:21Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3558
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T22:57:35.870Z to 2026-12-27T22:57:36.339Z, HTTP 200, SHA-256 15d794079c3bc97f217dff25348e85e6839d48cc27350351189904adfe6df497
+Page 2: 2026-12-27T22:57:36.343Z to 2026-12-27T22:57:36.720Z, HTTP 200, SHA-256 58d2e636c959fd69d2726712bd3aaa8413a542522213df68fc52bbfc4878b834
+Page 3: 2026-12-27T22:57:36.726Z to 2026-12-27T22:57:37.100Z, HTTP 200, SHA-256 a4cce7bc394f38e4eaaf411a04f203ad8e7a8fda7a7ee46e4482151d86c50b84
+Page 4: 2026-12-27T22:57:37.114Z to 2026-12-27T22:57:37.445Z, HTTP 200, SHA-256 7342df23a22cf324e88526dab8565aaa80adc4400770d6385da2fd1ccbeff0f2
+Private snapshot SHA-256 (uncompressed): 4f7c170646719e100acad5fd05452986d951f70c67c0e9d7ac750c18e378fbbb
