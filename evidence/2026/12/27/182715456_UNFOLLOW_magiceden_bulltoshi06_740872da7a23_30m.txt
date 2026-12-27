@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 182715456_UNFOLLOW_magiceden_bulltoshi06_740872da7a23.txt
+Original SHA-256: 798782b596be379893e55dc3d962cddc206827d710171268b0f9f6856b914c47
+Change: UNFOLLOW @magiceden (ID 1433121559057559555) -> @bulltoshi06 (ID 2076740216300146688)
+Original observation (UTC): 2026-12-27T18:27:15.456Z
+Verified at (UTC): 2026-12-27T18:57:22.463Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T18:27:21.505Z
+Profile response SHA-256: bb2a4a152004d2992c3144de0c6bda01e1c2ebe9882d355cc781c0cbb19725ed
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3341
+GET https://api.twitter.com/2/users/1433121559057559555/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T18:57:20.888Z to 2026-12-27T18:57:21.299Z, HTTP 200, SHA-256 648a7d7178294ec41de84deada236a5b338c843a98ab08d030cf16f87620ce75
+Page 2: 2026-12-27T18:57:21.302Z to 2026-12-27T18:57:21.758Z, HTTP 200, SHA-256 d7e04d52c6b0d9b5317083b37024e78722349961c657762404ee559865e6df23
+Page 3: 2026-12-27T18:57:21.770Z to 2026-12-27T18:57:22.160Z, HTTP 200, SHA-256 3f09125c94b67823e28541591102b217f4305c1387be433134ae20fec98dc30f
+Page 4: 2026-12-27T18:57:22.170Z to 2026-12-27T18:57:22.463Z, HTTP 200, SHA-256 98ce7edfb31f7601853633ce5fd1bb17d518b56d83ec7ad464d084a7dbd709f3
+Private snapshot SHA-256 (uncompressed): 9495b0de2df1ab22d3c79ca8b27f72150ba4fb523a33338e0dc99ffd9dae645f
