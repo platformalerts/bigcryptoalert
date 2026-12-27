@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 215111054_FOLLOW_aravsrinivas_e7153hasseltine_eb8eec1ed958.txt
+Original SHA-256: 78ff8bc7a546d33caab1082a87c946cec87b185bcb3f9bafb78b65a867d59cf6
+Change: FOLLOW @aravsrinivas (ID 759894532649545732) -> @e7153hasseltine (ID 1738275519345332224)
+Original observation (UTC): 2026-12-27T21:51:11.054Z
+Verified at (UTC): 2026-12-27T22:21:17.772Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T21:51:18.065Z
+Profile response SHA-256: 0cb8ac3892a437a28625f0436b29904d8860d0bd501cc1b8d0039828e6e229bd
+Latest visible post (UTC): 2026-12-27T19:53:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1689
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T22:21:16.950Z to 2026-12-27T22:21:17.391Z, HTTP 200, SHA-256 47261b814dade70e6378b8c78269f841864e8af092354eda9ff4e9f5e1e8df8e
+Page 2: 2026-12-27T22:21:17.393Z to 2026-12-27T22:21:17.772Z, HTTP 200, SHA-256 c665ff90fa982dadb085553ab9a4a0d48534b82e717ed255528aa190c55c1297
+Private snapshot SHA-256 (uncompressed): 2998f31285b3e4700aa789bf5fb7fd0a30854ed9ca9e10493da39238feeb23a3
