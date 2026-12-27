@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210707269_UNFOLLOW_opensea_eminabec_f0e5a61f1015.txt
+Original SHA-256: 343de10f4684258baa7a5b68c1ac1a2398b01d8b5d6b28c6e9d47f0f039a624a
+Change: UNFOLLOW @opensea (ID 946213559213555712) -> @eminabec (ID 2435447570)
+Original observation (UTC): 2026-12-27T21:07:07.269Z
+Verified at (UTC): 2026-12-27T21:37:16.531Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T21:07:15.063Z
+Profile response SHA-256: c03a558c6e96f24e05829939e686fec99120b9f6893e0d7c5503d194935413a0
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3999
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-27T21:37:14.837Z to 2026-12-27T21:37:15.361Z, HTTP 200, SHA-256 e322b7918d5e38fe41266f20d941a094b1b0911d0b663b5abdad51468e5053e2
+Page 2: 2026-12-27T21:37:15.364Z to 2026-12-27T21:37:15.779Z, HTTP 200, SHA-256 cd6674a3a9b5ad69649af00e3eb09134972d6840bea288250228b9bf6106fe58
+Page 3: 2026-12-27T21:37:15.782Z to 2026-12-27T21:37:16.153Z, HTTP 200, SHA-256 9af4789a1fda6c004282bda87d170f605faa1f2af2dd4d18b144538042feb4c0
+Page 4: 2026-12-27T21:37:16.157Z to 2026-12-27T21:37:16.531Z, HTTP 200, SHA-256 47c2194a132929c69f381eedc23f9d2fbce0bf4589d63416758788e2ba5f53fa
+Private snapshot SHA-256 (uncompressed): 0ff4844d6e9eb4ca648654cb88813aa60189b171d9d7a52ebec7a3f7795f4d6a
