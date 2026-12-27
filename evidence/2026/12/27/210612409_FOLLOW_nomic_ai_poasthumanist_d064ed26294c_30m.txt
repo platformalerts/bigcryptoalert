@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210612409_FOLLOW_nomic_ai_poasthumanist_d064ed26294c.txt
+Original SHA-256: c5a6990a7df286c3cb8b9a03effa725ef11b0ad765be4d22f724c21b49ea837a
+Change: FOLLOW @nomic_ai (ID 1518517971190259715) -> @poasthumanist (ID 2100539287091757056)
+Original observation (UTC): 2026-12-27T21:06:12.409Z
+Verified at (UTC): 2026-12-27T21:36:22.826Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T21:06:21.146Z
+Profile response SHA-256: 18122ba3e85ab2c38779d82780ecc43c9598a4ffe76466807413a2d8a68ad2ad
+Latest visible post (UTC): 2026-12-27T20:34:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 277
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T21:36:22.549Z to 2026-12-27T21:36:22.826Z, HTTP 200, SHA-256 0f71f61cd9812a237ca33abeeebc8ebb023a2a411638a296a0b7945efeb564f7
+Private snapshot SHA-256 (uncompressed): 557bcc952db3691ae7ea1ee73c2598201b370d0422a24c6479dbf035c584a46f
