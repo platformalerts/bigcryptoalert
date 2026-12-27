@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 103122748_FOLLOW_denelledixon_justvibesncode_7820c9b08aed.txt
+Original SHA-256: 57bfe86892d13a3cbc23502be358340e82f4b3f3c1412ad43b7506d9851e3efa
+Change: FOLLOW @denelledixon (ID 3820356254) -> @justvibesncode (ID 1143999470444646405)
+Original observation (UTC): 2026-12-27T10:31:22.748Z
+Verified at (UTC): 2026-12-27T11:01:33.111Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T10:31:28.741Z
+Profile response SHA-256: df1aff334c7b3c5127af1ffd6b7362294a9dc160c9a38783aa983429f4bae8dc
+Latest visible post (UTC): 2026-12-26T19:04:36Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 294
+GET https://api.twitter.com/2/users/3820356254/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T11:01:32.852Z to 2026-12-27T11:01:33.111Z, HTTP 200, SHA-256 4a890843b1f5f1fe876270be740e09212038891a10baf910a3de3fce700f779e
+Private snapshot SHA-256 (uncompressed): 66a63eb900d4133edc649c79cdac7242bdd6448aa807c71a3890b0547d0dbea8
