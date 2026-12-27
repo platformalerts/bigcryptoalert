@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064038158_FOLLOW_wsford_bibleguyonx_936e67492770.txt
+Original SHA-256: e475c786b67b330ddd6cc61e0ac8a0d74cd0e420da761d32ba8f53d48f7dfcfc
+Change: FOLLOW @wsford (ID 143489027) -> @bibleguyonx (ID 2136594547841146880)
+Original observation (UTC): 2026-12-27T06:40:38.158Z
+Verified at (UTC): 2026-12-27T07:10:48.832Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T06:40:49.931Z
+Profile response SHA-256: eceb0bdc6d6ab67e78376758973d82088b2065e151d32f260ebcaeb6e1f7a9f5
+Latest visible post (UTC): 2026-12-27T06:09:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1729
+GET https://api.twitter.com/2/users/143489027/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T07:10:47.955Z to 2026-12-27T07:10:48.400Z, HTTP 200, SHA-256 21780e2857725a298a6c45ab8ee79d9c93ba24d608b4895394b7815350f1bfd6
+Page 2: 2026-12-27T07:10:48.404Z to 2026-12-27T07:10:48.832Z, HTTP 200, SHA-256 39029a534aae84b2662473922314a8f9f9df1440398581480861fb8154816dcf
+Private snapshot SHA-256 (uncompressed): 5fa53fcb8666c2bd5ccc8fc0ddca854550da02c8e2b87cc67fad8256521d78ef
