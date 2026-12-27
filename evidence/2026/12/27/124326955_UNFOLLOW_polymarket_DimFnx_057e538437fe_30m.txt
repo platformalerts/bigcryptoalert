@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 124326955_UNFOLLOW_polymarket_DimFnx_057e538437fe.txt
+Original SHA-256: 81a6ec95a8f5f6b76ee2cac4d08fe7f1c1ea68058c07f3534cf844c99d5c20cc
+Change: UNFOLLOW @polymarket (ID 1261335549215989760) -> @DimFnx (ID 1481682382189178881)
+Original observation (UTC): 2026-12-27T12:43:26.955Z
+Verified at (UTC): 2026-12-27T13:13:39.091Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-27T12:43:31.017Z
+Profile response SHA-256: 7a0900a58d616d17d5f05aa79bb02426b8762b3696f153b6afb2d4d82c746da1
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5628
+GET https://api.twitter.com/2/users/1261335549215989760/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-27T13:13:36.617Z to 2026-12-27T13:13:37.063Z, HTTP 200, SHA-256 09d1b74ba3b769e2873d5bbe2ddb35e1581b635a033ec52ed75b60a645cce8e9
+Page 2: 2026-12-27T13:13:37.066Z to 2026-12-27T13:13:37.458Z, HTTP 200, SHA-256 2eab1e58e63eb0122ebc7a82a1c06f944f31c4af37a07a513871c9302126623a
+Page 3: 2026-12-27T13:13:37.463Z to 2026-12-27T13:13:37.880Z, HTTP 200, SHA-256 416c700829e8c8f0b0832d70b038cb58bfe6d1842a55620da52e6b7408380592
+Page 4: 2026-12-27T13:13:37.887Z to 2026-12-27T13:13:38.327Z, HTTP 200, SHA-256 2983c9226e70ce0568b514225cd64467903e73f11d65be2ce1033e7f8cd0ae9f
+Page 5: 2026-12-27T13:13:38.332Z to 2026-12-27T13:13:38.712Z, HTTP 200, SHA-256 cb8fafdb649acdf1f153d7b7d3d26942a5aff165a236d7954f430f6a1dac8c83
+Page 6: 2026-12-27T13:13:38.719Z to 2026-12-27T13:13:39.091Z, HTTP 200, SHA-256 dfbe28208ce670e98e47a29f72a5a9249e6e09ab084a387b2b533021efab1e95
+Private snapshot SHA-256 (uncompressed): 596eadb05d96aebcca1c16a2677973a1029663bfb1eec6c50644c2c2875210ab
