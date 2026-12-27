@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 134843546_FOLLOW_clairekart_0xPriest__0f4bd708b27d.txt
+Original SHA-256: 488df69d4c24071ffd002843b8d337ccd053f97b0b29b1a05d9d88c703c480d0
+Change: FOLLOW @clairekart (ID 21838196) -> @0xPriest_ (ID 1388387584947245059)
+Original observation (UTC): 2026-12-27T13:48:43.546Z
+Verified at (UTC): 2026-12-27T14:18:49.363Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-27T13:48:47.160Z
+Profile response SHA-256: 40928f0540bfed4e3699813db1af1b917580d0494fecfd82cd07298e6f9ca0d6
+Latest visible post (UTC): 2026-06-07T21:42:48Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4991
+GET https://api.twitter.com/2/users/21838196/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-27T14:18:46.889Z to 2026-12-27T14:18:47.368Z, HTTP 200, SHA-256 3ea79920dfbec27c7a557391b72624893fa4ab5e3543f22afd46774adb2ebf2d
+Page 2: 2026-12-27T14:18:47.372Z to 2026-12-27T14:18:47.987Z, HTTP 200, SHA-256 4f62f1ca4ccfdd16fb69ca5b6b039203f76b82aba7eac23a0c2b666f3a77f6bb
+Page 3: 2026-12-27T14:18:47.992Z to 2026-12-27T14:18:48.402Z, HTTP 200, SHA-256 a03a09d89b3e3f80af68f05bfe0c5621ac4cd0a9ec8bce4034028cec3bcebc94
+Page 4: 2026-12-27T14:18:48.404Z to 2026-12-27T14:18:48.901Z, HTTP 200, SHA-256 582a82eb6d8695527bb6d33d17b4d8b6cefe86c28ffad6adcbeb1710f884e4b8
+Page 5: 2026-12-27T14:18:48.905Z to 2026-12-27T14:18:49.363Z, HTTP 200, SHA-256 e96c20ae0ff146523393468e24fff4356818dae5cb95fc10d16b12526f6e5aa7
+Private snapshot SHA-256 (uncompressed): 3cb48f03409a54d5de07176a737bb879129ad374694a18882891e9dfda345e1e
