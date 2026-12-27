@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 030007863_FOLLOW_aravsrinivas_apartovi_79ca7dac7a20.txt
+Original SHA-256: d836e95300612528a008fdaae5c3b8b9d0f8f550152046c380870428713a7313
+Change: FOLLOW @aravsrinivas (ID 759894532649545732) -> @apartovi (ID 14485678)
+Original observation (UTC): 2026-12-27T03:00:07.863Z
+Verified at (UTC): 2026-12-27T03:30:13.576Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-27T03:00:14.656Z
+Profile response SHA-256: 45f2a075138b1d16b51bf832e33807b1dda395f27d9d60c3227bae7d56bf8503
+Latest visible post (UTC): 2026-12-26T01:17:44Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1688
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T03:30:12.843Z to 2026-12-27T03:30:13.247Z, HTTP 200, SHA-256 48a2b427f8e80fcf269fa14a7c424e568e71d97e9b3f86003202d8033e514e94
+Page 2: 2026-12-27T03:30:13.249Z to 2026-12-27T03:30:13.576Z, HTTP 200, SHA-256 12d86114558ee7144730f624fc2b9aee034a9dfc396ca7800a016173e46be7b6
+Private snapshot SHA-256 (uncompressed): ce6cd9b3c483fbc16cf86500de7a47410754f610d140908a466e6d1a22177a0e
