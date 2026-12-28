@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 022317712_FOLLOW_chrisbarrett_was5p_63d6a5b1c383
+Change: FOLLOW (inferred from account IDs)
+Source: @chrisbarrett (ID 15510786) https://x.com/chrisbarrett
+Target: @was5p (ID 1846362407330881537) https://x.com/was5p
+X account fields (JSON extract): {"id":"1846362407330881537","name":"۟","username":"was5p"}
+Observed at (UTC): 2026-12-28T02:23:17.712Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 550
+GET https://api.twitter.com/2/users/15510786/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T20:16:26.607Z to 2026-12-27T20:16:26.929Z, HTTP 200, SHA-256 dcebbfa42091d7d09f8700530302bb006da22b6f961a6d23db6c4d618c2a3b99
+Private snapshot SHA-256 (uncompressed): 1b4db9283fa9ce0f67370a23b1bbc675c35f0e1a512ed758cd95f58b9f174345
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 551
+GET https://api.twitter.com/2/users/15510786/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T02:23:17.389Z to 2026-12-28T02:23:17.712Z, HTTP 200, SHA-256 e82031857c215ea0303a514543e20226b781a3d1e7142ef5f6e10746c7addd8e
+Private snapshot SHA-256 (uncompressed): 12782e8b15dab10cc7c6512075923b3469b38a486b4013ba76b3654e05fac8e0
