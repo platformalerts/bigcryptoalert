@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 120109947_FOLLOW_mansourtarek__eminabec_552d6d55b158.txt
+Original SHA-256: d2b6c60f523b22f493cf8336311085f01f4692e128d7b467b12a34d2266248b3
+Change: FOLLOW @mansourtarek_ (ID 1362103982089531392) -> @eminabec (ID 2435447570)
+Original observation (UTC): 2026-12-28T12:01:09.947Z
+Verified at (UTC): 2026-12-28T12:31:17.999Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T12:01:17.068Z
+Profile response SHA-256: 8044cbc0c6c2d1aa194f364ba22672f225aef22518d3b874f0e31bf811b0cba9
+Latest visible post (UTC): 2026-12-28T08:04:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2460
+GET https://api.twitter.com/2/users/1362103982089531392/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T12:31:16.877Z to 2026-12-28T12:31:17.251Z, HTTP 200, SHA-256 ba2a632c554ec8c887b59b22993a45b7d136c333b5f195e640be8c075fdaea4e
+Page 2: 2026-12-28T12:31:17.254Z to 2026-12-28T12:31:17.687Z, HTTP 200, SHA-256 d02a340ca08e8a44298511cd292de8a11204aee5e6edbbd74ec3dc878957971a
+Page 3: 2026-12-28T12:31:17.690Z to 2026-12-28T12:31:17.999Z, HTTP 200, SHA-256 8e07f6d59391054d822a5dbebfdc34c253f6da1d58065426c87a4e1c477a07a5
+Private snapshot SHA-256 (uncompressed): 9161bad07c0a566fb288a441470c601a5236f53d0346b03acc226efabc945dd6
