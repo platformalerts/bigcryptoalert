@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 140818410_FOLLOW_davidmarcus_thinkymachines_5094483487aa
+Change: FOLLOW (inferred from account IDs)
+Source: @davidmarcus (ID 1237411) https://x.com/davidmarcus
+Target: @thinkymachines (ID 1891523745929732096) https://x.com/thinkymachines
+X account fields (JSON extract): {"id":"1891523745929732096","name":"Thinking Machines","username":"thinkymachines"}
+Observed at (UTC): 2026-12-28T14:08:18.410Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1485
+GET https://api.twitter.com/2/users/1237411/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T04:20:02.110Z to 2026-12-28T04:20:02.893Z, HTTP 200, SHA-256 c731dc27d0d34782dba6f5286d2aa3c08eae0571606d34c6b8f79b2b3f9eb777
+Page 2: 2026-12-28T04:20:02.899Z to 2026-12-28T04:20:03.240Z, HTTP 200, SHA-256 6fdd25708e7667d1664be1b5414067d52151da99fbeef713771d38d478332cc0
+Private snapshot SHA-256 (uncompressed): 04ca92aa0db2a8580a7a6c50d865d3cd903c632e17844a2d0acaf67c365510d9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1486
+GET https://api.twitter.com/2/users/1237411/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T14:08:17.507Z to 2026-12-28T14:08:18.083Z, HTTP 200, SHA-256 66ed3254ef3ad0706415d73f42ea4a51551c03fd9966cab19c8968c92ea7f210
+Page 2: 2026-12-28T14:08:18.085Z to 2026-12-28T14:08:18.410Z, HTTP 200, SHA-256 2f28e76969030817fe0f44c86b44475cb19a77a255cdefe2868c2bd50b593a1c
+Private snapshot SHA-256 (uncompressed): 352d5e1d843a7afe9dc3bce29dad36507891c9932d84a3d65ce1070e0f32a216
