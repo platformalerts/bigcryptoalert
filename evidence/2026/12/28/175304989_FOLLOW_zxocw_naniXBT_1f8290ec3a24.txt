@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 175304989_FOLLOW_zxocw_naniXBT_1f8290ec3a24
+Change: FOLLOW (inferred from account IDs)
+Source: @zxocw (ID 1312083283) https://x.com/zxocw
+Target: @naniXBT (ID 972557412577284096) https://x.com/naniXBT
+X account fields (JSON extract): {"id":"972557412577284096","name":"nani🤍","username":"naniXBT"}
+Observed at (UTC): 2026-12-28T17:53:04.989Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1230
+GET https://api.twitter.com/2/users/1312083283/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-27T07:07:05.048Z to 2026-12-27T07:07:05.416Z, HTTP 200, SHA-256 8d5d1c86af823f968913363d78372a4f86d6455f7fb954e7b0062f360e8b714a
+Page 2: 2026-12-27T07:07:05.423Z to 2026-12-27T07:07:05.659Z, HTTP 200, SHA-256 0d1eae4e7fc6fdd31d3eebbf8341149f8b01c8df6ee3bed291e0b2cbd8718c6b
+Private snapshot SHA-256 (uncompressed): 775b7a6466cdde0a9a8024b202ac8661c6eb455e86e1440884aa0d05c8b813d3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1231
+GET https://api.twitter.com/2/users/1312083283/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T17:53:04.288Z to 2026-12-28T17:53:04.712Z, HTTP 200, SHA-256 8998dbfa8bf262f32b0904779c197191e5ed0d4372eafdf7d4bd43eae28ecac4
+Page 2: 2026-12-28T17:53:04.717Z to 2026-12-28T17:53:04.989Z, HTTP 200, SHA-256 4f865bb4d5ab8a6874bdc64543e1d3a7d57177c94c65c19b2a98a6b305846b24
+Private snapshot SHA-256 (uncompressed): 12162bbf1adbd86e916a20ec11747ba7e7f9baf06415b9735732781af70b4fe9
