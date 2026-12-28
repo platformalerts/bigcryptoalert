@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 133952402_FOLLOW_ryanfang95_sashachapin_9840ed11c7c6.txt
+Original SHA-256: 2914981234d6fc2bbbfae3df4336ae97d5e9f4de742f2d1797b0c73bb62a8c0c
+Change: FOLLOW @ryanfang95 (ID 1355618043976589312) -> @sashachapin (ID 2568851817)
+Original observation (UTC): 2026-12-28T13:39:52.402Z
+Verified at (UTC): 2026-12-28T14:10:05.051Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T13:39:57.456Z
+Profile response SHA-256: d3fe592fd7481b025536af4c8a754031b4cb57e2a92428ea4ce4605ebad01778
+Latest visible post (UTC): 2024-12-01T19:30:59Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4984
+GET https://api.twitter.com/2/users/1355618043976589312/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T14:10:02.844Z to 2026-12-28T14:10:03.235Z, HTTP 200, SHA-256 f375f077a15a221177ac67e9ea4d900b1a7832cbfadf4310e551bd0540d1085d
+Page 2: 2026-12-28T14:10:03.237Z to 2026-12-28T14:10:03.650Z, HTTP 200, SHA-256 549c3c066da45deee3a48705ce67a6b3ec7da3dca748bafdaa958d1faf689c32
+Page 3: 2026-12-28T14:10:03.653Z to 2026-12-28T14:10:04.134Z, HTTP 200, SHA-256 ab94df6a9180b64e3de52825f3e91a2dff66773867423b8a8aa1ebc81fa0c074
+Page 4: 2026-12-28T14:10:04.139Z to 2026-12-28T14:10:04.662Z, HTTP 200, SHA-256 d06c66f9c6b83a96ba7fb193e412895f8f1fbe0a5d45ce69044e38b8ae91fa0c
+Page 5: 2026-12-28T14:10:04.667Z to 2026-12-28T14:10:05.051Z, HTTP 200, SHA-256 896082d77bda105bf3e9d9262ab3c4a6889f21682b235b1fe3dd573094977bd9
+Private snapshot SHA-256 (uncompressed): afae02c2578d019e72fac0142ac37ecac993d217d61ae308fc95ef29e1f0d9a7
