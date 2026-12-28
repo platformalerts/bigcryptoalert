@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 225007537_FOLLOW_aureliusbtc_naniXBT_63e86694a78f.txt
+Original SHA-256: e3d99f4492bcde8eb2089444374002d63ab0ae3cf988f71647b18f617331303f
+Change: FOLLOW @aureliusbtc (ID 998302896620953600) -> @naniXBT (ID 972557412577284096)
+Original observation (UTC): 2026-12-28T22:50:07.537Z
+Verified at (UTC): 2026-12-28T23:20:13.852Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T22:50:18.074Z
+Profile response SHA-256: a5b0ba0bb41dfd6afead4bc8e12f6137634b1b90f57d74aed4f570fd17fae70b
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1984
+GET https://api.twitter.com/2/users/998302896620953600/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T23:20:12.875Z to 2026-12-28T23:20:13.440Z, HTTP 200, SHA-256 31d8e7644227feb7a6423e2be185948710eec193d00a73fb609131ee72f0e4ac
+Page 2: 2026-12-28T23:20:13.444Z to 2026-12-28T23:20:13.852Z, HTTP 200, SHA-256 339c43b8848dbbc5fe0decd9b043ab5f6cb2157751f5559d64e3c9069a5496ec
+Private snapshot SHA-256 (uncompressed): 145acb0632694f10a1e8a1ecfe9ee7a32d6351d673a5e6bc64916cc23f96a7e6
