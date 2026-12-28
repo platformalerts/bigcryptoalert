@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185027630_FOLLOW_decentraland_the_Federated_26859ebfd50c.txt
+Original SHA-256: 73b794ab342d0ea28a7e994de099c751bac7052bf458bb16bdf6ea29d4d74540
+Change: FOLLOW @decentraland (ID 3291830170) -> @the_Federated (ID 1400201472671842306)
+Original observation (UTC): 2026-12-28T18:50:27.630Z
+Verified at (UTC): 2026-12-28T19:20:32.386Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T18:50:32.404Z
+Profile response SHA-256: 316aba429f1f8929f666122cd66189481869f85341897780156a4af21a11000f
+Latest visible post (UTC): 2025-12-17T03:08:22Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3594
+GET https://api.twitter.com/2/users/3291830170/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T19:20:30.853Z to 2026-12-28T19:20:31.235Z, HTTP 200, SHA-256 dd9031b574682631b38706938ccc05f3072f5583d05ac18a312c793c8444df74
+Page 2: 2026-12-28T19:20:31.239Z to 2026-12-28T19:20:31.599Z, HTTP 200, SHA-256 53febbbb66293bbdd40a120f032413d906b0990979c8419239c47388a74b4989
+Page 3: 2026-12-28T19:20:31.611Z to 2026-12-28T19:20:32.002Z, HTTP 200, SHA-256 1e132a642ab53485ce42d7c01660deb81349659c3f7bb7e69ae83eb3ebceb218
+Page 4: 2026-12-28T19:20:32.005Z to 2026-12-28T19:20:32.386Z, HTTP 200, SHA-256 166217b9e5f250d2332d6ff4ccc464233ebb692e44ec86a82b27765eab54ccd5
+Private snapshot SHA-256 (uncompressed): 921bc657a491249575caccb0eff4303c8a03e536d12091ac51a855e025a70422
