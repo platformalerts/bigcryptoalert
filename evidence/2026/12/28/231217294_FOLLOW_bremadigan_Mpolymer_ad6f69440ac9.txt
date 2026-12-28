@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 231217294_FOLLOW_bremadigan_Mpolymer_ad6f69440ac9
+Change: FOLLOW (inferred from account IDs)
+Source: @bremadigan (ID 300662719) https://x.com/bremadigan
+Target: @Mpolymer (ID 221377660) https://x.com/Mpolymer
+X account fields (JSON extract): {"id":"221377660","name":"Marc Polymeropoulos","username":"Mpolymer"}
+Observed at (UTC): 2026-12-28T23:12:17.294Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4671
+GET https://api.twitter.com/2/users/300662719/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T13:59:06.814Z to 2026-12-28T13:59:07.179Z, HTTP 200, SHA-256 554751e40c98440e48a0df2cfb81291b9c5e9ab4ca60c9f869ff83108d1570b8
+Page 2: 2026-12-28T13:59:07.182Z to 2026-12-28T13:59:07.665Z, HTTP 200, SHA-256 cd3a885ce8cddca8f2273a94383d95882d56e1b8b2fd84fbd3afd690eaa47821
+Page 3: 2026-12-28T13:59:07.670Z to 2026-12-28T13:59:08.128Z, HTTP 200, SHA-256 20552219f3e0d697a64f874b2953e6e8bd819c5c21a978426688105680ade71a
+Page 4: 2026-12-28T13:59:08.133Z to 2026-12-28T13:59:08.592Z, HTTP 200, SHA-256 35bb07bdb65050a6c2ece21adf82531940ab6a24de922933ea136f32ca4f2476
+Page 5: 2026-12-28T13:59:08.598Z to 2026-12-28T13:59:08.956Z, HTTP 200, SHA-256 c4208df817998b3de78c273aef59d0a8816a654caf7b10bfde32cd3356dbb13e
+Private snapshot SHA-256 (uncompressed): a80265807c474a2ef6d5fa03596b07415a1541ced9e13bdc08772acd72497b8d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4672
+GET https://api.twitter.com/2/users/300662719/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T23:12:15.318Z to 2026-12-28T23:12:15.699Z, HTTP 200, SHA-256 74bafa5151b0089a97e4d18200e25669446c5ad3be0d6b6979a395b0aa5b769c
+Page 2: 2026-12-28T23:12:15.707Z to 2026-12-28T23:12:16.082Z, HTTP 200, SHA-256 4be093211f1ce35a6a50cece882b5bd4e2f3901d9cf0406522c55d3c8c624a51
+Page 3: 2026-12-28T23:12:16.089Z to 2026-12-28T23:12:16.529Z, HTTP 200, SHA-256 a460cb5811aabf92a3595728693ce5d8707d7d1aef5b82ca214f208bacc96133
+Page 4: 2026-12-28T23:12:16.531Z to 2026-12-28T23:12:16.965Z, HTTP 200, SHA-256 21f266488431ba37b0b8436767a94ee8cb60c15af58c1b1f4a923185b69c2c5f
+Page 5: 2026-12-28T23:12:16.970Z to 2026-12-28T23:12:17.294Z, HTTP 200, SHA-256 a7f1ee922cd6d76e10357185bb16daaf619c37e66a33bef67d12ab6f540ced2e
+Private snapshot SHA-256 (uncompressed): 63f9ce68b6cd082dd7d31dad572c8fc8fc11ebc258ec6594125d8781e9386918
