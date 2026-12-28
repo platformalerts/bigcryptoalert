@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 092027848_UNFOLLOW_solana_litocoen_7bfdca301ec4.txt
+Original SHA-256: 488707007e90bf348ebc96f8b5077fb3f6cd043b23231d87e2543c2a980f9965
+Change: UNFOLLOW @solana (ID 951329744804392960) -> @litocoen (ID 190634593)
+Original observation (UTC): 2026-12-28T09:20:27.848Z
+Verified at (UTC): 2026-12-28T09:50:37.490Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T09:20:31.054Z
+Profile response SHA-256: 2439589813eaef8188919c9be2790e400d87666597c63aaf0b759854b9745194
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3795
+GET https://api.twitter.com/2/users/951329744804392960/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T09:50:35.873Z to 2026-12-28T09:50:36.372Z, HTTP 200, SHA-256 46a1781d90d91629e162fb5e58a65c64ca85704d6dfaff1212369ab08d22efbd
+Page 2: 2026-12-28T09:50:36.376Z to 2026-12-28T09:50:36.790Z, HTTP 200, SHA-256 1aef31e9e23de60a029e6a6e31bff7160e2ed412658f0437ee9fa4e57fb726cf
+Page 3: 2026-12-28T09:50:36.796Z to 2026-12-28T09:50:37.166Z, HTTP 200, SHA-256 0626e5d831281441a2211002bec86e2bcab01fda621ff54cec6aaeb2a58be960
+Page 4: 2026-12-28T09:50:37.171Z to 2026-12-28T09:50:37.490Z, HTTP 200, SHA-256 82ec5d31d296bdff7a6bb281ae4b63fd3aef4e1bf5f341985f57ef190be28e3f
+Private snapshot SHA-256 (uncompressed): 07bf493a7ff8ff1d0b0b68ce0ccf51a06c31f414bdced4f8eb538b10d25100ff
