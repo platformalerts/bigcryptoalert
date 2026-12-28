@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 133952402_FOLLOW_ryanfang95_naniXBT_7227f92f68e7.txt
+Original SHA-256: ecae207a4b4462d098536cd46fbef3f41bc59c36aad8fc4e9c150b3996c60576
+Change: FOLLOW @ryanfang95 (ID 1355618043976589312) -> @naniXBT (ID 972557412577284096)
+Original observation (UTC): 2026-12-28T13:39:52.402Z
+Verified at (UTC): 2026-12-28T14:10:05.051Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T13:39:57.156Z
+Profile response SHA-256: a5b0ba0bb41dfd6afead4bc8e12f6137634b1b90f57d74aed4f570fd17fae70b
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4984
+GET https://api.twitter.com/2/users/1355618043976589312/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T14:10:02.844Z to 2026-12-28T14:10:03.235Z, HTTP 200, SHA-256 f375f077a15a221177ac67e9ea4d900b1a7832cbfadf4310e551bd0540d1085d
+Page 2: 2026-12-28T14:10:03.237Z to 2026-12-28T14:10:03.650Z, HTTP 200, SHA-256 549c3c066da45deee3a48705ce67a6b3ec7da3dca748bafdaa958d1faf689c32
+Page 3: 2026-12-28T14:10:03.653Z to 2026-12-28T14:10:04.134Z, HTTP 200, SHA-256 ab94df6a9180b64e3de52825f3e91a2dff66773867423b8a8aa1ebc81fa0c074
+Page 4: 2026-12-28T14:10:04.139Z to 2026-12-28T14:10:04.662Z, HTTP 200, SHA-256 d06c66f9c6b83a96ba7fb193e412895f8f1fbe0a5d45ce69044e38b8ae91fa0c
+Page 5: 2026-12-28T14:10:04.667Z to 2026-12-28T14:10:05.051Z, HTTP 200, SHA-256 896082d77bda105bf3e9d9262ab3c4a6889f21682b235b1fe3dd573094977bd9
+Private snapshot SHA-256 (uncompressed): afae02c2578d019e72fac0142ac37ecac993d217d61ae308fc95ef29e1f0d9a7
