@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 205806732_FOLLOW_arjunblj_clockmaking_c3b6c6cbbb61.txt
+Original SHA-256: f122a5f4e535ef8bb216711cbf1f5fa8ce35af40fa719a6456eebc99cfec845b
+Change: FOLLOW @arjunblj (ID 25552514) -> @clockmaking (ID 1751926921380941824)
+Original observation (UTC): 2026-12-28T20:58:06.732Z
+Verified at (UTC): 2026-12-28T21:28:16.897Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T20:58:11.545Z
+Profile response SHA-256: a5a481886289ea91e9a56e1864c1daaf7c4783c0dedd0dfe1dc6cc7adda83228
+Latest visible post (UTC): 2026-12-28T14:46:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4339
+GET https://api.twitter.com/2/users/25552514/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T21:28:14.850Z to 2026-12-28T21:28:15.410Z, HTTP 200, SHA-256 8d27b8c2af8e77422ace9ee6fa2cfc4c9ea785e3f56e490a5d68619f4c721adc
+Page 2: 2026-12-28T21:28:15.414Z to 2026-12-28T21:28:15.828Z, HTTP 200, SHA-256 aefed82c1c26012cccf86b8faa6cc3f4e5a07702e3413102b9d5a8eaff943a30
+Page 3: 2026-12-28T21:28:15.834Z to 2026-12-28T21:28:16.182Z, HTTP 200, SHA-256 ca3a1e5e025dd78645dee170356e51946835bdd3970521f51d38355dd9a4504f
+Page 4: 2026-12-28T21:28:16.191Z to 2026-12-28T21:28:16.606Z, HTTP 200, SHA-256 3fa3e6c072e469160c5dac3bed556d1576b7a3c62b2086ddf40257612e1fc514
+Page 5: 2026-12-28T21:28:16.615Z to 2026-12-28T21:28:16.897Z, HTTP 200, SHA-256 93f95374c5295e20e8786187cb0ab9130a7c935a1083b5456018799e721bf3bd
+Private snapshot SHA-256 (uncompressed): cace92480ecb2656b9e1701bab1fd078438bd308acfc4573f925544d0977612f
