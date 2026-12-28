@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 083211628_UNFOLLOW_cardano_OptimFi_4b410fc6e9c8.txt
+Original SHA-256: 9ab9a67c94aab91a04217fd39e4f9c63ee83266c327e5b18ed42e206021e5afc
+Change: UNFOLLOW @cardano (ID 825920479055671296) -> @OptimFi (ID 1438693540150882305)
+Original observation (UTC): 2026-12-28T08:32:11.628Z
+Verified at (UTC): 2026-12-28T09:02:18.438Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T08:32:12.068Z
+Profile response SHA-256: 6054379b8e81cec59f16ecbc1a4628de1548760e62280b39798ea9a2abf70356
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 855
+GET https://api.twitter.com/2/users/825920479055671296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T09:02:17.864Z to 2026-12-28T09:02:18.438Z, HTTP 200, SHA-256 d5a27859a77f92f849bce950544f6b414a52582399b17fd8195a1c8c10a5a812
+Private snapshot SHA-256 (uncompressed): fc207a435d647754a9cbdb8feda288d0e2428865eac183479d5d37724eb12720
