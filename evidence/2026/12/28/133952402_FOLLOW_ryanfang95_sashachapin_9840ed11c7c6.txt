@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 133952402_FOLLOW_ryanfang95_sashachapin_9840ed11c7c6
+Change: FOLLOW (inferred from account IDs)
+Source: @ryanfang95 (ID 1355618043976589312) https://x.com/ryanfang95
+Target: @sashachapin (ID 2568851817) https://x.com/sashachapin
+X account fields (JSON extract): {"id":"2568851817","name":"Sasha Chapin","username":"sashachapin"}
+Observed at (UTC): 2026-12-28T13:39:52.402Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4982
+GET https://api.twitter.com/2/users/1355618043976589312/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-27T23:06:08.594Z to 2026-12-27T23:06:09.216Z, HTTP 200, SHA-256 f375f077a15a221177ac67e9ea4d900b1a7832cbfadf4310e551bd0540d1085d
+Page 2: 2026-12-27T23:06:09.220Z to 2026-12-27T23:06:09.616Z, HTTP 200, SHA-256 ad9677f7853bac0bffa1b40ee32bc64a77501abdd306928aa77de78fdf0dc366
+Page 3: 2026-12-27T23:06:09.622Z to 2026-12-27T23:06:10.003Z, HTTP 200, SHA-256 20587b5f94bf10c1dda8eea6ceec7e9b28a474ff50c8eb7f84aed801bbb13cce
+Page 4: 2026-12-27T23:06:10.008Z to 2026-12-27T23:06:10.620Z, HTTP 200, SHA-256 006d91951e5888029c00e8e83317fa2e821abe2bb5b1a5abd5f16d405af9724c
+Page 5: 2026-12-27T23:06:10.626Z to 2026-12-27T23:06:11.045Z, HTTP 200, SHA-256 e9311371a53e73359d2d67618a2e64f702d6181b175675e2181cb2b1b5c703a8
+Private snapshot SHA-256 (uncompressed): de5b59215380025ded14f070030c1884476614efc2bd59943fd6eb12857e5599
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4984
+GET https://api.twitter.com/2/users/1355618043976589312/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T13:39:50.320Z to 2026-12-28T13:39:50.756Z, HTTP 200, SHA-256 f375f077a15a221177ac67e9ea4d900b1a7832cbfadf4310e551bd0540d1085d
+Page 2: 2026-12-28T13:39:50.759Z to 2026-12-28T13:39:51.119Z, HTTP 200, SHA-256 549c3c066da45deee3a48705ce67a6b3ec7da3dca748bafdaa958d1faf689c32
+Page 3: 2026-12-28T13:39:51.125Z to 2026-12-28T13:39:51.570Z, HTTP 200, SHA-256 ab94df6a9180b64e3de52825f3e91a2dff66773867423b8a8aa1ebc81fa0c074
+Page 4: 2026-12-28T13:39:51.575Z to 2026-12-28T13:39:51.998Z, HTTP 200, SHA-256 d06c66f9c6b83a96ba7fb193e412895f8f1fbe0a5d45ce69044e38b8ae91fa0c
+Page 5: 2026-12-28T13:39:52.012Z to 2026-12-28T13:39:52.402Z, HTTP 200, SHA-256 896082d77bda105bf3e9d9262ab3c4a6889f21682b235b1fe3dd573094977bd9
+Private snapshot SHA-256 (uncompressed): d21b1e3947a21895016a20d997173f7f136b5560cd7db6b01dffb4986f05c1bd
