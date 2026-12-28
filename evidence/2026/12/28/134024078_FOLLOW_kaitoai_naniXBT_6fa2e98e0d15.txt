@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 134024078_FOLLOW_kaitoai_naniXBT_6fa2e98e0d15
+Change: FOLLOW (inferred from account IDs)
+Source: @kaitoai (ID 1522696492791869445) https://x.com/kaitoai
+Target: @naniXBT (ID 972557412577284096) https://x.com/naniXBT
+X account fields (JSON extract): {"id":"972557412577284096","name":"nani🤍","username":"naniXBT"}
+Observed at (UTC): 2026-12-28T13:40:24.078Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 405
+GET https://api.twitter.com/2/users/1522696492791869445/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T10:35:18.589Z to 2026-12-28T10:35:18.859Z, HTTP 200, SHA-256 a9628da01964d40145e18830fdd2229e58ee782db9d42a19309c0fcdceccc8e4
+Private snapshot SHA-256 (uncompressed): 2acf310836884c6a5d1a2b1c2e4a5e41fc5174cf3900b0c553157fe0aa4eab6b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 406
+GET https://api.twitter.com/2/users/1522696492791869445/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T13:40:23.756Z to 2026-12-28T13:40:24.078Z, HTTP 200, SHA-256 016de82b30307e8a8ae001b7d876063c58d3533a32fc7a67bdea5bc1c66f10fa
+Private snapshot SHA-256 (uncompressed): a86b0486e4fae5150395f01270bd9de76ae126c880b313080bd697b162f4ffc8
