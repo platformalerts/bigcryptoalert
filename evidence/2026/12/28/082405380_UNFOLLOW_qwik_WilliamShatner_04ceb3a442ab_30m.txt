@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 082405380_UNFOLLOW_qwik_WilliamShatner_04ceb3a442ab.txt
+Original SHA-256: bd19625d5b570a185b4047ae34d5f6a1e3168c1af45723ce02466a01715df16b
+Change: UNFOLLOW @qwik (ID 93498250) -> @WilliamShatner (ID 15227791)
+Original observation (UTC): 2026-12-28T08:24:05.380Z
+Verified at (UTC): 2026-12-28T08:54:11.696Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T08:24:13.757Z
+Profile response SHA-256: 28edcb6ee6fdd125af6c3bbbd175b0d87b0d5d0577a39b0c0a95a9fef2514957
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 243
+GET https://api.twitter.com/2/users/93498250/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T08:54:11.293Z to 2026-12-28T08:54:11.696Z, HTTP 200, SHA-256 9229fd46a6d2440cf9811ed2ecab1c11e005b217bde803d5ddca6ab3a34fff80
+Private snapshot SHA-256 (uncompressed): d3344d689082a9b7aab67a80bb50bb50c4412fac2fd85731d7bf80785a5ba465
