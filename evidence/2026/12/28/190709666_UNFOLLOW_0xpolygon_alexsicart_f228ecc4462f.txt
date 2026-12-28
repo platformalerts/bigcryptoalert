@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 190709666_UNFOLLOW_0xpolygon_alexsicart_f228ecc4462f
+Change: UNFOLLOW (inferred from account IDs)
+Source: @0xpolygon (ID 914738730740715521) https://x.com/0xpolygon
+Target: @alexsicart (ID 751151083) https://x.com/alexsicart
+X account fields (JSON extract): {"id":"751151083","name":"Alex Sicart Ramos 🦅","username":"alexsicart"}
+Observed at (UTC): 2026-12-28T19:07:09.666Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2219
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T05:32:21.330Z to 2026-12-28T05:32:21.700Z, HTTP 200, SHA-256 dfb6279e31d5fa06c74bacdb6a568f9aa3aa0086570a3ef026823bda985a3382
+Page 2: 2026-12-28T05:32:21.704Z to 2026-12-28T05:32:22.083Z, HTTP 200, SHA-256 9139ac095bbde0cd537aab73de62bd02b1b8f720f883313ccf128eaaaf8ab4e4
+Page 3: 2026-12-28T05:32:22.088Z to 2026-12-28T05:32:22.354Z, HTTP 200, SHA-256 f8e69c755f7f06a22f500891d021fbfe9027f633b2d80f5f9f73f0b063c6039f
+Private snapshot SHA-256 (uncompressed): d125f74648ac42132d0ba259e47d727abcd5d251bc69239a08e291f181861e24
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2218
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T19:07:08.523Z to 2026-12-28T19:07:09.011Z, HTTP 200, SHA-256 bc662c0c6f0dee42a05c690bf8b5f4d4dc20eceddcf1d504397ffd0f57cc8caf
+Page 2: 2026-12-28T19:07:09.017Z to 2026-12-28T19:07:09.410Z, HTTP 200, SHA-256 c441290167331f501011db0f11fd2111ac5886aca73715b2d00094b585173a00
+Page 3: 2026-12-28T19:07:09.416Z to 2026-12-28T19:07:09.666Z, HTTP 200, SHA-256 a6425a3bd8ab4661d64993740d1add26d1e4d5359354fe3491da483b832f8f39
+Private snapshot SHA-256 (uncompressed): 081178afe6a6331e7e3b186b35325046683f31a852c17eabad623e331b3bdfbd
