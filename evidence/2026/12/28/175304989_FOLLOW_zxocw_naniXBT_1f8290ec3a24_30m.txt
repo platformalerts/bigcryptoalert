@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175304989_FOLLOW_zxocw_naniXBT_1f8290ec3a24.txt
+Original SHA-256: 14e5140db52672e283a66a6fc7190be2328dffb7f63794b4382f7cbe29226fe4
+Change: FOLLOW @zxocw (ID 1312083283) -> @naniXBT (ID 972557412577284096)
+Original observation (UTC): 2026-12-28T17:53:04.989Z
+Verified at (UTC): 2026-12-28T18:23:15.542Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T17:53:15.290Z
+Profile response SHA-256: a5b0ba0bb41dfd6afead4bc8e12f6137634b1b90f57d74aed4f570fd17fae70b
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1231
+GET https://api.twitter.com/2/users/1312083283/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T18:23:14.856Z to 2026-12-28T18:23:15.261Z, HTTP 200, SHA-256 8998dbfa8bf262f32b0904779c197191e5ed0d4372eafdf7d4bd43eae28ecac4
+Page 2: 2026-12-28T18:23:15.266Z to 2026-12-28T18:23:15.542Z, HTTP 200, SHA-256 4f865bb4d5ab8a6874bdc64543e1d3a7d57177c94c65c19b2a98a6b305846b24
+Private snapshot SHA-256 (uncompressed): f26961fea707b5b80022660376231631c1554d7ad2803d3a17a391a6c12493ad
