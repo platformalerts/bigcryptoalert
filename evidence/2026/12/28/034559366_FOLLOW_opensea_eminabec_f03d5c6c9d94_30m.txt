@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 034559366_FOLLOW_opensea_eminabec_f03d5c6c9d94.txt
+Original SHA-256: 2aa701c586990a0b2c8077666819b18153882dda16017516354fc003e468c440
+Change: FOLLOW @opensea (ID 946213559213555712) -> @eminabec (ID 2435447570)
+Original observation (UTC): 2026-12-28T03:45:59.366Z
+Verified at (UTC): 2026-12-28T04:16:02.177Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T03:46:10.847Z
+Profile response SHA-256: 2b70af4e16c55382460bb212c8e4f5fc74d822dcaffe587474ba038ce65880be
+Latest visible post (UTC): 2026-12-28T03:30:19Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4000
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T04:16:00.403Z to 2026-12-28T04:16:00.898Z, HTTP 200, SHA-256 e322b7918d5e38fe41266f20d941a094b1b0911d0b663b5abdad51468e5053e2
+Page 2: 2026-12-28T04:16:00.902Z to 2026-12-28T04:16:01.266Z, HTTP 200, SHA-256 cd6674a3a9b5ad69649af00e3eb09134972d6840bea288250228b9bf6106fe58
+Page 3: 2026-12-28T04:16:01.270Z to 2026-12-28T04:16:01.651Z, HTTP 200, SHA-256 8dad8c19abcbc07708c3a77acd775f652324031e105be4a975bb5ac366865b99
+Page 4: 2026-12-28T04:16:01.657Z to 2026-12-28T04:16:02.177Z, HTTP 200, SHA-256 90028d9d0b83207b6675b30585b5f1e8f22f983a8b9d89ac5eca5bf532ccc8df
+Private snapshot SHA-256 (uncompressed): 006914553e80c443a1013c31fa68406e787167b25ac6f8618e6dff8a2fe64b49
