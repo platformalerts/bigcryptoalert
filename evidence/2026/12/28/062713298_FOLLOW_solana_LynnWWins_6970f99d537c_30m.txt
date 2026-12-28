@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 062713298_FOLLOW_solana_LynnWWins_6970f99d537c.txt
+Original SHA-256: 7f52c1afda16e5d80d6ed8a66f49eff549d78fce38af7a54b2409db55da5a4d4
+Change: FOLLOW @solana (ID 951329744804392960) -> @LynnWWins (ID 2813672011)
+Original observation (UTC): 2026-12-28T06:27:13.298Z
+Verified at (UTC): 2026-12-28T06:57:25.388Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T06:27:21.810Z
+Profile response SHA-256: db4a60d6c00ca6d61ebaf8a222452ece882bb9ce95a44fbde6f703317fa51bdb
+Latest visible post (UTC): 2026-12-27T02:58:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3796
+GET https://api.twitter.com/2/users/951329744804392960/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T06:57:23.865Z to 2026-12-28T06:57:24.201Z, HTTP 200, SHA-256 46a1781d90d91629e162fb5e58a65c64ca85704d6dfaff1212369ab08d22efbd
+Page 2: 2026-12-28T06:57:24.204Z to 2026-12-28T06:57:24.549Z, HTTP 200, SHA-256 97ce60487d9222e56f93f137778d5edbdd03eec463bb1f23c76c0a5ffa837bcc
+Page 3: 2026-12-28T06:57:24.556Z to 2026-12-28T06:57:24.985Z, HTTP 200, SHA-256 3a8249c5a50bf18c8bf5987e218a522bdd08fa83ac1c633edb5f5a597d4c9566
+Page 4: 2026-12-28T06:57:24.989Z to 2026-12-28T06:57:25.388Z, HTTP 200, SHA-256 dac596b4bfdd857da1059d31059a78b81143151091a96dee1780613a873c51bd
+Private snapshot SHA-256 (uncompressed): 68d1dcdd9d80703a61faa04c0c13a7de38ac81a2a5e7c3f78ea2cc2c9e2a96ec
