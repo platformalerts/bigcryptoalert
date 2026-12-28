@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 190709666_UNFOLLOW_0xpolygon_alexsicart_f228ecc4462f.txt
+Original SHA-256: 02d6459811f94ad197b0bc7b325aa4ed25ea7e8e23254b57c5217432b00eff33
+Change: UNFOLLOW @0xpolygon (ID 914738730740715521) -> @alexsicart (ID 751151083)
+Original observation (UTC): 2026-12-28T19:07:09.666Z
+Verified at (UTC): 2026-12-28T19:37:11.092Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-28T19:07:18.057Z
+Profile response SHA-256: d0aa4aed731f1e52fbc06b703791509c39275360bc3671412207e48710e91c83
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2218
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T19:37:09.880Z to 2026-12-28T19:37:10.410Z, HTTP 200, SHA-256 bc662c0c6f0dee42a05c690bf8b5f4d4dc20eceddcf1d504397ffd0f57cc8caf
+Page 2: 2026-12-28T19:37:10.412Z to 2026-12-28T19:37:10.837Z, HTTP 200, SHA-256 c441290167331f501011db0f11fd2111ac5886aca73715b2d00094b585173a00
+Page 3: 2026-12-28T19:37:10.843Z to 2026-12-28T19:37:11.092Z, HTTP 200, SHA-256 a6425a3bd8ab4661d64993740d1add26d1e4d5359354fe3491da483b832f8f39
+Private snapshot SHA-256 (uncompressed): 31e28ce457ed93ab745e55a30281a0f51bea68af9865b32607194f22be78b095
