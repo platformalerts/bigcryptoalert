@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 133818749_UNFOLLOW_punk9277_yoitsyoung_6b652ba6f6c8.txt
+Original SHA-256: d168d28d856572bc7246058f9b5e4e3cf88f9b900675da777ada354071995165
+Change: UNFOLLOW @punk9277 (ID 950486928784228352) -> @yoitsyoung (ID 1226852592073854976)
+Original observation (UTC): 2026-12-28T13:38:18.749Z
+Verified at (UTC): 2026-12-28T14:08:27.267Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T13:38:30.289Z
+Profile response SHA-256: 66ad640894ea4a8abfa222c4a32963531c145b0eb907893495b624000c7f3270
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5237
+GET https://api.twitter.com/2/users/950486928784228352/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-28T14:08:24.589Z to 2026-12-28T14:08:25.011Z, HTTP 200, SHA-256 27232e327f970a22f06f8f3ce551628a804dc7b1d5a535aea033abdf6d606152
+Page 2: 2026-12-28T14:08:25.014Z to 2026-12-28T14:08:25.525Z, HTTP 200, SHA-256 b52688cb402f844bcb41c90d2a39f0cb9b7a19193a9e371d02bf32d391af2b5c
+Page 3: 2026-12-28T14:08:25.535Z to 2026-12-28T14:08:26.082Z, HTTP 200, SHA-256 9ebbffdaea75c80fef8d3c52cad9679d64b64380f67c3e1a0adcc15c4e95a171
+Page 4: 2026-12-28T14:08:26.086Z to 2026-12-28T14:08:26.545Z, HTTP 200, SHA-256 1add5dc325a0ac87fd385c664ff32c26e0b34e1cce1c9761ce409ab569b400de
+Page 5: 2026-12-28T14:08:26.552Z to 2026-12-28T14:08:26.932Z, HTTP 200, SHA-256 205cc8516a733c8cdf0e2a1b82e51e31ac01a298aadcb2e79b39e446798488b3
+Page 6: 2026-12-28T14:08:26.938Z to 2026-12-28T14:08:27.267Z, HTTP 200, SHA-256 6cbb9d47fa1124d89b4a8b4afcf70344bfbc8ba5732080d981d7c8f944403df3
+Private snapshot SHA-256 (uncompressed): a0ab2d290acc631a104c1bdcdcb92c3bb9c2825ea8d206700f7492af7be685ba
