@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231217294_FOLLOW_bremadigan_Mpolymer_ad6f69440ac9.txt
+Original SHA-256: 1646c4b8503ad552f8b99cf29cde884b76745b186e77a40f0cbe2d4a0b6162ab
+Change: FOLLOW @bremadigan (ID 300662719) -> @Mpolymer (ID 221377660)
+Original observation (UTC): 2026-12-28T23:12:17.294Z
+Verified at (UTC): 2026-12-28T23:42:27.855Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T23:12:27.304Z
+Profile response SHA-256: 5de744e23427145de8a578e9318623339ba557fc704d13bf2f8a5fbe603e37c5
+Latest visible post (UTC): 2026-12-28T22:42:41Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4672
+GET https://api.twitter.com/2/users/300662719/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T23:42:25.850Z to 2026-12-28T23:42:26.203Z, HTTP 200, SHA-256 74bafa5151b0089a97e4d18200e25669446c5ad3be0d6b6979a395b0aa5b769c
+Page 2: 2026-12-28T23:42:26.206Z to 2026-12-28T23:42:26.680Z, HTTP 200, SHA-256 4be093211f1ce35a6a50cece882b5bd4e2f3901d9cf0406522c55d3c8c624a51
+Page 3: 2026-12-28T23:42:26.684Z to 2026-12-28T23:42:27.084Z, HTTP 200, SHA-256 a460cb5811aabf92a3595728693ce5d8707d7d1aef5b82ca214f208bacc96133
+Page 4: 2026-12-28T23:42:27.087Z to 2026-12-28T23:42:27.465Z, HTTP 200, SHA-256 21f266488431ba37b0b8436767a94ee8cb60c15af58c1b1f4a923185b69c2c5f
+Page 5: 2026-12-28T23:42:27.467Z to 2026-12-28T23:42:27.855Z, HTTP 200, SHA-256 a7f1ee922cd6d76e10357185bb16daaf619c37e66a33bef67d12ab6f540ced2e
+Private snapshot SHA-256 (uncompressed): 30c244bc297d85a01acec9ec27cf66c02589154ecca0dfecdf81f17a8ac992ac
