@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 185027630_FOLLOW_decentraland_the_Federated_26859ebfd50c
+Change: FOLLOW (inferred from account IDs)
+Source: @decentraland (ID 3291830170) https://x.com/decentraland
+Target: @the_Federated (ID 1400201472671842306) https://x.com/the_Federated
+X account fields (JSON extract): {"id":"1400201472671842306","name":"Crypto Federated Reserve","username":"the_Federated"}
+Observed at (UTC): 2026-12-28T18:50:27.630Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3593
+GET https://api.twitter.com/2/users/3291830170/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T12:14:04.704Z to 2026-12-28T12:14:05.065Z, HTTP 200, SHA-256 ef196d2185af5e054fe6c5f791242a4879d2d587b6934257fee6b1ef5c4c7cbf
+Page 2: 2026-12-28T12:14:05.070Z to 2026-12-28T12:14:05.459Z, HTTP 200, SHA-256 6e73d5403fafec82aa10dd2f41f94d8956f9bbdca7d8111dba4dcbb9972bd2cc
+Page 3: 2026-12-28T12:14:05.464Z to 2026-12-28T12:14:05.818Z, HTTP 200, SHA-256 937430df803a2970f136d1b99f4717425cfc9da96097a6ac7e74e1aa80f1b193
+Page 4: 2026-12-28T12:14:05.824Z to 2026-12-28T12:14:06.186Z, HTTP 200, SHA-256 f02cbded30b111f44e28cca0cb27c48860ec6b97201d04985294e60997d5b7eb
+Private snapshot SHA-256 (uncompressed): 457e0d367c0f4278fa50c54312eb537fee3aedfd42d33f9587c925e80f600dc3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3594
+GET https://api.twitter.com/2/users/3291830170/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T18:50:25.935Z to 2026-12-28T18:50:26.388Z, HTTP 200, SHA-256 dd9031b574682631b38706938ccc05f3072f5583d05ac18a312c793c8444df74
+Page 2: 2026-12-28T18:50:26.394Z to 2026-12-28T18:50:26.842Z, HTTP 200, SHA-256 53febbbb66293bbdd40a120f032413d906b0990979c8419239c47388a74b4989
+Page 3: 2026-12-28T18:50:26.854Z to 2026-12-28T18:50:27.307Z, HTTP 200, SHA-256 1e132a642ab53485ce42d7c01660deb81349659c3f7bb7e69ae83eb3ebceb218
+Page 4: 2026-12-28T18:50:27.313Z to 2026-12-28T18:50:27.630Z, HTTP 200, SHA-256 166217b9e5f250d2332d6ff4ccc464233ebb692e44ec86a82b27765eab54ccd5
+Private snapshot SHA-256 (uncompressed): 8f93c2f8242f93cd39373f710cad551f2743e0635f573b2f43c4f3486baf7c45
