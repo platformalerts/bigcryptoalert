@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 225007537_FOLLOW_aureliusbtc_naniXBT_63e86694a78f
+Change: FOLLOW (inferred from account IDs)
+Source: @aureliusbtc (ID 998302896620953600) https://x.com/aureliusbtc
+Target: @naniXBT (ID 972557412577284096) https://x.com/naniXBT
+X account fields (JSON extract): {"id":"972557412577284096","name":"nani🤍","username":"naniXBT"}
+Observed at (UTC): 2026-12-28T22:50:07.537Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1983
+GET https://api.twitter.com/2/users/998302896620953600/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T06:38:17.068Z to 2026-12-28T06:38:17.472Z, HTTP 200, SHA-256 31d8e7644227feb7a6423e2be185948710eec193d00a73fb609131ee72f0e4ac
+Page 2: 2026-12-28T06:38:17.475Z to 2026-12-28T06:38:17.884Z, HTTP 200, SHA-256 e6dff27372f4e9669b1fd8a8dfe7caa2ff11f60ebaf20b3d70c91e356d8d2374
+Private snapshot SHA-256 (uncompressed): 77f52b8eec2c0e95660aba6a8f5d9d4483f2506f51d8f03107f1467751ab7a5d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1984
+GET https://api.twitter.com/2/users/998302896620953600/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T22:50:06.567Z to 2026-12-28T22:50:07.070Z, HTTP 200, SHA-256 31d8e7644227feb7a6423e2be185948710eec193d00a73fb609131ee72f0e4ac
+Page 2: 2026-12-28T22:50:07.076Z to 2026-12-28T22:50:07.537Z, HTTP 200, SHA-256 339c43b8848dbbc5fe0decd9b043ab5f6cb2157751f5559d64e3c9069a5496ec
+Private snapshot SHA-256 (uncompressed): 309d5cf6def12bd9ee17f94d3ec5d61c3bacb5d00b86732f4914cbc8ae04e6a7
