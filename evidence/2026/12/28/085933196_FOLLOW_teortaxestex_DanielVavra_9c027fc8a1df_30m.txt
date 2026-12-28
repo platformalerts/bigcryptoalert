@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 085933196_FOLLOW_teortaxestex_DanielVavra_9c027fc8a1df.txt
+Original SHA-256: 15753fb05cd755f05e4b820d28ef06fef656150442faa3fad54ebf456178c408
+Change: FOLLOW @teortaxestex (ID 192201556) -> @DanielVavra (ID 151871519)
+Original observation (UTC): 2026-12-28T08:59:33.196Z
+Verified at (UTC): 2026-12-28T09:29:40.339Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T08:59:38.133Z
+Profile response SHA-256: bd33e36b67d701c64c6b415670c4a73f0922453bb5a0efb1d8455ddfffd3dce8
+Latest visible post (UTC): 2026-12-28T08:08:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3559
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T09:29:38.856Z to 2026-12-28T09:29:39.263Z, HTTP 200, SHA-256 b64d70b2eba6a3988024ff6ab4f3d2bc99083d25007c04fc4d157f589aa9e678
+Page 2: 2026-12-28T09:29:39.267Z to 2026-12-28T09:29:39.638Z, HTTP 200, SHA-256 d24ce97d26f1b7b30627042d049bf54e02d1cb0dfcdd00fc9d949dec0e5e96e0
+Page 3: 2026-12-28T09:29:39.648Z to 2026-12-28T09:29:40.034Z, HTTP 200, SHA-256 1ee108b0a457825edc4b165782692355d02db5bd94cebc2aa497092f4d0e41ef
+Page 4: 2026-12-28T09:29:40.045Z to 2026-12-28T09:29:40.339Z, HTTP 200, SHA-256 fbcdcd483fe05469728f61ebdee56d97fa54a1b1b1d7e967bc3a06b59cfaa685
+Private snapshot SHA-256 (uncompressed): e6c1c3de7cd70fe83aa3a059d95f28ce76ee23c160da8d7eb591266c1ec3330f
