@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 200408266_UNFOLLOW_mansourtarek__OraclumCapital_b06c3f9716ad
+Change: UNFOLLOW (inferred from account IDs)
+Source: @mansourtarek_ (ID 1362103982089531392) https://x.com/mansourtarek_
+Target: @OraclumCapital (ID 728510811065462785) https://x.com/OraclumCapital
+X account fields (JSON extract): {"id":"728510811065462785","name":"Oraclum Capital (ORCA)","username":"OraclumCapital"}
+Observed at (UTC): 2026-12-28T20:04:08.266Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2460
+GET https://api.twitter.com/2/users/1362103982089531392/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T12:01:08.574Z to 2026-12-28T12:01:09.238Z, HTTP 200, SHA-256 ba2a632c554ec8c887b59b22993a45b7d136c333b5f195e640be8c075fdaea4e
+Page 2: 2026-12-28T12:01:09.243Z to 2026-12-28T12:01:09.627Z, HTTP 200, SHA-256 d02a340ca08e8a44298511cd292de8a11204aee5e6edbbd74ec3dc878957971a
+Page 3: 2026-12-28T12:01:09.635Z to 2026-12-28T12:01:09.947Z, HTTP 200, SHA-256 8e07f6d59391054d822a5dbebfdc34c253f6da1d58065426c87a4e1c477a07a5
+Private snapshot SHA-256 (uncompressed): b0bd106b9f51dac9b43be547d29bb1325ecd31231fa8c2f56b658b0dc97105ce
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2459
+GET https://api.twitter.com/2/users/1362103982089531392/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T20:04:07.104Z to 2026-12-28T20:04:07.471Z, HTTP 200, SHA-256 ba2a632c554ec8c887b59b22993a45b7d136c333b5f195e640be8c075fdaea4e
+Page 2: 2026-12-28T20:04:07.475Z to 2026-12-28T20:04:07.973Z, HTTP 200, SHA-256 f508c3cb989b7ab34d5d00e15453ff77d158e8a3d955fb0e59a98d62e0c2aad0
+Page 3: 2026-12-28T20:04:07.977Z to 2026-12-28T20:04:08.266Z, HTTP 200, SHA-256 35e3f10867470c29b077adf29234cce7f9b7f69e4b3fd3cf952150694e98c50f
+Private snapshot SHA-256 (uncompressed): 8bcbb94a585fac70c156aef1a6d4e7a95c499d4ba9aa30d4ba8ae6cb250ec000
