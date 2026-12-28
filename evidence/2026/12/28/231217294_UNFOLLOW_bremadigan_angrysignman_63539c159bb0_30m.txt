@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231217294_UNFOLLOW_bremadigan_angrysignman_63539c159bb0.txt
+Original SHA-256: 3f467b59bd7a13710833c13c97d020c0eddeaa420d604ab580e7044ed5e81b1c
+Change: UNFOLLOW @bremadigan (ID 300662719) -> @angrysignman (ID 1899808747234664448)
+Original observation (UTC): 2026-12-28T23:12:17.294Z
+Verified at (UTC): 2026-12-28T23:42:27.855Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T23:12:27.842Z
+Profile response SHA-256: 8b83bbb0b2aa14a8393ff634e04787826a5e7b3a5108b4735a3fd560bac9ffd8
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4672
+GET https://api.twitter.com/2/users/300662719/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T23:42:25.850Z to 2026-12-28T23:42:26.203Z, HTTP 200, SHA-256 74bafa5151b0089a97e4d18200e25669446c5ad3be0d6b6979a395b0aa5b769c
+Page 2: 2026-12-28T23:42:26.206Z to 2026-12-28T23:42:26.680Z, HTTP 200, SHA-256 4be093211f1ce35a6a50cece882b5bd4e2f3901d9cf0406522c55d3c8c624a51
+Page 3: 2026-12-28T23:42:26.684Z to 2026-12-28T23:42:27.084Z, HTTP 200, SHA-256 a460cb5811aabf92a3595728693ce5d8707d7d1aef5b82ca214f208bacc96133
+Page 4: 2026-12-28T23:42:27.087Z to 2026-12-28T23:42:27.465Z, HTTP 200, SHA-256 21f266488431ba37b0b8436767a94ee8cb60c15af58c1b1f4a923185b69c2c5f
+Page 5: 2026-12-28T23:42:27.467Z to 2026-12-28T23:42:27.855Z, HTTP 200, SHA-256 a7f1ee922cd6d76e10357185bb16daaf619c37e66a33bef67d12ab6f540ced2e
+Private snapshot SHA-256 (uncompressed): 30c244bc297d85a01acec9ec27cf66c02589154ecca0dfecdf81f17a8ac992ac
