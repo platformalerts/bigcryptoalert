@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185921550_FOLLOW_teortaxestex_clmt_3656de8ea48e.txt
+Original SHA-256: 44b54ac8006a0ede68894298a38c0b229e29b4807bc0d511cd99abc1fc133b74
+Change: FOLLOW @teortaxestex (ID 192201556) -> @clmt (ID 98073161)
+Original observation (UTC): 2026-12-28T18:59:21.550Z
+Verified at (UTC): 2026-12-28T19:29:27.359Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T18:59:30.085Z
+Profile response SHA-256: da61a940dcbcc8f6590273315b47b143f28b524f143b2403c793ea0308d152fd
+Latest visible post (UTC): 2026-12-27T00:31:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3560
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T19:29:25.858Z to 2026-12-28T19:29:26.262Z, HTTP 200, SHA-256 d10a48cd64cc5aaffa16284a46afb66c991b1aea36fd7059a009d8a14cf125af
+Page 2: 2026-12-28T19:29:26.267Z to 2026-12-28T19:29:26.612Z, HTTP 200, SHA-256 a4c0720fe2346a9f53ef00af01efc79e9e3e913fa391f25ac3c8849e557ecffd
+Page 3: 2026-12-28T19:29:26.627Z to 2026-12-28T19:29:26.998Z, HTTP 200, SHA-256 76ff058757cc3c85f0c81201105c57acc074d4c99a660bcd58621bb79e010636
+Page 4: 2026-12-28T19:29:27.003Z to 2026-12-28T19:29:27.359Z, HTTP 200, SHA-256 82d9084d4e47a2b01f5be8d37b7420f743aa57241cfa37d2b3217b5e65dc1569
+Private snapshot SHA-256 (uncompressed): 405e6eee674ad8916a8eefe0755ce08a80381d19c08a245625c84b41dea206af
