@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 082534669_FOLLOW_cameron_RepStefanik_2f4ffe73cd0e.txt
+Original SHA-256: 17b1bb524d6a2198b84560bc5fba138f94544429a7e6f0ae9085c09cc47afbb1
+Change: FOLLOW @cameron (ID 250980843) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-28T08:25:34.669Z
+Verified at (UTC): 2026-12-28T08:55:39.977Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T08:25:41.089Z
+Profile response SHA-256: c15f1dba5f7752b15e623d69e3e0bb0be505f63f76c7d2b99cf9b7b07562728d
+Latest visible post (UTC): 2026-05-20T17:37:44Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2889
+GET https://api.twitter.com/2/users/250980843/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T08:55:38.865Z to 2026-12-28T08:55:39.257Z, HTTP 200, SHA-256 9b452f860bd4ef80204cf14a0185504b2693f1ca5cbbf9854068cdea928c01d0
+Page 2: 2026-12-28T08:55:39.260Z to 2026-12-28T08:55:39.655Z, HTTP 200, SHA-256 76963fdeb2d1592eabc69927bb6d9d0ed5edc87752afcd190492a8a87d257870
+Page 3: 2026-12-28T08:55:39.659Z to 2026-12-28T08:55:39.977Z, HTTP 200, SHA-256 dd4325fcb5cbb0d347abb5439c7d4b7185e8741253477a8b2a2e40395dd3f35a
+Private snapshot SHA-256 (uncompressed): e4fbc8ee71404a7f1841252893e720cafb50ac9d4a5d6cf989c57c1a8f2776d4
