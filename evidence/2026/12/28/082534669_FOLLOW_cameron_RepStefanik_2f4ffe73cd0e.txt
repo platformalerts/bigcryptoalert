@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 082534669_FOLLOW_cameron_RepStefanik_2f4ffe73cd0e
+Change: FOLLOW (inferred from account IDs)
+Source: @cameron (ID 250980843) https://x.com/cameron
+Target: @RepStefanik (ID 2962813893) https://x.com/RepStefanik
+X account fields (JSON extract): {"id":"2962813893","name":"Rep. Elise Stefanik","username":"RepStefanik"}
+Observed at (UTC): 2026-12-28T08:25:34.669Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2888
+GET https://api.twitter.com/2/users/250980843/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-27T06:44:29.179Z to 2026-12-27T06:44:29.621Z, HTTP 200, SHA-256 474733dd44303df337e512db0a8b243b470e98fc9d115657ccc48a653702ec0f
+Page 2: 2026-12-27T06:44:29.626Z to 2026-12-27T06:44:30.011Z, HTTP 200, SHA-256 50047e348f7b4aa5abeeabfefc6499d27f1a58b2b850409445a54ee792fadb9a
+Page 3: 2026-12-27T06:44:30.017Z to 2026-12-27T06:44:30.628Z, HTTP 200, SHA-256 3afcabab41b7332eed7ed16b229811ef66255d97df348d3c64a7816f53e76e6c
+Private snapshot SHA-256 (uncompressed): 667741ea4de705ca6eab6a604878331f87b25cb2e5ddf1c8952164411b9fa476
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2889
+GET https://api.twitter.com/2/users/250980843/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T08:25:33.497Z to 2026-12-28T08:25:33.888Z, HTTP 200, SHA-256 9b452f860bd4ef80204cf14a0185504b2693f1ca5cbbf9854068cdea928c01d0
+Page 2: 2026-12-28T08:25:33.891Z to 2026-12-28T08:25:34.273Z, HTTP 200, SHA-256 76963fdeb2d1592eabc69927bb6d9d0ed5edc87752afcd190492a8a87d257870
+Page 3: 2026-12-28T08:25:34.276Z to 2026-12-28T08:25:34.669Z, HTTP 200, SHA-256 dd4325fcb5cbb0d347abb5439c7d4b7185e8741253477a8b2a2e40395dd3f35a
+Private snapshot SHA-256 (uncompressed): 500499d623ba888508ca899c5fe09abf1fc9b0bc1fc6572a8206ea7aac46fff0
