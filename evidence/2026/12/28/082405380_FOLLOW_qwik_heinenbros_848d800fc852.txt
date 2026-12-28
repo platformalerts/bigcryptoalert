@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 082405380_FOLLOW_qwik_heinenbros_848d800fc852
+Change: FOLLOW (inferred from account IDs)
+Source: @qwik (ID 93498250) https://x.com/qwik
+Target: @heinenbros (ID 1686459124031045646) https://x.com/heinenbros
+X account fields (JSON extract): {"id":"1686459124031045646","name":"Daniel Heinen","username":"heinenbros"}
+Observed at (UTC): 2026-12-28T08:24:05.380Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 242
+GET https://api.twitter.com/2/users/93498250/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T18:15:30.774Z to 2026-12-27T18:15:31.046Z, HTTP 200, SHA-256 b46dbbb8f3f3aa312b8c6f49c5132ede8eee50c5cddee5caf854343d503bcf3d
+Private snapshot SHA-256 (uncompressed): c78ee4f23c3a610b1365412d7464736927d3b6cb50cba1ab978c997af8838858
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 243
+GET https://api.twitter.com/2/users/93498250/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T08:24:05.131Z to 2026-12-28T08:24:05.380Z, HTTP 200, SHA-256 9229fd46a6d2440cf9811ed2ecab1c11e005b217bde803d5ddca6ab3a34fff80
+Private snapshot SHA-256 (uncompressed): bdb04dca20fa4d0f87cc6c087039ba1da48cf651dd5a7472735c6da4d3ad3ab5
