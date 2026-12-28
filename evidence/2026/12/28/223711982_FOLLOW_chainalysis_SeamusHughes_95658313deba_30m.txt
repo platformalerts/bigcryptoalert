@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 223711982_FOLLOW_chainalysis_SeamusHughes_95658313deba.txt
+Original SHA-256: c408a7e35243de6f776019c12e03c4f47c8a4c21803eb81ff1aa337b51d38d33
+Change: FOLLOW @chainalysis (ID 2924758090) -> @SeamusHughes (ID 19784391)
+Original observation (UTC): 2026-12-28T22:37:11.982Z
+Verified at (UTC): 2026-12-28T23:07:13.585Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T22:37:15.690Z
+Profile response SHA-256: 3a9bb1fe7aa7c87149d96e900d6275b0e016435f9a945502a772f592114a0a74
+Latest visible post (UTC): 2026-12-28T22:34:32Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 572
+GET https://api.twitter.com/2/users/2924758090/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T23:07:13.294Z to 2026-12-28T23:07:13.585Z, HTTP 200, SHA-256 ff095eda473d598f0c13e61360fb61dd3dab45da5e1847e57ca8244843078df7
+Private snapshot SHA-256 (uncompressed): 7ec61ccefa730cbe69a74b82daa137fcffeccddcb8793807ca5a4299f385272a
