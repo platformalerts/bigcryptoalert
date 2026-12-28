@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 113051892_FOLLOW_cdixon_selfsubsisting_37a23a17b5af
+Change: FOLLOW (inferred from account IDs)
+Source: @cdixon (ID 2529971) https://x.com/cdixon
+Target: @selfsubsisting (ID 1918416296414461952) https://x.com/selfsubsisting
+X account fields (JSON extract): {"id":"1918416296414461952","name":"\/hail","username":"selfsubsisting"}
+Observed at (UTC): 2026-12-28T11:30:51.892Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4850
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T00:18:04.864Z to 2026-12-28T00:18:05.294Z, HTTP 200, SHA-256 1eb99440a071bfdd7ef9292d20b1bf05e951c2335c88de27c82e852d589cc9b7
+Page 2: 2026-12-28T00:18:05.297Z to 2026-12-28T00:18:05.724Z, HTTP 200, SHA-256 c4dad558ebdbf764f5af374a00a6eecd6a669f46e3ac4da00891ca24c98fc14a
+Page 3: 2026-12-28T00:18:05.727Z to 2026-12-28T00:18:06.166Z, HTTP 200, SHA-256 8fef6629f3a9bb52a473b25e8e744db87ad00e3863663f13cc3d7fe0563a5e2c
+Page 4: 2026-12-28T00:18:06.170Z to 2026-12-28T00:18:06.552Z, HTTP 200, SHA-256 0baf7e306efeb385446caeb9a8d2973f8d900923eb4e90c2c766e414332c5eb6
+Page 5: 2026-12-28T00:18:06.554Z to 2026-12-28T00:18:06.951Z, HTTP 200, SHA-256 fee5d61d925c3b3c438e505a2f6effdc0acb9616429638077bfb177caab4bf09
+Private snapshot SHA-256 (uncompressed): f315ee9f2fddcbbc048e138fd23889c4c5a27e79d34db8ac19f6bec4a8f4da17
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4853
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T11:30:49.617Z to 2026-12-28T11:30:50.049Z, HTTP 200, SHA-256 c0e822432e381534e2540f25cfe6eb95b2cebb8ed277172f4c9bcc3237bdffdb
+Page 2: 2026-12-28T11:30:50.055Z to 2026-12-28T11:30:50.616Z, HTTP 200, SHA-256 5f0129622f750f97534732e0efd70c590c737b63d9186fd458a9fc464c4bd7e6
+Page 3: 2026-12-28T11:30:50.624Z to 2026-12-28T11:30:51.007Z, HTTP 200, SHA-256 200ddd5ce371aa01441cefee554012522487dbc64ac4de8580d77a6df6fb31f9
+Page 4: 2026-12-28T11:30:51.009Z to 2026-12-28T11:30:51.457Z, HTTP 200, SHA-256 880faa193002ec272e75b9e34e3c3f6b372466e33cb203ca7e571383e7f17e20
+Page 5: 2026-12-28T11:30:51.461Z to 2026-12-28T11:30:51.892Z, HTTP 200, SHA-256 a087e585f4a0468a4c32c7967763bde27c74df2c4e92d3dcda23487cdc1c9a53
+Private snapshot SHA-256 (uncompressed): ec38701b25c017860939cc3d3efd34a54a9c73741199c88a5f6d579021142082
