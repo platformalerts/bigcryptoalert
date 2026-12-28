@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 092612211_FOLLOW_emostaque_menrva33_3e00dce3adb4.txt
+Original SHA-256: be581379c8f173a80d505ce3fe09492bf3a1df1218913eac154746bd58985e51
+Change: FOLLOW @emostaque (ID 407800233) -> @menrva33 (ID 1765118387221323776)
+Original observation (UTC): 2026-12-28T09:26:12.211Z
+Verified at (UTC): 2026-12-28T09:56:16.866Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T09:26:23.023Z
+Profile response SHA-256: 5286abeb4039256c564ae0952174b729e1401763b088d32f7223dec1f18dbf03
+Latest visible post (UTC): 2026-12-28T09:12:42Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 566
+GET https://api.twitter.com/2/users/407800233/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T09:56:16.555Z to 2026-12-28T09:56:16.866Z, HTTP 200, SHA-256 93785840789b80ba4930faeb486f19b1f60a63016c6ea79ec43fc868afafa5f7
+Private snapshot SHA-256 (uncompressed): ed61740dbce7dd4afd7f7dbcc0d3be5999ec3570bd96e0f8c9f222b1b658c64e
