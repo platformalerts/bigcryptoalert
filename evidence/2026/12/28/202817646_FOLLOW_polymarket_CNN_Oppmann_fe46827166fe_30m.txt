@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202817646_FOLLOW_polymarket_CNN_Oppmann_fe46827166fe.txt
+Original SHA-256: 6dd8297d60f853180774a9a7a93528955e9d139c905d71679eaf69df666df06f
+Change: FOLLOW @polymarket (ID 1261335549215989760) -> @CNN_Oppmann (ID 17911562)
+Original observation (UTC): 2026-12-28T20:28:17.646Z
+Verified at (UTC): 2026-12-28T20:58:25.319Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T20:28:28.612Z
+Profile response SHA-256: d08b9691b10f0cb719920fb8db2bf19b853b655c7e06e351c85fb18027850fa3
+Latest visible post (UTC): 2026-12-28T15:24:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5628
+GET https://api.twitter.com/2/users/1261335549215989760/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-28T20:58:23.074Z to 2026-12-28T20:58:23.446Z, HTTP 200, SHA-256 c882ab5edb7cdef44d4f35be2037bb954d86c2226d38066ea6ce0d2a5fc53197
+Page 2: 2026-12-28T20:58:23.451Z to 2026-12-28T20:58:23.813Z, HTTP 200, SHA-256 730b445e6351058c7e450ed1fbadfdaf68a07a2f213406e42ce67b8e0231f64d
+Page 3: 2026-12-28T20:58:23.823Z to 2026-12-28T20:58:24.182Z, HTTP 200, SHA-256 104c9e819cc393fc0e4cb54a86a72d30dc6fdec22cf6fc8d7da6fdad5a1006bb
+Page 4: 2026-12-28T20:58:24.186Z to 2026-12-28T20:58:24.536Z, HTTP 200, SHA-256 2ce3b4e2caa0ed6775f6e84162d11dab7fdcf20abb1506ac9494502b984a7990
+Page 5: 2026-12-28T20:58:24.542Z to 2026-12-28T20:58:24.899Z, HTTP 200, SHA-256 d8f2c9ef81e42c1c0f5623209844fcfdd62302f918492b529f5bc8296b5a60e8
+Page 6: 2026-12-28T20:58:24.904Z to 2026-12-28T20:58:25.319Z, HTTP 200, SHA-256 dfbe28208ce670e98e47a29f72a5a9249e6e09ab084a387b2b533021efab1e95
+Private snapshot SHA-256 (uncompressed): a520ab4d7f23635ed06a13459c0aad101fe2d8ac0cfdf49e28f709102cfa1c0d
