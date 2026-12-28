@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 105920637_FOLLOW_gordonliao_alexolegimas_2ca0964a5af4.txt
+Original SHA-256: fc058380d8082eee97992ef1f0f2cda749a0a7b569891e43c92e20f276629d3a
+Change: FOLLOW @gordonliao (ID 43579221) -> @alexolegimas (ID 1761533439566639105)
+Original observation (UTC): 2026-12-28T10:59:20.637Z
+Verified at (UTC): 2026-12-28T11:29:29.595Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T10:59:23.909Z
+Profile response SHA-256: 2785a08510ffe90be3410e7c87a85012924f48e675615da7294e322f3ac7f33f
+Latest visible post (UTC): 2026-12-28T00:36:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1125
+GET https://api.twitter.com/2/users/43579221/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T11:29:28.854Z to 2026-12-28T11:29:29.356Z, HTTP 200, SHA-256 b1fcc35bbbaa519c6cf2a5802db6402e7e9256bf84edf42998f1e5944ae4b712
+Page 2: 2026-12-28T11:29:29.359Z to 2026-12-28T11:29:29.595Z, HTTP 200, SHA-256 835415eaf18e78ece1b8a9696b6de5389ff68c263d21b23966898e3b64225aad
+Private snapshot SHA-256 (uncompressed): 805b43aa28a204f78d7be55e61664f71c9f0266ea8fa16ad60a99761d5657678
