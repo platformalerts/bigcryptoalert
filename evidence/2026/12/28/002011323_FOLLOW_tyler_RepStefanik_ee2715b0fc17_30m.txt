@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 002011323_FOLLOW_tyler_RepStefanik_ee2715b0fc17.txt
+Original SHA-256: d961d0cbdbc83c60aba459df51a28a4b5777f65f1e5ba33ac23aef1716017f62
+Change: FOLLOW @tyler (ID 24222556) -> @RepStefanik (ID 2962813893)
+Original observation (UTC): 2026-12-28T00:20:11.323Z
+Verified at (UTC): 2026-12-28T00:50:15.694Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2026-12-28T00:20:12.045Z
+Profile response SHA-256: c15f1dba5f7752b15e623d69e3e0bb0be505f63f76c7d2b99cf9b7b07562728d
+Latest visible post (UTC): 2026-05-20T17:37:44Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3665
+GET https://api.twitter.com/2/users/24222556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T00:50:13.847Z to 2026-12-28T00:50:14.195Z, HTTP 200, SHA-256 da3d0c03ecfaf1deaac442a36cd745d49e5055d20382511707275f3cea22a570
+Page 2: 2026-12-28T00:50:14.198Z to 2026-12-28T00:50:14.956Z, HTTP 200, SHA-256 ad75e56ee3b38137942ff5d68475f9540fe708469922c5b638baa3df83d3169d
+Page 3: 2026-12-28T00:50:14.960Z to 2026-12-28T00:50:15.314Z, HTTP 200, SHA-256 8927a133dddebeb9cd4a4c5fb5bda66de5ccacd754f52d2928efc96565125698
+Page 4: 2026-12-28T00:50:15.316Z to 2026-12-28T00:50:15.694Z, HTTP 200, SHA-256 7005598df62d8e3b78dfcdd637d9f00b4236f5422b55e75225f306f88d40de6f
+Private snapshot SHA-256 (uncompressed): eca87a78e38d95c4dbf7b6d102ce3a35c3f9a18534f7c23d507f8d741c32b425
