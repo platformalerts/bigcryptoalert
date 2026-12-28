@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 133012378_FOLLOW_cardano_maureenyam_1a0010287d45.txt
+Original SHA-256: 0e09ec515e430fa8fe7c787a309837c1154535f28768375cd23482c3483e0436
+Change: FOLLOW @cardano (ID 825920479055671296) -> @maureenyam (ID 986382922453278721)
+Original observation (UTC): 2026-12-28T13:30:12.378Z
+Verified at (UTC): 2026-12-28T14:00:16.231Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T13:30:13.321Z
+Profile response SHA-256: f94374b24bc6caf918d1a8a1166f7ce5360834369e1145ca4bedcbcc9c82363d
+Latest visible post (UTC): 2026-12-26T19:19:28Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 856
+GET https://api.twitter.com/2/users/825920479055671296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T14:00:15.878Z to 2026-12-28T14:00:16.231Z, HTTP 200, SHA-256 a71fcfdc811d1e7bd264390911e05aa2aef98dae9d9932cf3e78ab773186df8c
+Private snapshot SHA-256 (uncompressed): 9f43e6de88baaeb97986093726b34e61551c79c018477045e13fc767116887e5
