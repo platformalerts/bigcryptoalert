@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 203425378_UNFOLLOW_soumithchintala_stevenstrogatz_6c89b2bcc3f3
+Change: UNFOLLOW (inferred from account IDs)
+Source: @soumithchintala (ID 70831441) https://x.com/soumithchintala
+Target: @stevenstrogatz (ID 579299426) https://x.com/stevenstrogatz
+X account fields (JSON extract): {"id":"579299426","name":"Steven Strogatz","username":"stevenstrogatz"}
+Observed at (UTC): 2026-12-28T20:34:25.378Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1412
+GET https://api.twitter.com/2/users/70831441/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T08:12:33.867Z to 2026-12-28T08:12:34.274Z, HTTP 200, SHA-256 49a8c3661583608b4a66794e1f395cb5115eb9b7ce5a09fa29de5b6274f8a1c6
+Page 2: 2026-12-28T08:12:34.279Z to 2026-12-28T08:12:34.584Z, HTTP 200, SHA-256 f2d99184d2c2b08349bedae73540860b1d05064ed74637d007570116fde7cb08
+Private snapshot SHA-256 (uncompressed): 3ba32a69ad610ff071249af28d0ea31825f6d49dae4dc6a61e3844ac38168b70
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1411
+GET https://api.twitter.com/2/users/70831441/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T20:34:24.635Z to 2026-12-28T20:34:25.060Z, HTTP 200, SHA-256 e42e034f137315834031a2611c36016953c592283f8ba6231d942712e2ebf2ea
+Page 2: 2026-12-28T20:34:25.064Z to 2026-12-28T20:34:25.378Z, HTTP 200, SHA-256 6f72a7a262d014818b7a5a35a9155d3020afcc7191c424101cd166905f2f9cd2
+Private snapshot SHA-256 (uncompressed): ce14111adeacdfc459e6978c113f8017884a788db298440f57e8ebdaa4443e77
