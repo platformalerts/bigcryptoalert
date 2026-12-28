@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 122507558_UNFOLLOW_sandeepnailwal_alexsicart_936ce9d73248.txt
+Original SHA-256: 4ec80c692262870b374316ae979d5833057303945e010edaba0ef74a60ad98b8
+Change: UNFOLLOW @sandeepnailwal (ID 100798845) -> @alexsicart (ID 751151083)
+Original observation (UTC): 2026-12-28T12:25:07.558Z
+Verified at (UTC): 2026-12-28T12:55:12.966Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-28T12:25:18.092Z
+Profile response SHA-256: d0aa4aed731f1e52fbc06b703791509c39275360bc3671412207e48710e91c83
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4866
+GET https://api.twitter.com/2/users/100798845/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T12:55:10.846Z to 2026-12-28T12:55:11.421Z, HTTP 200, SHA-256 2c53e36ac779e454a7ef01edd886b6b8760cc5bdb26df268b74ef77092465ad4
+Page 2: 2026-12-28T12:55:11.424Z to 2026-12-28T12:55:11.771Z, HTTP 200, SHA-256 68f75c66ae974a55a5c08ea6ce004ce6312db42afd45831085e6d0d834f309dd
+Page 3: 2026-12-28T12:55:11.776Z to 2026-12-28T12:55:12.147Z, HTTP 200, SHA-256 52d57af66fba97a0a5ec71dbf2a267dbe259aed879cca2789cd7060ca763d3df
+Page 4: 2026-12-28T12:55:12.158Z to 2026-12-28T12:55:12.564Z, HTTP 200, SHA-256 6f33eba66c23641befc6d1c4657ba474d7e8cc419ed6bf23e5b1f34c363f782a
+Page 5: 2026-12-28T12:55:12.569Z to 2026-12-28T12:55:12.966Z, HTTP 200, SHA-256 a2c1dcbaf2bf005b0b1b470b4e0320ed1e349e2c344b3cb9c1a8144fcdf0b499
+Private snapshot SHA-256 (uncompressed): a9cd72e6133343516636763a88f91859d9d03f34e66e8a0fe339e2faab63fcc2
