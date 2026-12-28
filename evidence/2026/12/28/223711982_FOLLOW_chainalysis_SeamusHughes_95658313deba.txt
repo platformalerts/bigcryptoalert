@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 223711982_FOLLOW_chainalysis_SeamusHughes_95658313deba
+Change: FOLLOW (inferred from account IDs)
+Source: @chainalysis (ID 2924758090) https://x.com/chainalysis
+Target: @SeamusHughes (ID 19784391) https://x.com/SeamusHughes
+X account fields (JSON extract): {"id":"19784391","name":"Seamus Hughes","username":"SeamusHughes"}
+Observed at (UTC): 2026-12-28T22:37:11.982Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 571
+GET https://api.twitter.com/2/users/2924758090/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T13:47:10.355Z to 2026-12-28T13:47:10.701Z, HTTP 200, SHA-256 5ef1eaac967d26bc7dcc668e580dfc6b1dcbaf7f4e275d19cc5cd0934fae83db
+Private snapshot SHA-256 (uncompressed): bfdaa60ddd6276ff77313c379c779b47f77a84892c0e68d7972a86368837540d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 572
+GET https://api.twitter.com/2/users/2924758090/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T22:37:11.659Z to 2026-12-28T22:37:11.982Z, HTTP 200, SHA-256 ff095eda473d598f0c13e61360fb61dd3dab45da5e1847e57ca8244843078df7
+Private snapshot SHA-256 (uncompressed): 85eee64c29f3323e43997586abf736e4a046601766e2abd00665d2c956d5c9d6
