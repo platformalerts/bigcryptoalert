@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 134024078_FOLLOW_kaitoai_naniXBT_6fa2e98e0d15.txt
+Original SHA-256: 94f655117be0423539aa2b9fbda0fc4ef2f873dae3af91c59a1c66416d777e80
+Change: FOLLOW @kaitoai (ID 1522696492791869445) -> @naniXBT (ID 972557412577284096)
+Original observation (UTC): 2026-12-28T13:40:24.078Z
+Verified at (UTC): 2026-12-28T14:10:26.223Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T13:40:29.530Z
+Profile response SHA-256: a5b0ba0bb41dfd6afead4bc8e12f6137634b1b90f57d74aed4f570fd17fae70b
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 406
+GET https://api.twitter.com/2/users/1522696492791869445/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T14:10:25.919Z to 2026-12-28T14:10:26.223Z, HTTP 200, SHA-256 016de82b30307e8a8ae001b7d876063c58d3533a32fc7a67bdea5bc1c66f10fa
+Private snapshot SHA-256 (uncompressed): 82e4a02171fe699b70184584f3bd0661ccca863731b4d720852f87f1ba7d0744
