@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022317712_FOLLOW_chrisbarrett_was5p_63d6a5b1c383.txt
+Original SHA-256: 06bc72ed8225fd67f9547924e95ea14e737f8aefe870b4b4597ddfaf73381d18
+Change: FOLLOW @chrisbarrett (ID 15510786) -> @was5p (ID 1846362407330881537)
+Original observation (UTC): 2026-12-28T02:23:17.712Z
+Verified at (UTC): 2026-12-28T02:53:19.634Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T02:23:21.110Z
+Profile response SHA-256: edd797e2d2de4955c45ffc014a0f6c6a0483dddf9f782cdd1e1f11d618760958
+Latest visible post (UTC): 2026-12-28T01:43:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 551
+GET https://api.twitter.com/2/users/15510786/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T02:53:19.293Z to 2026-12-28T02:53:19.634Z, HTTP 200, SHA-256 e82031857c215ea0303a514543e20226b781a3d1e7142ef5f6e10746c7addd8e
+Private snapshot SHA-256 (uncompressed): 2cd9c8e44e7971f9d26e448a49fd791ec767807c5fe9931496bc54f8c98ac74f
