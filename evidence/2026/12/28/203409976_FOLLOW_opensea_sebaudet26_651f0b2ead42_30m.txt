@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 203409976_FOLLOW_opensea_sebaudet26_651f0b2ead42.txt
+Original SHA-256: 79880401649eb6ee7a44d9557ec77229d8ea4b33b61a6e11add4aec7889fcff0
+Change: FOLLOW @opensea (ID 946213559213555712) -> @sebaudet26 (ID 3428530816)
+Original observation (UTC): 2026-12-28T20:34:09.976Z
+Verified at (UTC): 2026-12-28T21:04:14.742Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T20:34:12.410Z
+Profile response SHA-256: f31c028145689b6da334cd83e6a51da71436975212e57e963740e8116ebd8063
+Latest visible post (UTC): 2026-12-28T20:21:42Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4001
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T21:04:12.864Z to 2026-12-28T21:04:13.222Z, HTTP 200, SHA-256 91792b549f086787042ca70d3ab18599592d34140b92d005b948aa347378ff75
+Page 2: 2026-12-28T21:04:13.227Z to 2026-12-28T21:04:13.680Z, HTTP 200, SHA-256 cbb28e440402828530975572b10cf28758c5972c3ca57d3b89022ce3b776fa6f
+Page 3: 2026-12-28T21:04:13.685Z to 2026-12-28T21:04:14.152Z, HTTP 200, SHA-256 be60538bc72a202987cf34456eea8ce391f30ea76cbcd08a75683a6dc112b1d9
+Page 4: 2026-12-28T21:04:14.156Z to 2026-12-28T21:04:14.531Z, HTTP 200, SHA-256 a10019ae4ba8b69d00680090b7e45ecf8f4a0db5d598aabdab0708d37a98f204
+Page 5: 2026-12-28T21:04:14.538Z to 2026-12-28T21:04:14.742Z, HTTP 200, SHA-256 58ba167d4ea6df489deee3500774b4e5e404c6536fd203bded6da474ba5f98ae
+Private snapshot SHA-256 (uncompressed): 6b5048e8df504093489cdbcdd0ece4207f0dd97117e725faef4d5ce1732c8292
