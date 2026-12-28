@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 224014776_FOLLOW_wsford_DavidD_Chapman_873b5485c37c.txt
+Original SHA-256: 90d551713a968c1d6f1be9c708d798f052f8698a7e52fdaab251b73327328c96
+Change: FOLLOW @wsford (ID 143489027) -> @DavidD_Chapman (ID 3063933906)
+Original observation (UTC): 2026-12-28T22:40:14.776Z
+Verified at (UTC): 2026-12-28T23:10:18.582Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T22:40:21.056Z
+Profile response SHA-256: 3e24da1c704430118f3e344a1f53a5ce0036e534e48df4491ffb58820456e236
+Latest visible post (UTC): 2026-12-28T22:37:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1730
+GET https://api.twitter.com/2/users/143489027/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T23:10:17.880Z to 2026-12-28T23:10:18.244Z, HTTP 200, SHA-256 0ac94a174766390566fcb2473f58bfce64f171cee50545fc87f1d730563d81bd
+Page 2: 2026-12-28T23:10:18.247Z to 2026-12-28T23:10:18.582Z, HTTP 200, SHA-256 84a46aafb902ca4ae846c02f1a5c74eb9f8b78e79d7c00a28423a52830626ec8
+Private snapshot SHA-256 (uncompressed): 1afea82125239bc3524e07cffc585854f1a37752e376696108834386110d38cf
