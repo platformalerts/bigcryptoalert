@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 113051892_FOLLOW_cdixon_esrtweet_cc53e84083aa.txt
+Original SHA-256: e4913acb8291a6c1fd9012169ecd7165ec5e7974cb9f01e111d73568b346ac36
+Change: FOLLOW @cdixon (ID 2529971) -> @esrtweet (ID 147346374)
+Original observation (UTC): 2026-12-28T11:30:51.892Z
+Verified at (UTC): 2026-12-28T12:00:55.927Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T11:30:56.089Z
+Profile response SHA-256: 281d8b24337bfe3d6811e6fc643d4203b3bbd933b77b78cbf1ad61e6507197a4
+Latest visible post (UTC): 2026-12-28T11:13:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4853
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T12:00:53.849Z to 2026-12-28T12:00:54.272Z, HTTP 200, SHA-256 c0e822432e381534e2540f25cfe6eb95b2cebb8ed277172f4c9bcc3237bdffdb
+Page 2: 2026-12-28T12:00:54.274Z to 2026-12-28T12:00:54.688Z, HTTP 200, SHA-256 5f0129622f750f97534732e0efd70c590c737b63d9186fd458a9fc464c4bd7e6
+Page 3: 2026-12-28T12:00:54.692Z to 2026-12-28T12:00:55.070Z, HTTP 200, SHA-256 200ddd5ce371aa01441cefee554012522487dbc64ac4de8580d77a6df6fb31f9
+Page 4: 2026-12-28T12:00:55.073Z to 2026-12-28T12:00:55.504Z, HTTP 200, SHA-256 880faa193002ec272e75b9e34e3c3f6b372466e33cb203ca7e571383e7f17e20
+Page 5: 2026-12-28T12:00:55.509Z to 2026-12-28T12:00:55.927Z, HTTP 200, SHA-256 a087e585f4a0468a4c32c7967763bde27c74df2c4e92d3dcda23487cdc1c9a53
+Private snapshot SHA-256 (uncompressed): 7c4006dbeb77761226b6c2109dadc743c61ed1d4119c0f81bd021243c22b7a03
