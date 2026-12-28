@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 082405380_FOLLOW_qwik_graylark_70dde75db246.txt
+Original SHA-256: 8d2c9516c50a9daeccada0d73b16c06b070ee2a7753aa84a44eb9156a3a87fb4
+Change: FOLLOW @qwik (ID 93498250) -> @graylark (ID 1579621866938974210)
+Original observation (UTC): 2026-12-28T08:24:05.380Z
+Verified at (UTC): 2026-12-28T08:54:11.696Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T08:24:12.605Z
+Profile response SHA-256: ad3b002e766f7db748a1098b237bee1242e5a6559002ae35cd45e600a8dcce9b
+Latest visible post (UTC): 2026-12-27T22:48:16Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 243
+GET https://api.twitter.com/2/users/93498250/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T08:54:11.293Z to 2026-12-28T08:54:11.696Z, HTTP 200, SHA-256 9229fd46a6d2440cf9811ed2ecab1c11e005b217bde803d5ddca6ab3a34fff80
+Private snapshot SHA-256 (uncompressed): d3344d689082a9b7aab67a80bb50bb50c4412fac2fd85731d7bf80785a5ba465
