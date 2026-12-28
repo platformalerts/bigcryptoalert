@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 140818410_FOLLOW_davidmarcus_thinkymachines_5094483487aa.txt
+Original SHA-256: caf26c8c51746c28cf1ff8d1660fe1aeec83262c4a3b04fec1c3c30cf8890822
+Change: FOLLOW @davidmarcus (ID 1237411) -> @thinkymachines (ID 1891523745929732096)
+Original observation (UTC): 2026-12-28T14:08:18.410Z
+Verified at (UTC): 2026-12-28T14:38:20.620Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T14:08:27.659Z
+Profile response SHA-256: f2de091a5e4bc2475c7c3ff06dce5bcc6432b7b80faee3ac2cad8c80eee22ccf
+Latest visible post (UTC): 2026-12-25T01:10:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1486
+GET https://api.twitter.com/2/users/1237411/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T14:38:19.849Z to 2026-12-28T14:38:20.285Z, HTTP 200, SHA-256 66ed3254ef3ad0706415d73f42ea4a51551c03fd9966cab19c8968c92ea7f210
+Page 2: 2026-12-28T14:38:20.288Z to 2026-12-28T14:38:20.620Z, HTTP 200, SHA-256 2f28e76969030817fe0f44c86b44475cb19a77a255cdefe2868c2bd50b593a1c
+Private snapshot SHA-256 (uncompressed): 6d5671e1836b1b5530a905e5f45fd67e0f41f58e89e70ef9a2d2886fc9ef8027
