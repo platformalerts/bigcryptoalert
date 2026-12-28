@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 070713058_FOLLOW_polymarket_Purpman123_a31c158e1ff4.txt
+Original SHA-256: a5e31fb4f45f87019aeea03f4ff190e25463ba84b2dd72b888ea73913667c743
+Change: FOLLOW @polymarket (ID 1261335549215989760) -> @Purpman123 (ID 1735148335239946240)
+Original observation (UTC): 2026-12-28T07:07:13.058Z
+Verified at (UTC): 2026-12-28T07:37:18.055Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T07:07:24.778Z
+Profile response SHA-256: 6030886565a8b971bc656cee12107cdd8c755e67011882c7e80238d3f36da380
+Latest visible post (UTC): 2026-12-09T04:21:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5628
+GET https://api.twitter.com/2/users/1261335549215989760/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-28T07:37:15.855Z to 2026-12-28T07:37:16.229Z, HTTP 200, SHA-256 36353c448737f5893488bdb3628660d69afffea89a492f129981b591c3a14765
+Page 2: 2026-12-28T07:37:16.232Z to 2026-12-28T07:37:16.631Z, HTTP 200, SHA-256 3a07b2fe10c95cdd0f9bfac29c3773bc22f49097749da468a70b788073aad875
+Page 3: 2026-12-28T07:37:16.639Z to 2026-12-28T07:37:17.016Z, HTTP 200, SHA-256 751c1f6d22f63223a8a596fe5e9bae37febf64186a1ed22a24ce9f74636d3fd4
+Page 4: 2026-12-28T07:37:17.021Z to 2026-12-28T07:37:17.399Z, HTTP 200, SHA-256 2983c9226e70ce0568b514225cd64467903e73f11d65be2ce1033e7f8cd0ae9f
+Page 5: 2026-12-28T07:37:17.407Z to 2026-12-28T07:37:17.740Z, HTTP 200, SHA-256 cb8fafdb649acdf1f153d7b7d3d26942a5aff165a236d7954f430f6a1dac8c83
+Page 6: 2026-12-28T07:37:17.744Z to 2026-12-28T07:37:18.055Z, HTTP 200, SHA-256 dfbe28208ce670e98e47a29f72a5a9249e6e09ab084a387b2b533021efab1e95
+Private snapshot SHA-256 (uncompressed): dc2053076252cca186bf6fd70a614d8ec7f0e1322268cc9fed5337149b873751
