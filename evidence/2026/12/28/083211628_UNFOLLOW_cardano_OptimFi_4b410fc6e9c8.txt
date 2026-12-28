@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 083211628_UNFOLLOW_cardano_OptimFi_4b410fc6e9c8
+Change: UNFOLLOW (inferred from account IDs)
+Source: @cardano (ID 825920479055671296) https://x.com/cardano
+Target: @OptimFi (ID 1438693540150882305) https://x.com/OptimFi
+X account fields (JSON extract): {"id":"1438693540150882305","name":"Optim Finance","username":"OptimFi"}
+Observed at (UTC): 2026-12-28T08:32:11.628Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 856
+GET https://api.twitter.com/2/users/825920479055671296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T06:53:39.163Z to 2026-12-27T06:53:39.476Z, HTTP 200, SHA-256 3a520ad371e7dc5cbe3dd66dc231cca633ac438b857349eaa81a986338c87f8d
+Private snapshot SHA-256 (uncompressed): cde78b2b7668af4b9ecfb6ecb1ff0f621729b1a5c29cd10d7c56d7c766281af0
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 855
+GET https://api.twitter.com/2/users/825920479055671296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T08:32:11.284Z to 2026-12-28T08:32:11.628Z, HTTP 200, SHA-256 d5a27859a77f92f849bce950544f6b414a52582399b17fd8195a1c8c10a5a812
+Private snapshot SHA-256 (uncompressed): 0a236db5f38250cd5ffce82b4af73c554ae13d73e35b6f60de434767d7f45d5a
