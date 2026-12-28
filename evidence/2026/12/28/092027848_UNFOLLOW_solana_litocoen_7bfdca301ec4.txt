@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 092027848_UNFOLLOW_solana_litocoen_7bfdca301ec4
+Change: UNFOLLOW (inferred from account IDs)
+Source: @solana (ID 951329744804392960) https://x.com/solana
+Target: @litocoen (ID 190634593) https://x.com/litocoen
+X account fields (JSON extract): {"id":"190634593","name":"lito","username":"litocoen"}
+Observed at (UTC): 2026-12-28T09:20:27.848Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3796
+GET https://api.twitter.com/2/users/951329744804392960/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T06:51:35.749Z to 2026-12-28T06:51:36.110Z, HTTP 200, SHA-256 46a1781d90d91629e162fb5e58a65c64ca85704d6dfaff1212369ab08d22efbd
+Page 2: 2026-12-28T06:51:36.113Z to 2026-12-28T06:51:36.524Z, HTTP 200, SHA-256 97ce60487d9222e56f93f137778d5edbdd03eec463bb1f23c76c0a5ffa837bcc
+Page 3: 2026-12-28T06:51:36.533Z to 2026-12-28T06:51:36.866Z, HTTP 200, SHA-256 3a8249c5a50bf18c8bf5987e218a522bdd08fa83ac1c633edb5f5a597d4c9566
+Page 4: 2026-12-28T06:51:36.870Z to 2026-12-28T06:51:37.454Z, HTTP 200, SHA-256 dac596b4bfdd857da1059d31059a78b81143151091a96dee1780613a873c51bd
+Private snapshot SHA-256 (uncompressed): c7a5ac14a6610feb0ba0515c9cc2c9b017ebb3dd202df220a5d36bb993d13a62
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3795
+GET https://api.twitter.com/2/users/951329744804392960/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T09:20:26.349Z to 2026-12-28T09:20:26.764Z, HTTP 200, SHA-256 46a1781d90d91629e162fb5e58a65c64ca85704d6dfaff1212369ab08d22efbd
+Page 2: 2026-12-28T09:20:26.768Z to 2026-12-28T09:20:27.116Z, HTTP 200, SHA-256 1aef31e9e23de60a029e6a6e31bff7160e2ed412658f0437ee9fa4e57fb726cf
+Page 3: 2026-12-28T09:20:27.122Z to 2026-12-28T09:20:27.526Z, HTTP 200, SHA-256 0626e5d831281441a2211002bec86e2bcab01fda621ff54cec6aaeb2a58be960
+Page 4: 2026-12-28T09:20:27.532Z to 2026-12-28T09:20:27.848Z, HTTP 200, SHA-256 82ec5d31d296bdff7a6bb281ae4b63fd3aef4e1bf5f341985f57ef190be28e3f
+Private snapshot SHA-256 (uncompressed): a3acdeb00a5e56e1167526eaf98ea5fbce545fe2b89852938946ee3ff01032ef
