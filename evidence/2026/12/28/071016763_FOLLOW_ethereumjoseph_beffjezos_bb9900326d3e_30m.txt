@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 071016763_FOLLOW_ethereumjoseph_beffjezos_bb9900326d3e.txt
+Original SHA-256: 82d4f3203e161ee25142256ccd42dfd1de8b1f136739073873a0964537e221b0
+Change: FOLLOW @ethereumjoseph (ID 2362854624) -> @beffjezos (ID 1556550048862928898)
+Original observation (UTC): 2026-12-28T07:10:16.763Z
+Verified at (UTC): 2026-12-28T07:40:24.321Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T07:10:18.118Z
+Profile response SHA-256: a9f48a1ad61af362a0679f69c16a2a12b58c99d46aa07712944c7b308bd9624d
+Latest visible post (UTC): 2026-12-28T07:09:42Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4118
+GET https://api.twitter.com/2/users/2362854624/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-28T07:40:22.385Z to 2026-12-28T07:40:22.771Z, HTTP 200, SHA-256 e4bc6ab3f104e4ca5aaafec3d013243cf9d20eb36c427521f925a2d71daf7b08
+Page 2: 2026-12-28T07:40:22.778Z to 2026-12-28T07:40:23.276Z, HTTP 200, SHA-256 6167e2e55dd54d020e612106ea7f7ba42b87ade7f53fc809fa8bc12d3dfd5c2a
+Page 3: 2026-12-28T07:40:23.284Z to 2026-12-28T07:40:23.641Z, HTTP 200, SHA-256 0fa342381657128a0b3964e6f13990c42d175d98b868b97fe99f43208788558c
+Page 4: 2026-12-28T07:40:23.646Z to 2026-12-28T07:40:24.088Z, HTTP 200, SHA-256 3d875a503806dd4e62caf5bdb7ad370aee99a9e4416d62b5d1ae3efc51ebfd2f
+Page 5: 2026-12-28T07:40:24.091Z to 2026-12-28T07:40:24.321Z, HTTP 200, SHA-256 18817ede38ff2ab92a28ae00ccfde1532e01153a73199640c782d7374a9f5511
+Private snapshot SHA-256 (uncompressed): c9a407856afd0f184cdeeaa63961ad7f232a28607a469b3de71b4a68ad36b433
