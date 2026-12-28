@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 082405380_FOLLOW_qwik_heinenbros_848d800fc852.txt
+Original SHA-256: adb42e39a3a7def75a834a9b19d9277ea3d8e8be1ed3c75b6ca87878c3f1b2e4
+Change: FOLLOW @qwik (ID 93498250) -> @heinenbros (ID 1686459124031045646)
+Original observation (UTC): 2026-12-28T08:24:05.380Z
+Verified at (UTC): 2026-12-28T08:54:11.696Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T08:24:13.221Z
+Profile response SHA-256: dabf7892be9ce62c80bbab61008061cdc0ae1fa910e8bf2e480db46e00257a9f
+Latest visible post (UTC): 2026-12-28T04:01:24Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 243
+GET https://api.twitter.com/2/users/93498250/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T08:54:11.293Z to 2026-12-28T08:54:11.696Z, HTTP 200, SHA-256 9229fd46a6d2440cf9811ed2ecab1c11e005b217bde803d5ddca6ab3a34fff80
+Private snapshot SHA-256 (uncompressed): d3344d689082a9b7aab67a80bb50bb50c4412fac2fd85731d7bf80785a5ba465
