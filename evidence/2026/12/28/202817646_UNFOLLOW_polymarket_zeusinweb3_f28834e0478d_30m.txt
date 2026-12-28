@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202817646_UNFOLLOW_polymarket_zeusinweb3_f28834e0478d.txt
+Original SHA-256: 47428b54cb0e0b0bdc216b7b5292d6a04f457b81db24d8653bf916fd488c0f7b
+Change: UNFOLLOW @polymarket (ID 1261335549215989760) -> @zeusinweb3 (ID 745140737851826176)
+Original observation (UTC): 2026-12-28T20:28:17.646Z
+Verified at (UTC): 2026-12-28T20:58:25.319Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T20:28:29.566Z
+Profile response SHA-256: b5a709375c8e519890a87cf225b11ab44c85f43aea61eff0e7b91cc3854e3b53
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5628
+GET https://api.twitter.com/2/users/1261335549215989760/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-28T20:58:23.074Z to 2026-12-28T20:58:23.446Z, HTTP 200, SHA-256 c882ab5edb7cdef44d4f35be2037bb954d86c2226d38066ea6ce0d2a5fc53197
+Page 2: 2026-12-28T20:58:23.451Z to 2026-12-28T20:58:23.813Z, HTTP 200, SHA-256 730b445e6351058c7e450ed1fbadfdaf68a07a2f213406e42ce67b8e0231f64d
+Page 3: 2026-12-28T20:58:23.823Z to 2026-12-28T20:58:24.182Z, HTTP 200, SHA-256 104c9e819cc393fc0e4cb54a86a72d30dc6fdec22cf6fc8d7da6fdad5a1006bb
+Page 4: 2026-12-28T20:58:24.186Z to 2026-12-28T20:58:24.536Z, HTTP 200, SHA-256 2ce3b4e2caa0ed6775f6e84162d11dab7fdcf20abb1506ac9494502b984a7990
+Page 5: 2026-12-28T20:58:24.542Z to 2026-12-28T20:58:24.899Z, HTTP 200, SHA-256 d8f2c9ef81e42c1c0f5623209844fcfdd62302f918492b529f5bc8296b5a60e8
+Page 6: 2026-12-28T20:58:24.904Z to 2026-12-28T20:58:25.319Z, HTTP 200, SHA-256 dfbe28208ce670e98e47a29f72a5a9249e6e09ab084a387b2b533021efab1e95
+Private snapshot SHA-256 (uncompressed): a520ab4d7f23635ed06a13459c0aad101fe2d8ac0cfdf49e28f709102cfa1c0d
