@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 130519843_FOLLOW_solana_naniXBT_9da51adf3c04.txt
+Original SHA-256: 09c4e9221917ae9028066f5b9e5c9db6db6bc0fc0ca4fb356b64d0f9eed6efdc
+Change: FOLLOW @solana (ID 951329744804392960) -> @naniXBT (ID 972557412577284096)
+Original observation (UTC): 2026-12-28T13:05:19.843Z
+Verified at (UTC): 2026-12-28T13:35:25.348Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-28T13:05:29.251Z
+Profile response SHA-256: a5b0ba0bb41dfd6afead4bc8e12f6137634b1b90f57d74aed4f570fd17fae70b
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3796
+GET https://api.twitter.com/2/users/951329744804392960/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-28T13:35:23.853Z to 2026-12-28T13:35:24.250Z, HTTP 200, SHA-256 46a1781d90d91629e162fb5e58a65c64ca85704d6dfaff1212369ab08d22efbd
+Page 2: 2026-12-28T13:35:24.254Z to 2026-12-28T13:35:24.585Z, HTTP 200, SHA-256 bdc5bf2bda9a1843302e0fbff7b9689c11780c2a037da86b2b263d42dba4fb93
+Page 3: 2026-12-28T13:35:24.593Z to 2026-12-28T13:35:24.993Z, HTTP 200, SHA-256 9fd96859ad57f211f2e56428a0c6b3f44e55a57c8522e3111cc76bf5465b2afe
+Page 4: 2026-12-28T13:35:25.003Z to 2026-12-28T13:35:25.348Z, HTTP 200, SHA-256 dac596b4bfdd857da1059d31059a78b81143151091a96dee1780613a873c51bd
+Private snapshot SHA-256 (uncompressed): b716355b57517e201e38fc81e252d043e5db0d1bde970b4cb1f5533f5cdd8175
