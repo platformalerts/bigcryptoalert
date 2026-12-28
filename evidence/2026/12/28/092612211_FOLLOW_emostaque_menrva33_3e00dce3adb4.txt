@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 092612211_FOLLOW_emostaque_menrva33_3e00dce3adb4
+Change: FOLLOW (inferred from account IDs)
+Source: @emostaque (ID 407800233) https://x.com/emostaque
+Target: @menrva33 (ID 1765118387221323776) https://x.com/menrva33
+X account fields (JSON extract): {"id":"1765118387221323776","name":"Marco","username":"menrva33"}
+Observed at (UTC): 2026-12-28T09:26:12.211Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 565
+GET https://api.twitter.com/2/users/407800233/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-27T16:16:05.436Z to 2026-12-27T16:16:05.765Z, HTTP 200, SHA-256 a88b35a64a5bd8e53bf0cf91bc5e9162a184f31ca513212b16f88cc7cd38902f
+Private snapshot SHA-256 (uncompressed): 7bb89eaeafaf6b37c644a81004eca8efe746795eeb069679cdec7122e77b18c5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 566
+GET https://api.twitter.com/2/users/407800233/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T09:26:11.932Z to 2026-12-28T09:26:12.211Z, HTTP 200, SHA-256 93785840789b80ba4930faeb486f19b1f60a63016c6ea79ec43fc868afafa5f7
+Private snapshot SHA-256 (uncompressed): c9d8b1e4434d79b487bf106da6c0e69b6ac973ad29ec7fc242390fde524c7ffb
