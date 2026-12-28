@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200408266_UNFOLLOW_mansourtarek__OraclumCapital_b06c3f9716ad.txt
+Original SHA-256: 968f99537ea6c0bebf493e7d3380ff423bd950599fba04baa1b545742b97bb88
+Change: UNFOLLOW @mansourtarek_ (ID 1362103982089531392) -> @OraclumCapital (ID 728510811065462785)
+Original observation (UTC): 2026-12-28T20:04:08.266Z
+Verified at (UTC): 2026-12-28T20:34:12.130Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-28T20:04:14.035Z
+Profile response SHA-256: c654850ae2d033334a4fcc99b4688236e9ccc96648dc5870aacecc5b83fa845b
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2459
+GET https://api.twitter.com/2/users/1362103982089531392/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-28T20:34:10.863Z to 2026-12-28T20:34:11.234Z, HTTP 200, SHA-256 ba2a632c554ec8c887b59b22993a45b7d136c333b5f195e640be8c075fdaea4e
+Page 2: 2026-12-28T20:34:11.237Z to 2026-12-28T20:34:11.828Z, HTTP 200, SHA-256 f508c3cb989b7ab34d5d00e15453ff77d158e8a3d955fb0e59a98d62e0c2aad0
+Page 3: 2026-12-28T20:34:11.830Z to 2026-12-28T20:34:12.130Z, HTTP 200, SHA-256 35e3f10867470c29b077adf29234cce7f9b7f69e4b3fd3cf952150694e98c50f
+Private snapshot SHA-256 (uncompressed): f96500547edd7add3e694fb019b7c4c64e933758c4bcbe2b4ca53aebda13985e
