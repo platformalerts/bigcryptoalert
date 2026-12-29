@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 054917742_FOLLOW_teortaxestex_taoroalin_890b08c26a5a.txt
+Original SHA-256: c53101b91ca17d5640135d6b79df10238b53debc92717e14df600b43aff48c53
+Change: FOLLOW @teortaxestex (ID 192201556) -> @taoroalin (ID 3398097423)
+Original observation (UTC): 2026-12-29T05:49:17.742Z
+Verified at (UTC): 2026-12-29T06:19:24.631Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T05:49:26.952Z
+Profile response SHA-256: b090a19c3ef5f60e7c385357e90645377961dda60b1f17f16eb4a11cdd5ee6cb
+Latest visible post (UTC): 2026-12-25T16:08:32Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3563
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-29T06:19:22.906Z to 2026-12-29T06:19:23.282Z, HTTP 200, SHA-256 dab2ed9d3da6974a43655c0ec6a65b34030ecf0148443e10828f1016c587da8d
+Page 2: 2026-12-29T06:19:23.285Z to 2026-12-29T06:19:23.626Z, HTTP 200, SHA-256 6511c580a5e18026db05454a1d6b4bc3060e9c4f659fb87a6807f681121a839b
+Page 3: 2026-12-29T06:19:23.631Z to 2026-12-29T06:19:24.086Z, HTTP 200, SHA-256 67cfcac0dd62e6eb7de8e8a2dfbc73a397d5e5fb11c8d2d8d38ddd46c32d1158
+Page 4: 2026-12-29T06:19:24.090Z to 2026-12-29T06:19:24.631Z, HTTP 200, SHA-256 fa33862a23e5b3c34fcd60bafca40bd5b3280c773120bc36bcb1e836dd703073
+Private snapshot SHA-256 (uncompressed): 79365239d0b2784d246e11a48fa465ae5f0305c3b49610d335ec9e73bc919cd4
