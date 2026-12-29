@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 184112438_FOLLOW_cardano_marcus_hamm3r_3df11c463ca6
+Change: FOLLOW (inferred from account IDs)
+Source: @cardano (ID 825920479055671296) https://x.com/cardano
+Target: @marcus_hamm3r (ID 702609311437086720) https://x.com/marcus_hamm3r
+X account fields (JSON extract): {"id":"702609311437086720","name":"Marcus {OCTAS Cardano Pool}","username":"marcus_hamm3r"}
+Observed at (UTC): 2026-12-29T18:41:12.438Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 856
+GET https://api.twitter.com/2/users/825920479055671296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T14:55:13.313Z to 2026-12-29T14:55:13.666Z, HTTP 200, SHA-256 a71fcfdc811d1e7bd264390911e05aa2aef98dae9d9932cf3e78ab773186df8c
+Private snapshot SHA-256 (uncompressed): cdd2a5395fb5d0b70eca0b37b4d70cc60957b1b5dac023fc3a21097016fdaafb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 858
+GET https://api.twitter.com/2/users/825920479055671296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T18:41:11.995Z to 2026-12-29T18:41:12.438Z, HTTP 200, SHA-256 7d98f4e60b88e58d564c8deda61644480b2b2f5384936520a062250037477e54
+Private snapshot SHA-256 (uncompressed): 0aa8205058c78fecb1fbc25e57f3caa4bf6676745c65f30a31ec4c965bfebf60
