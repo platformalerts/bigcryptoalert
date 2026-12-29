@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 233211001_FOLLOW_joshwoodward_siliconvalleymm_a3c0fba7d053
+Change: FOLLOW (inferred from account IDs)
+Source: @joshwoodward (ID 206546319) https://x.com/joshwoodward
+Target: @siliconvalleymm (ID 315125504) https://x.com/siliconvalleymm
+X account fields (JSON extract): {"id":"315125504","name":"Marina Mogilko","username":"siliconvalleymm"}
+Observed at (UTC): 2026-12-29T23:32:11.001Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 797
+GET https://api.twitter.com/2/users/206546319/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T04:17:10.420Z to 2026-12-29T04:17:10.773Z, HTTP 200, SHA-256 6da185a54341d38e55dcb3a46f23b581f9d57c2a864653a4452617ee074c5128
+Private snapshot SHA-256 (uncompressed): 9cbd909341d51e95495d79a692dded20c30d96ea5f7da91a3256594541a0ce7b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 798
+GET https://api.twitter.com/2/users/206546319/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T23:32:10.622Z to 2026-12-29T23:32:11.001Z, HTTP 200, SHA-256 f40dbf02d713e960975e6be3049d5ab7522606fa7b9be0ab503abda31f8ed677
+Private snapshot SHA-256 (uncompressed): 54e59baeb8a2c55a2e11e69becc880faeb994277f4ee478ed266eedbbda9b549
