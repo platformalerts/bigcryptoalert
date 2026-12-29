@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 041432259_FOLLOW_cmsholdings_naniXBT_f0949d24d24a.txt
+Original SHA-256: 9462f0b6d9ec8e66a8dfff29671c52dd1f2043f9ea24490f41e3659e53a06b0c
+Change: FOLLOW @cmsholdings (ID 1196542741871771648) -> @naniXBT (ID 972557412577284096)
+Original observation (UTC): 2026-12-29T04:14:32.259Z
+Verified at (UTC): 2026-12-29T04:44:36.467Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T04:14:38.186Z
+Profile response SHA-256: a5b0ba0bb41dfd6afead4bc8e12f6137634b1b90f57d74aed4f570fd17fae70b
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1242
+GET https://api.twitter.com/2/users/1196542741871771648/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T04:44:35.863Z to 2026-12-29T04:44:36.218Z, HTTP 200, SHA-256 f204bbf1266454d8552691d4a18266f28f9a217ed31233077cfe7c1406c26371
+Page 2: 2026-12-29T04:44:36.221Z to 2026-12-29T04:44:36.467Z, HTTP 200, SHA-256 8af5dd5462df35304c8f221e39f68daa3ea6c0894688b0ddc604c5498f36e72a
+Private snapshot SHA-256 (uncompressed): a194c2040c83fbac577dac4784bcc9656412de525370808cf27806af77276b04
