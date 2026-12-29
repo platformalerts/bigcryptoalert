@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 151505292_UNFOLLOW_mikebelshe__Phil_Wilson__b36c168a7ba8.txt
+Original SHA-256: cc9689f0acfb7438ceba7ce878ab0039d627a78039d286f6cde8cd8566a7caf5
+Change: UNFOLLOW @mikebelshe (ID 141145166) -> @_Phil_Wilson_ (ID 365278737)
+Original observation (UTC): 2026-12-29T15:15:05.292Z
+Verified at (UTC): 2026-12-29T15:45:15.629Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T15:15:12.035Z
+Profile response SHA-256: 0ef3dab775609ad1f7b98569152576c883bc867c6dd09363d3779b7bb929a058
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1414
+GET https://api.twitter.com/2/users/141145166/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T15:45:14.845Z to 2026-12-29T15:45:15.339Z, HTTP 200, SHA-256 25f7dae33d5047fa5b78d268a8f9cd36743751a7ae69b218e07cf17dcf90b217
+Page 2: 2026-12-29T15:45:15.343Z to 2026-12-29T15:45:15.629Z, HTTP 200, SHA-256 45c228bd74b1ddb1b8df486f0238531bed6f0108e73eb5dfceee350505a1b9da
+Private snapshot SHA-256 (uncompressed): 79d833216396f01bedb99ff66ced8ff67df68c0503ee68325e91873b65d35d13
