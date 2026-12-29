@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 012825011_FOLLOW_olivercameron_AraachieA_23a0b0f72076
+Change: FOLLOW (inferred from account IDs)
+Source: @olivercameron (ID 13634322) https://x.com/olivercameron
+Target: @AraachieA (ID 713823653834711041) https://x.com/AraachieA
+X account fields (JSON extract): {"id":"713823653834711041","name":"Aram Davtyan","username":"AraachieA"}
+Observed at (UTC): 2026-12-29T01:28:25.011Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 500
+GET https://api.twitter.com/2/users/13634322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T11:48:14.175Z to 2026-12-28T11:48:14.481Z, HTTP 200, SHA-256 9260a5bae09bceae3c4270a7a19e9b4aa617bb525c113f6bd4583e2c4e4dde22
+Private snapshot SHA-256 (uncompressed): b5601016c663b14f1b4690e04a902030227cc1555ff197cd8453a0a4db21a2c9
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 501
+GET https://api.twitter.com/2/users/13634322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T01:28:24.706Z to 2026-12-29T01:28:25.011Z, HTTP 200, SHA-256 e023aa9fc7970367f6671df3c2d2dcca3f4ed455c1a70d24a49e3744635506f9
+Private snapshot SHA-256 (uncompressed): 3613c2cded41fd59322663d51dce71bd9bea13d199b521650eb30499aa28d18b
