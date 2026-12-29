@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 082619157_FOLLOW_emostaque_swyx_09fcbb74bb2e.txt
+Original SHA-256: 7d8956b96581337c6434458edd3858fb15b150e64184488172f1974dd0aa83b5
+Change: FOLLOW @emostaque (ID 407800233) -> @swyx (ID 33521530)
+Original observation (UTC): 2026-12-29T08:26:19.157Z
+Verified at (UTC): 2026-12-29T08:56:23.173Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T08:26:25.146Z
+Profile response SHA-256: 618f76820a74c281ecd5ad24cab7ab2008715f8f4b0ded547fd0a67dc167ffd7
+Latest visible post (UTC): 2026-12-29T07:21:10Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 567
+GET https://api.twitter.com/2/users/407800233/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T08:56:22.854Z to 2026-12-29T08:56:23.173Z, HTTP 200, SHA-256 6a5f664b69dff321777ddc121cdcf285fe920b6df8d3db32724b0c1cbc196725
+Private snapshot SHA-256 (uncompressed): 2d59be2aeb876f6237a8a592b0b98cc55eb5c902509ddd6d5ff44868b9c70f4a
