@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064206703_FOLLOW_alamedatrabucco_KalashTabhane_a309666c8576.txt
+Original SHA-256: deb1f12514cb358afa099012387ca9cb18f4bfda306dbd2e850d990f838257ca
+Change: FOLLOW @alamedatrabucco (ID 1260642356753129472) -> @KalashTabhane (ID 1445983651494203395)
+Original observation (UTC): 2026-12-29T06:42:06.703Z
+Verified at (UTC): 2026-12-29T07:12:17.107Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T06:42:16.107Z
+Profile response SHA-256: 21d08a2b650a328a45a6f04f73a8f03dfd0282bdd3c04a07a6b1463d204d08a7
+Latest visible post (UTC): 2026-12-28T17:55:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 164
+GET https://api.twitter.com/2/users/1260642356753129472/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T07:12:16.863Z to 2026-12-29T07:12:17.107Z, HTTP 200, SHA-256 b36e3fa7064da77308dce0fa38c22fb2ce35fe83ed6b451b41de60fc8b2dd06f
+Private snapshot SHA-256 (uncompressed): 4484c5cd34f63d9925ae6e4ab249b03b0d3a4c5cba7ab8a276e05e795bd55476
