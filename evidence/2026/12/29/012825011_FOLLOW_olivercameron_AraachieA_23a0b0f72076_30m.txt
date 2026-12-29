@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 012825011_FOLLOW_olivercameron_AraachieA_23a0b0f72076.txt
+Original SHA-256: e170afd2faf606b6007085c3796d052e8410503826bc69e2480e6202c16f471f
+Change: FOLLOW @olivercameron (ID 13634322) -> @AraachieA (ID 713823653834711041)
+Original observation (UTC): 2026-12-29T01:28:25.011Z
+Verified at (UTC): 2026-12-29T01:58:36.151Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T01:28:31.381Z
+Profile response SHA-256: c56005862166a5294a8dab1382c1bb244ec0d8aa5944e2a9fc0938d0b911b6d0
+Latest visible post (UTC): 2026-12-05T20:53:16Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 501
+GET https://api.twitter.com/2/users/13634322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T01:58:35.838Z to 2026-12-29T01:58:36.151Z, HTTP 200, SHA-256 e023aa9fc7970367f6671df3c2d2dcca3f4ed455c1a70d24a49e3744635506f9
+Private snapshot SHA-256 (uncompressed): 2f26ce22246395af50d5b60b091177fa4a904ca32d2ed1526e04f230d486cb9e
