@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222425039_FOLLOW_polymarket_qephatziel_54a19588f946.txt
+Original SHA-256: faa27182b68e27aec69bb0dc186ab2a71fcbeb7dc9642ab11392d6ae22c1ea46
+Change: FOLLOW @polymarket (ID 1261335549215989760) -> @qephatziel (ID 961853754784886784)
+Original observation (UTC): 2026-12-29T22:24:25.039Z
+Verified at (UTC): 2026-12-29T22:54:36.536Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T22:24:37.009Z
+Profile response SHA-256: 525183e614bbb0ca0e8be9b2f015853708bf00126482281c50b9160c9a8705e6
+Latest visible post (UTC): 2026-12-29T22:08:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5629
+GET https://api.twitter.com/2/users/1261335549215989760/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-29T22:54:33.844Z to 2026-12-29T22:54:34.289Z, HTTP 200, SHA-256 bed5f252e3d2436d3939faf63238afa9411892e35bc7cdf6d4579f10551d10e5
+Page 2: 2026-12-29T22:54:34.293Z to 2026-12-29T22:54:34.842Z, HTTP 200, SHA-256 06707d8ca37f2d2b377404c8efa490a95eed31dbd8893e13a5305efe7126f2bf
+Page 3: 2026-12-29T22:54:34.851Z to 2026-12-29T22:54:35.419Z, HTTP 200, SHA-256 eb34f156b9526e105b152c6a6ca55c0b38539126c44880b4ba90bf032bb9bcee
+Page 4: 2026-12-29T22:54:35.423Z to 2026-12-29T22:54:35.812Z, HTTP 200, SHA-256 3dc06264e93bb4942a3658b8c6400cda24fb43bdcb89155e25e31646fdfa772f
+Page 5: 2026-12-29T22:54:35.820Z to 2026-12-29T22:54:36.195Z, HTTP 200, SHA-256 0c8a98079295ab6377a6dd67e4d3b3852989382651a6a29b5237be251d7fdd13
+Page 6: 2026-12-29T22:54:36.204Z to 2026-12-29T22:54:36.536Z, HTTP 200, SHA-256 a02f5ce105936b02d258cdd830d7c4cf9bec379e394a3c539e670036906b5971
+Private snapshot SHA-256 (uncompressed): e71c3237638ad09714424413961bf65950dce08d54a04d467ebd8b1adb764262
