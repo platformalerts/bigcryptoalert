@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 184112438_FOLLOW_cardano_marcus_hamm3r_3df11c463ca6.txt
+Original SHA-256: bff85e2d967965c03b95fd151eaa3f8e4cb068dea691c3af06101e0c4c2f597a
+Change: FOLLOW @cardano (ID 825920479055671296) -> @marcus_hamm3r (ID 702609311437086720)
+Original observation (UTC): 2026-12-29T18:41:12.438Z
+Verified at (UTC): 2026-12-29T19:11:21.707Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T18:41:16.370Z
+Profile response SHA-256: 2f9ce3e6d9ef1904127028e6e3c8de13d9deca18c7bd5273bd35aed1419dba86
+Latest visible post (UTC): 2026-12-27T12:55:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 858
+GET https://api.twitter.com/2/users/825920479055671296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T19:11:21.344Z to 2026-12-29T19:11:21.707Z, HTTP 200, SHA-256 7d98f4e60b88e58d564c8deda61644480b2b2f5384936520a062250037477e54
+Private snapshot SHA-256 (uncompressed): 300ec0ec4860f81347a2904279be86e1d4f3287058d79c7953ff9c547749cf46
