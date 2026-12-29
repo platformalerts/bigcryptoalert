@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 041432259_FOLLOW_cmsholdings_naniXBT_f0949d24d24a
+Change: FOLLOW (inferred from account IDs)
+Source: @cmsholdings (ID 1196542741871771648) https://x.com/cmsholdings
+Target: @naniXBT (ID 972557412577284096) https://x.com/naniXBT
+X account fields (JSON extract): {"id":"972557412577284096","name":"nani🤍","username":"naniXBT"}
+Observed at (UTC): 2026-12-29T04:14:32.259Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1241
+GET https://api.twitter.com/2/users/1196542741871771648/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-28T08:43:22.399Z to 2026-12-28T08:43:22.788Z, HTTP 200, SHA-256 5db98e8001fbc2d8fd65cd01a4a8ec9ad05428559c9592eee35a7c7605eeeac2
+Page 2: 2026-12-28T08:43:22.791Z to 2026-12-28T08:43:23.050Z, HTTP 200, SHA-256 56e802c02d7250901259b708b603046ad1e65c743cddb63494ac5ad235d4642c
+Private snapshot SHA-256 (uncompressed): 01aaab1794880c309d544511ea069aa9584f020d6b46c2f5e5f1f9f2e6815b1b
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1242
+GET https://api.twitter.com/2/users/1196542741871771648/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T04:14:31.095Z to 2026-12-29T04:14:31.694Z, HTTP 200, SHA-256 f204bbf1266454d8552691d4a18266f28f9a217ed31233077cfe7c1406c26371
+Page 2: 2026-12-29T04:14:31.696Z to 2026-12-29T04:14:32.259Z, HTTP 200, SHA-256 8af5dd5462df35304c8f221e39f68daa3ea6c0894688b0ddc604c5498f36e72a
+Private snapshot SHA-256 (uncompressed): fbb8e4b06771f98980882a2163ee6bda1538f982c626286f42c2d84565fbef9b
