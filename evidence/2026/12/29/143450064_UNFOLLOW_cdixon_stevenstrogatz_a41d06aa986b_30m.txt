@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 143450064_UNFOLLOW_cdixon_stevenstrogatz_a41d06aa986b.txt
+Original SHA-256: 193f98070747be91dbf6d5447d66fe1247db370b19786bbe1eb4cfa7eff89d5a
+Change: UNFOLLOW @cdixon (ID 2529971) -> @stevenstrogatz (ID 579299426)
+Original observation (UTC): 2026-12-29T14:34:50.064Z
+Verified at (UTC): 2026-12-29T15:05:00.442Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-29T14:34:52.018Z
+Profile response SHA-256: 97a4e2af7987edab7272b49d6691401da05758bca0596f756e0cfb6d5c3b8465
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4851
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-29T15:04:58.107Z to 2026-12-29T15:04:58.585Z, HTTP 200, SHA-256 1f5d89bcdfbea6b078690e0a2f83d149d4e4e5a473fcdb1ed3d8626b155bb9ed
+Page 2: 2026-12-29T15:04:58.589Z to 2026-12-29T15:04:58.971Z, HTTP 200, SHA-256 bbc7d85ee4cc3d3f58dd7a18b6d4a75583de5fcc496f81471c70a8c9fe0d342c
+Page 3: 2026-12-29T15:04:58.975Z to 2026-12-29T15:04:59.344Z, HTTP 200, SHA-256 ad56647ba93de07aa8fa596bd1d4bb330a70a68e72983200b600e365032b72b6
+Page 4: 2026-12-29T15:04:59.347Z to 2026-12-29T15:04:59.961Z, HTTP 200, SHA-256 bbfcc79cddc91bf83775eec095482b51987a64149c09d2b053e80463b32df1a0
+Page 5: 2026-12-29T15:04:59.968Z to 2026-12-29T15:05:00.442Z, HTTP 200, SHA-256 ee5ec3c667b82ee6366aeaa3a5e7589464100457efa0b67cc107a21da7db1cd6
+Private snapshot SHA-256 (uncompressed): 3ab6d3e682ffeef6789596ec85a8c27fbd4857031e25395e2abbaf994eefc6f6
