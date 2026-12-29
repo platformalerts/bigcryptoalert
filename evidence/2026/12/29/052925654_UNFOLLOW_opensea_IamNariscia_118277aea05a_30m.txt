@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052925654_UNFOLLOW_opensea_IamNariscia_118277aea05a.txt
+Original SHA-256: ca5bcaa53d77389fe92031823664307d145b973cd049138119acc58365b66f53
+Change: UNFOLLOW @opensea (ID 946213559213555712) -> @IamNariscia (ID 84691660)
+Original observation (UTC): 2026-12-29T05:29:25.654Z
+Verified at (UTC): 2026-12-29T05:59:29.998Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-29T05:29:30.068Z
+Profile response SHA-256: c2ec7b47fc80240ddd6a2baa4525766b30d8aadd6f86c33073c936e18643f828
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4000
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-29T05:59:28.344Z to 2026-12-29T05:59:28.725Z, HTTP 200, SHA-256 8366552b329ee00e0425a64482e56f031298f02675397b266caa00f16c02e365
+Page 2: 2026-12-29T05:59:28.728Z to 2026-12-29T05:59:29.083Z, HTTP 200, SHA-256 cbb28e440402828530975572b10cf28758c5972c3ca57d3b89022ce3b776fa6f
+Page 3: 2026-12-29T05:59:29.095Z to 2026-12-29T05:59:29.642Z, HTTP 200, SHA-256 be60538bc72a202987cf34456eea8ce391f30ea76cbcd08a75683a6dc112b1d9
+Page 4: 2026-12-29T05:59:29.649Z to 2026-12-29T05:59:29.998Z, HTTP 200, SHA-256 00472c8f4a98c58ae38b7c9a989f6c1284cca37d2f67745dc0efd0b9e90ccaa4
+Private snapshot SHA-256 (uncompressed): c3e46af45e73114bc99bf6f339853192f94a621f76fb60c0c2cd87050c35fd2b
