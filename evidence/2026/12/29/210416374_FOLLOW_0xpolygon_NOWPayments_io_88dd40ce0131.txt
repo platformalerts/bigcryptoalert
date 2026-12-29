@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 210416374_FOLLOW_0xpolygon_NOWPayments_io_88dd40ce0131
+Change: FOLLOW (inferred from account IDs)
+Source: @0xpolygon (ID 914738730740715521) https://x.com/0xpolygon
+Target: @NOWPayments_io (ID 1132945518961807360) https://x.com/NOWPayments_io
+X account fields (JSON extract): {"id":"1132945518961807360","name":"NOWPayments","username":"NOWPayments_io"}
+Observed at (UTC): 2026-12-29T21:04:16.374Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 2218
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T01:06:22.916Z to 2026-12-29T01:06:23.314Z, HTTP 200, SHA-256 bc662c0c6f0dee42a05c690bf8b5f4d4dc20eceddcf1d504397ffd0f57cc8caf
+Page 2: 2026-12-29T01:06:23.317Z to 2026-12-29T01:06:23.680Z, HTTP 200, SHA-256 c441290167331f501011db0f11fd2111ac5886aca73715b2d00094b585173a00
+Page 3: 2026-12-29T01:06:23.691Z to 2026-12-29T01:06:23.967Z, HTTP 200, SHA-256 a6425a3bd8ab4661d64993740d1add26d1e4d5359354fe3491da483b832f8f39
+Private snapshot SHA-256 (uncompressed): aa5b2d4f3ec9987c16b6defdd1acb2aa8ca25500e23f4cc07d72721b2526b563
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 2219
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T21:04:15.041Z to 2026-12-29T21:04:15.401Z, HTTP 200, SHA-256 76ec460ffe1f4bf5183d75d197fe21e83db486b49b9542d204122c5b25265aa9
+Page 2: 2026-12-29T21:04:15.406Z to 2026-12-29T21:04:15.931Z, HTTP 200, SHA-256 9139ac095bbde0cd537aab73de62bd02b1b8f720f883313ccf128eaaaf8ab4e4
+Page 3: 2026-12-29T21:04:15.942Z to 2026-12-29T21:04:16.374Z, HTTP 200, SHA-256 60a383bb9bd16fe11f27b23c3162de331f1bc01eb6f347aea3a54c23166c788a
+Private snapshot SHA-256 (uncompressed): 3a2dd6d2cdca05e75c2322bfff08f904c4efcb79684323e225feca39347ed310
