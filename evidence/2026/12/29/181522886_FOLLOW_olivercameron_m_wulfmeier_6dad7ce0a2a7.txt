@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 181522886_FOLLOW_olivercameron_m_wulfmeier_6dad7ce0a2a7
+Change: FOLLOW (inferred from account IDs)
+Source: @olivercameron (ID 13634322) https://x.com/olivercameron
+Target: @m_wulfmeier (ID 4484386293) https://x.com/m_wulfmeier
+X account fields (JSON extract): {"id":"4484386293","name":"Markus Wulfmeier","username":"m_wulfmeier"}
+Observed at (UTC): 2026-12-29T18:15:22.886Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 501
+GET https://api.twitter.com/2/users/13634322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T12:42:10.285Z to 2026-12-29T12:42:10.608Z, HTTP 200, SHA-256 e023aa9fc7970367f6671df3c2d2dcca3f4ed455c1a70d24a49e3744635506f9
+Private snapshot SHA-256 (uncompressed): 1d6e972bec2a07c3192d8463e402ab12c86cf18477b3cc297d238f2b9a034aba
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 502
+GET https://api.twitter.com/2/users/13634322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T18:15:22.573Z to 2026-12-29T18:15:22.886Z, HTTP 200, SHA-256 36780f15ccd2271abccd86a33c8eba531f64b670b6131e651ccecc190e16cb95
+Private snapshot SHA-256 (uncompressed): 641e1462b382b8401f159cf321c7778f48d02dee8662ac3f0e7d511f37fa10ee
