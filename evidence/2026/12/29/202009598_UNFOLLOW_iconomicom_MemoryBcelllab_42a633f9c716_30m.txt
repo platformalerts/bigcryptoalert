@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202009598_UNFOLLOW_iconomicom_MemoryBcelllab_42a633f9c716.txt
+Original SHA-256: 9e4901576154e0d0b20d157cdf3d3cffa6f2470fc79934cf3d9d047a4ef24ae8
+Change: UNFOLLOW @iconomicom (ID 725253338640617472) -> @MemoryBcelllab (ID 1067401595229532165)
+Original observation (UTC): 2026-12-29T20:20:09.598Z
+Verified at (UTC): 2026-12-29T20:50:13.234Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-29T20:20:11.837Z
+Profile response SHA-256: dc667ca3e433b68dd94fc4d040e9b2be1050e5cd37a355a32666508873759c1c
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5080
+GET https://api.twitter.com/2/users/725253338640617472/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-29T20:50:10.888Z to 2026-12-29T20:50:11.232Z, HTTP 200, SHA-256 6b07679c7cb11f8b1d13633416c792c17e6fe53065af37b60e86c3fcc2aadef8
+Page 2: 2026-12-29T20:50:11.235Z to 2026-12-29T20:50:11.662Z, HTTP 200, SHA-256 80ad53b67c19c76dd0ec4d362f9dd4daddb32d0e9c2717f7921420918df8ce5f
+Page 3: 2026-12-29T20:50:11.676Z to 2026-12-29T20:50:12.061Z, HTTP 200, SHA-256 2e281252a377005264643b97c35f4e3820e991f637717f45c142d5dd589b8b4d
+Page 4: 2026-12-29T20:50:12.074Z to 2026-12-29T20:50:12.472Z, HTTP 200, SHA-256 319991f9ae95ebafbaa789bc68eb52e8f17f7e97f497e2c2caa8c969316a087d
+Page 5: 2026-12-29T20:50:12.477Z to 2026-12-29T20:50:12.949Z, HTTP 200, SHA-256 f71ce4729c02ab020f2d2a3122a55c0f6be9d4e129f5da39283c1bfd376ed18a
+Page 6: 2026-12-29T20:50:12.955Z to 2026-12-29T20:50:13.234Z, HTTP 200, SHA-256 e62d450edad327b3c4650d3f9e222d69028bbb284a00f2480adae1418a529325
+Private snapshot SHA-256 (uncompressed): f93e474411354dd19915edbfd55fa2782facded552142ee9a2bc28446638868f
