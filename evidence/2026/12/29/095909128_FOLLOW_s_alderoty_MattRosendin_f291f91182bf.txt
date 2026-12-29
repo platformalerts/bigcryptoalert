@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 095909128_FOLLOW_s_alderoty_MattRosendin_f291f91182bf
+Change: FOLLOW (inferred from account IDs)
+Source: @s_alderoty (ID 755438286110195712) https://x.com/s_alderoty
+Target: @MattRosendin (ID 338801327) https://x.com/MattRosendin
+X account fields (JSON extract): {"id":"338801327","name":"matt 🇺🇸","username":"MattRosendin"}
+Observed at (UTC): 2026-12-29T09:59:09.128Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 305
+GET https://api.twitter.com/2/users/755438286110195712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T17:38:15.412Z to 2026-12-28T17:38:15.690Z, HTTP 200, SHA-256 095a4e56e174407987e5a7b9ea778212b322699dbb3210bfa9459dc52a4168d6
+Private snapshot SHA-256 (uncompressed): 33594f570bbd436b833f6c608e3f5615fa3a5d4a98530cc88770593b8acf60de
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 306
+GET https://api.twitter.com/2/users/755438286110195712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T09:59:08.820Z to 2026-12-29T09:59:09.128Z, HTTP 200, SHA-256 dd53d0226adeb3b6df622bb4fcebee1f8fee7934cb7316c058de83a849ebd18d
+Private snapshot SHA-256 (uncompressed): a27f2bbd1c08c3cde1f740901ba84dfb5458c6409041f2d816c701b5e7f9454e
