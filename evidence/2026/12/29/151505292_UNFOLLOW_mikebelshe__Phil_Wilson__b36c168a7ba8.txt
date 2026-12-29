@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 151505292_UNFOLLOW_mikebelshe__Phil_Wilson__b36c168a7ba8
+Change: UNFOLLOW (inferred from account IDs)
+Source: @mikebelshe (ID 141145166) https://x.com/mikebelshe
+Target: @_Phil_Wilson_ (ID 365278737) https://x.com/_Phil_Wilson_
+X account fields (JSON extract): {"id":"365278737","name":"Phil Wilson","username":"_Phil_Wilson_"}
+Observed at (UTC): 2026-12-29T15:15:05.292Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1415
+GET https://api.twitter.com/2/users/141145166/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T00:55:59.120Z to 2026-12-29T00:55:59.497Z, HTTP 200, SHA-256 c63d3a65ac607f787f8f640c620cd1fc54ce72bdf01493805c11112d6c638aab
+Page 2: 2026-12-29T00:55:59.500Z to 2026-12-29T00:55:59.762Z, HTTP 200, SHA-256 cb3e7bef8dd5f19385c372fd6b8d6c2d4b79e394b55bfbc0092e184848b9bff1
+Private snapshot SHA-256 (uncompressed): 7857f832d7924aa3eff12ac6dac99911e638ced33d8ff9a06c1d67d5d26fe1fb
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1414
+GET https://api.twitter.com/2/users/141145166/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T15:15:04.599Z to 2026-12-29T15:15:04.998Z, HTTP 200, SHA-256 25f7dae33d5047fa5b78d268a8f9cd36743751a7ae69b218e07cf17dcf90b217
+Page 2: 2026-12-29T15:15:05.003Z to 2026-12-29T15:15:05.292Z, HTTP 200, SHA-256 45c228bd74b1ddb1b8df486f0238531bed6f0108e73eb5dfceee350505a1b9da
+Private snapshot SHA-256 (uncompressed): 47a91239c4aa1f6522010bfd81e1440226c58ebf36c4eeb47a216178730dd206
