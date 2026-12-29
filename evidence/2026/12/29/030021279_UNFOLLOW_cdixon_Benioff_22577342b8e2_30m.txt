@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 030021279_UNFOLLOW_cdixon_Benioff_22577342b8e2.txt
+Original SHA-256: 3c87d22c5c956a336a2c1c6b65944c3958785bbc8b61c3d56bfae4a56503cbc4
+Change: UNFOLLOW @cdixon (ID 2529971) -> @Benioff (ID 22330739)
+Original observation (UTC): 2026-12-29T03:00:21.279Z
+Verified at (UTC): 2026-12-29T03:30:24.737Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T03:00:32.094Z
+Profile response SHA-256: a5fa121c12b18e1f6ed22de0d709a5a39d0e658cf905ca05751119e6ffaa6620
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4852
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-29T03:30:22.854Z to 2026-12-29T03:30:23.225Z, HTTP 200, SHA-256 c0e822432e381534e2540f25cfe6eb95b2cebb8ed277172f4c9bcc3237bdffdb
+Page 2: 2026-12-29T03:30:23.227Z to 2026-12-29T03:30:23.628Z, HTTP 200, SHA-256 87de5979823cb52b8d4d17628c7783406d654fc7305e7042667cf551ae41a709
+Page 3: 2026-12-29T03:30:23.635Z to 2026-12-29T03:30:24.062Z, HTTP 200, SHA-256 200ddd5ce371aa01441cefee554012522487dbc64ac4de8580d77a6df6fb31f9
+Page 4: 2026-12-29T03:30:24.068Z to 2026-12-29T03:30:24.391Z, HTTP 200, SHA-256 880faa193002ec272e75b9e34e3c3f6b372466e33cb203ca7e571383e7f17e20
+Page 5: 2026-12-29T03:30:24.396Z to 2026-12-29T03:30:24.737Z, HTTP 200, SHA-256 0f8b83d92fa4d888db8065138d47b9271442b0500ec0d6c1414589cadde04259
+Private snapshot SHA-256 (uncompressed): 5bbcace13f53f415a6c5fa1ef4a1e5a91b2057dc8e155fcc3930915b124e50c1
