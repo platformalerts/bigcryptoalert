@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210416374_FOLLOW_0xpolygon_NOWPayments_io_88dd40ce0131.txt
+Original SHA-256: fd742170878cb6f1cb0ae0e52b6a555cb0dc1b6a8b96c20f4967450a9ccb81d3
+Change: FOLLOW @0xpolygon (ID 914738730740715521) -> @NOWPayments_io (ID 1132945518961807360)
+Original observation (UTC): 2026-12-29T21:04:16.374Z
+Verified at (UTC): 2026-12-29T21:34:26.878Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T21:04:24.838Z
+Profile response SHA-256: d811b2e04bf6651db88a78018c7145eb5f23f339d3ed5fbdc4a043b942e4fd34
+Latest visible post (UTC): 2026-12-29T20:43:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2219
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T21:34:25.860Z to 2026-12-29T21:34:26.231Z, HTTP 200, SHA-256 76ec460ffe1f4bf5183d75d197fe21e83db486b49b9542d204122c5b25265aa9
+Page 2: 2026-12-29T21:34:26.238Z to 2026-12-29T21:34:26.616Z, HTTP 200, SHA-256 9139ac095bbde0cd537aab73de62bd02b1b8f720f883313ccf128eaaaf8ab4e4
+Page 3: 2026-12-29T21:34:26.624Z to 2026-12-29T21:34:26.878Z, HTTP 200, SHA-256 60a383bb9bd16fe11f27b23c3162de331f1bc01eb6f347aea3a54c23166c788a
+Private snapshot SHA-256 (uncompressed): a56c92ca20a70f39ec8bb2c938b96b3de609c0fe18f1c6ec2cf440016ade1cda
