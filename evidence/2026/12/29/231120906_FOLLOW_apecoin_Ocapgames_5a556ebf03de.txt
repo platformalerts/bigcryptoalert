@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 231120906_FOLLOW_apecoin_Ocapgames_5a556ebf03de
+Change: FOLLOW (inferred from account IDs)
+Source: @apecoin (ID 1489018530511175681) https://x.com/apecoin
+Target: @Ocapgames (ID 1927735015053414400) https://x.com/Ocapgames
+X account fields (JSON extract): {"id":"1927735015053414400","name":"Orange Cap Games","username":"Ocapgames"}
+Observed at (UTC): 2026-12-29T23:11:20.906Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 112
+GET https://api.twitter.com/2/users/1489018530511175681/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T08:00:04.223Z to 2026-12-29T08:00:04.466Z, HTTP 200, SHA-256 14fa8c20cd0ad7fadb52a12b538a1862fb1d10488100e6125c214fa610acd381
+Private snapshot SHA-256 (uncompressed): 755785d6da837e9cb6e790f3b68687bf89dc531a59fc7a163c6b816bf93b29a2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 113
+GET https://api.twitter.com/2/users/1489018530511175681/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T23:11:20.646Z to 2026-12-29T23:11:20.906Z, HTTP 200, SHA-256 7545e8a6dd66fe9884534ea70041ce9b40e9b24d00ae3476de452557ccd21e4a
+Private snapshot SHA-256 (uncompressed): 47812cbc6277426595212231d62bd297bdc75067016ce413b477a27682df8782
