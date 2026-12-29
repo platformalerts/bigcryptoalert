@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 181522886_FOLLOW_olivercameron_m_wulfmeier_6dad7ce0a2a7.txt
+Original SHA-256: 282fe86005c31724acf5678f6015fd93e74723c5bb17e793fe83aacd7b261797
+Change: FOLLOW @olivercameron (ID 13634322) -> @m_wulfmeier (ID 4484386293)
+Original observation (UTC): 2026-12-29T18:15:22.886Z
+Verified at (UTC): 2026-12-29T18:45:26.158Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T18:15:34.546Z
+Profile response SHA-256: 576e3fa22151e6b73c1280c704deb3d66043b154d4b7c66d5bcfd875220e9cd2
+Latest visible post (UTC): 2026-12-29T18:07:11Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 502
+GET https://api.twitter.com/2/users/13634322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T18:45:25.875Z to 2026-12-29T18:45:26.158Z, HTTP 200, SHA-256 36780f15ccd2271abccd86a33c8eba531f64b670b6131e651ccecc190e16cb95
+Private snapshot SHA-256 (uncompressed): 08cc38ef561c62c69c470b80e5fe649ab1484730a621deb1095360e9bc192779
