@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 095909128_FOLLOW_s_alderoty_MattRosendin_f291f91182bf.txt
+Original SHA-256: f32311638626167085fc77482978391f4cc8e8bd1d05269c970e16c3005021ba
+Change: FOLLOW @s_alderoty (ID 755438286110195712) -> @MattRosendin (ID 338801327)
+Original observation (UTC): 2026-12-29T09:59:09.128Z
+Verified at (UTC): 2026-12-29T10:29:15.245Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T09:59:18.028Z
+Profile response SHA-256: 6ee8bd5e11d1525d780ea351c0f77a9082ede260095a6d996db34e8cb94f011a
+Latest visible post (UTC): 2026-12-29T08:21:08Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 306
+GET https://api.twitter.com/2/users/755438286110195712/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T10:29:14.987Z to 2026-12-29T10:29:15.245Z, HTTP 200, SHA-256 dd53d0226adeb3b6df622bb4fcebee1f8fee7934cb7316c058de83a849ebd18d
+Private snapshot SHA-256 (uncompressed): b5132960ad7749346b1d0d77f9cf512d7436c2f1d6bf0e152ca00df1d7d3acc6
