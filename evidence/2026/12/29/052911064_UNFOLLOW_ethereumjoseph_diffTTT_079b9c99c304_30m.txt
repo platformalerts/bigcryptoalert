@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052911064_UNFOLLOW_ethereumjoseph_diffTTT_079b9c99c304.txt
+Original SHA-256: c665293f69d17d7723e6d95b2dc1543b6a3bbceffae4bdd8e73b6c8065e41010
+Change: UNFOLLOW @ethereumjoseph (ID 2362854624) -> @diffTTT (ID 1804387956716933120)
+Original observation (UTC): 2026-12-29T05:29:11.064Z
+Verified at (UTC): 2026-12-29T05:59:16.993Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-29T05:29:16.424Z
+Profile response SHA-256: 193b41a76704c13bb9c608126b4b1a86af663fe500a8f294dba013b9547cb09a
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4118
+GET https://api.twitter.com/2/users/2362854624/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-29T05:59:14.863Z to 2026-12-29T05:59:15.291Z, HTTP 200, SHA-256 8bb27bda00cab903bc5d271ae109bbbd59038a9921cfada066782d2ceb1c1825
+Page 2: 2026-12-29T05:59:15.296Z to 2026-12-29T05:59:15.730Z, HTTP 200, SHA-256 d4eb7953c7050642ef2ce773cb6b2420a40d5f7e008131034f25d57b8c9a857d
+Page 3: 2026-12-29T05:59:15.740Z to 2026-12-29T05:59:16.361Z, HTTP 200, SHA-256 0fa342381657128a0b3964e6f13990c42d175d98b868b97fe99f43208788558c
+Page 4: 2026-12-29T05:59:16.365Z to 2026-12-29T05:59:16.744Z, HTTP 200, SHA-256 3d875a503806dd4e62caf5bdb7ad370aee99a9e4416d62b5d1ae3efc51ebfd2f
+Page 5: 2026-12-29T05:59:16.747Z to 2026-12-29T05:59:16.993Z, HTTP 200, SHA-256 18817ede38ff2ab92a28ae00ccfde1532e01153a73199640c782d7374a9f5511
+Private snapshot SHA-256 (uncompressed): 0ae2f73a569d25831ea8848754b0c529eeaba9a94ee690fbb90b9c29acf22211
