@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022627438_FOLLOW_litecoin_PepecoinNetwork_fe70db6c608c.txt
+Original SHA-256: d28117993918778259efebd1b7c538b282f0c56e4264c20a3716a3ed914342b6
+Change: FOLLOW @litecoin (ID 385562752) -> @PepecoinNetwork (ID 1745200474360340480)
+Original observation (UTC): 2026-12-29T02:26:27.438Z
+Verified at (UTC): 2026-12-29T02:56:31.504Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T02:26:28.936Z
+Profile response SHA-256: e1398c928450ac0510c1584009e0f88f648a8db96f710a90e85c660e6e00f4ea
+Latest visible post (UTC): 2026-12-28T23:38:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1079
+GET https://api.twitter.com/2/users/385562752/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T02:56:30.846Z to 2026-12-29T02:56:31.265Z, HTTP 200, SHA-256 720477b6019679bc40a6d5f14d89c6ac2c12a8f67cb1289ffc8274ef6b0e1a7a
+Page 2: 2026-12-29T02:56:31.269Z to 2026-12-29T02:56:31.504Z, HTTP 200, SHA-256 952affdfd47df84990059aec89784f4f1bf03681901fb30b4d235f249359b018
+Private snapshot SHA-256 (uncompressed): 0b7f5666934e44926d6de6119a41a4cc0da4b00326cb1346ac7b619c356b5c45
