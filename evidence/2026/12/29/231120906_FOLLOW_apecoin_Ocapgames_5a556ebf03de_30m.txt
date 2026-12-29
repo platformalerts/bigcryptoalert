@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231120906_FOLLOW_apecoin_Ocapgames_5a556ebf03de.txt
+Original SHA-256: 78c3deb38a6180a3467583c79519f1a75e6626f805840d6dea53211a62b5f905
+Change: FOLLOW @apecoin (ID 1489018530511175681) -> @Ocapgames (ID 1927735015053414400)
+Original observation (UTC): 2026-12-29T23:11:20.906Z
+Verified at (UTC): 2026-12-29T23:41:22.094Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T23:11:22.320Z
+Profile response SHA-256: 2cb60850d67483b6d942d32334767ccfc9ed9a330053943e706a176afeb3ac8d
+Latest visible post (UTC): 2026-12-29T20:05:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 113
+GET https://api.twitter.com/2/users/1489018530511175681/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T23:41:21.855Z to 2026-12-29T23:41:22.094Z, HTTP 200, SHA-256 7545e8a6dd66fe9884534ea70041ce9b40e9b24d00ae3476de452557ccd21e4a
+Private snapshot SHA-256 (uncompressed): 46485c1d8b10f7fa0354539c34a63fbb56e5634b8439481111c662443b51fa01
