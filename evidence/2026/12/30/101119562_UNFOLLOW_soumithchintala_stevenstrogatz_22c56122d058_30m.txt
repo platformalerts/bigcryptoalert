@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 101119562_UNFOLLOW_soumithchintala_stevenstrogatz_22c56122d058.txt
+Original SHA-256: abc8db2ab7235cac3d8ceeb9ca7e1852915ae066b660e94fb5818a1dfaaa568f
+Change: UNFOLLOW @soumithchintala (ID 70831441) -> @stevenstrogatz (ID 579299426)
+Original observation (UTC): 2026-12-30T10:11:19.562Z
+Verified at (UTC): 2026-12-30T10:41:21.654Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T10:11:26.607Z
+Profile response SHA-256: 97a4e2af7987edab7272b49d6691401da05758bca0596f756e0cfb6d5c3b8465
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1411
+GET https://api.twitter.com/2/users/70831441/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T10:41:20.848Z to 2026-12-30T10:41:21.358Z, HTTP 200, SHA-256 259037aa202ddbd7605892417b0376e62273b8b3c5c53cd37858b4d972abe1f7
+Page 2: 2026-12-30T10:41:21.361Z to 2026-12-30T10:41:21.654Z, HTTP 200, SHA-256 6f72a7a262d014818b7a5a35a9155d3020afcc7191c424101cd166905f2f9cd2
+Private snapshot SHA-256 (uncompressed): 0e51fd6fab148ea23e7f744c69b19fc65fc8dbee2749b13423a101ea2e9514b3
