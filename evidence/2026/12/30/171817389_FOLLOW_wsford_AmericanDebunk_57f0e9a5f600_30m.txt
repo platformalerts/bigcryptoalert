@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 171817389_FOLLOW_wsford_AmericanDebunk_57f0e9a5f600.txt
+Original SHA-256: 8fbe31059364f90a28baee5efcfc5770f7c98da937bb512dc6a66f1205bc3ba8
+Change: FOLLOW @wsford (ID 143489027) -> @AmericanDebunk (ID 1399433770688712704)
+Original observation (UTC): 2026-12-30T17:18:17.389Z
+Verified at (UTC): 2026-12-30T17:48:24.600Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T17:18:23.016Z
+Profile response SHA-256: c53986131ef020c14316d6df1ae0c0568cb9f105281d2710ec5e2a3381957fe7
+Latest visible post (UTC): 2026-12-30T16:33:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1731
+GET https://api.twitter.com/2/users/143489027/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T17:48:23.862Z to 2026-12-30T17:48:24.269Z, HTTP 200, SHA-256 bb717e51b74a0f95cb6bf7d55cf685a25f0bbd408068afd0e0d5ac9722a877fd
+Page 2: 2026-12-30T17:48:24.272Z to 2026-12-30T17:48:24.600Z, HTTP 200, SHA-256 f8614001c5bc1a6d5abb75f1adbad2002fa9ac664491720829706afbe20445f9
+Private snapshot SHA-256 (uncompressed): 92c16d7a97bb563b908daacfc92bbd91c0ba4a0a193b40877b0a87c6695eb3ff
