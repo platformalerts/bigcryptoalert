@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 170810197_UNFOLLOW_tyler_0x0x_0x0x0_4f462e7b51c3.txt
+Original SHA-256: c443d81992768ae91736e10a261317d51f37b6d35192576080e1c2a4747ccce5
+Change: UNFOLLOW @tyler (ID 24222556) -> @0x0x_0x0x0 (ID 854746255431315456)
+Original observation (UTC): 2026-12-30T17:08:10.197Z
+Verified at (UTC): 2026-12-30T17:38:15.342Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T17:08:17.027Z
+Profile response SHA-256: 40ab3c8bf3e6364597324594318e8cb673ab3010c87d0e0a2cc2e9cf22b08834
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3664
+GET https://api.twitter.com/2/users/24222556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T17:38:13.750Z to 2026-12-30T17:38:14.092Z, HTTP 200, SHA-256 b6c37bd6816240e8e50685174f72d90f656f8830ea7de7b61b8da4b3be3e18b3
+Page 2: 2026-12-30T17:38:14.098Z to 2026-12-30T17:38:14.603Z, HTTP 200, SHA-256 079cf45ede193c053522d91f457b411c2856e5a8db36307502bb0ad0b8537bd9
+Page 3: 2026-12-30T17:38:14.606Z to 2026-12-30T17:38:14.980Z, HTTP 200, SHA-256 3a689b7bf57ea18568dbca265f1e27f1208d2e61b0ea695efac04deaee4a608a
+Page 4: 2026-12-30T17:38:14.983Z to 2026-12-30T17:38:15.342Z, HTTP 200, SHA-256 b35a936c70162dd8404ca9f29b47efdb9f638ba1382bfd43f4dcb84a3819cb2f
+Private snapshot SHA-256 (uncompressed): ace7bc1f7391c83aa98e5a8d15f4f637236835bbf0a5e3fcdf4172b4a72aa37d
