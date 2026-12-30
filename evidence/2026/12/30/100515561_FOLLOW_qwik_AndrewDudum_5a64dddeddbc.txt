@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 100515561_FOLLOW_qwik_AndrewDudum_5a64dddeddbc
+Change: FOLLOW (inferred from account IDs)
+Source: @qwik (ID 93498250) https://x.com/qwik
+Target: @AndrewDudum (ID 17693297) https://x.com/AndrewDudum
+X account fields (JSON extract): {"id":"17693297","name":"andrewdudum","username":"AndrewDudum"}
+Observed at (UTC): 2026-12-30T10:05:15.561Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 244
+GET https://api.twitter.com/2/users/93498250/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T01:29:40.790Z to 2026-12-30T01:29:41.054Z, HTTP 200, SHA-256 99e88b11cb2a4360dcae6678b2f50fa40d18086ea069df1880ea9d96cb96bbf6
+Private snapshot SHA-256 (uncompressed): 6edba7c58bffcd888916fad1282e5e423bda3578f01a86b1c6b743296030cb86
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 245
+GET https://api.twitter.com/2/users/93498250/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T10:05:15.319Z to 2026-12-30T10:05:15.561Z, HTTP 200, SHA-256 a307700f36ab268c2a4477d914a10b6446fd419861e5e63d8c652c42751d1a0c
+Private snapshot SHA-256 (uncompressed): ef24a85900814876e033e7f7ea998281fcc17579a8a202c06346ad53ccb0d99b
