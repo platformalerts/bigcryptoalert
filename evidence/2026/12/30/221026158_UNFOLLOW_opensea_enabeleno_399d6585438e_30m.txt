@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221026158_UNFOLLOW_opensea_enabeleno_399d6585438e.txt
+Original SHA-256: 6ea4455a681a892e612504ff38e1697e91efb3f9e908ee20fdf192381cba6857
+Change: UNFOLLOW @opensea (ID 946213559213555712) -> @enabeleno (ID 2387476500)
+Original observation (UTC): 2026-12-30T22:10:26.158Z
+Verified at (UTC): 2026-12-30T22:40:33.518Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T22:10:29.216Z
+Profile response SHA-256: 29db1534d812416d39ee0f212272a89f1a011636191aca57d760b888330762b5
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3999
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T22:40:31.850Z to 2026-12-30T22:40:32.200Z, HTTP 200, SHA-256 45824b14144d7489a3939a66fa2acc8bc239702370e38203aeff34014821dacd
+Page 2: 2026-12-30T22:40:32.202Z to 2026-12-30T22:40:32.623Z, HTTP 200, SHA-256 cbb28e440402828530975572b10cf28758c5972c3ca57d3b89022ce3b776fa6f
+Page 3: 2026-12-30T22:40:32.628Z to 2026-12-30T22:40:33.080Z, HTTP 200, SHA-256 b4ce53823393dd34af0c6d64f879de92697408d2e722497d868d505128704973
+Page 4: 2026-12-30T22:40:33.088Z to 2026-12-30T22:40:33.518Z, HTTP 200, SHA-256 fde5496b8f0fadf7fb258f7b84065a7a5468fde598be1cbda35b58b61b4154b0
+Private snapshot SHA-256 (uncompressed): 9a9974059ebe97382a5ed622fca2e409929527a9a9daeb6a4f91a1ea4d785e05
