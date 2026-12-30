@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 125105655_FOLLOW_vladtenev_zksecurityXYZ_20a6d932a890
+Change: FOLLOW (inferred from account IDs)
+Source: @vladtenev (ID 605700792) https://x.com/vladtenev
+Target: @zksecurityXYZ (ID 1658514510569959427) https://x.com/zksecurityXYZ
+X account fields (JSON extract): {"id":"1658514510569959427","name":"zkSecurity","username":"zksecurityXYZ"}
+Observed at (UTC): 2026-12-30T12:51:05.655Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 899
+GET https://api.twitter.com/2/users/605700792/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T18:41:21.977Z to 2026-12-29T18:41:22.541Z, HTTP 200, SHA-256 d250189cbeecd6c1415a7820a4ef171add34c9cdfe0bf275bb870f11805fa04d
+Private snapshot SHA-256 (uncompressed): e9a34024e3d80e3480c5790b81fdf8c1a49e6fefba7bb240fd0b89af2020349d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 900
+GET https://api.twitter.com/2/users/605700792/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T12:51:05.128Z to 2026-12-30T12:51:05.655Z, HTTP 200, SHA-256 2ff4c0b561eedb78bb890fca14cb022c2d2f04cff07ff3f9c3a47de20e9ac11f
+Private snapshot SHA-256 (uncompressed): b9656dbc93e4a581038d1f2dff4ed43c0295e3c0d4fd70dba5165d24a4cd5e14
