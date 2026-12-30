@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 074718828_FOLLOW_teortaxestex_controlcthenv_dd9df4b6192e.txt
+Original SHA-256: 816fa982e7bbebe945ab2707d5b6170b422396ef6b1672ccc171ef8a3bf8e908
+Change: FOLLOW @teortaxestex (ID 192201556) -> @controlcthenv (ID 1398268314258903040)
+Original observation (UTC): 2026-12-30T07:47:18.828Z
+Verified at (UTC): 2026-12-30T08:17:23.336Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T07:47:22.107Z
+Profile response SHA-256: d9d0816b98a07ee3611b8ac6f829a69b1e06d171620868a2242b1e2a8b3b12bc
+Latest visible post (UTC): 2026-12-29T16:07:33Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3566
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T08:17:21.854Z to 2026-12-30T08:17:22.300Z, HTTP 200, SHA-256 17c939dcfce6c5acd5f2c03617a9eeaf3a6e7127638708e5537c0030c4ac9180
+Page 2: 2026-12-30T08:17:22.303Z to 2026-12-30T08:17:22.670Z, HTTP 200, SHA-256 03c49ae21d34e5b99dc362e4623a7fd468f927be43ee0e279d10e22cd48b48bb
+Page 3: 2026-12-30T08:17:22.675Z to 2026-12-30T08:17:23.020Z, HTTP 200, SHA-256 406ba08d463f55f6555ecf424d0fc15a98ff6650fc5d0293885eb3c9158cc290
+Page 4: 2026-12-30T08:17:23.034Z to 2026-12-30T08:17:23.336Z, HTTP 200, SHA-256 a663c18056e5cfc69a5081b33ea2786caf35d9b0fa39c0e04d22836a9ade6b78
+Private snapshot SHA-256 (uncompressed): ce47b9a0f5a8ed9eab8ca1b2df852073921e36e94b5386378ca7ef0a1351d14d
