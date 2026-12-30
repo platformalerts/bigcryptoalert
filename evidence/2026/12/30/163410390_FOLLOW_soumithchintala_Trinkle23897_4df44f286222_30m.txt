@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 163410390_FOLLOW_soumithchintala_Trinkle23897_4df44f286222.txt
+Original SHA-256: b5878baf7bc5066927b8d268f451e9c0b0f0b3fe316532d14d075ffb0f8cf3e4
+Change: FOLLOW @soumithchintala (ID 70831441) -> @Trinkle23897 (ID 2593208798)
+Original observation (UTC): 2026-12-30T16:34:10.390Z
+Verified at (UTC): 2026-12-30T17:04:11.166Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T16:34:15.222Z
+Profile response SHA-256: 4ba2bc7e346c9c419a5acaaa25a786875e6c5614d4a1da2f02e00cf453817141
+Latest visible post (UTC): 2026-12-30T09:16:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1412
+GET https://api.twitter.com/2/users/70831441/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T17:04:10.415Z to 2026-12-30T17:04:10.880Z, HTTP 200, SHA-256 0776e7ee8b63d7236fe5f86605ad247a47b47fab0e3e797e57f7cd56b4ff4be4
+Page 2: 2026-12-30T17:04:10.882Z to 2026-12-30T17:04:11.166Z, HTTP 200, SHA-256 35ffe52c74a61e7ad4cf1f835bf46d585d990c05c1d0213bfa4b8efb3a3fbd74
+Private snapshot SHA-256 (uncompressed): 90c72898072bc242fec17af547f300f8dd3f46515cb96f98970af0ba0fe2729e
