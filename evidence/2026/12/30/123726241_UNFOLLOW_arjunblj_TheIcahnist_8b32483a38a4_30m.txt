@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 123726241_UNFOLLOW_arjunblj_TheIcahnist_8b32483a38a4.txt
+Original SHA-256: 682172d853878ae86500cca6eae958a724241113b786f241566db2625a7e94c7
+Change: UNFOLLOW @arjunblj (ID 25552514) -> @TheIcahnist (ID 1661140531274031105)
+Original observation (UTC): 2026-12-30T12:37:26.241Z
+Verified at (UTC): 2026-12-30T13:07:32.734Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-30T12:37:33.510Z
+Profile response SHA-256: 9f9b2af0063b9844ca138a7e71c899aa7795a099305a6c679755ca010f1bf364
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4340
+GET https://api.twitter.com/2/users/25552514/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T13:07:30.853Z to 2026-12-30T13:07:31.245Z, HTTP 200, SHA-256 ed6cc23e331b2c4b7453ab56217759ae93bc0c2ee9a2270ec205aec3d4eb4bfd
+Page 2: 2026-12-30T13:07:31.250Z to 2026-12-30T13:07:31.638Z, HTTP 200, SHA-256 0b1c41a8e1d821381a9bc5da9a3ece477a77d6917a47ddf2381ada82ea233bf0
+Page 3: 2026-12-30T13:07:31.648Z to 2026-12-30T13:07:32.036Z, HTTP 200, SHA-256 d8329baabec72313113ce2b2693d54fdc4aeab801ba62e6bf49294cc4e224a68
+Page 4: 2026-12-30T13:07:32.043Z to 2026-12-30T13:07:32.434Z, HTTP 200, SHA-256 f0031ebc6f2caccc86c78ac7f2468f4fc32b257b7f168bcc74dfd057e74dd74b
+Page 5: 2026-12-30T13:07:32.443Z to 2026-12-30T13:07:32.734Z, HTTP 200, SHA-256 20509c4eab40645129a37bf0289bb3480f20c450d51bb41b6df089d31e9d2919
+Private snapshot SHA-256 (uncompressed): 2546f74441a1423d0be30b1fd9158cc3d675eae5cfc86df339ef0840b28a68db
