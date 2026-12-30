@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 230111143_FOLLOW_aravsrinivas_DanJBalsam_2b1263f005cd
+Change: FOLLOW (inferred from account IDs)
+Source: @aravsrinivas (ID 759894532649545732) https://x.com/aravsrinivas
+Target: @DanJBalsam (ID 1864484044274098176) https://x.com/DanJBalsam
+X account fields (JSON extract): {"id":"1864484044274098176","name":"Dan Balsam","username":"DanJBalsam"}
+Observed at (UTC): 2026-12-30T23:01:11.143Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1690
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T14:07:24.920Z to 2026-12-30T14:07:25.685Z, HTTP 200, SHA-256 68a776cf08037562d4debf755be4026fdf4d19ab7de1858c2daabdfc730f9e67
+Page 2: 2026-12-30T14:07:25.691Z to 2026-12-30T14:07:26.154Z, HTTP 200, SHA-256 5c51a6873e62463c66016fbcfbb2b5992299465d8e5d3a1bb99dfb76f665e259
+Private snapshot SHA-256 (uncompressed): 44783f87dfc71985a168970bdd57bfb8641edfc12564c05b8d6498e565621276
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1691
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T23:01:10.485Z to 2026-12-30T23:01:10.797Z, HTTP 200, SHA-256 fea7eb432f02b6f3fc652c11f03ebf4c9d47117a6e6e83b9a14f416fc52e09cd
+Page 2: 2026-12-30T23:01:10.804Z to 2026-12-30T23:01:11.143Z, HTTP 200, SHA-256 ed088a0138dfcdadf0c9bdb565c82cce0b8bd9ac3b108e2d8ebf7673961cac07
+Private snapshot SHA-256 (uncompressed): 085a29308d86b4b39eb1fcc008023bb2d6405e106844fa09c15529edd0543d4a
