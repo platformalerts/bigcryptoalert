@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 141723072_FOLLOW_cardano_snek_77ea52318350
+Change: FOLLOW (inferred from account IDs)
+Source: @cardano (ID 825920479055671296) https://x.com/cardano
+Target: @snek (ID 1651081550971252737) https://x.com/snek
+X account fields (JSON extract): {"id":"1651081550971252737","name":"Snek","username":"snek"}
+Observed at (UTC): 2026-12-30T14:17:23.072Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 858
+GET https://api.twitter.com/2/users/825920479055671296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T01:25:05.952Z to 2026-12-30T01:25:06.294Z, HTTP 200, SHA-256 7d98f4e60b88e58d564c8deda61644480b2b2f5384936520a062250037477e54
+Private snapshot SHA-256 (uncompressed): 42cb632ed656192a3e3c09afdc854f33f4f1f29070f21baa7db5c1f3f3a850a3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 860
+GET https://api.twitter.com/2/users/825920479055671296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T14:17:22.615Z to 2026-12-30T14:17:23.072Z, HTTP 200, SHA-256 994c4dfaa62037c7c1aa3196b36f0caf0b99f103be9ebc68db2e8704535ee3e3
+Private snapshot SHA-256 (uncompressed): 8cb0e6cacf7b48b2952abe0501ff2b40434b484e5d3dd08003e8b95b5f3943c4
