@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 141723072_FOLLOW_cardano_goofy_crisp_e242bd81c473.txt
+Original SHA-256: 54f68f853c0d247fc50816585605956750aecbc1d5498c983a844f2b2c62968e
+Change: FOLLOW @cardano (ID 825920479055671296) -> @goofy_crisp (ID 3001790537)
+Original observation (UTC): 2026-12-30T14:17:23.072Z
+Verified at (UTC): 2026-12-30T14:47:28.282Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T14:17:25.179Z
+Profile response SHA-256: 45267af07c952decb88b7f9339efed5cfa097968c4e3719d0b7260c9ddde394f
+Latest visible post (UTC): 2026-12-30T14:05:15Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 860
+GET https://api.twitter.com/2/users/825920479055671296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T14:47:27.857Z to 2026-12-30T14:47:28.282Z, HTTP 200, SHA-256 994c4dfaa62037c7c1aa3196b36f0caf0b99f103be9ebc68db2e8704535ee3e3
+Private snapshot SHA-256 (uncompressed): 14120cfea182a8a1c5fa832c804b9cde73d4e5957ab6d775bfb2f95cb5f9573b
