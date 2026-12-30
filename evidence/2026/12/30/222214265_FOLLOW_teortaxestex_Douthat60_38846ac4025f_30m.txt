@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222214265_FOLLOW_teortaxestex_Douthat60_38846ac4025f.txt
+Original SHA-256: 2f0503873239a44ac41b8d788eed768aa421732d21487a858b14c15d4ef9a91c
+Change: FOLLOW @teortaxestex (ID 192201556) -> @Douthat60 (ID 546135718)
+Original observation (UTC): 2026-12-30T22:22:14.265Z
+Verified at (UTC): 2026-12-30T22:52:16.241Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T22:22:24.321Z
+Profile response SHA-256: 151b45bba8f45222763c7b974993e77d3ce4685bbd054a2af6774c645ce3b603
+Latest visible post (UTC): 2026-12-30T01:12:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3567
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T22:52:14.865Z to 2026-12-30T22:52:15.251Z, HTTP 200, SHA-256 3a9f571472d4d4596b31ef6afa6d1a31638cbc9bb843717d7537f5fec6124706
+Page 2: 2026-12-30T22:52:15.254Z to 2026-12-30T22:52:15.552Z, HTTP 200, SHA-256 2045bba2e97d3c4083de708ccc295f72913b95720f8832c8933f143fe68395b7
+Page 3: 2026-12-30T22:52:15.566Z to 2026-12-30T22:52:15.916Z, HTTP 200, SHA-256 a340907c49be1dc6c3de3741e0b4f081e8c1a2e0d065130e91bb9d604a7d6a84
+Page 4: 2026-12-30T22:52:15.926Z to 2026-12-30T22:52:16.241Z, HTTP 200, SHA-256 8295b2a158bdeb1854f36838bf2516ab91988861b0f9fc8d2235cf0f609c2291
+Private snapshot SHA-256 (uncompressed): 4b9174f3d27b85e6ed2a22a25fadcbf88b168abcd364cb60e46e061e2abad452
