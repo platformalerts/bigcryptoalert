@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 012941054_FOLLOW_qwik_HecklerAndKoch_f87b008e577f.txt
+Original SHA-256: 463942c9007744a630a1c42e3a05dd08949b7ebba5358983c08ad05cec6634ca
+Change: FOLLOW @qwik (ID 93498250) -> @HecklerAndKoch (ID 1149088920)
+Original observation (UTC): 2026-12-30T01:29:41.054Z
+Verified at (UTC): 2026-12-30T01:59:47.106Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T01:29:44.036Z
+Profile response SHA-256: f2d20c03b11a878f8bcc8b5ad770dbec5d509b92e09f9143bc7337e3427270fb
+Latest visible post (UTC): 2026-12-29T22:00:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 244
+GET https://api.twitter.com/2/users/93498250/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T01:59:46.854Z to 2026-12-30T01:59:47.106Z, HTTP 200, SHA-256 99e88b11cb2a4360dcae6678b2f50fa40d18086ea069df1880ea9d96cb96bbf6
+Private snapshot SHA-256 (uncompressed): 9e42c117492264ccabfb7d86c9bde725fffd373d4687c94ee6eb10b6c861f51a
