@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 151309914_UNFOLLOW_blockstream_curly60e_9b53f9edb2ed
+Change: UNFOLLOW (inferred from account IDs)
+Source: @blockstream (ID 2307692107) https://x.com/blockstream
+Target: @curly60e (ID 38097221) https://x.com/curly60e
+X account fields (JSON extract): {"id":"38097221","name":"Curly60e ⛏️⛓️🐝","username":"curly60e"}
+Observed at (UTC): 2026-12-30T15:13:09.914Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2185
+GET https://api.twitter.com/2/users/2307692107/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-29T09:26:13.679Z to 2026-12-29T09:26:14.051Z, HTTP 200, SHA-256 8d7958d0428912570c0221816a22e518f6a572b8c6cecf8b57537f4a877d5208
+Page 2: 2026-12-29T09:26:14.055Z to 2026-12-29T09:26:14.582Z, HTTP 200, SHA-256 31430fc96af8998b5464939bdbdb1d6dff0ded642ebc774a888b1667b95f7d71
+Page 3: 2026-12-29T09:26:14.591Z to 2026-12-29T09:26:14.874Z, HTTP 200, SHA-256 f8d2aaf17cd1c7a0597adb8e2318a5ebb23fe5f8d5919d0c5c995c34aa002c53
+Private snapshot SHA-256 (uncompressed): acfaa5acda0a0b5743064c05839d610c7204149c7784239f4d3cb5eb2576944d
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2184
+GET https://api.twitter.com/2/users/2307692107/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T15:13:08.828Z to 2026-12-30T15:13:09.258Z, HTTP 200, SHA-256 4dc5251fc11bf1f96a850e341eeb0edf0aab7d038607129369b7715e8a015153
+Page 2: 2026-12-30T15:13:09.260Z to 2026-12-30T15:13:09.628Z, HTTP 200, SHA-256 7b85a77a0e40745c559279c6fa36b6fc08b39030391b6e1e0e244971996742a1
+Page 3: 2026-12-30T15:13:09.633Z to 2026-12-30T15:13:09.914Z, HTTP 200, SHA-256 91ad72917ee15b446bb39e9898b752551b65d5902a679d76cfe4a050646c9ab7
+Private snapshot SHA-256 (uncompressed): de6db615d055f5e3f5b9a91a3c52e29ced7342b203e32ff19f42b9d532d93a04
