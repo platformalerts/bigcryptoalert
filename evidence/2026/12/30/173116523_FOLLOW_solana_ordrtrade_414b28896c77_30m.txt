@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173116523_FOLLOW_solana_ordrtrade_414b28896c77.txt
+Original SHA-256: 08f66b6e3d29ece282f45baf138b71be80ff3cb03851bbff7abb3374b5cd3c1b
+Change: FOLLOW @solana (ID 951329744804392960) -> @ordrtrade (ID 2033849474251165696)
+Original observation (UTC): 2026-12-30T17:31:16.523Z
+Verified at (UTC): 2026-12-30T18:01:27.541Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T17:31:17.088Z
+Profile response SHA-256: 40dfd513424217ff9d463089caef47c808820cee3fbf8ba86384b7b47f063851
+Latest visible post (UTC): 2026-12-30T12:26:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3796
+GET https://api.twitter.com/2/users/951329744804392960/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T18:01:25.845Z to 2026-12-30T18:01:26.250Z, HTTP 200, SHA-256 546bdacaefc90f8ba67c7f3f36bcf38983cd08b4a2e46bad6cfbb4bfdee2b6c7
+Page 2: 2026-12-30T18:01:26.252Z to 2026-12-30T18:01:26.628Z, HTTP 200, SHA-256 0942a2bb34634c55a2da7aa901d9e6fc485851b857120a0c1f9eac08d6cb6c35
+Page 3: 2026-12-30T18:01:26.635Z to 2026-12-30T18:01:27.164Z, HTTP 200, SHA-256 1b5e96a4698a8c52494fd20086a7409b10c2b9b5e378224093577905867ed021
+Page 4: 2026-12-30T18:01:27.170Z to 2026-12-30T18:01:27.541Z, HTTP 200, SHA-256 1a424ec38971adbfc5344cb93b288b3ee0596c084e3db1d7eb8be22d9b45a1de
+Private snapshot SHA-256 (uncompressed): 6f7a44f2b4626c44b2f26ce736b1fe7c316911195e4f6b381ec6aa53e358a990
