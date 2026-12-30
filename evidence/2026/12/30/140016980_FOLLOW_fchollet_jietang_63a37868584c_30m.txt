@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 140016980_FOLLOW_fchollet_jietang_63a37868584c.txt
+Original SHA-256: 22dc7ce08bf544fb4a4a84e438f3b1fd5fdf63a6903b81e6d6030abcd2968fba
+Change: FOLLOW @fchollet (ID 68746721) -> @jietang (ID 14776186)
+Original observation (UTC): 2026-12-30T14:00:16.980Z
+Verified at (UTC): 2026-12-30T14:30:20.193Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T14:00:23.080Z
+Profile response SHA-256: 1968e577d6125798988a7ca91d5c5b6b82607ebb2e3abaa2705df281a671da60
+Latest visible post (UTC): 2026-12-16T12:34:02Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 832
+GET https://api.twitter.com/2/users/68746721/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T14:30:19.842Z to 2026-12-30T14:30:20.193Z, HTTP 200, SHA-256 856bfd51b6eea137236bbe540006fa649be4b9256a18f62e49a4751879be6039
+Private snapshot SHA-256 (uncompressed): 8a150c5e552f70f2f8552966698865d6b3f9bf35f4e43789de7160ecf7a34a34
