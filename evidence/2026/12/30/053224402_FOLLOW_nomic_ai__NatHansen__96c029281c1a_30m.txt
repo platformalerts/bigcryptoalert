@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 053224402_FOLLOW_nomic_ai__NatHansen__96c029281c1a.txt
+Original SHA-256: 564c173142d51f4b35657172ba101f169cc74299a6d11a595da8658309e2663b
+Change: FOLLOW @nomic_ai (ID 1518517971190259715) -> @_NatHansen_ (ID 16232864)
+Original observation (UTC): 2026-12-30T05:32:24.402Z
+Verified at (UTC): 2026-12-30T06:02:29.081Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T05:32:31.425Z
+Profile response SHA-256: 8d2241db5224438d40d95a2a1a858a20b9dc51fbfed62346769ec719bc4d9a49
+Latest visible post (UTC): 2026-12-29T18:33:53Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 279
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T06:02:28.842Z to 2026-12-30T06:02:29.081Z, HTTP 200, SHA-256 b1da8f53ca816c33ba028f07e447f6a6a0bf5b812ff730dc487ad9f0405585c5
+Private snapshot SHA-256 (uncompressed): 4f4d38b1a065f990501dd74857a8f59068684ef8cd188ae8631f3e160415cbae
