@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 024117949_FOLLOW_aravsrinivas_JosephJacks__1982062d808a
+Change: FOLLOW (inferred from account IDs)
+Source: @aravsrinivas (ID 759894532649545732) https://x.com/aravsrinivas
+Target: @JosephJacks_ (ID 1648999932) https://x.com/JosephJacks_
+X account fields (JSON extract): {"id":"1648999932","name":"JJ","username":"JosephJacks_"}
+Observed at (UTC): 2026-12-30T02:41:17.949Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1689
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T16:41:13.810Z to 2026-12-29T16:41:14.189Z, HTTP 200, SHA-256 1880cf082aaf3a9d0f64a6b00bce2b0c7ccf6d747905bc3c379dbf16e1402e22
+Page 2: 2026-12-29T16:41:14.193Z to 2026-12-29T16:41:14.568Z, HTTP 200, SHA-256 c665ff90fa982dadb085553ab9a4a0d48534b82e717ed255528aa190c55c1297
+Private snapshot SHA-256 (uncompressed): 6155d2fe36615a2bac1ed0ff5cf7b8ab52d3e2ab11d1b84c61ce416df3d44147
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1690
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T02:41:17.266Z to 2026-12-30T02:41:17.611Z, HTTP 200, SHA-256 68a776cf08037562d4debf755be4026fdf4d19ab7de1858c2daabdfc730f9e67
+Page 2: 2026-12-30T02:41:17.615Z to 2026-12-30T02:41:17.949Z, HTTP 200, SHA-256 5c51a6873e62463c66016fbcfbb2b5992299465d8e5d3a1bb99dfb76f665e259
+Private snapshot SHA-256 (uncompressed): e206f839990e3430b349b3df9d76e83b9fa5f8a05b6f3f14ebb1677b5e8da8e5
