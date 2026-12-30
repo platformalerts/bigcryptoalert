@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004805676_FOLLOW_cameron_MariusMargulus_6fe83f0a5510.txt
+Original SHA-256: 3993dbf33b07e1eb25e47a7783d0ddf45ed676b1e98023046e5ca556ff10b369
+Change: FOLLOW @cameron (ID 250980843) -> @MariusMargulus (ID 1461766953899593734)
+Original observation (UTC): 2026-12-30T00:48:05.676Z
+Verified at (UTC): 2026-12-30T01:18:09.128Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T00:48:09.490Z
+Profile response SHA-256: fa0393ecaf7658f2c77319be0656128898011c4e00e2eeedf0519c18bcb15009
+Latest visible post (UTC): 2026-12-29T15:06:53Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2891
+GET https://api.twitter.com/2/users/250980843/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T01:18:07.856Z to 2026-12-30T01:18:08.216Z, HTTP 200, SHA-256 7742ff11fdf80f6645c24e0ec582eb282d27647cc9bc5889c58b99789bd9d881
+Page 2: 2026-12-30T01:18:08.219Z to 2026-12-30T01:18:08.605Z, HTTP 200, SHA-256 163f3172fcbeb904cfc4054b68b48507f968eba1e168ca5fc299b349adc638e1
+Page 3: 2026-12-30T01:18:08.612Z to 2026-12-30T01:18:09.128Z, HTTP 200, SHA-256 95274f2ba5b9fb5360a625ab528af16e4d6fd6a8a19b0819b91e15692db73b8d
+Private snapshot SHA-256 (uncompressed): 525a06ddc05c255136fcbbbb3254d2a0dae4a3d597117f60446cd45d4c1f0628
