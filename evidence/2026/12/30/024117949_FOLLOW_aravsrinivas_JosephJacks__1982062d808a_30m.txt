@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024117949_FOLLOW_aravsrinivas_JosephJacks__1982062d808a.txt
+Original SHA-256: bac425debd218c21989e818cbce390a582d5ca430f4790fbc15a2d63ae322a3b
+Change: FOLLOW @aravsrinivas (ID 759894532649545732) -> @JosephJacks_ (ID 1648999932)
+Original observation (UTC): 2026-12-30T02:41:17.949Z
+Verified at (UTC): 2026-12-30T03:11:22.604Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T02:41:20.052Z
+Profile response SHA-256: 2a34199fc19e5b4d867369cf5b53fd2522045e5ee99a2a019e696bf73c499484
+Latest visible post (UTC): 2026-12-30T01:01:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1690
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T03:11:21.840Z to 2026-12-30T03:11:22.248Z, HTTP 200, SHA-256 68a776cf08037562d4debf755be4026fdf4d19ab7de1858c2daabdfc730f9e67
+Page 2: 2026-12-30T03:11:22.252Z to 2026-12-30T03:11:22.604Z, HTTP 200, SHA-256 5c51a6873e62463c66016fbcfbb2b5992299465d8e5d3a1bb99dfb76f665e259
+Private snapshot SHA-256 (uncompressed): 4b965f09f8587bc21547557d83f18f494d3bb89a612c13997813e177987aade2
