@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 140016980_FOLLOW_fchollet_jietang_63a37868584c
+Change: FOLLOW (inferred from account IDs)
+Source: @fchollet (ID 68746721) https://x.com/fchollet
+Target: @jietang (ID 14776186) https://x.com/jietang
+X account fields (JSON extract): {"id":"14776186","name":"jietang","username":"jietang"}
+Observed at (UTC): 2026-12-30T14:00:16.980Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 831
+GET https://api.twitter.com/2/users/68746721/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-28T17:05:24.799Z to 2026-12-28T17:05:25.227Z, HTTP 200, SHA-256 1c15ffac8b94791af837970bb7e7ac75b39df39eb917e2075a32d54594b507db
+Private snapshot SHA-256 (uncompressed): 651b00bc5b1ec32f56aa9bc79d8b75b19e98d58344c5537f38219e1a877608db
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 832
+GET https://api.twitter.com/2/users/68746721/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T14:00:16.591Z to 2026-12-30T14:00:16.980Z, HTTP 200, SHA-256 856bfd51b6eea137236bbe540006fa649be4b9256a18f62e49a4751879be6039
+Private snapshot SHA-256 (uncompressed): 908b318c83e3584eaabb1c8ee261aa5a09e38901cf777a2aa9031cd4be519ddc
