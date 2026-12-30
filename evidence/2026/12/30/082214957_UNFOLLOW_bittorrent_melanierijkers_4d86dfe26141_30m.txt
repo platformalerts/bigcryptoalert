@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 082214957_UNFOLLOW_bittorrent_melanierijkers_4d86dfe26141.txt
+Original SHA-256: 28e01aef2bcc540de91322dee6e238d6286620ece7a0fecf2421ac018865be72
+Change: UNFOLLOW @bittorrent (ID 36208197) -> @melanierijkers (ID 24022818)
+Original observation (UTC): 2026-12-30T08:22:14.957Z
+Verified at (UTC): 2026-12-30T08:52:23.213Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T08:22:26.040Z
+Profile response SHA-256: fae5add59ca219e9da849bdc4ccdea12e92c8612c06232fc14a32d2f43252848
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2279
+GET https://api.twitter.com/2/users/36208197/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T08:52:21.863Z to 2026-12-30T08:52:22.252Z, HTTP 200, SHA-256 15003d6ee72e5eb4281e1c408e314959cc97a10479257daa9eff15dc527a7ebc
+Page 2: 2026-12-30T08:52:22.254Z to 2026-12-30T08:52:22.931Z, HTTP 200, SHA-256 571403c1538102bd74be9f072778d6fab3233e5e373a6f08c6c5960e36709f9d
+Page 3: 2026-12-30T08:52:22.933Z to 2026-12-30T08:52:23.213Z, HTTP 200, SHA-256 c3563d8e3d27bb0df60d8fe57fb11c4d6f47998e01fb25577eabb4029b513ffe
+Private snapshot SHA-256 (uncompressed): 9c2cfee11d763b4d512f6990e20e2835e73855e3bd710dca0a7f577ce2bf4286
