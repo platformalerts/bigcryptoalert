@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 141723072_FOLLOW_cardano_snek_77ea52318350.txt
+Original SHA-256: b1fdea89d11b42aab0fce431df0e9b5e799ffd7422d90c85ea71f9832b20a145
+Change: FOLLOW @cardano (ID 825920479055671296) -> @snek (ID 1651081550971252737)
+Original observation (UTC): 2026-12-30T14:17:23.072Z
+Verified at (UTC): 2026-12-30T14:47:28.282Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T14:17:26.116Z
+Profile response SHA-256: 78d14007a6feb056b0d6ac19a4d347df94f74f80648ca5214f89a9811e6cbf51
+Latest visible post (UTC): 2026-12-29T19:38:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 860
+GET https://api.twitter.com/2/users/825920479055671296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T14:47:27.857Z to 2026-12-30T14:47:28.282Z, HTTP 200, SHA-256 994c4dfaa62037c7c1aa3196b36f0caf0b99f103be9ebc68db2e8704535ee3e3
+Private snapshot SHA-256 (uncompressed): 14120cfea182a8a1c5fa832c804b9cde73d4e5957ab6d775bfb2f95cb5f9573b
