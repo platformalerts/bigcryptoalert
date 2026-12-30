@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231927414_FOLLOW_davidmarcus_siliconvalleymm_5ab034cfc8be.txt
+Original SHA-256: c6fbb78e2b9d567e5f91d0c660b84ac6ba3cabc3b0462ffa7ac1ee2f79215c78
+Change: FOLLOW @davidmarcus (ID 1237411) -> @siliconvalleymm (ID 315125504)
+Original observation (UTC): 2026-12-30T23:19:27.414Z
+Verified at (UTC): 2026-12-30T23:49:29.485Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T23:19:33.042Z
+Profile response SHA-256: 43fd2ce635b6eb942526c1e11914024b715e122e723c0a71583dea66a3b36176
+Latest visible post (UTC): 2026-12-29T22:58:35Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1487
+GET https://api.twitter.com/2/users/1237411/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T23:49:28.745Z to 2026-12-30T23:49:29.154Z, HTTP 200, SHA-256 5f23dd94ff42ee2e8e08dd15f5b4e9448539b1e3fefbb7ba15ed8b3ac5bb2b22
+Page 2: 2026-12-30T23:49:29.157Z to 2026-12-30T23:49:29.485Z, HTTP 200, SHA-256 c04defb26aeffcfa6664c7b471694a6c2179bf4e7b3ed1e231c55bd4e5f13389
+Private snapshot SHA-256 (uncompressed): 4790390cf6237923d7aef666d2635b3e56c87a47e45be37a79d615505c13e284
