@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 074718828_FOLLOW_teortaxestex_martianwyrdlord_07042623fa58.txt
+Original SHA-256: da0aa4d6b7d6084907150f12bc36538052656b970e785f1c428aedd1f4a6ff1c
+Change: FOLLOW @teortaxestex (ID 192201556) -> @martianwyrdlord (ID 1609651923363168258)
+Original observation (UTC): 2026-12-30T07:47:18.828Z
+Verified at (UTC): 2026-12-30T08:17:23.336Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T07:47:23.417Z
+Profile response SHA-256: ffa2e5cb5c2ce51b765e499460b58918bb881001267a24aa1cd95b753dad5daa
+Latest visible post (UTC): 2026-12-30T01:53:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3566
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T08:17:21.854Z to 2026-12-30T08:17:22.300Z, HTTP 200, SHA-256 17c939dcfce6c5acd5f2c03617a9eeaf3a6e7127638708e5537c0030c4ac9180
+Page 2: 2026-12-30T08:17:22.303Z to 2026-12-30T08:17:22.670Z, HTTP 200, SHA-256 03c49ae21d34e5b99dc362e4623a7fd468f927be43ee0e279d10e22cd48b48bb
+Page 3: 2026-12-30T08:17:22.675Z to 2026-12-30T08:17:23.020Z, HTTP 200, SHA-256 406ba08d463f55f6555ecf424d0fc15a98ff6650fc5d0293885eb3c9158cc290
+Page 4: 2026-12-30T08:17:23.034Z to 2026-12-30T08:17:23.336Z, HTTP 200, SHA-256 a663c18056e5cfc69a5081b33ea2786caf35d9b0fa39c0e04d22836a9ade6b78
+Private snapshot SHA-256 (uncompressed): ce47b9a0f5a8ed9eab8ca1b2df852073921e36e94b5386378ca7ef0a1351d14d
