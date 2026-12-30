@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 053224402_FOLLOW_nomic_ai_Omar4ur_5db8ea009e26
+Change: FOLLOW (inferred from account IDs)
+Source: @nomic_ai (ID 1518517971190259715) https://x.com/nomic_ai
+Target: @Omar4ur (ID 2220101462) https://x.com/Omar4ur
+X account fields (JSON extract): {"id":"2220101462","name":"Omar Shehata","username":"Omar4ur"}
+Observed at (UTC): 2026-12-30T05:32:24.402Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 277
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T15:46:10.078Z to 2026-12-29T15:46:10.358Z, HTTP 200, SHA-256 e30c33ee58cd96c8ebe2ad35fd6b79ef82461df0e9e8fa2f7dcb01680f2fc06f
+Private snapshot SHA-256 (uncompressed): 64e9041ad1a8e4edc6d6638fff862a83e8f7aa097e0b250ad29f0e706e6f7d9c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 279
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T05:32:24.152Z to 2026-12-30T05:32:24.402Z, HTTP 200, SHA-256 b1da8f53ca816c33ba028f07e447f6a6a0bf5b812ff730dc487ad9f0405585c5
+Private snapshot SHA-256 (uncompressed): aa93ce19ab4fd3f0bd70ee5451d50056fa0250ad6e16834c29907f4fc3fd0adf
