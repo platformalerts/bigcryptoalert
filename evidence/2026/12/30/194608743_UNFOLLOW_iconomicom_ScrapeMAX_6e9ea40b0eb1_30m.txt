@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 194608743_UNFOLLOW_iconomicom_ScrapeMAX_6e9ea40b0eb1.txt
+Original SHA-256: 20569ddb3b2327781040d4da3aba8b1f38906a52e5d9ccd37d478f5984fdffcf
+Change: UNFOLLOW @iconomicom (ID 725253338640617472) -> @ScrapeMAX (ID 904814672444043264)
+Original observation (UTC): 2026-12-30T19:46:08.743Z
+Verified at (UTC): 2026-12-30T20:16:12.136Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T19:46:13.771Z
+Profile response SHA-256: bb513a4ec26e6756d67d9e2effcb03a89d86a32238ab3efaeab117f5e12315d0
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5079
+GET https://api.twitter.com/2/users/725253338640617472/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-30T20:16:09.889Z to 2026-12-30T20:16:10.225Z, HTTP 200, SHA-256 6b07679c7cb11f8b1d13633416c792c17e6fe53065af37b60e86c3fcc2aadef8
+Page 2: 2026-12-30T20:16:10.229Z to 2026-12-30T20:16:10.615Z, HTTP 200, SHA-256 65e236bfb7c5b491dbdac8d6372aa158845fb19d82384378efd1c6d2213df803
+Page 3: 2026-12-30T20:16:10.627Z to 2026-12-30T20:16:11.076Z, HTTP 200, SHA-256 dd045981a6b1ad7f1b4f06b0d323be75c49b688b98348fd8da893a4aed644cc8
+Page 4: 2026-12-30T20:16:11.081Z to 2026-12-30T20:16:11.445Z, HTTP 200, SHA-256 b7162b7841735ca1af64a5ee07e0d5c4d4c515189eefb082946418a55f8afc60
+Page 5: 2026-12-30T20:16:11.449Z to 2026-12-30T20:16:11.894Z, HTTP 200, SHA-256 6583df6cce96d5a84ab340991b0435a450dcf9be71e8991b0889a8b06de5f4ee
+Page 6: 2026-12-30T20:16:11.898Z to 2026-12-30T20:16:12.136Z, HTTP 200, SHA-256 77f05d158d23f9837e9423b8cd56eb6a592f2aaa1150a5c0afcd6fee24f8c13a
+Private snapshot SHA-256 (uncompressed): a23347f6ae7b336aee717032b8759fcdf3c66e3f5ac66ff02eb2275b4f727f93
