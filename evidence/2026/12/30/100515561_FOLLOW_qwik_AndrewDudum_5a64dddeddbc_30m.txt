@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 100515561_FOLLOW_qwik_AndrewDudum_5a64dddeddbc.txt
+Original SHA-256: 5be746944cac84b79cd79f5e08e627028e5869977331f25fd520fc1ee415b289
+Change: FOLLOW @qwik (ID 93498250) -> @AndrewDudum (ID 17693297)
+Original observation (UTC): 2026-12-30T10:05:15.561Z
+Verified at (UTC): 2026-12-30T10:35:20.887Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T10:05:26.044Z
+Profile response SHA-256: aabf727e7af06f4a3e21c125f83aa3840ee975b811fb8ee3032fb48ec5d1ddb0
+Latest visible post (UTC): 2026-12-29T02:14:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 245
+GET https://api.twitter.com/2/users/93498250/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T10:35:20.637Z to 2026-12-30T10:35:20.887Z, HTTP 200, SHA-256 a307700f36ab268c2a4477d914a10b6446fd419861e5e63d8c652c42751d1a0c
+Private snapshot SHA-256 (uncompressed): 9ff3d40425e45bc12561d9d985c54bf161a141ccf73008d03dc3880e3beba238
