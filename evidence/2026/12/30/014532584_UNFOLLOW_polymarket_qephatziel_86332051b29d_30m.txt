@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 014532584_UNFOLLOW_polymarket_qephatziel_86332051b29d.txt
+Original SHA-256: d46414ab60ef83fd9579767aaa252637cdade9e9f3c9f8491b344c41e66544dc
+Change: UNFOLLOW @polymarket (ID 1261335549215989760) -> @qephatziel (ID 961853754784886784)
+Original observation (UTC): 2026-12-30T01:45:32.584Z
+Verified at (UTC): 2026-12-30T02:15:39.170Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T01:45:33.018Z
+Profile response SHA-256: 3a5e162fec633322350ba600305b4880940a67e44ae9d626673f446c10f3df78
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5628
+GET https://api.twitter.com/2/users/1261335549215989760/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-30T02:15:36.866Z to 2026-12-30T02:15:37.218Z, HTTP 200, SHA-256 bed5f252e3d2436d3939faf63238afa9411892e35bc7cdf6d4579f10551d10e5
+Page 2: 2026-12-30T02:15:37.220Z to 2026-12-30T02:15:37.555Z, HTTP 200, SHA-256 730b445e6351058c7e450ed1fbadfdaf68a07a2f213406e42ce67b8e0231f64d
+Page 3: 2026-12-30T02:15:37.560Z to 2026-12-30T02:15:38.027Z, HTTP 200, SHA-256 6259c9e0f1740321562b4c2dd731ebe069792999f0504c358cd40a75a2430324
+Page 4: 2026-12-30T02:15:38.035Z to 2026-12-30T02:15:38.425Z, HTTP 200, SHA-256 2ce3b4e2caa0ed6775f6e84162d11dab7fdcf20abb1506ac9494502b984a7990
+Page 5: 2026-12-30T02:15:38.441Z to 2026-12-30T02:15:38.849Z, HTTP 200, SHA-256 b830500ab6332377e0670b0ff4805ac57824dc7b15f6a96afb60d4cd0c9bfad0
+Page 6: 2026-12-30T02:15:38.857Z to 2026-12-30T02:15:39.170Z, HTTP 200, SHA-256 dfbe28208ce670e98e47a29f72a5a9249e6e09ab084a387b2b533021efab1e95
+Private snapshot SHA-256 (uncompressed): 1810b64361fd71a5c402e16883c60092cfc7d70cc09bbe4ae9078e894b036908
