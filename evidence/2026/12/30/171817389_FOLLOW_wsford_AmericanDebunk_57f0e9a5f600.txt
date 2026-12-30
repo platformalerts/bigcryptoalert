@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 171817389_FOLLOW_wsford_AmericanDebunk_57f0e9a5f600
+Change: FOLLOW (inferred from account IDs)
+Source: @wsford (ID 143489027) https://x.com/wsford
+Target: @AmericanDebunk (ID 1399433770688712704) https://x.com/AmericanDebunk
+X account fields (JSON extract): {"id":"1399433770688712704","name":"American Debunk","username":"AmericanDebunk"}
+Observed at (UTC): 2026-12-30T17:18:17.389Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1730
+GET https://api.twitter.com/2/users/143489027/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-29T08:32:24.052Z to 2026-12-29T08:32:24.469Z, HTTP 200, SHA-256 0ac94a174766390566fcb2473f58bfce64f171cee50545fc87f1d730563d81bd
+Page 2: 2026-12-29T08:32:24.474Z to 2026-12-29T08:32:24.810Z, HTTP 200, SHA-256 84a46aafb902ca4ae846c02f1a5c74eb9f8b78e79d7c00a28423a52830626ec8
+Private snapshot SHA-256 (uncompressed): 9eea55e2577281200f9d102b9edfcb12837a7141b2272e7cf3e8b46068cd0cbf
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1731
+GET https://api.twitter.com/2/users/143489027/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T17:18:16.500Z to 2026-12-30T17:18:17.038Z, HTTP 200, SHA-256 bb717e51b74a0f95cb6bf7d55cf685a25f0bbd408068afd0e0d5ac9722a877fd
+Page 2: 2026-12-30T17:18:17.042Z to 2026-12-30T17:18:17.389Z, HTTP 200, SHA-256 f8614001c5bc1a6d5abb75f1adbad2002fa9ac664491720829706afbe20445f9
+Private snapshot SHA-256 (uncompressed): 21dea13824ffff6d74127b6cbe09fe98a1dd067c330f9340f3fc65a6d5dd8bdf
