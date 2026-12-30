@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 125105655_FOLLOW_vladtenev_zksecurityXYZ_20a6d932a890.txt
+Original SHA-256: b90086ed5505e034d87b2df16497276f07fa7b4582ba77837745db6f03bb91d1
+Change: FOLLOW @vladtenev (ID 605700792) -> @zksecurityXYZ (ID 1658514510569959427)
+Original observation (UTC): 2026-12-30T12:51:05.655Z
+Verified at (UTC): 2026-12-30T13:21:10.212Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T12:51:07.056Z
+Profile response SHA-256: 7b5dc97598addbac25971aa0d5c4dae1943e34c9b7b16415f7588c1efb690309
+Latest visible post (UTC): 2026-12-29T18:32:00Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 900
+GET https://api.twitter.com/2/users/605700792/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T13:21:09.865Z to 2026-12-30T13:21:10.212Z, HTTP 200, SHA-256 2ff4c0b561eedb78bb890fca14cb022c2d2f04cff07ff3f9c3a47de20e9ac11f
+Private snapshot SHA-256 (uncompressed): 2894b649e574e0c635d612a33a731023bee80e9ca69100bb1da93cd34ba406ee
