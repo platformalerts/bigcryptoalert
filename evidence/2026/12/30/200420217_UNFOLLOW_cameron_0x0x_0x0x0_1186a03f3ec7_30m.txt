@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200420217_UNFOLLOW_cameron_0x0x_0x0x0_1186a03f3ec7.txt
+Original SHA-256: 598f6679f6754d525f2e425c310d2d7369ff31cef1895ff3a9da7f487290093e
+Change: UNFOLLOW @cameron (ID 250980843) -> @0x0x_0x0x0 (ID 854746255431315456)
+Original observation (UTC): 2026-12-30T20:04:20.217Z
+Verified at (UTC): 2026-12-30T20:34:27.792Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T20:04:30.011Z
+Profile response SHA-256: 40ab3c8bf3e6364597324594318e8cb673ab3010c87d0e0a2cc2e9cf22b08834
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2890
+GET https://api.twitter.com/2/users/250980843/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T20:34:26.496Z to 2026-12-30T20:34:26.884Z, HTTP 200, SHA-256 c11aca6b70d598cbdd22342d559107dc1931b8783ec9dfb05ec42c2e1923c094
+Page 2: 2026-12-30T20:34:26.889Z to 2026-12-30T20:34:27.421Z, HTTP 200, SHA-256 4c1698a4f0ff82caa9fe2e8b48356b3adc90f4d5b9753a032b9a64d741bccdbb
+Page 3: 2026-12-30T20:34:27.428Z to 2026-12-30T20:34:27.792Z, HTTP 200, SHA-256 e1c84b510c400f12077652fd7b913b5a753aaaf43a86047f2e884f957d8d1a9f
+Private snapshot SHA-256 (uncompressed): aaa67f394602638ae923e4b7153aeb23c532e2a78724c25c3b714be46e0668a3
