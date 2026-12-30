@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 023412198_UNFOLLOW_cdixon_teortaxesTex_ae15e5c5ddf6.txt
+Original SHA-256: 87eb6a71d11251191d09ecaa007befadc98eb46d1266b8808517d708356f1d63
+Change: UNFOLLOW @cdixon (ID 2529971) -> @teortaxesTex (ID 192201556)
+Original observation (UTC): 2026-12-30T02:34:12.198Z
+Verified at (UTC): 2026-12-30T03:04:17.391Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T02:34:20.107Z
+Profile response SHA-256: 2cf291b6307f96bbf587e34161d428d11c8e936e2dfe8b073b97343f83ca9ab0
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4851
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T03:04:15.355Z to 2026-12-30T03:04:15.809Z, HTTP 200, SHA-256 2161ab63f6af44e12ba5f04a0e4de3afa9c8eae2f1d663cf46875514e330a2b7
+Page 2: 2026-12-30T03:04:15.812Z to 2026-12-30T03:04:16.187Z, HTTP 200, SHA-256 652858e860fe77e8aa8f136205e79d40de2eb479ed482db122a233012afe332b
+Page 3: 2026-12-30T03:04:16.191Z to 2026-12-30T03:04:16.597Z, HTTP 200, SHA-256 ad56647ba93de07aa8fa596bd1d4bb330a70a68e72983200b600e365032b72b6
+Page 4: 2026-12-30T03:04:16.601Z to 2026-12-30T03:04:16.959Z, HTTP 200, SHA-256 ebd8bd2df27a4a1fe08f949eea458804f857532e1ceaf1fd4052c1f5c55ea084
+Page 5: 2026-12-30T03:04:16.963Z to 2026-12-30T03:04:17.391Z, HTTP 200, SHA-256 ee5ec3c667b82ee6366aeaa3a5e7589464100457efa0b67cc107a21da7db1cd6
+Private snapshot SHA-256 (uncompressed): 4c463b0b9e542361020a79b225d781e48f250de350815125863d23b5bee6eec6
