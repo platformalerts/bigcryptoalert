@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 143826301_FOLLOW_cdixon_Teknium_c7079dc703b4.txt
+Original SHA-256: 5187264cea794ad9016623c989ebc927403474e8e622885158239acb29084820
+Change: FOLLOW @cdixon (ID 2529971) -> @Teknium (ID 1365020011123773442)
+Original observation (UTC): 2026-12-30T14:38:26.301Z
+Verified at (UTC): 2026-12-30T15:08:38.565Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T14:38:27.067Z
+Profile response SHA-256: 6297176e5fdf2c5488d7c76d84e3ad1ed18ef8a2fb9b06c7f2263626dc2c9c1c
+Latest visible post (UTC): 2026-12-30T14:31:37Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4851
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-30T15:08:35.875Z to 2026-12-30T15:08:36.637Z, HTTP 200, SHA-256 1d8eaae9b2a511701112e3c038a4e02e0857b2f3a7a6648c234d4db4b43e15fb
+Page 2: 2026-12-30T15:08:36.641Z to 2026-12-30T15:08:37.091Z, HTTP 200, SHA-256 652858e860fe77e8aa8f136205e79d40de2eb479ed482db122a233012afe332b
+Page 3: 2026-12-30T15:08:37.098Z to 2026-12-30T15:08:37.690Z, HTTP 200, SHA-256 ad56647ba93de07aa8fa596bd1d4bb330a70a68e72983200b600e365032b72b6
+Page 4: 2026-12-30T15:08:37.692Z to 2026-12-30T15:08:38.017Z, HTTP 200, SHA-256 ebd8bd2df27a4a1fe08f949eea458804f857532e1ceaf1fd4052c1f5c55ea084
+Page 5: 2026-12-30T15:08:38.021Z to 2026-12-30T15:08:38.565Z, HTTP 200, SHA-256 ee5ec3c667b82ee6366aeaa3a5e7589464100457efa0b67cc107a21da7db1cd6
+Private snapshot SHA-256 (uncompressed): 8ebf29517043079dd3fd481c5bf639afcced136818747dbc66e13a1c80ccc344
