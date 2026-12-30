@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164711579_FOLLOW_raoulgmi_mlosap_adbc4a8402fb.txt
+Original SHA-256: a12593a86de0a93b0249689557633910fe19297a8ccb546698fa78c5935c6ade
+Change: FOLLOW @raoulgmi (ID 2453385626) -> @mlosap (ID 158848552)
+Original observation (UTC): 2026-12-30T16:47:11.579Z
+Verified at (UTC): 2026-12-30T17:17:17.562Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T16:47:12.050Z
+Profile response SHA-256: 1653f98fb0cde4f19a63be07c004b59a2827ef2be558f13a8f6f1263f9701fe1
+Latest visible post (UTC): 2026-12-30T05:59:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1808
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T17:17:16.851Z to 2026-12-30T17:17:17.201Z, HTTP 200, SHA-256 efb5ef0707c70dc41a60a93a73c8187d42a494101741d86d169fd34b913b8d69
+Page 2: 2026-12-30T17:17:17.205Z to 2026-12-30T17:17:17.562Z, HTTP 200, SHA-256 1afef47be179b3d5a5a7a9e8b67b48388922fd65786fc1bb8a7fe303fccb2582
+Private snapshot SHA-256 (uncompressed): 44ea283b8d6e17e554828c00997dae717b8159eef393de3139f0405f9fb50c8f
