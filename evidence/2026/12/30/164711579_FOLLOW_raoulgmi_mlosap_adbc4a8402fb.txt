@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 164711579_FOLLOW_raoulgmi_mlosap_adbc4a8402fb
+Change: FOLLOW (inferred from account IDs)
+Source: @raoulgmi (ID 2453385626) https://x.com/raoulgmi
+Target: @mlosap (ID 158848552) https://x.com/mlosap
+X account fields (JSON extract): {"id":"158848552","name":"mlo","username":"mlosap"}
+Observed at (UTC): 2026-12-30T16:47:11.579Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1807
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T05:03:09.672Z to 2026-12-30T05:03:10.063Z, HTTP 200, SHA-256 59f2f3c6f2be3281aeeca5a03a5d1b193254e7e066853ae5b37663bd177959d4
+Page 2: 2026-12-30T05:03:10.068Z to 2026-12-30T05:03:10.444Z, HTTP 200, SHA-256 7bc32cc71c1f4a56133c6b842dff85bfefb4541326e30f49cb0141a3a7702281
+Private snapshot SHA-256 (uncompressed): 438d99d52fc5eac90ed12ecc00057602512daa4b3345ddbbce9e950c389b425f
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1808
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T16:47:10.840Z to 2026-12-30T16:47:11.250Z, HTTP 200, SHA-256 efb5ef0707c70dc41a60a93a73c8187d42a494101741d86d169fd34b913b8d69
+Page 2: 2026-12-30T16:47:11.260Z to 2026-12-30T16:47:11.579Z, HTTP 200, SHA-256 1afef47be179b3d5a5a7a9e8b67b48388922fd65786fc1bb8a7fe303fccb2582
+Private snapshot SHA-256 (uncompressed): b86a98d2b527a9ed3b2432e5223104528f860dad38755fc9a664eb7544f993fd
