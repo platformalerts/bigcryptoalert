@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 230111143_FOLLOW_aravsrinivas_DanJBalsam_2b1263f005cd.txt
+Original SHA-256: 12e8848df8fc1db79d0c5876113bcf481cff3d83ad818d19e1fb77d37ccb7318
+Change: FOLLOW @aravsrinivas (ID 759894532649545732) -> @DanJBalsam (ID 1864484044274098176)
+Original observation (UTC): 2026-12-30T23:01:11.143Z
+Verified at (UTC): 2026-12-30T23:31:17.578Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T23:01:15.104Z
+Profile response SHA-256: 4764a56ec76d4565a5ea6c5e1be915028843809295924eb68ff0d397ecece40c
+Latest visible post (UTC): 2026-12-28T06:12:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1691
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T23:31:16.864Z to 2026-12-30T23:31:17.197Z, HTTP 200, SHA-256 fea7eb432f02b6f3fc652c11f03ebf4c9d47117a6e6e83b9a14f416fc52e09cd
+Page 2: 2026-12-30T23:31:17.200Z to 2026-12-30T23:31:17.578Z, HTTP 200, SHA-256 ed088a0138dfcdadf0c9bdb565c82cce0b8bd9ac3b108e2d8ebf7673961cac07
+Private snapshot SHA-256 (uncompressed): 8140e7d3eeee3a638e9f3076ba19ee57ff983510837e8cda56e26a09873b72b4
