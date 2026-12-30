@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 151309914_UNFOLLOW_blockstream_curly60e_9b53f9edb2ed.txt
+Original SHA-256: cc4bbe7d9b7496079a5c3881cbe7ad76e759296ce88cfbd6bee8d05543d6bdbf
+Change: UNFOLLOW @blockstream (ID 2307692107) -> @curly60e (ID 38097221)
+Original observation (UTC): 2026-12-30T15:13:09.914Z
+Verified at (UTC): 2026-12-30T15:43:16.172Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-30T15:13:14.043Z
+Profile response SHA-256: 2190bffbc44e2661d01501fee005b7d716a7ad04c664727bde225743965b4c7a
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2184
+GET https://api.twitter.com/2/users/2307692107/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T15:43:15.143Z to 2026-12-30T15:43:15.499Z, HTTP 200, SHA-256 4dc5251fc11bf1f96a850e341eeb0edf0aab7d038607129369b7715e8a015153
+Page 2: 2026-12-30T15:43:15.504Z to 2026-12-30T15:43:15.898Z, HTTP 200, SHA-256 7b85a77a0e40745c559279c6fa36b6fc08b39030391b6e1e0e244971996742a1
+Page 3: 2026-12-30T15:43:15.907Z to 2026-12-30T15:43:16.172Z, HTTP 200, SHA-256 91ad72917ee15b446bb39e9898b752551b65d5902a679d76cfe4a050646c9ab7
+Private snapshot SHA-256 (uncompressed): 2b689b1b637478771203f066b909aaad2c3c9505dc2c93aab0bbafff7c941130
