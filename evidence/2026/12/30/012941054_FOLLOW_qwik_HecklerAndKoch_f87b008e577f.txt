@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 012941054_FOLLOW_qwik_HecklerAndKoch_f87b008e577f
+Change: FOLLOW (inferred from account IDs)
+Source: @qwik (ID 93498250) https://x.com/qwik
+Target: @HecklerAndKoch (ID 1149088920) https://x.com/HecklerAndKoch
+X account fields (JSON extract): {"id":"1149088920","name":"Heckler & Koch","username":"HecklerAndKoch"}
+Observed at (UTC): 2026-12-30T01:29:41.054Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 243
+GET https://api.twitter.com/2/users/93498250/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-29T05:39:17.390Z to 2026-12-29T05:39:17.665Z, HTTP 200, SHA-256 9229fd46a6d2440cf9811ed2ecab1c11e005b217bde803d5ddca6ab3a34fff80
+Private snapshot SHA-256 (uncompressed): 9c6f3c075f51080dcd20ce55f747b60ccfbebe0f2834c1330fa866a1f5492a2c
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 244
+GET https://api.twitter.com/2/users/93498250/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T01:29:40.790Z to 2026-12-30T01:29:41.054Z, HTTP 200, SHA-256 99e88b11cb2a4360dcae6678b2f50fa40d18086ea069df1880ea9d96cb96bbf6
+Private snapshot SHA-256 (uncompressed): 6edba7c58bffcd888916fad1282e5e423bda3578f01a86b1c6b743296030cb86
