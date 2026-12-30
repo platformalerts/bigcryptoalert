@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 150206613_UNFOLLOW_fehrsam_0x0x_0x0x0_f87982bd3fea
+Change: UNFOLLOW (inferred from account IDs)
+Source: @fehrsam (ID 315991624) https://x.com/fehrsam
+Target: @0x0x_0x0x0 (ID 854746255431315456) https://x.com/0x0x_0x0x0
+X account fields (JSON extract): {"id":"854746255431315456","name":"just zero","username":"0x0x_0x0x0"}
+Observed at (UTC): 2026-12-30T15:02:06.613Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2881
+GET https://api.twitter.com/2/users/315991624/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T14:06:25.232Z to 2026-12-30T14:06:25.622Z, HTTP 200, SHA-256 af370026a1b7ed2be058e7ab930550521f90f7b48a2d4f53aef9b6a07af53656
+Page 2: 2026-12-30T14:06:25.624Z to 2026-12-30T14:06:25.964Z, HTTP 200, SHA-256 3e173a5497e1d65c85e83108cd62d8e7d998288f61def5dad4b604a894a55b8e
+Page 3: 2026-12-30T14:06:25.968Z to 2026-12-30T14:06:26.302Z, HTTP 200, SHA-256 662a639fad637f918cd3b82394ae46c5926df000a60ad260765fd73f677f1d3c
+Private snapshot SHA-256 (uncompressed): 18630667ce99150d6f7631a5f8f5fc7ada6aef147848eeff1918f84511c907ca
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2880
+GET https://api.twitter.com/2/users/315991624/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T15:02:05.202Z to 2026-12-30T15:02:05.667Z, HTTP 200, SHA-256 af370026a1b7ed2be058e7ab930550521f90f7b48a2d4f53aef9b6a07af53656
+Page 2: 2026-12-30T15:02:05.670Z to 2026-12-30T15:02:06.141Z, HTTP 200, SHA-256 3e173a5497e1d65c85e83108cd62d8e7d998288f61def5dad4b604a894a55b8e
+Page 3: 2026-12-30T15:02:06.147Z to 2026-12-30T15:02:06.613Z, HTTP 200, SHA-256 2d5e7ab9e686c33d195bf421809d4288c4ea3fe9b3fd26aff275562e4d4195ba
+Private snapshot SHA-256 (uncompressed): 9669865b8a15bbe7c3967449058221ad9f086ccca1ee9b808042dbf82ab2c661
