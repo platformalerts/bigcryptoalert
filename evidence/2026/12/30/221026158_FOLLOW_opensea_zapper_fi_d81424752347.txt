@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 221026158_FOLLOW_opensea_zapper_fi_d81424752347
+Change: FOLLOW (inferred from account IDs)
+Source: @opensea (ID 946213559213555712) https://x.com/opensea
+Target: @zapper_fi (ID 1208076242366283776) https://x.com/zapper_fi
+X account fields (JSON extract): {"id":"1208076242366283776","name":"Zapper ⚡️","username":"zapper_fi"}
+Observed at (UTC): 2026-12-30T22:10:26.158Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4000
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T08:24:23.780Z to 2026-12-30T08:24:24.124Z, HTTP 200, SHA-256 494dd64965a3ae119bb1534dcf967f22b1b2eeef4999ef482ffd16bceb80cb4a
+Page 2: 2026-12-30T08:24:24.127Z to 2026-12-30T08:24:24.463Z, HTTP 200, SHA-256 cbb28e440402828530975572b10cf28758c5972c3ca57d3b89022ce3b776fa6f
+Page 3: 2026-12-30T08:24:24.473Z to 2026-12-30T08:24:24.990Z, HTTP 200, SHA-256 95a5ce912d1078a7c24301dc6175fb028c23c02e73c1220e37437a83d4fdeb45
+Page 4: 2026-12-30T08:24:24.995Z to 2026-12-30T08:24:25.484Z, HTTP 200, SHA-256 00472c8f4a98c58ae38b7c9a989f6c1284cca37d2f67745dc0efd0b9e90ccaa4
+Private snapshot SHA-256 (uncompressed): 2e31a813e053864ed3da981df23b718c9a43b47658b5693b22fd50db0fc2cd05
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3999
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T22:10:24.387Z to 2026-12-30T22:10:24.812Z, HTTP 200, SHA-256 45824b14144d7489a3939a66fa2acc8bc239702370e38203aeff34014821dacd
+Page 2: 2026-12-30T22:10:24.819Z to 2026-12-30T22:10:25.344Z, HTTP 200, SHA-256 cbb28e440402828530975572b10cf28758c5972c3ca57d3b89022ce3b776fa6f
+Page 3: 2026-12-30T22:10:25.348Z to 2026-12-30T22:10:25.752Z, HTTP 200, SHA-256 b4ce53823393dd34af0c6d64f879de92697408d2e722497d868d505128704973
+Page 4: 2026-12-30T22:10:25.757Z to 2026-12-30T22:10:26.158Z, HTTP 200, SHA-256 fde5496b8f0fadf7fb258f7b84065a7a5468fde598be1cbda35b58b61b4154b0
+Private snapshot SHA-256 (uncompressed): 5442b9a45e41ca923cd90ead5e83ebbee5a9afa6a062a69ef025b229beee048f
