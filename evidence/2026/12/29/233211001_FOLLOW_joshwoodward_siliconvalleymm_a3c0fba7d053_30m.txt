@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 233211001_FOLLOW_joshwoodward_siliconvalleymm_a3c0fba7d053.txt
+Original SHA-256: 689b550bd707f169b2558c477508454446b77c09afe573d20268106d6a96ceb2
+Change: FOLLOW @joshwoodward (ID 206546319) -> @siliconvalleymm (ID 315125504)
+Original observation (UTC): 2026-12-29T23:32:11.001Z
+Verified at (UTC): 2026-12-30T00:02:12.176Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-29T23:32:21.132Z
+Profile response SHA-256: 43fd2ce635b6eb942526c1e11914024b715e122e723c0a71583dea66a3b36176
+Latest visible post (UTC): 2026-12-29T22:58:35Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 798
+GET https://api.twitter.com/2/users/206546319/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T00:02:11.866Z to 2026-12-30T00:02:12.176Z, HTTP 200, SHA-256 f40dbf02d713e960975e6be3049d5ab7522606fa7b9be0ab503abda31f8ed677
+Private snapshot SHA-256 (uncompressed): 45f487321297af5692bc19a8a61abc2f4477892aa50d746068f7061608694f71
