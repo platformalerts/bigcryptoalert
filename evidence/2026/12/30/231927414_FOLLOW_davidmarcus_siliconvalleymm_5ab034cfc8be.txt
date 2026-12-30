@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 231927414_FOLLOW_davidmarcus_siliconvalleymm_5ab034cfc8be
+Change: FOLLOW (inferred from account IDs)
+Source: @davidmarcus (ID 1237411) https://x.com/davidmarcus
+Target: @siliconvalleymm (ID 315125504) https://x.com/siliconvalleymm
+X account fields (JSON extract): {"id":"315125504","name":"Marina Mogilko","username":"siliconvalleymm"}
+Observed at (UTC): 2026-12-30T23:19:27.414Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1486
+GET https://api.twitter.com/2/users/1237411/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T18:23:20.091Z to 2026-12-30T18:23:20.460Z, HTTP 200, SHA-256 66ed3254ef3ad0706415d73f42ea4a51551c03fd9966cab19c8968c92ea7f210
+Page 2: 2026-12-30T18:23:20.463Z to 2026-12-30T18:23:20.755Z, HTTP 200, SHA-256 2f28e76969030817fe0f44c86b44475cb19a77a255cdefe2868c2bd50b593a1c
+Private snapshot SHA-256 (uncompressed): f5f1697091ed021f95e77178adfe3489811bac0f47cc1ddb5e6ff28427b14d03
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1487
+GET https://api.twitter.com/2/users/1237411/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T23:19:26.732Z to 2026-12-30T23:19:27.091Z, HTTP 200, SHA-256 5f23dd94ff42ee2e8e08dd15f5b4e9448539b1e3fefbb7ba15ed8b3ac5bb2b22
+Page 2: 2026-12-30T23:19:27.094Z to 2026-12-30T23:19:27.414Z, HTTP 200, SHA-256 c04defb26aeffcfa6664c7b471694a6c2179bf4e7b3ed1e231c55bd4e5f13389
+Private snapshot SHA-256 (uncompressed): 2b1edef9867d5cafb0d1b823a9f061a2a8a9f7cf01992acfccee86e9f11253a4
