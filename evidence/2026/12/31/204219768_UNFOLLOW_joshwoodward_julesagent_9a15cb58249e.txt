@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 204219768_UNFOLLOW_joshwoodward_julesagent_9a15cb58249e
+Change: UNFOLLOW (inferred from account IDs)
+Source: @joshwoodward (ID 206546319) https://x.com/joshwoodward
+Target: @julesagent (ID 1913276705747382273) https://x.com/julesagent
+X account fields (JSON extract): {"id":"1913276705747382273","name":"Jules","username":"julesagent"}
+Observed at (UTC): 2026-12-31T20:42:19.768Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 798
+GET https://api.twitter.com/2/users/206546319/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T20:40:06.727Z to 2026-12-30T20:40:07.135Z, HTTP 200, SHA-256 aa33a510f9421f0f02ae4a2740a8eeaac002b84f8216145eb3a575b90bb34148
+Private snapshot SHA-256 (uncompressed): 5bcfa0d3db7b2c55d6f2d22ef9851ed537f5bd23159aa220daff0df1368760d7
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 797
+GET https://api.twitter.com/2/users/206546319/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T20:42:19.416Z to 2026-12-31T20:42:19.768Z, HTTP 200, SHA-256 d4072422ff534d46b46225645224625b4b7d53243d853ff7be7376c4a6c35cd4
+Private snapshot SHA-256 (uncompressed): e7c2d1c80b5417c0b53435168b2710595a33013d0b8c8e02c620efdb792cce5d
