@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 111712296_FOLLOW_ltcfoundation_thecybersecguru_892c9d45b55a
+Change: FOLLOW (inferred from account IDs)
+Source: @ltcfoundation (ID 1656328279) https://x.com/ltcfoundation
+Target: @thecybersecguru (ID 730312796232163328) https://x.com/thecybersecguru
+X account fields (JSON extract): {"id":"730312796232163328","name":"The CyberSec Guru","username":"thecybersecguru"}
+Observed at (UTC): 2026-12-31T11:17:12.296Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 369
+GET https://api.twitter.com/2/users/1656328279/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T02:23:12.286Z to 2026-12-31T02:23:12.601Z, HTTP 200, SHA-256 91ee161152c740e44dbec1fe7cdb301e51e730d6ac0dede64d4e476753f4239d
+Private snapshot SHA-256 (uncompressed): 2840cdee616764569b3487d21da1aeceb482ae939229b8225ef0d09d8b245e83
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 370
+GET https://api.twitter.com/2/users/1656328279/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T11:17:11.874Z to 2026-12-31T11:17:12.296Z, HTTP 200, SHA-256 f257ebdb1e4a79feb113d380426a4bebb9be9af9f84caaec274ebe7ea7aaefd0
+Private snapshot SHA-256 (uncompressed): 9285a262c477c263b28897fd2c5ab130aebcbb0bc695e142ad77f4e943021ce3
