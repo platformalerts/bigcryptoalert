@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 204711403_FOLLOW_synapseprotocol_hlnames_c3c3823bc99e.txt
+Original SHA-256: 450a0e30a147126f453835b6d4839a8763b15cc4549b9f919c908795070ab403
+Change: FOLLOW @synapseprotocol (ID 1363885953929142278) -> @hlnames (ID 1592228514002083840)
+Original observation (UTC): 2026-12-31T20:47:11.403Z
+Verified at (UTC): 2026-12-31T21:17:12.140Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T20:47:18.127Z
+Profile response SHA-256: 2cd8fbe673684cc3727ade1c318ed6d9c6b305c10785e0d60fbe17f801e17940
+Latest visible post (UTC): 2026-12-29T17:55:38Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 293
+GET https://api.twitter.com/2/users/1363885953929142278/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T21:17:11.869Z to 2026-12-31T21:17:12.140Z, HTTP 200, SHA-256 e964aca0d5ffe96599105912bd4fb6f97bc4c56e93dbc1845cbb3db6ae488c0b
+Private snapshot SHA-256 (uncompressed): 40026cf23e00eb2610708e46a480a8fa64c67fcd0be10f9e3443c38306834223
