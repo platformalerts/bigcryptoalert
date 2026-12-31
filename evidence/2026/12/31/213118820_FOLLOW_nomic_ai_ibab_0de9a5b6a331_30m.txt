@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 213118820_FOLLOW_nomic_ai_ibab_0de9a5b6a331.txt
+Original SHA-256: 18ece7e5aef6cea4f54e7d531dbfb9d47c677bedc50a2152a0473b67ef62468f
+Change: FOLLOW @nomic_ai (ID 1518517971190259715) -> @ibab (ID 1233216503626924033)
+Original observation (UTC): 2026-12-31T21:31:18.820Z
+Verified at (UTC): 2026-12-31T22:01:23.781Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T21:31:23.317Z
+Profile response SHA-256: 97eea8f3f1e705206f06395cfaccf19db278ac564a9341b176e824f7d366d1b0
+Latest visible post (UTC): 2026-12-31T21:26:54Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 281
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T22:01:23.515Z to 2026-12-31T22:01:23.781Z, HTTP 200, SHA-256 19ac810da981c30ae9534a6ad09bfcaa059aefd595e778b6c7283e0c6675c283
+Private snapshot SHA-256 (uncompressed): 752ccbdad9c6714c0fb9539d2d0ef21bf0391e7fa8e1fc7f1ed40849bb97afd3
