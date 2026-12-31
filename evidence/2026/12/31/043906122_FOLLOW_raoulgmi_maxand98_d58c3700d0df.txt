@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 043906122_FOLLOW_raoulgmi_maxand98_d58c3700d0df
+Change: FOLLOW (inferred from account IDs)
+Source: @raoulgmi (ID 2453385626) https://x.com/raoulgmi
+Target: @maxand98 (ID 16976272) https://x.com/maxand98
+X account fields (JSON extract): {"id":"16976272","name":"Maxand98","username":"maxand98"}
+Observed at (UTC): 2026-12-31T04:39:06.122Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1808
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T21:21:18.820Z to 2026-12-30T21:21:19.188Z, HTTP 200, SHA-256 efb5ef0707c70dc41a60a93a73c8187d42a494101741d86d169fd34b913b8d69
+Page 2: 2026-12-30T21:21:19.190Z to 2026-12-30T21:21:19.536Z, HTTP 200, SHA-256 1afef47be179b3d5a5a7a9e8b67b48388922fd65786fc1bb8a7fe303fccb2582
+Private snapshot SHA-256 (uncompressed): 17ea26286c2351f5670fb8b5984536f9cccc0e83effd25b190eddb6637917a59
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1809
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T04:39:05.362Z to 2026-12-31T04:39:05.720Z, HTTP 200, SHA-256 b84c2443ccf5c91f9cd7640986d15bfad1f9a463f34dc65cd2e66391de27aafe
+Page 2: 2026-12-31T04:39:05.728Z to 2026-12-31T04:39:06.122Z, HTTP 200, SHA-256 156d2f7df888f0aa987d4fe2fa3da9945e955bef2d52d9447fdca04f7ea6ae2b
+Private snapshot SHA-256 (uncompressed): bdae9df0a782dcb7326d8b152c98e7546a19554372959bfc978c7d7d83308216
