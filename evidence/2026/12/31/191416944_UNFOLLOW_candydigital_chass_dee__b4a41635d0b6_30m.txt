@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 191416944_UNFOLLOW_candydigital_chass_dee__b4a41635d0b6.txt
+Original SHA-256: 0f57560a8ab3f88d64950d1e093923c5c1f8e324b70fd321c58ab6528f4c2f7c
+Change: UNFOLLOW @candydigital (ID 3752066973) -> @chass_dee_ (ID 1072984590795620360)
+Original observation (UTC): 2026-12-31T19:14:16.944Z
+Verified at (UTC): 2026-12-31T19:44:24.487Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T19:14:24.094Z
+Profile response SHA-256: ea684de3da66b78b59153becc4797a2aac80f8b7a2aad3e59429437b5963759a
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1042
+GET https://api.twitter.com/2/users/3752066973/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T19:44:23.848Z to 2026-12-31T19:44:24.245Z, HTTP 200, SHA-256 57eeefa5369286ef1bf943ae225215d0ce8f92bdfe0d619f9b677813499fb310
+Page 2: 2026-12-31T19:44:24.247Z to 2026-12-31T19:44:24.487Z, HTTP 200, SHA-256 b0c7d767a4ab4fbdf517f25394eaa1f29ed455da79dbb163148ac8bf9eca06ab
+Private snapshot SHA-256 (uncompressed): f733f979f68774d436ad32f88a501ac831aa5a7d9c17e8fb6ac7e89fd310dd85
