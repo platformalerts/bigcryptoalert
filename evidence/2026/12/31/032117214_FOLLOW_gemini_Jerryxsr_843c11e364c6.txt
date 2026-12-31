@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 032117214_FOLLOW_gemini_Jerryxsr_843c11e364c6
+Change: FOLLOW (inferred from account IDs)
+Source: @gemini (ID 2815661158) https://x.com/gemini
+Target: @Jerryxsr (ID 1185512385773096960) https://x.com/Jerryxsr
+X account fields (JSON extract): {"id":"1185512385773096960","name":"Jerry","username":"Jerryxsr"}
+Observed at (UTC): 2026-12-31T03:21:17.214Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1723
+GET https://api.twitter.com/2/users/2815661158/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T04:16:00.213Z to 2026-12-30T04:16:00.666Z, HTTP 200, SHA-256 fcf8f874e6cd0be929a3790d5bd193216190bae5f01650f245c748cc68c020be
+Page 2: 2026-12-30T04:16:00.671Z to 2026-12-30T04:16:01.017Z, HTTP 200, SHA-256 f39a583da9a70ae0db5d56cec9f11e9ddc3e7de6d25829d593eb51749e0ed635
+Private snapshot SHA-256 (uncompressed): 272d32a9c7b0117a51f8d721e3eec29eb831d4945ac19ffe6889ce128628aa28
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1724
+GET https://api.twitter.com/2/users/2815661158/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T03:21:16.247Z to 2026-12-31T03:21:16.862Z, HTTP 200, SHA-256 8c06b3b509b7f1c5ef19cbae31d15c2862a391db984bbd862e91d475c315452d
+Page 2: 2026-12-31T03:21:16.869Z to 2026-12-31T03:21:17.214Z, HTTP 200, SHA-256 eed5e21788ac565835038303434f247137574a3fdb4e1ded39d00b54f271a9de
+Private snapshot SHA-256 (uncompressed): 4d4ac66fe2a9a8645e25eec4385e9b3d8ac72ebc526a3f09f78040787a773be4
