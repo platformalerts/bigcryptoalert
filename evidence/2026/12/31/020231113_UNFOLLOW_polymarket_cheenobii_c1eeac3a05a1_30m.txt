@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 020231113_UNFOLLOW_polymarket_cheenobii_c1eeac3a05a1.txt
+Original SHA-256: 5a6f55ef00b8b85e2b1adbda10bbec763a5afdc60c1ec6f57ba727b6b4a6e0b0
+Change: UNFOLLOW @polymarket (ID 1261335549215989760) -> @cheenobii (ID 1631118773326344194)
+Original observation (UTC): 2026-12-31T02:02:31.113Z
+Verified at (UTC): 2026-12-31T02:32:38.043Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T02:02:39.386Z
+Profile response SHA-256: 3fcb263d66bdacf90c51c0fd06647eccb5bfc125230337b4e8f66465f1e24a13
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5627
+GET https://api.twitter.com/2/users/1261335549215989760/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-31T02:32:35.846Z to 2026-12-31T02:32:36.253Z, HTTP 200, SHA-256 772fe588e0712a516e0cfb5e582864c245e86e20ef4b512d4867b4d0e67fe94a
+Page 2: 2026-12-31T02:32:36.256Z to 2026-12-31T02:32:36.668Z, HTTP 200, SHA-256 b31d6d7996703768fb0d588522245a4e6fce55766387b70876b8741669e1699f
+Page 3: 2026-12-31T02:32:36.675Z to 2026-12-31T02:32:37.006Z, HTTP 200, SHA-256 3605a45330e8d846bc59bb4ce171eb3d91a5fee52c2b9cb319d7d00d2ff9daf9
+Page 4: 2026-12-31T02:32:37.016Z to 2026-12-31T02:32:37.364Z, HTTP 200, SHA-256 4d282870b85f1c119653f1d9e8a318621c5215d0a8c8e6789deb8154949c84fa
+Page 5: 2026-12-31T02:32:37.369Z to 2026-12-31T02:32:37.749Z, HTTP 200, SHA-256 3ad1900765f428284a690f6bfd61b36640fda22fad4b4951ffdc1ae39a5a5c59
+Page 6: 2026-12-31T02:32:37.753Z to 2026-12-31T02:32:38.043Z, HTTP 200, SHA-256 b61fa74564601d4f223cc820124aa2d1e053a8d087e3e01e657dd37e2ecd4d29
+Private snapshot SHA-256 (uncompressed): ee2ba2ad42b047fa9a218a14039df6e0aa7ca6f78c11803c6304454d6733bd0c
