@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 032117214_FOLLOW_gemini_Jerryxsr_843c11e364c6.txt
+Original SHA-256: cf32a2fb0b7a633da6e66fc11281140786397a5807dfa8a0b4491a8489095ea9
+Change: FOLLOW @gemini (ID 2815661158) -> @Jerryxsr (ID 1185512385773096960)
+Original observation (UTC): 2026-12-31T03:21:17.214Z
+Verified at (UTC): 2026-12-31T03:51:24.838Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T03:21:29.141Z
+Profile response SHA-256: dbf88750a4c76785052202c858744f750389e94b5bd02cf23b70fd5a07140c6d
+Latest visible post (UTC): 2026-12-30T20:14:58Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1724
+GET https://api.twitter.com/2/users/2815661158/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T03:51:23.894Z to 2026-12-31T03:51:24.515Z, HTTP 200, SHA-256 8c06b3b509b7f1c5ef19cbae31d15c2862a391db984bbd862e91d475c315452d
+Page 2: 2026-12-31T03:51:24.518Z to 2026-12-31T03:51:24.838Z, HTTP 200, SHA-256 eed5e21788ac565835038303434f247137574a3fdb4e1ded39d00b54f271a9de
+Private snapshot SHA-256 (uncompressed): 790f1d42ceca11b52efced9fad41e2e0cc2c48b7ed87a8ac94451c37433931b7
