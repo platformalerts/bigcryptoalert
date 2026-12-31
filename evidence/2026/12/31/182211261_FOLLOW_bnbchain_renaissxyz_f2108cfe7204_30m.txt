@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 182211261_FOLLOW_bnbchain_renaissxyz_f2108cfe7204.txt
+Original SHA-256: eb726151347c5d714480eb230962d96fd4333f595d087cd26a2fd9ec3853ac07
+Change: FOLLOW @bnbchain (ID 1052454006537314306) -> @renaissxyz (ID 1605761701806080000)
+Original observation (UTC): 2026-12-31T18:22:11.261Z
+Verified at (UTC): 2026-12-31T18:52:17.317Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T18:22:14.373Z
+Profile response SHA-256: 0e0030147fb7731d19204b7e2ae8ae1c7d4b62eed80674d9da4f9e8046da2c0c
+Latest visible post (UTC): 2026-12-31T16:00:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 568
+GET https://api.twitter.com/2/users/1052454006537314306/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T18:52:17.026Z to 2026-12-31T18:52:17.317Z, HTTP 200, SHA-256 76ae7de95b0451306047502006f219abfaf32487bb41d07bdc697294ff08612a
+Private snapshot SHA-256 (uncompressed): 8b0b666151eaa9fe90ba2dc3ae074b0c5c0722d01802dd48207dbeb6a94c6e36
