@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 045710549_UNFOLLOW_jerrybrito_0x0x_0x0x0_efd8ac90e227.txt
+Original SHA-256: 76cb78d362dd66b7e8d1235a94ad215966020df4d26c3d06a8b3a22516bec065
+Change: UNFOLLOW @jerrybrito (ID 794532) -> @0x0x_0x0x0 (ID 854746255431315456)
+Original observation (UTC): 2026-12-31T04:57:10.549Z
+Verified at (UTC): 2026-12-31T05:27:11.517Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T04:57:17.108Z
+Profile response SHA-256: 40ab3c8bf3e6364597324594318e8cb673ab3010c87d0e0a2cc2e9cf22b08834
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 796
+GET https://api.twitter.com/2/users/794532/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T05:27:11.134Z to 2026-12-31T05:27:11.517Z, HTTP 200, SHA-256 c538275a6b214b2ba94019699ee77516317983f05651728b0689e1504af20035
+Private snapshot SHA-256 (uncompressed): 4cfe66e23df9e97c8a7c57b9d9f99513660cef080257017a482867eb9489b7b7
