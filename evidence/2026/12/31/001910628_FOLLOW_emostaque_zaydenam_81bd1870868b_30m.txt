@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 001910628_FOLLOW_emostaque_zaydenam_81bd1870868b.txt
+Original SHA-256: f6438338a4d2494e331b15d7f60aabc6c60d2232510007131cce87d6377c758c
+Change: FOLLOW @emostaque (ID 407800233) -> @zaydenam (ID 28600013)
+Original observation (UTC): 2026-12-31T00:19:10.628Z
+Verified at (UTC): 2026-12-31T00:49:15.742Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T00:19:20.139Z
+Profile response SHA-256: ada53caae8e0464a88b270219aecd8e0fece5e13adb838b040f38ba44d2c600e
+Latest visible post (UTC): 2026-12-17T01:32:57Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 568
+GET https://api.twitter.com/2/users/407800233/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T00:49:15.462Z to 2026-12-31T00:49:15.742Z, HTTP 200, SHA-256 f08456a9d99beee460aee19cfeb9f25449190631cab40479312960d380ebd653
+Private snapshot SHA-256 (uncompressed): efd283d2d2929ec6806cce94a880cc3b22804ea34cacc3f0b591a2aae4df38fb
