@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 072813248_FOLLOW_synapseprotocol_DaveStrategist_345851082d6e.txt
+Original SHA-256: 9aad12f9e4f8daa1a7a9bca63bb417abefc52c6ae22a5af4274d86f281b35d15
+Change: FOLLOW @synapseprotocol (ID 1363885953929142278) -> @DaveStrategist (ID 1930848865856684032)
+Original observation (UTC): 2026-12-31T07:28:13.248Z
+Verified at (UTC): 2026-12-31T07:58:23.152Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T07:28:14.042Z
+Profile response SHA-256: bea53b0984a9fab6bd03c6769f4e27e2d24b67b554693e97f547ed15f6f686b6
+Latest visible post (UTC): 2026-12-30T21:03:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 291
+GET https://api.twitter.com/2/users/1363885953929142278/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T07:58:22.880Z to 2026-12-31T07:58:23.152Z, HTTP 200, SHA-256 e982b7ff1931c43301f35cffcc65859112badaf907e4961aeb9be36fde5807e8
+Private snapshot SHA-256 (uncompressed): 0ce903d2c66880c44a75676a2d836b91fe8f29e9081e6b9f2ba0151405aa0391
