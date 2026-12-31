@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 171818832_FOLLOW_punk9277_npew_510cb8114f22.txt
+Original SHA-256: b1b47b823d408fb494a5229a8b0b3be65e7664e57a28208df4f005a8ded310cb
+Change: FOLLOW @punk9277 (ID 950486928784228352) -> @npew (ID 134318947)
+Original observation (UTC): 2026-12-31T17:18:18.832Z
+Verified at (UTC): 2026-12-31T17:48:22.995Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T17:18:22.049Z
+Profile response SHA-256: ccbccc523a90248acfedd6aa92d591e3c2fd9c80d380db33a47950a697b60e01
+Latest visible post (UTC): 2026-12-29T20:21:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5239
+GET https://api.twitter.com/2/users/950486928784228352/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2026-12-31T17:48:20.868Z to 2026-12-31T17:48:21.217Z, HTTP 200, SHA-256 2430ebb60a6474f8c022695e4580bb6c09b453568b6166ed055f3db49f3858de
+Page 2: 2026-12-31T17:48:21.220Z to 2026-12-31T17:48:21.599Z, HTTP 200, SHA-256 de8901206e90dd2c581186b0b87e2de41b5592b4ce281b95556941d9cab2385d
+Page 3: 2026-12-31T17:48:21.606Z to 2026-12-31T17:48:21.996Z, HTTP 200, SHA-256 9cb0a54019a9ae8510a0fc801eba4f074afd7e67820d73b20fbe18303b267ffc
+Page 4: 2026-12-31T17:48:22.002Z to 2026-12-31T17:48:22.348Z, HTTP 200, SHA-256 4c4221379a2dae59c032b75fd94bfeca1642c461f00622452cde320f93ce06d2
+Page 5: 2026-12-31T17:48:22.357Z to 2026-12-31T17:48:22.747Z, HTTP 200, SHA-256 b1e6daf02a1f625c6a2e23654dc8de6fc2f055853e0dedd76354ab7833dbfd49
+Page 6: 2026-12-31T17:48:22.754Z to 2026-12-31T17:48:22.995Z, HTTP 200, SHA-256 30c5ab60549ca021ac5b24e12da982da473d618dd44e177c6999e32fd7c7e17a
+Private snapshot SHA-256 (uncompressed): d55844afbdc0c0c003c6c5749de8c77f6e57fa18469ff6c7c1177b6418a87911
