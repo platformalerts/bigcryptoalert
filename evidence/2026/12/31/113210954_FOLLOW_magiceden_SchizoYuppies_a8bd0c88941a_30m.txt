@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 113210954_FOLLOW_magiceden_SchizoYuppies_a8bd0c88941a.txt
+Original SHA-256: 88060eba9e48396beddbc18c5ddb22f4c9a64ec8d59448ee5a6b5150b15f7d34
+Change: FOLLOW @magiceden (ID 1433121559057559555) -> @SchizoYuppies (ID 1873580033748643840)
+Original observation (UTC): 2026-12-31T11:32:10.954Z
+Verified at (UTC): 2026-12-31T12:02:16.317Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T11:32:19.966Z
+Profile response SHA-256: 817baecdbd1c89b42272b7cce22f92302f5cf6ef2c92db1667189002ce61754f
+Latest visible post (UTC): 2026-12-31T01:11:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3342
+GET https://api.twitter.com/2/users/1433121559057559555/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T12:02:14.753Z to 2026-12-31T12:02:15.281Z, HTTP 200, SHA-256 457809a698593a866d8858163e7ecafd8aa2268ab1491b3acceb8b2d1c444437
+Page 2: 2026-12-31T12:02:15.284Z to 2026-12-31T12:02:15.681Z, HTTP 200, SHA-256 5b51aa0feac734663c94d35940b1a2d95f238b34ed4cd38832d8ee17936b216d
+Page 3: 2026-12-31T12:02:15.685Z to 2026-12-31T12:02:16.055Z, HTTP 200, SHA-256 de4ebd7dcd2784e03a0bb0c79f6935c3ff5ba29fee8c4fea624ea3abf2e426ee
+Page 4: 2026-12-31T12:02:16.058Z to 2026-12-31T12:02:16.317Z, HTTP 200, SHA-256 40fd1d59d2494fb58dad44d1729732a141443f43633c2ed4bb571e19f06bd3c8
+Private snapshot SHA-256 (uncompressed): cb8da0987cb187f6bda85019edc3bf775a60100ff992489eb985469b1cede8f5
