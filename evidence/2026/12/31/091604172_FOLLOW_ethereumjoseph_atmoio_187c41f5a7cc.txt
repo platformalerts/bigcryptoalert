@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 091604172_FOLLOW_ethereumjoseph_atmoio_187c41f5a7cc
+Change: FOLLOW (inferred from account IDs)
+Source: @ethereumjoseph (ID 2362854624) https://x.com/ethereumjoseph
+Target: @atmoio (ID 2012653551407808512) https://x.com/atmoio
+X account fields (JSON extract): {"id":"2012653551407808512","name":"Mo","username":"atmoio"}
+Observed at (UTC): 2026-12-31T09:16:04.172Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4160
+GET https://api.twitter.com/2/users/2362854624/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T05:38:23.216Z to 2026-12-31T05:38:23.603Z, HTTP 200, SHA-256 756f7dfb61e847a0937c07eb461f50d5c92d34fd7ddbf3e9f56768d847031d42
+Page 2: 2026-12-31T05:38:23.605Z to 2026-12-31T05:38:24.096Z, HTTP 200, SHA-256 3d08f0cdea43acf00c70754eac5c7ae2e3bbb2cfbb5f00e7c5b106dc21701e8c
+Page 3: 2026-12-31T05:38:24.100Z to 2026-12-31T05:38:24.590Z, HTTP 200, SHA-256 e53f497585f440c18c709ee26c497ff5ba1df70f7f056fb3fd2eef9911bdf722
+Page 4: 2026-12-31T05:38:24.596Z to 2026-12-31T05:38:24.990Z, HTTP 200, SHA-256 13867d626955656affb870ec1d665cef56a8c65486c577f9d59b8cdfcbf492c0
+Page 5: 2026-12-31T05:38:24.995Z to 2026-12-31T05:38:25.234Z, HTTP 200, SHA-256 ded0d5b75c9178f6d8dbaf2fc95d64747226dc27bf6280867beb174d5efc508f
+Private snapshot SHA-256 (uncompressed): 5d7a9f4414e0377f25d3c2402bcbf8618a4af52279c26b0827f6f341348ef989
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4161
+GET https://api.twitter.com/2/users/2362854624/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T09:16:01.751Z to 2026-12-31T09:16:02.373Z, HTTP 200, SHA-256 0f4efa87411122d3b6e182f47709a9ef23f3da38ef9ad6816c3d5919ef43937e
+Page 2: 2026-12-31T09:16:02.376Z to 2026-12-31T09:16:02.799Z, HTTP 200, SHA-256 c52111cac20dd72b552ccf117b6e0762b681916b937e44966fb109de5e861f33
+Page 3: 2026-12-31T09:16:02.803Z to 2026-12-31T09:16:03.257Z, HTTP 200, SHA-256 ab8006a5f31dd037b2fefd9d18265fc746b55df8e654ffab7b7e6bab0d323972
+Page 4: 2026-12-31T09:16:03.263Z to 2026-12-31T09:16:03.784Z, HTTP 200, SHA-256 bc0d0f68e2635ed08b0f26d6c70ded4fcd69d8689a4cf971fe5ef02766d74c9a
+Page 5: 2026-12-31T09:16:03.787Z to 2026-12-31T09:16:04.172Z, HTTP 200, SHA-256 4703249b2664a7b6820a26e19c0f9d08651e5aa4d88becef09c0ac34b98101b0
+Private snapshot SHA-256 (uncompressed): 3a2222665c3285e261bfb705a134928900d3bc5f3b4035bfe980f884bc3e4ecc
