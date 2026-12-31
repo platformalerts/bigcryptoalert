@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 043906122_FOLLOW_raoulgmi_maxand98_d58c3700d0df.txt
+Original SHA-256: 3436161b111986bf4485e380a881a6f4431a2fcd8410d9b2147fcf0622941aa4
+Change: FOLLOW @raoulgmi (ID 2453385626) -> @maxand98 (ID 16976272)
+Original observation (UTC): 2026-12-31T04:39:06.122Z
+Verified at (UTC): 2026-12-31T05:09:14.840Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T04:39:12.990Z
+Profile response SHA-256: e94fd064b4317e0b0a36684d9dc4e58daead463fb8a09175879999092ea2dda3
+Latest visible post (UTC): 2026-12-31T03:39:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1809
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T05:09:14.096Z to 2026-12-31T05:09:14.471Z, HTTP 200, SHA-256 b84c2443ccf5c91f9cd7640986d15bfad1f9a463f34dc65cd2e66391de27aafe
+Page 2: 2026-12-31T05:09:14.474Z to 2026-12-31T05:09:14.840Z, HTTP 200, SHA-256 156d2f7df888f0aa987d4fe2fa3da9945e955bef2d52d9447fdca04f7ea6ae2b
+Private snapshot SHA-256 (uncompressed): 3c5f80cee1795103a2c74c8fb1ab6355e4e3fa67729a35d51e0be20108cd0a30
