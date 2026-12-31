@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 223710156_FOLLOW_aravsrinivas_Trinkle23897_7d215ff45b85.txt
+Original SHA-256: 7b1aebb6a7783a2ed95fec9f5200431556ba4f8d8ebadc33c893902f2725b562
+Change: FOLLOW @aravsrinivas (ID 759894532649545732) -> @Trinkle23897 (ID 2593208798)
+Original observation (UTC): 2026-12-31T22:37:10.156Z
+Verified at (UTC): 2026-12-31T23:07:19.510Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T22:37:13.019Z
+Profile response SHA-256: cd16271498e3f5c526f0798e347fa59a3f75feec33a72e1166038fa443590277
+Latest visible post (UTC): 2026-12-31T20:17:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1691
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T23:07:18.855Z to 2026-12-31T23:07:19.173Z, HTTP 200, SHA-256 1c6c6b309dfdf6cc8d7e232c470147223dd984e5a816d69a29293cde2633f2d6
+Page 2: 2026-12-31T23:07:19.176Z to 2026-12-31T23:07:19.510Z, HTTP 200, SHA-256 2a0fb68ae282b1f6070eb4022eef114a8bb760aae849c1e427df269431233268
+Private snapshot SHA-256 (uncompressed): 1aff122e67dafe598d8453dd73cb02e187816abaa41e884a131714d164ad4414
