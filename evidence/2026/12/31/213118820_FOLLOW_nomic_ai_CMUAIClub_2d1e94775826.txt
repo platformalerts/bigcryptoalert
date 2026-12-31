@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 213118820_FOLLOW_nomic_ai_CMUAIClub_2d1e94775826
+Change: FOLLOW (inferred from account IDs)
+Source: @nomic_ai (ID 1518517971190259715) https://x.com/nomic_ai
+Target: @CMUAIClub (ID 2136685521556647936) https://x.com/CMUAIClub
+X account fields (JSON extract): {"id":"2136685521556647936","name":"CMU AI Club","username":"CMUAIClub"}
+Observed at (UTC): 2026-12-31T21:31:18.820Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 279
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T11:29:00.717Z to 2026-12-31T11:29:01.024Z, HTTP 200, SHA-256 445979140ae1d30cbb72a032af1e92a098c1aef738a23765961a512fd06f718d
+Private snapshot SHA-256 (uncompressed): 91354a1260d31f4dabfd760c3db0a628145e02794ea5b6eeb3d0007c9efadc67
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 281
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T21:31:18.513Z to 2026-12-31T21:31:18.820Z, HTTP 200, SHA-256 19ac810da981c30ae9534a6ad09bfcaa059aefd595e778b6c7283e0c6675c283
+Private snapshot SHA-256 (uncompressed): ce79351ea62757076a3382d238042f5e1b3cd9e11e2358c3f551abfce8c65a21
