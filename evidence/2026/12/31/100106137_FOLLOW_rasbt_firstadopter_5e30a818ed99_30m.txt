@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 100106137_FOLLOW_rasbt_firstadopter_5e30a818ed99.txt
+Original SHA-256: c8dae316a92bc536984b78352edecde08b7607cba114b309b52d725f26318df9
+Change: FOLLOW @rasbt (ID 865622395) -> @firstadopter (ID 16598957)
+Original observation (UTC): 2026-12-31T10:01:06.137Z
+Verified at (UTC): 2026-12-31T10:31:17.598Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T10:01:15.046Z
+Profile response SHA-256: cd2f8496c4da9ee21ef7b59a99c18acb82e424cbe888e062fa9bac13a708cb9c
+Latest visible post (UTC): 2026-12-30T23:46:04Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1290
+GET https://api.twitter.com/2/users/865622395/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T10:31:16.890Z to 2026-12-31T10:31:17.294Z, HTTP 200, SHA-256 992d0221d1b5e2dfce4f4783153a1708a6b6e9da3065937cb916cb6765fd7aca
+Page 2: 2026-12-31T10:31:17.297Z to 2026-12-31T10:31:17.598Z, HTTP 200, SHA-256 53f7eb6937cf0822db2d7649fe1415b4c488e205fc7e82e8224239d9e83b8add
+Private snapshot SHA-256 (uncompressed): 0e960e3dc25a5cffe76a9f9df5a8fc56c77ba03767a2eb20bd817563b1c1d404
