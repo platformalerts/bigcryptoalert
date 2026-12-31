@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 201105399_UNFOLLOW_olivercameron_AntonioGracias_5172b75a729d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @olivercameron (ID 13634322) https://x.com/olivercameron
+Target: @AntonioGracias (ID 478246349) https://x.com/AntonioGracias
+X account fields (JSON extract): {"id":"478246349","name":"Antonio Gracias","username":"AntonioGracias"}
+Observed at (UTC): 2026-12-31T20:11:05.399Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 502
+GET https://api.twitter.com/2/users/13634322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T09:11:12.038Z to 2026-12-31T09:11:12.384Z, HTTP 200, SHA-256 36780f15ccd2271abccd86a33c8eba531f64b670b6131e651ccecc190e16cb95
+Private snapshot SHA-256 (uncompressed): b7ac7e11f37dde2d8b1a62898a0c91154ce17898ac6fdc3bdec16600cde9c620
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 500
+GET https://api.twitter.com/2/users/13634322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T20:11:05.097Z to 2026-12-31T20:11:05.399Z, HTTP 200, SHA-256 47b1768898b26009a9d1de99fd6fcbf551114b7bc6dad25fffb459d955b0de79
+Private snapshot SHA-256 (uncompressed): c7293a99fd70cb99d9db709c4e74421c9b747b790e970dd7a1e35a337dd8029f
