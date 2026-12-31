@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 223710156_UNFOLLOW_aravsrinivas_durov_a5c93598716a
+Change: UNFOLLOW (inferred from account IDs)
+Source: @aravsrinivas (ID 759894532649545732) https://x.com/aravsrinivas
+Target: @durov (ID 16477634) https://x.com/durov
+X account fields (JSON extract): {"id":"16477634","name":"Pavel Durov","username":"durov"}
+Observed at (UTC): 2026-12-31T22:37:10.156Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1691
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T01:09:11.782Z to 2026-12-31T01:09:12.228Z, HTTP 200, SHA-256 fea7eb432f02b6f3fc652c11f03ebf4c9d47117a6e6e83b9a14f416fc52e09cd
+Page 2: 2026-12-31T01:09:12.234Z to 2026-12-31T01:09:12.520Z, HTTP 200, SHA-256 ed088a0138dfcdadf0c9bdb565c82cce0b8bd9ac3b108e2d8ebf7673961cac07
+Private snapshot SHA-256 (uncompressed): 03af312413321f69fe665f960b60438f5901a73d45163fa02eb0f37528449417
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1691
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T22:37:09.377Z to 2026-12-31T22:37:09.733Z, HTTP 200, SHA-256 1c6c6b309dfdf6cc8d7e232c470147223dd984e5a816d69a29293cde2633f2d6
+Page 2: 2026-12-31T22:37:09.736Z to 2026-12-31T22:37:10.156Z, HTTP 200, SHA-256 2a0fb68ae282b1f6070eb4022eef114a8bb760aae849c1e427df269431233268
+Private snapshot SHA-256 (uncompressed): 70ddbdf8e2c52ba2ddacaa83300ac9f416f349efa7e1f248159eca974e814410
