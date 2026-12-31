@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 041008205_FOLLOW_iohk_charles_effectfully_27e3a209037b.txt
+Original SHA-256: 4ec10126cd9775de72156d1347332c801d0f75c79f24f35d09bb54f4197ded34
+Change: FOLLOW @iohk_charles (ID 1376161898) -> @effectfully (ID 767333176826032128)
+Original observation (UTC): 2026-12-31T04:10:08.205Z
+Verified at (UTC): 2026-12-31T04:40:18.685Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T04:10:20.185Z
+Profile response SHA-256: af07739850beccf4386e19bf3cf0bc741ee173f19a1fe9d0045ea6c374fc12fc
+Latest visible post (UTC): 2026-12-31T03:13:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1668
+GET https://api.twitter.com/2/users/1376161898/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T04:40:17.876Z to 2026-12-31T04:40:18.349Z, HTTP 200, SHA-256 18d16dee8d90b18baa3fdc1f94a31c58b7b5dac192c3c092c0e373d71e66eb0b
+Page 2: 2026-12-31T04:40:18.353Z to 2026-12-31T04:40:18.685Z, HTTP 200, SHA-256 fd1dd839775d9f28e50aa612f873bad8f31752a524987e882445c53aefcc38ee
+Private snapshot SHA-256 (uncompressed): a1ea4c76930c9f5dc12655aa9ff95a57de38c2f4f3596e5ac151ccc8f70729ce
