@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201105399_UNFOLLOW_olivercameron_smdvln_c4cb4f0657d4.txt
+Original SHA-256: 7efb292de93bbf77a7a610dd4f328c8bf7046a59e130600f607d88a4c0b1d216
+Change: UNFOLLOW @olivercameron (ID 13634322) -> @smdvln (ID 4010499735)
+Original observation (UTC): 2026-12-31T20:11:05.399Z
+Verified at (UTC): 2026-12-31T20:41:11.179Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T20:11:09.224Z
+Profile response SHA-256: 066092fb067a7dffc17ab09645ede0738bcbab4f5cf9fe4b789ce84794dd62bd
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 500
+GET https://api.twitter.com/2/users/13634322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T20:41:10.866Z to 2026-12-31T20:41:11.179Z, HTTP 200, SHA-256 47b1768898b26009a9d1de99fd6fcbf551114b7bc6dad25fffb459d955b0de79
+Private snapshot SHA-256 (uncompressed): 07550a70aab1daf669ac7b8e74ffd494675d20e1460462cc7287629d910e908b
