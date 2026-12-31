@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 222729535_FOLLOW_ryanfang95_ortegas_90_05bfae215fb0.txt
+Original SHA-256: 55b508585eed66922eb38473640a25ff60777bcccbbd5258ea2ab61e9d8f1c05
+Change: FOLLOW @ryanfang95 (ID 1355618043976589312) -> @ortegas_90 (ID 1571502470563504128)
+Original observation (UTC): 2026-12-31T22:27:29.535Z
+Verified at (UTC): 2026-12-31T22:57:34.959Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T22:27:39.011Z
+Profile response SHA-256: 00f3289c2771294d623caf0356fda12b9648f8852e4919cfefbb2be55e862341
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4986
+GET https://api.twitter.com/2/users/1355618043976589312/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T22:57:32.849Z to 2026-12-31T22:57:33.241Z, HTTP 200, SHA-256 bcd2607c0f116dfa80c430709d2ecef35a6c0b776215956810cdfeaf4801debc
+Page 2: 2026-12-31T22:57:33.246Z to 2026-12-31T22:57:33.625Z, HTTP 200, SHA-256 2b9306efef7cd4960f9cab94ac65a385b148e2e92e3008226f6b925731224c7d
+Page 3: 2026-12-31T22:57:33.636Z to 2026-12-31T22:57:34.094Z, HTTP 200, SHA-256 f73e51ed29e7946a6acfe2e918789ce56075ebb32ba8fce7be120a0a7760f30f
+Page 4: 2026-12-31T22:57:34.099Z to 2026-12-31T22:57:34.430Z, HTTP 200, SHA-256 d91538bb9856ab9077a61871598276dbbe5bfc0448a737e0063611e487accc14
+Page 5: 2026-12-31T22:57:34.440Z to 2026-12-31T22:57:34.959Z, HTTP 200, SHA-256 30f7249330c84559f88f6151e0987820d634f605a72033b403f871afa3de933a
+Private snapshot SHA-256 (uncompressed): ec2e91524442430ba0d7a80243570106f94b65bd9d274fb487e66af5fb1f5ffe
