@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 001910628_FOLLOW_emostaque_zaydenam_81bd1870868b
+Change: FOLLOW (inferred from account IDs)
+Source: @emostaque (ID 407800233) https://x.com/emostaque
+Target: @zaydenam (ID 28600013) https://x.com/zaydenam
+X account fields (JSON extract): {"id":"28600013","name":"Zayd Enam","username":"zaydenam"}
+Observed at (UTC): 2026-12-31T00:19:10.628Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 567
+GET https://api.twitter.com/2/users/407800233/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T21:49:08.021Z to 2026-12-30T21:49:08.370Z, HTTP 200, SHA-256 8484a672d7d0d2d4935f0df6cd8d53eba881c88277efa01e3c3fd8ef3cac5654
+Private snapshot SHA-256 (uncompressed): db14a15932c18b60fe6e544b6497fcf759ac7ba422891806ee7f8e4c2484e051
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 568
+GET https://api.twitter.com/2/users/407800233/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T00:19:10.322Z to 2026-12-31T00:19:10.628Z, HTTP 200, SHA-256 f08456a9d99beee460aee19cfeb9f25449190631cab40479312960d380ebd653
+Private snapshot SHA-256 (uncompressed): 4545092222bab45c22e36bd201da32effbfe30c5e29c32ede2b8a59f0a125206
