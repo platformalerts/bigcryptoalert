@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 194022904_UNFOLLOW_stablekwon_HeyOz_AI_7fddc7b9bd9d
+Change: UNFOLLOW (inferred from account IDs)
+Source: @stablekwon (ID 357317524) https://x.com/stablekwon
+Target: @HeyOz_AI (ID 1160709889355931648) https://x.com/HeyOz_AI
+X account fields (JSON extract): {"id":"1160709889355931648","name":"HeyOz","username":"HeyOz_AI"}
+Observed at (UTC): 2026-12-31T19:40:22.904Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1110
+GET https://api.twitter.com/2/users/357317524/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T10:54:44.277Z to 2026-12-31T10:54:44.783Z, HTTP 200, SHA-256 5b59134408d7917b6a591fead333dc20f39a4dfdf6ebbbae31d1338a2e4db1f8
+Page 2: 2026-12-31T10:54:44.791Z to 2026-12-31T10:54:45.067Z, HTTP 200, SHA-256 1bfdaf7be925f93d14cdd2c8cb6f398e9fd757c01fa25fe6b325f408ec98c45f
+Private snapshot SHA-256 (uncompressed): 0cc66d015adf5a2169aed0a8d132b8d6c04fd810eb13b308dc4979fcedbf99da
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1109
+GET https://api.twitter.com/2/users/357317524/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T19:40:22.207Z to 2026-12-31T19:40:22.655Z, HTTP 200, SHA-256 06a53a2da7b35ed0e96a0030c79391d0b24197e81042e22ecbe13067905ac07f
+Page 2: 2026-12-31T19:40:22.658Z to 2026-12-31T19:40:22.904Z, HTTP 200, SHA-256 24d6fc7941fd7392cf7a14ca123040eefaa4132ba28ed5f38f59788505cc3636
+Private snapshot SHA-256 (uncompressed): 3aa566ce111e3b91ad7e813bb1ddf311769830597e963cf311225cae6ac0a8e4
