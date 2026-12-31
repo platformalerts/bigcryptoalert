@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 194022904_UNFOLLOW_stablekwon_HeyOz_AI_7fddc7b9bd9d.txt
+Original SHA-256: aa3db81d05288310c33fe3e2fde42f2954771464a85927cd1b0158ad6ce46272
+Change: UNFOLLOW @stablekwon (ID 357317524) -> @HeyOz_AI (ID 1160709889355931648)
+Original observation (UTC): 2026-12-31T19:40:22.904Z
+Verified at (UTC): 2026-12-31T20:10:26.429Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T19:40:26.030Z
+Profile response SHA-256: 8fe2f65aa3d0c249d83261751e45a4cbae3c74b9a26a33d018eac3e5ca4c1116
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1109
+GET https://api.twitter.com/2/users/357317524/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T20:10:25.854Z to 2026-12-31T20:10:26.197Z, HTTP 200, SHA-256 06a53a2da7b35ed0e96a0030c79391d0b24197e81042e22ecbe13067905ac07f
+Page 2: 2026-12-31T20:10:26.200Z to 2026-12-31T20:10:26.429Z, HTTP 200, SHA-256 24d6fc7941fd7392cf7a14ca123040eefaa4132ba28ed5f38f59788505cc3636
+Private snapshot SHA-256 (uncompressed): e6f38fbe5070f492c6d8b33120af8663841d24e9c5919af4551e90d1e271ceb0
