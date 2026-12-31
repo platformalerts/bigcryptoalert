@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 212006429_FOLLOW_huobiglobal_ShiGuangYuYanJi_2c10ebdf989e.txt
+Original SHA-256: f5fa0682c2cbd62b176e91c6c733e1f2f223f47349e444558d3f45041b0adc01
+Change: FOLLOW @huobiglobal (ID 1546055871955800065) -> @ShiGuangYuYanJi (ID 1376824407012700163)
+Original observation (UTC): 2026-12-31T21:20:06.429Z
+Verified at (UTC): 2026-12-31T21:50:15.158Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T21:20:14.057Z
+Profile response SHA-256: b97ac92f9bea1aa4646ad0d564ede09d9c0858186bf90f007e178e3fa311950f
+Latest visible post (UTC): 2026-12-31T13:18:08Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 572
+GET https://api.twitter.com/2/users/1546055871955800065/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T21:50:14.847Z to 2026-12-31T21:50:15.158Z, HTTP 200, SHA-256 f617745c3e740ce380f7846139a8b0709b8e453fdac3eddced5e2d87c7684c0c
+Private snapshot SHA-256 (uncompressed): e0e405166c002ec5f3f5d98c89a3b8ba058f03d9bd0b5908a8f7f9d0dce555d3
