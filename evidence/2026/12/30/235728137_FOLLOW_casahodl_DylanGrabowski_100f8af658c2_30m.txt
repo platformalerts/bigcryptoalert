@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 235728137_FOLLOW_casahodl_DylanGrabowski_100f8af658c2.txt
+Original SHA-256: 5b30c01acb44fab1daa3f241d2b22267ea254e3b4d5468dfce4a57d9f7e62ff3
+Change: FOLLOW @casahodl (ID 789180648472797188) -> @DylanGrabowski (ID 997502650357727232)
+Original observation (UTC): 2026-12-30T23:57:28.137Z
+Verified at (UTC): 2026-12-31T00:27:34.712Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-30T23:57:34.369Z
+Profile response SHA-256: ee3b07b10e2e84f0262694bc1f13c1c4d37138d2497eb2e0245b5535bb2c5f2e
+Latest visible post (UTC): 2026-12-30T21:03:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 480
+GET https://api.twitter.com/2/users/789180648472797188/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T00:27:34.430Z to 2026-12-31T00:27:34.712Z, HTTP 200, SHA-256 52b18b1625452a6a215413063794e500eae613d68598bfe61f7e12d3358b5cde
+Private snapshot SHA-256 (uncompressed): a19b5c13d13938f1bb0610421d6307ec05914af952bed9fb67c575324f22cd7b
