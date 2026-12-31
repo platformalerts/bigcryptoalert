@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 210828533_FOLLOW_teortaxestex_divBy_zero_9f19ca137c81.txt
+Original SHA-256: 7455c21ba220a121561bba9d36f372241d19642328065eaa582d5dab3473a53f
+Change: FOLLOW @teortaxestex (ID 192201556) -> @divBy_zero (ID 1601304661281193986)
+Original observation (UTC): 2026-12-31T21:08:28.533Z
+Verified at (UTC): 2026-12-31T21:38:38.579Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T21:08:30.260Z
+Profile response SHA-256: e6577cab99ff6e990114612660b283ea8276e4153b3ba045303bae44bc2630cd
+Latest visible post (UTC): 2026-12-31T19:53:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3570
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T21:38:36.960Z to 2026-12-31T21:38:37.363Z, HTTP 200, SHA-256 36d9f09d647efc14cb7afaffc478f2a99d3a80824ea7c923b2d45c2ffd56daaa
+Page 2: 2026-12-31T21:38:37.366Z to 2026-12-31T21:38:37.952Z, HTTP 200, SHA-256 fc8e5a22b8fc909a4430ba55a81ad14797c0976bd0fa2a07bf41ab0281477cf0
+Page 3: 2026-12-31T21:38:37.959Z to 2026-12-31T21:38:38.274Z, HTTP 200, SHA-256 9477790d1f172d344cfd9b6c10445bb8b5eb1c5d17aa37b43316fb8fbc20a332
+Page 4: 2026-12-31T21:38:38.281Z to 2026-12-31T21:38:38.579Z, HTTP 200, SHA-256 059ea351ab05a2b1391ba40d075a2d708f75c080d8ba0caec8bdd022550b0a5e
+Private snapshot SHA-256 (uncompressed): bfc0f2ea3a4906abe298854dde488900382f2e09252ba197c255fa5d0a6c0257
