@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 231109371_FOLLOW_cdixon_brookeleblanc_a26a9dad2238.txt
+Original SHA-256: 943373a4090e741a210b8347f2695d2090f2d7a52ddd4d98785cc4246a6b97eb
+Change: FOLLOW @cdixon (ID 2529971) -> @brookeleblanc (ID 331382754)
+Original observation (UTC): 2026-12-31T23:11:09.371Z
+Verified at (UTC): 2026-12-31T23:41:21.789Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T23:11:20.055Z
+Profile response SHA-256: 215b4b0261889af2744630658f23b07ac9c0a3c7fbfb518b70277ea5ef0871af
+Latest visible post (UTC): 2026-10-29T22:58:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4854
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T23:41:19.849Z to 2026-12-31T23:41:20.229Z, HTTP 200, SHA-256 e9aae07c8aa52bbc696758ee29fb52aaa195ff1fc76b867e84d3b4adaaca709a
+Page 2: 2026-12-31T23:41:20.232Z to 2026-12-31T23:41:20.597Z, HTTP 200, SHA-256 7cf0e7efbe74593e718b7766a355125849c3b74b2fa7976fc5ea6902f46c0ad0
+Page 3: 2026-12-31T23:41:20.599Z to 2026-12-31T23:41:20.943Z, HTTP 200, SHA-256 8ae7980e3fba52a0c12f49bb600473668a1792c0c510bc793b377b989f7c859b
+Page 4: 2026-12-31T23:41:20.946Z to 2026-12-31T23:41:21.336Z, HTTP 200, SHA-256 2e4c3ff1dfee38636036054fb90368929f5d9d711bd9a0fcbca24ca85bdedbe1
+Page 5: 2026-12-31T23:41:21.337Z to 2026-12-31T23:41:21.789Z, HTTP 200, SHA-256 ffed045afaf21bdbd56287ce86f814f70bf4992c3dac167399e64f5944746547
+Private snapshot SHA-256 (uncompressed): 6b50cf1b7d93957adb7569bc56ae43fb93804f69a39f007d12e277b2691140bb
