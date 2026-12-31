@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 080018282_UNFOLLOW_raoulgmi_Rebecca98869736_bb3e165202d1.txt
+Original SHA-256: 2e6980f1cdf98df8d3e521a67bdea5ccd15349a6834a23aca0970e044723e018
+Change: UNFOLLOW @raoulgmi (ID 2453385626) -> @Rebecca98869736 (ID 1354515955565678592)
+Original observation (UTC): 2026-12-31T08:00:18.282Z
+Verified at (UTC): 2026-12-31T08:30:20.677Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2026-12-31T08:00:22.808Z
+Profile response SHA-256: 48e5610c9f575975a036a500e82098dc7fcf20141b9de529f95c7ff169572e33
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1808
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T08:30:19.851Z to 2026-12-31T08:30:20.343Z, HTTP 200, SHA-256 db0feccd5c210d874cb91e2d9f0dc355a4478ec793be1ee0111b1ee1187f0284
+Page 2: 2026-12-31T08:30:20.348Z to 2026-12-31T08:30:20.677Z, HTTP 200, SHA-256 1afef47be179b3d5a5a7a9e8b67b48388922fd65786fc1bb8a7fe303fccb2582
+Private snapshot SHA-256 (uncompressed): e7e4212b34eecbb787adaacf96259f85201dad84be9982a580c7fa10b3398b33
