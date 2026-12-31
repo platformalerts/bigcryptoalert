@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 100106137_FOLLOW_rasbt_firstadopter_5e30a818ed99
+Change: FOLLOW (inferred from account IDs)
+Source: @rasbt (ID 865622395) https://x.com/rasbt
+Target: @firstadopter (ID 16598957) https://x.com/firstadopter
+X account fields (JSON extract): {"id":"16598957","name":"tae kim","username":"firstadopter"}
+Observed at (UTC): 2026-12-31T10:01:06.137Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1289
+GET https://api.twitter.com/2/users/865622395/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T16:24:16.429Z to 2026-12-30T16:24:16.845Z, HTTP 200, SHA-256 93184a0ebe50ac70319835db35ce83779f09daf0c4a80b0ece00cfe40bc07f35
+Page 2: 2026-12-30T16:24:16.850Z to 2026-12-30T16:24:17.130Z, HTTP 200, SHA-256 e611f7bb1bcd6a15a4f8f4a84b0a0bf99b2e5a363a6a856588ebd186ea1834a1
+Private snapshot SHA-256 (uncompressed): c85c06c23138d9b68ca79428dddeaf6aa7b32c6d9562fc0a3daf61acb2eea5e5
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1290
+GET https://api.twitter.com/2/users/865622395/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T10:01:05.396Z to 2026-12-31T10:01:05.762Z, HTTP 200, SHA-256 992d0221d1b5e2dfce4f4783153a1708a6b6e9da3065937cb916cb6765fd7aca
+Page 2: 2026-12-31T10:01:05.765Z to 2026-12-31T10:01:06.137Z, HTTP 200, SHA-256 53f7eb6937cf0822db2d7649fe1415b4c488e205fc7e82e8224239d9e83b8add
+Private snapshot SHA-256 (uncompressed): ceecb65ab040efd1622c5f2537456fd80dbbf69590477fa78e4dece1339d99d2
