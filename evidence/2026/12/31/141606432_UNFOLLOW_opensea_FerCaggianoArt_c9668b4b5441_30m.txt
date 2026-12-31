@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 141606432_UNFOLLOW_opensea_FerCaggianoArt_c9668b4b5441.txt
+Original SHA-256: 035d8edbfdc8543b1f286063ac1e9cd6ea209facb3e44b816c613d0ba756c58f
+Change: UNFOLLOW @opensea (ID 946213559213555712) -> @FerCaggianoArt (ID 1427640992237297667)
+Original observation (UTC): 2026-12-31T14:16:06.432Z
+Verified at (UTC): 2026-12-31T14:46:18.148Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T14:16:12.081Z
+Profile response SHA-256: 5505d92a9a2554e424b37b91bc2a846bc77dd93d5b6c6e9d07c8dc29959b716d
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3998
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T14:46:16.560Z to 2026-12-31T14:46:16.936Z, HTTP 200, SHA-256 c9bdd67e891aa346bf11a27966a6eb4e90e393886208a64a4b2ddc13c6570522
+Page 2: 2026-12-31T14:46:16.940Z to 2026-12-31T14:46:17.371Z, HTTP 200, SHA-256 cbb28e440402828530975572b10cf28758c5972c3ca57d3b89022ce3b776fa6f
+Page 3: 2026-12-31T14:46:17.375Z to 2026-12-31T14:46:17.786Z, HTTP 200, SHA-256 bc083a05a5a9ad0638e069c2754f4f723f880bb7d170e3bb7faec244b5fc83e7
+Page 4: 2026-12-31T14:46:17.789Z to 2026-12-31T14:46:18.148Z, HTTP 200, SHA-256 fdb93482fe031552b1a9175ac9ac0e92107e22c0e692a0697b9593b848c4f2c5
+Private snapshot SHA-256 (uncompressed): 0eb97943df44bd91a07092557e6747b37a5b73663db85d1ac970656fc77b3e20
