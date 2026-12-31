@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 041008205_FOLLOW_iohk_charles_effectfully_27e3a209037b
+Change: FOLLOW (inferred from account IDs)
+Source: @iohk_charles (ID 1376161898) https://x.com/iohk_charles
+Target: @effectfully (ID 767333176826032128) https://x.com/effectfully
+X account fields (JSON extract): {"id":"767333176826032128","name":"effectfully","username":"effectfully"}
+Observed at (UTC): 2026-12-31T04:10:08.205Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1667
+GET https://api.twitter.com/2/users/1376161898/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-30T17:03:20.651Z to 2026-12-30T17:03:21.236Z, HTTP 200, SHA-256 3a8366363b8391d792cf0087bfdb9499e72b66d1ded671694f1c81b1ee8aa4d4
+Page 2: 2026-12-30T17:03:21.240Z to 2026-12-30T17:03:21.589Z, HTTP 200, SHA-256 f4e1fc0272ea97f830672b4761a951780177263b2056a3b00e950a271d15e089
+Private snapshot SHA-256 (uncompressed): dd73a928a3450c5b644ab75567365f396c379fac89a632fa2418181bfcf83015
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1668
+GET https://api.twitter.com/2/users/1376161898/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T04:10:07.355Z to 2026-12-31T04:10:07.895Z, HTTP 200, SHA-256 18d16dee8d90b18baa3fdc1f94a31c58b7b5dac192c3c092c0e373d71e66eb0b
+Page 2: 2026-12-31T04:10:07.900Z to 2026-12-31T04:10:08.205Z, HTTP 200, SHA-256 fd1dd839775d9f28e50aa612f873bad8f31752a524987e882445c53aefcc38ee
+Private snapshot SHA-256 (uncompressed): ab1ad20a21c8cf3f1651af8593ab9eae4052a34367a7fc8a856c2f6c6b1481a4
