@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 091604172_FOLLOW_ethereumjoseph_atmoio_187c41f5a7cc.txt
+Original SHA-256: 40fa29ce0c8850b6cd0d743c234c4b909153e38f206d4a6aaba933549484153e
+Change: FOLLOW @ethereumjoseph (ID 2362854624) -> @atmoio (ID 2012653551407808512)
+Original observation (UTC): 2026-12-31T09:16:04.172Z
+Verified at (UTC): 2026-12-31T09:46:16.747Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T09:16:06.100Z
+Profile response SHA-256: fde14eff535ab5796020749029626c4a713e3b6135d3dedf2270fe80dcb72a29
+Latest visible post (UTC): 2026-12-31T01:53:20Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4161
+GET https://api.twitter.com/2/users/2362854624/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T09:46:14.860Z to 2026-12-31T09:46:15.300Z, HTTP 200, SHA-256 0f4efa87411122d3b6e182f47709a9ef23f3da38ef9ad6816c3d5919ef43937e
+Page 2: 2026-12-31T09:46:15.304Z to 2026-12-31T09:46:15.663Z, HTTP 200, SHA-256 c52111cac20dd72b552ccf117b6e0762b681916b937e44966fb109de5e861f33
+Page 3: 2026-12-31T09:46:15.673Z to 2026-12-31T09:46:16.026Z, HTTP 200, SHA-256 ab8006a5f31dd037b2fefd9d18265fc746b55df8e654ffab7b7e6bab0d323972
+Page 4: 2026-12-31T09:46:16.029Z to 2026-12-31T09:46:16.508Z, HTTP 200, SHA-256 bc0d0f68e2635ed08b0f26d6c70ded4fcd69d8689a4cf971fe5ef02766d74c9a
+Page 5: 2026-12-31T09:46:16.510Z to 2026-12-31T09:46:16.747Z, HTTP 200, SHA-256 4703249b2664a7b6820a26e19c0f9d08651e5aa4d88becef09c0ac34b98101b0
+Private snapshot SHA-256 (uncompressed): 6db0f79d01b0832a73ac93a48c37e49c4e78f61b0ae854fc78793527839633b9
