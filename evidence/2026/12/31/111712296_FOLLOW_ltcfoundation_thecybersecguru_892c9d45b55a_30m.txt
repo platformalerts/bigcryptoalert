@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 111712296_FOLLOW_ltcfoundation_thecybersecguru_892c9d45b55a.txt
+Original SHA-256: bdb9f8dff9f8b490b71c82d1f33c970268af673b68ec8b91323e4e47f32aa3ab
+Change: FOLLOW @ltcfoundation (ID 1656328279) -> @thecybersecguru (ID 730312796232163328)
+Original observation (UTC): 2026-12-31T11:17:12.296Z
+Verified at (UTC): 2026-12-31T11:47:14.643Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T11:17:15.309Z
+Profile response SHA-256: 1eda8971e6de2b233ad238b615d07231bbc013179ef5d401032a82f84b72a484
+Latest visible post (UTC): 2026-12-31T11:15:01Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 370
+GET https://api.twitter.com/2/users/1656328279/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T11:47:14.331Z to 2026-12-31T11:47:14.643Z, HTTP 200, SHA-256 f257ebdb1e4a79feb113d380426a4bebb9be9af9f84caaec274ebe7ea7aaefd0
+Private snapshot SHA-256 (uncompressed): d6f09263e513580827955f4a12be2dea97ebad1e61d9019c4e3a55dca09dd2b1
