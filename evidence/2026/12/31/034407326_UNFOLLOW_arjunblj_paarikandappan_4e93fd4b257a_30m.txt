@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 034407326_UNFOLLOW_arjunblj_paarikandappan_4e93fd4b257a.txt
+Original SHA-256: 54185df0299321dc2dd49a553b5a79159d87494f7f376379bf9c5f6ad507f0c2
+Change: UNFOLLOW @arjunblj (ID 25552514) -> @paarikandappan (ID 1948807105915617283)
+Original observation (UTC): 2026-12-31T03:44:07.326Z
+Verified at (UTC): 2026-12-31T04:14:11.646Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T03:44:16.480Z
+Profile response SHA-256: 443a17bd8e97ec0509d6271bddf766af184a4a7b7d0335e3114737e44ff3e88a
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4340
+GET https://api.twitter.com/2/users/25552514/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T04:14:09.845Z to 2026-12-31T04:14:10.248Z, HTTP 200, SHA-256 8f4becf1ddfad1d581fcbde8c834f0f920c676f69655a6ff584cef6aac66a5b0
+Page 2: 2026-12-31T04:14:10.251Z to 2026-12-31T04:14:10.608Z, HTTP 200, SHA-256 73dabdf6dad3c33d44d69282f18808482ac968ceb80d14460f795b9fd8b21e8a
+Page 3: 2026-12-31T04:14:10.614Z to 2026-12-31T04:14:10.983Z, HTTP 200, SHA-256 46ac58d0323c5fd0cf8b1475909bf8113bdc43262341ab35eaa75dd0d3064044
+Page 4: 2026-12-31T04:14:10.990Z to 2026-12-31T04:14:11.382Z, HTTP 200, SHA-256 3fc9fdf9b59417ba47acf4a70b0b32d48ca42cea4a3c2d839016c34de57d5710
+Page 5: 2026-12-31T04:14:11.386Z to 2026-12-31T04:14:11.646Z, HTTP 200, SHA-256 20509c4eab40645129a37bf0289bb3480f20c450d51bb41b6df089d31e9d2919
+Private snapshot SHA-256 (uncompressed): eba5f97b3dabb6bdf85eddf7e3dc66c3a59ffd25a24a71ca09b99519108fc18b
