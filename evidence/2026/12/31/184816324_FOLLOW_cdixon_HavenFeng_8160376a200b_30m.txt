@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 184816324_FOLLOW_cdixon_HavenFeng_8160376a200b.txt
+Original SHA-256: f0a18d570c2bb0a075e13b00db6f04b2dfcd17bd0aece9dd6879a0dd8c3f3b7d
+Change: FOLLOW @cdixon (ID 2529971) -> @HavenFeng (ID 1450717795948367877)
+Original observation (UTC): 2026-12-31T18:48:16.324Z
+Verified at (UTC): 2026-12-31T19:18:27.504Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T18:48:20.278Z
+Profile response SHA-256: cf4fbb5e3a4be4aa541537bf98c835be1d569bf4ac74901c1bba2bce02f99980
+Latest visible post (UTC): 2026-12-31T18:47:27Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4852
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T19:18:25.719Z to 2026-12-31T19:18:26.052Z, HTTP 200, SHA-256 146efefd4b3a2d595536cb3e82e3c624f3492b7ef318beca78a051c8e4a37243
+Page 2: 2026-12-31T19:18:26.056Z to 2026-12-31T19:18:26.421Z, HTTP 200, SHA-256 be7588eee2b71a8a13516f210da71bafe085f2b572ba50f52c143808b8f91c26
+Page 3: 2026-12-31T19:18:26.428Z to 2026-12-31T19:18:26.789Z, HTTP 200, SHA-256 200ddd5ce371aa01441cefee554012522487dbc64ac4de8580d77a6df6fb31f9
+Page 4: 2026-12-31T19:18:26.791Z to 2026-12-31T19:18:27.170Z, HTTP 200, SHA-256 63161c89c72b0c70f620ed2e702d2882f7c1390655cf807c68cc0fbd6645792f
+Page 5: 2026-12-31T19:18:27.175Z to 2026-12-31T19:18:27.504Z, HTTP 200, SHA-256 0f8b83d92fa4d888db8065138d47b9271442b0500ec0d6c1414589cadde04259
+Private snapshot SHA-256 (uncompressed): 89236962596fa3542a43d2fa1568e082bd43fec9c74c4b89d586695178b50eed
