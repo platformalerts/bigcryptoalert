@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 182211261_FOLLOW_bnbchain_renaissxyz_f2108cfe7204
+Change: FOLLOW (inferred from account IDs)
+Source: @bnbchain (ID 1052454006537314306) https://x.com/bnbchain
+Target: @renaissxyz (ID 1605761701806080000) https://x.com/renaissxyz
+X account fields (JSON extract): {"id":"1605761701806080000","name":"Renaiss.xyz","username":"renaissxyz"}
+Observed at (UTC): 2026-12-31T18:22:11.261Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 567
+GET https://api.twitter.com/2/users/1052454006537314306/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T19:44:21.626Z to 2026-12-30T19:44:21.947Z, HTTP 200, SHA-256 3be09398d741195cf9db17b7442467a7a2fc2efc79ea64d785a0fccea85275d5
+Private snapshot SHA-256 (uncompressed): 34d8e6a2c48658f5a3e6485daa3a21a45ad219e7805a902e31869c224a0fa5f1
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 568
+GET https://api.twitter.com/2/users/1052454006537314306/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T18:22:10.942Z to 2026-12-31T18:22:11.261Z, HTTP 200, SHA-256 76ae7de95b0451306047502006f219abfaf32487bb41d07bdc697294ff08612a
+Private snapshot SHA-256 (uncompressed): e8c883a518b6ba1a0effde879fa80b2c7b1295f6d014d11dbab7de1cb76829d2
