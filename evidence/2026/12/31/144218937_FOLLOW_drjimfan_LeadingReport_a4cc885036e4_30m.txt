@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 144218937_FOLLOW_drjimfan_LeadingReport_a4cc885036e4.txt
+Original SHA-256: 311a162d8d538c403a02e879d3440b5e15f7bdb9d7cd5eb9b1fe861920b93c4d
+Change: FOLLOW @drjimfan (ID 1007413134) -> @LeadingReport (ID 1528943647185678336)
+Original observation (UTC): 2026-12-31T14:42:18.937Z
+Verified at (UTC): 2026-12-31T15:12:30.840Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T14:42:29.416Z
+Profile response SHA-256: d1f435f09a9185c3da582e7be8caadfc320742e81fbcc1e1c6f312c2ff784da5
+Latest visible post (UTC): 2026-12-31T03:43:16Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3157
+GET https://api.twitter.com/2/users/1007413134/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T15:12:29.255Z to 2026-12-31T15:12:29.692Z, HTTP 200, SHA-256 69abb68cd087aef475e4eaac8c084afd23f47a1211b6e4853334537a6e6ace0b
+Page 2: 2026-12-31T15:12:29.695Z to 2026-12-31T15:12:30.204Z, HTTP 200, SHA-256 ce03d36b01b1620ebc42baf9a3a1820d71d6ec9f3c28bf0328e1c0262481602c
+Page 3: 2026-12-31T15:12:30.211Z to 2026-12-31T15:12:30.582Z, HTTP 200, SHA-256 822c59603a18f7f189d95b16fa698f04efe3f24980de1c16e6caaff1c50b6479
+Page 4: 2026-12-31T15:12:30.586Z to 2026-12-31T15:12:30.840Z, HTTP 200, SHA-256 64d0992b891570f93ea5f0327c177e3b146e3876ce82a4818a775ff892f42be2
+Private snapshot SHA-256 (uncompressed): d7c98232402c250c46a2d2fe76530611fd09480e5d0ecf0846679cafde869a21
