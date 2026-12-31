@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 144218937_FOLLOW_drjimfan_LeadingReport_a4cc885036e4
+Change: FOLLOW (inferred from account IDs)
+Source: @drjimfan (ID 1007413134) https://x.com/drjimfan
+Target: @LeadingReport (ID 1528943647185678336) https://x.com/LeadingReport
+X account fields (JSON extract): {"id":"1528943647185678336","name":"Leading Report","username":"LeadingReport"}
+Observed at (UTC): 2026-12-31T14:42:18.937Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3156
+GET https://api.twitter.com/2/users/1007413134/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T09:17:06.311Z to 2026-12-31T09:17:06.664Z, HTTP 200, SHA-256 45de7c3f490afb92e0fa1784855f45e4f76e49fcd7475713227d68f113353ea7
+Page 2: 2026-12-31T09:17:06.671Z to 2026-12-31T09:17:07.123Z, HTTP 200, SHA-256 f98f48705164b6a14645457e54e6e14b032aede16c8d1c030db5091e12ed470c
+Page 3: 2026-12-31T09:17:07.131Z to 2026-12-31T09:17:07.678Z, HTTP 200, SHA-256 5f63120f0b0dd38823135d1e6c3b8ff8fcdbaa909d8807c75795d216cd31bd54
+Page 4: 2026-12-31T09:17:07.682Z to 2026-12-31T09:17:07.931Z, HTTP 200, SHA-256 6e90a0b9df126d1955679129e9f9cb6f2fc8d50d733887a68a82485743e80137
+Private snapshot SHA-256 (uncompressed): 92705b8b3136ab75e9b08a7c3a6d05abac3dd79e72c12f531651f2fde30a7ec2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3157
+GET https://api.twitter.com/2/users/1007413134/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T14:42:17.380Z to 2026-12-31T14:42:17.718Z, HTTP 200, SHA-256 69abb68cd087aef475e4eaac8c084afd23f47a1211b6e4853334537a6e6ace0b
+Page 2: 2026-12-31T14:42:17.722Z to 2026-12-31T14:42:18.121Z, HTTP 200, SHA-256 ce03d36b01b1620ebc42baf9a3a1820d71d6ec9f3c28bf0328e1c0262481602c
+Page 3: 2026-12-31T14:42:18.125Z to 2026-12-31T14:42:18.655Z, HTTP 200, SHA-256 822c59603a18f7f189d95b16fa698f04efe3f24980de1c16e6caaff1c50b6479
+Page 4: 2026-12-31T14:42:18.663Z to 2026-12-31T14:42:18.937Z, HTTP 200, SHA-256 64d0992b891570f93ea5f0327c177e3b146e3876ce82a4818a775ff892f42be2
+Private snapshot SHA-256 (uncompressed): 5489751fdfb4151d35fc2ebebb631380e51c157f540c048ceb96c75eaeb9a7a7
