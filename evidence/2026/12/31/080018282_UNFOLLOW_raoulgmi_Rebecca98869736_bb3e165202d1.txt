@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 080018282_UNFOLLOW_raoulgmi_Rebecca98869736_bb3e165202d1
+Change: UNFOLLOW (inferred from account IDs)
+Source: @raoulgmi (ID 2453385626) https://x.com/raoulgmi
+Target: @Rebecca98869736 (ID 1354515955565678592) https://x.com/Rebecca98869736
+X account fields (JSON extract): {"id":"1354515955565678592","name":"Rebecca Fernandez (She\/Her)","username":"Rebecca98869736"}
+Observed at (UTC): 2026-12-31T08:00:18.282Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1809
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T04:39:05.362Z to 2026-12-31T04:39:05.720Z, HTTP 200, SHA-256 b84c2443ccf5c91f9cd7640986d15bfad1f9a463f34dc65cd2e66391de27aafe
+Page 2: 2026-12-31T04:39:05.728Z to 2026-12-31T04:39:06.122Z, HTTP 200, SHA-256 156d2f7df888f0aa987d4fe2fa3da9945e955bef2d52d9447fdca04f7ea6ae2b
+Private snapshot SHA-256 (uncompressed): bdae9df0a782dcb7326d8b152c98e7546a19554372959bfc978c7d7d83308216
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1808
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T08:00:17.603Z to 2026-12-31T08:00:17.969Z, HTTP 200, SHA-256 db0feccd5c210d874cb91e2d9f0dc355a4478ec793be1ee0111b1ee1187f0284
+Page 2: 2026-12-31T08:00:17.970Z to 2026-12-31T08:00:18.282Z, HTTP 200, SHA-256 1afef47be179b3d5a5a7a9e8b67b48388922fd65786fc1bb8a7fe303fccb2582
+Private snapshot SHA-256 (uncompressed): 13707c8e885b2782931326cb49da943ecf504047a135972ccd8d87702b15dd56
