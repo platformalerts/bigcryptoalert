@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 204711403_FOLLOW_synapseprotocol_hosseeb_729b3a2c3208
+Change: FOLLOW (inferred from account IDs)
+Source: @synapseprotocol (ID 1363885953929142278) https://x.com/synapseprotocol
+Target: @hosseeb (ID 231208649) https://x.com/hosseeb
+X account fields (JSON extract): {"id":"231208649","name":"Haseeb Qureshi ＞|＜","username":"hosseeb"}
+Observed at (UTC): 2026-12-31T20:47:11.403Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 291
+GET https://api.twitter.com/2/users/1363885953929142278/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T07:28:12.987Z to 2026-12-31T07:28:13.248Z, HTTP 200, SHA-256 e982b7ff1931c43301f35cffcc65859112badaf907e4961aeb9be36fde5807e8
+Private snapshot SHA-256 (uncompressed): f00ac58c339c4b181eb8c8a563a67d9790a161351e18e8b64ecbe8d40a0119e0
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 293
+GET https://api.twitter.com/2/users/1363885953929142278/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T20:47:11.111Z to 2026-12-31T20:47:11.403Z, HTTP 200, SHA-256 e964aca0d5ffe96599105912bd4fb6f97bc4c56e93dbc1845cbb3db6ae488c0b
+Private snapshot SHA-256 (uncompressed): 357e9aa6cbd4b9e270411937d4de4e6d6ce76b45a2d2d2ba9594401066db2d19
