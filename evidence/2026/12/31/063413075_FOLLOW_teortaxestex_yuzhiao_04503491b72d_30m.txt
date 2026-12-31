@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 063413075_FOLLOW_teortaxestex_yuzhiao_04503491b72d.txt
+Original SHA-256: a4a3b6c1b5db0492a86872a7fda20af6e43b7f322890d6154efc3209f330287e
+Change: FOLLOW @teortaxestex (ID 192201556) -> @yuzhiao (ID 730302323881189376)
+Original observation (UTC): 2026-12-31T06:34:13.075Z
+Verified at (UTC): 2026-12-31T07:04:18.367Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T06:34:17.301Z
+Profile response SHA-256: 895337ef402460e64ee075d1b07daf9e2a9a4cfe7e41ed007bdb8d96751c6aba
+Latest visible post (UTC): 2026-12-30T14:50:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3567
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T07:04:16.845Z to 2026-12-31T07:04:17.275Z, HTTP 200, SHA-256 87d278179c8bfe04cda5458fd7c65057e28301e4e4c6d5f2c6ed5f9fe73e9a63
+Page 2: 2026-12-31T07:04:17.281Z to 2026-12-31T07:04:17.638Z, HTTP 200, SHA-256 4a3dce8a387cbf709948407aee8d7f3fd1c034da4407468f5bf5a9fce4e65c6c
+Page 3: 2026-12-31T07:04:17.645Z to 2026-12-31T07:04:18.042Z, HTTP 200, SHA-256 971731177436d75387114a7e13abab43a94c6397d9faedbee2a75c8cb0115cff
+Page 4: 2026-12-31T07:04:18.047Z to 2026-12-31T07:04:18.367Z, HTTP 200, SHA-256 6c9ddec0ea6c7279c8e2321493a10ff5fc391db0bc09c777564b16d078891531
+Private snapshot SHA-256 (uncompressed): b0dfe9a344d0becef965284b86f7aa57719a38b595c102abb9f4bdc6bfcc285a
