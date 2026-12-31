@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 064722048_FOLLOW_emostaque_nicolechirps_913c710bad27.txt
+Original SHA-256: 42ad9873c38e7c22a64af4b7963264ea0c52123f6dbf6c65a079cb280f66f4a8
+Change: FOLLOW @emostaque (ID 407800233) -> @nicolechirps (ID 49869201)
+Original observation (UTC): 2026-12-31T06:47:22.048Z
+Verified at (UTC): 2026-12-31T07:17:26.194Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T06:47:28.232Z
+Profile response SHA-256: 53ca56cfa5942f57f490d703b8bf180360225a3fe914ad085aa39991811d141b
+Latest visible post (UTC): 2026-12-31T06:45:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 569
+GET https://api.twitter.com/2/users/407800233/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T07:17:25.850Z to 2026-12-31T07:17:26.194Z, HTTP 200, SHA-256 7d6e36956d929f5e2056f47d57aa60ab3af3e106cf6dbbde191a4c2b34922207
+Private snapshot SHA-256 (uncompressed): 857349b86473832e33c645d5dc8c3a541768d29714c0a9944d13e06f673fc6bf
