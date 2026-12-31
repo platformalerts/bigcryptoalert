@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 045710549_UNFOLLOW_jerrybrito_0x0x_0x0x0_efd8ac90e227
+Change: UNFOLLOW (inferred from account IDs)
+Source: @jerrybrito (ID 794532) https://x.com/jerrybrito
+Target: @0x0x_0x0x0 (ID 854746255431315456) https://x.com/0x0x_0x0x0
+X account fields (JSON extract): {"id":"854746255431315456","name":"just zero","username":"0x0x_0x0x0"}
+Observed at (UTC): 2026-12-31T04:57:10.549Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 797
+GET https://api.twitter.com/2/users/794532/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T11:21:08.149Z to 2026-12-30T11:21:08.687Z, HTTP 200, SHA-256 3f91042c6a912afa7279fc305600b3faeb393ef5554327223cf75e87e30dcc18
+Private snapshot SHA-256 (uncompressed): c631301f5a8400542999b10bc6360137b69914d3efb3f3fc3991d6de4d8d9428
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 796
+GET https://api.twitter.com/2/users/794532/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T04:57:10.228Z to 2026-12-31T04:57:10.549Z, HTTP 200, SHA-256 c538275a6b214b2ba94019699ee77516317983f05651728b0689e1504af20035
+Private snapshot SHA-256 (uncompressed): 368813ee58df6847300ac25ce0a98eaca77c8fba82bde07e0d8ba61405edb1f9
