@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 202419951_UNFOLLOW_fatmanterra_0xfr__bacf915c284a.txt
+Original SHA-256: 25580328d1e7d071dd7545f7e2f8c957bcab4aab59fe2c6093e4d43df4af21b6
+Change: UNFOLLOW @fatmanterra (ID 1525464684190638082) -> @0xfr_ (ID 11908812)
+Original observation (UTC): 2026-12-31T20:24:19.951Z
+Verified at (UTC): 2026-12-31T20:54:23.854Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2026-12-31T20:24:28.294Z
+Profile response SHA-256: 21360bb5b13e16fb7191ab3b851234e438eae5e82bc160938cd5dc643431daa6
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 186
+GET https://api.twitter.com/2/users/1525464684190638082/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T20:54:23.593Z to 2026-12-31T20:54:23.854Z, HTTP 200, SHA-256 7ba84265e4d4e0b2f890fb7ea0d117acc669028c1a5c8bd6ce7011d064293679
+Private snapshot SHA-256 (uncompressed): b390aa28800c7a5772375fd5faadc8eca431f32395c585bb1926a5d7e1fa9839
