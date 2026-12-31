@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 201105399_UNFOLLOW_olivercameron_AntonioGracias_5172b75a729d.txt
+Original SHA-256: 3c21802d0a6c2a83eb41684e7a364314780ec6b47d55c01464a6a1e2e2c06f2a
+Change: UNFOLLOW @olivercameron (ID 13634322) -> @AntonioGracias (ID 478246349)
+Original observation (UTC): 2026-12-31T20:11:05.399Z
+Verified at (UTC): 2026-12-31T20:41:11.179Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T20:11:09.040Z
+Profile response SHA-256: f3eb3707fd865b2e00abbb076f1e79a8c2ecb58f1c8b86aaaef1acf0fbd74f1c
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 500
+GET https://api.twitter.com/2/users/13634322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T20:41:10.866Z to 2026-12-31T20:41:11.179Z, HTTP 200, SHA-256 47b1768898b26009a9d1de99fd6fcbf551114b7bc6dad25fffb459d955b0de79
+Private snapshot SHA-256 (uncompressed): 07550a70aab1daf669ac7b8e74ffd494675d20e1460462cc7287629d910e908b
