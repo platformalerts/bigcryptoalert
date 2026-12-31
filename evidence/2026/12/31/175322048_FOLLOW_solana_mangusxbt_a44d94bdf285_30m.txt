@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 175322048_FOLLOW_solana_mangusxbt_a44d94bdf285.txt
+Original SHA-256: 6c4761db5e4548a133e5b86ff01ff59471b20e58f59a0d810073db454b63f1ce
+Change: FOLLOW @solana (ID 951329744804392960) -> @mangusxbt (ID 1620853545741189132)
+Original observation (UTC): 2026-12-31T17:53:22.048Z
+Verified at (UTC): 2026-12-31T18:23:30.386Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T17:53:23.030Z
+Profile response SHA-256: bcc090217eb213814f162dad42d99c1400a7eeae59bd10c904ac4855d52ea5db
+Latest visible post (UTC): 2026-12-31T17:53:13Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3797
+GET https://api.twitter.com/2/users/951329744804392960/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T18:23:28.848Z to 2026-12-31T18:23:29.237Z, HTTP 200, SHA-256 c7fb67a85072f7013c6ea8829e1b53b3023252a2e0f7f4d0ac0fdc18cb962318
+Page 2: 2026-12-31T18:23:29.241Z to 2026-12-31T18:23:29.690Z, HTTP 200, SHA-256 a2907d60622ae609decbfea3a13f44673735f35ed58fcd239170d7ad97cb9ef7
+Page 3: 2026-12-31T18:23:29.697Z to 2026-12-31T18:23:30.058Z, HTTP 200, SHA-256 27d1a26a52670460badb8b99b3f247a16d9c1c7918f7290258e91f9ca8c96ae6
+Page 4: 2026-12-31T18:23:30.067Z to 2026-12-31T18:23:30.386Z, HTTP 200, SHA-256 eb326873f72e728b0f71f532a193f2cfcc4e362c78c4054afbddf288c4e3ddcd
+Private snapshot SHA-256 (uncompressed): 959115e8ac1ec36ddb2219d76f8836d9146ca13855e3b1749b78f12c79ef1fc1
