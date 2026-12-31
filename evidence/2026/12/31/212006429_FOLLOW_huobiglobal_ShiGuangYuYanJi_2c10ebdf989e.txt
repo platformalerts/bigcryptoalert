@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 212006429_FOLLOW_huobiglobal_ShiGuangYuYanJi_2c10ebdf989e
+Change: FOLLOW (inferred from account IDs)
+Source: @huobiglobal (ID 1546055871955800065) https://x.com/huobiglobal
+Target: @ShiGuangYuYanJi (ID 1376824407012700163) https://x.com/ShiGuangYuYanJi
+X account fields (JSON extract): {"id":"1376824407012700163","name":"时光预言机i","username":"ShiGuangYuYanJi"}
+Observed at (UTC): 2026-12-31T21:20:06.429Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 571
+GET https://api.twitter.com/2/users/1546055871955800065/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T03:43:22.008Z to 2026-12-31T03:43:22.314Z, HTTP 200, SHA-256 081d4c1d5ac219d23168113e36752802d6a0df3e2ee94b17cd3e055dfc3ef574
+Private snapshot SHA-256 (uncompressed): 476905b5c0bb6761439443ebb785120a3ff0e85b3c8ce097a6c360b95941593a
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 572
+GET https://api.twitter.com/2/users/1546055871955800065/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T21:20:06.144Z to 2026-12-31T21:20:06.429Z, HTTP 200, SHA-256 f617745c3e740ce380f7846139a8b0709b8e453fdac3eddced5e2d87c7684c0c
+Private snapshot SHA-256 (uncompressed): 353ee44810b816c9333adf77bbdf9799386c4f444c4a2624b9f71c0d9a855bf8
