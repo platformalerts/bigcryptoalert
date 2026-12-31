@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 134809993_FOLLOW_cardano_CardanoLeo_8572157e10ad
+Change: FOLLOW (inferred from account IDs)
+Source: @cardano (ID 825920479055671296) https://x.com/cardano
+Target: @CardanoLeo (ID 1793547273064022017) https://x.com/CardanoLeo
+X account fields (JSON extract): {"id":"1793547273064022017","name":"Leo Chen","username":"CardanoLeo"}
+Observed at (UTC): 2026-12-31T13:48:09.993Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 860
+GET https://api.twitter.com/2/users/825920479055671296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-30T18:38:11.134Z to 2026-12-30T18:38:11.513Z, HTTP 200, SHA-256 994c4dfaa62037c7c1aa3196b36f0caf0b99f103be9ebc68db2e8704535ee3e3
+Private snapshot SHA-256 (uncompressed): 4a03120337e9034d98d674f964fa699bb88313d5e5a242094f9472d2c76ef7e7
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 862
+GET https://api.twitter.com/2/users/825920479055671296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T13:48:09.608Z to 2026-12-31T13:48:09.993Z, HTTP 200, SHA-256 0ec266db087daced0bdc8ea50bed3a1f7f9c34f02028bc21ab1bf5f8f9644a5b
+Private snapshot SHA-256 (uncompressed): b012f976f5fe22992cc01cd4576682e624ba2786b362f85a59a9122958e75a6c
