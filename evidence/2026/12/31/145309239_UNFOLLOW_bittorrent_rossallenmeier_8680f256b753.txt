@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 145309239_UNFOLLOW_bittorrent_rossallenmeier_8680f256b753
+Change: UNFOLLOW (inferred from account IDs)
+Source: @bittorrent (ID 36208197) https://x.com/bittorrent
+Target: @rossallenmeier (ID 317367606) https://x.com/rossallenmeier
+X account fields (JSON extract): {"id":"317367606","name":"Ross","username":"rossallenmeier"}
+Observed at (UTC): 2026-12-31T14:53:09.239Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2279
+GET https://api.twitter.com/2/users/36208197/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T21:45:12.856Z to 2026-12-30T21:45:13.283Z, HTTP 200, SHA-256 15003d6ee72e5eb4281e1c408e314959cc97a10479257daa9eff15dc527a7ebc
+Page 2: 2026-12-30T21:45:13.285Z to 2026-12-30T21:45:13.664Z, HTTP 200, SHA-256 571403c1538102bd74be9f072778d6fab3233e5e373a6f08c6c5960e36709f9d
+Page 3: 2026-12-30T21:45:13.666Z to 2026-12-30T21:45:13.966Z, HTTP 200, SHA-256 c3563d8e3d27bb0df60d8fe57fb11c4d6f47998e01fb25577eabb4029b513ffe
+Private snapshot SHA-256 (uncompressed): 8f0de392603cab40d44a6fb69120de985f579689887a8ce337615f3e9af23893
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2278
+GET https://api.twitter.com/2/users/36208197/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-31T14:53:07.881Z to 2026-12-31T14:53:08.558Z, HTTP 200, SHA-256 51fd8fa2667c757b9582e56f4c420a7b9e2770d91fce7bf35702820cb336cdbe
+Page 2: 2026-12-31T14:53:08.561Z to 2026-12-31T14:53:08.961Z, HTTP 200, SHA-256 5ac4665a2b9f20cbd9f0c5cca0acb0ec3ae8b3db1f4d0321e071c4c3ee3ac931
+Page 3: 2026-12-31T14:53:08.962Z to 2026-12-31T14:53:09.239Z, HTTP 200, SHA-256 2a56d10fabba7047fec69dc8b273894d5bcf44ca2d55a5fcf5e41ca18d7ef629
+Private snapshot SHA-256 (uncompressed): a8444e8b26fcc4ae9a2a0999f006e49d7a2c77eafc01e8394f323bf1628ea602
