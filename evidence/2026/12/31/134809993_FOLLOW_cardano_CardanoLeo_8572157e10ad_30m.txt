@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 134809993_FOLLOW_cardano_CardanoLeo_8572157e10ad.txt
+Original SHA-256: 171e9e9de22dc80b14d36dae25bfb3f23761cc90e0a80f3a615da62d92f5abd5
+Change: FOLLOW @cardano (ID 825920479055671296) -> @CardanoLeo (ID 1793547273064022017)
+Original observation (UTC): 2026-12-31T13:48:09.993Z
+Verified at (UTC): 2026-12-31T14:18:12.219Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T13:48:16.596Z
+Profile response SHA-256: 402c0d298adf61c5c95516c65da2402c2b3955a239260a43a1ebabf4fae9c94a
+Latest visible post (UTC): 2026-12-31T04:41:09Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 862
+GET https://api.twitter.com/2/users/825920479055671296/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T14:18:11.853Z to 2026-12-31T14:18:12.219Z, HTTP 200, SHA-256 0ec266db087daced0bdc8ea50bed3a1f7f9c34f02028bc21ab1bf5f8f9644a5b
+Private snapshot SHA-256 (uncompressed): 72c61d30fd7f0ea0bd0deb19dec919be288eb73a5ec971e24529d1f50d227376
