@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 141606432_UNFOLLOW_opensea_FerCaggianoArt_c9668b4b5441
+Change: UNFOLLOW (inferred from account IDs)
+Source: @opensea (ID 946213559213555712) https://x.com/opensea
+Target: @FerCaggianoArt (ID 1427640992237297667) https://x.com/FerCaggianoArt
+X account fields (JSON extract): {"id":"1427640992237297667","name":"Fer Caggiano","username":"FerCaggianoArt"}
+Observed at (UTC): 2026-12-31T14:16:06.432Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3999
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T22:10:24.387Z to 2026-12-30T22:10:24.812Z, HTTP 200, SHA-256 45824b14144d7489a3939a66fa2acc8bc239702370e38203aeff34014821dacd
+Page 2: 2026-12-30T22:10:24.819Z to 2026-12-30T22:10:25.344Z, HTTP 200, SHA-256 cbb28e440402828530975572b10cf28758c5972c3ca57d3b89022ce3b776fa6f
+Page 3: 2026-12-30T22:10:25.348Z to 2026-12-30T22:10:25.752Z, HTTP 200, SHA-256 b4ce53823393dd34af0c6d64f879de92697408d2e722497d868d505128704973
+Page 4: 2026-12-30T22:10:25.757Z to 2026-12-30T22:10:26.158Z, HTTP 200, SHA-256 fde5496b8f0fadf7fb258f7b84065a7a5468fde598be1cbda35b58b61b4154b0
+Private snapshot SHA-256 (uncompressed): 5442b9a45e41ca923cd90ead5e83ebbee5a9afa6a062a69ef025b229beee048f
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3998
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T14:16:04.554Z to 2026-12-31T14:16:05.029Z, HTTP 200, SHA-256 c9bdd67e891aa346bf11a27966a6eb4e90e393886208a64a4b2ddc13c6570522
+Page 2: 2026-12-31T14:16:05.033Z to 2026-12-31T14:16:05.465Z, HTTP 200, SHA-256 cbb28e440402828530975572b10cf28758c5972c3ca57d3b89022ce3b776fa6f
+Page 3: 2026-12-31T14:16:05.469Z to 2026-12-31T14:16:05.903Z, HTTP 200, SHA-256 bc083a05a5a9ad0638e069c2754f4f723f880bb7d170e3bb7faec244b5fc83e7
+Page 4: 2026-12-31T14:16:05.908Z to 2026-12-31T14:16:06.432Z, HTTP 200, SHA-256 fdb93482fe031552b1a9175ac9ac0e92107e22c0e692a0697b9593b848c4f2c5
+Private snapshot SHA-256 (uncompressed): 40f0ae3dfae4e83e53ec9fe83e809f42296fe777f24fab574f6989d4ed53c4e1
