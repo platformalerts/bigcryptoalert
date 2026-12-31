@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 113210954_FOLLOW_magiceden_SchizoYuppies_a8bd0c88941a
+Change: FOLLOW (inferred from account IDs)
+Source: @magiceden (ID 1433121559057559555) https://x.com/magiceden
+Target: @SchizoYuppies (ID 1873580033748643840) https://x.com/SchizoYuppies
+X account fields (JSON extract): {"id":"1873580033748643840","name":"REDACTED Schizo Yuppies","username":"SchizoYuppies"}
+Observed at (UTC): 2026-12-31T11:32:10.954Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3341
+GET https://api.twitter.com/2/users/1433121559057559555/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-30T03:36:37.272Z to 2026-12-30T03:36:37.706Z, HTTP 200, SHA-256 6dccb6655f54badfd0a5adc3c94d59ed7ee0dd8d46aefbb2c61ed5bc685dfabe
+Page 2: 2026-12-30T03:36:37.711Z to 2026-12-30T03:36:38.261Z, HTTP 200, SHA-256 1b6f002d927808a172abcc6c85061608e856ad4219974acbf2276ab5e99dd228
+Page 3: 2026-12-30T03:36:38.272Z to 2026-12-30T03:36:38.676Z, HTTP 200, SHA-256 f4431f494caeb1c341b38a35914df98c0117a5003c31e0956877e25f27439973
+Page 4: 2026-12-30T03:36:38.682Z to 2026-12-30T03:36:38.945Z, HTTP 200, SHA-256 98ce7edfb31f7601853633ce5fd1bb17d518b56d83ec7ad464d084a7dbd709f3
+Private snapshot SHA-256 (uncompressed): 1a58bd412a58db7f2ab75d8dca11d71adedbdc5ef16f07f7ac10949cb481d4c3
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3342
+GET https://api.twitter.com/2/users/1433121559057559555/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T11:32:09.281Z to 2026-12-31T11:32:09.682Z, HTTP 200, SHA-256 457809a698593a866d8858163e7ecafd8aa2268ab1491b3acceb8b2d1c444437
+Page 2: 2026-12-31T11:32:09.686Z to 2026-12-31T11:32:10.114Z, HTTP 200, SHA-256 5b51aa0feac734663c94d35940b1a2d95f238b34ed4cd38832d8ee17936b216d
+Page 3: 2026-12-31T11:32:10.119Z to 2026-12-31T11:32:10.676Z, HTTP 200, SHA-256 de4ebd7dcd2784e03a0bb0c79f6935c3ff5ba29fee8c4fea624ea3abf2e426ee
+Page 4: 2026-12-31T11:32:10.684Z to 2026-12-31T11:32:10.954Z, HTTP 200, SHA-256 40fd1d59d2494fb58dad44d1729732a141443f43633c2ed4bb571e19f06bd3c8
+Private snapshot SHA-256 (uncompressed): 72e40766727d205e1f94cd543540695924107d6c4afc2a06381136d522799133
