@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 051806231_FOLLOW_davidmarcus_patcapulong_a28aca291f80.txt
+Original SHA-256: 62d1e0ed7c88b923ad55d4ea6faaf09ca569a55cfb7ee42c380c1075ab72cc17
+Change: FOLLOW @davidmarcus (ID 1237411) -> @patcapulong (ID 20962594)
+Original observation (UTC): 2027-01-01T05:18:06.231Z
+Verified at (UTC): 2027-01-01T05:48:14.464Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T05:18:15.055Z
+Profile response SHA-256: 35d71793a5197630f31b7b2c712bad9f5d21cefde723292a86efd846585f267f
+Latest visible post (UTC): 2026-12-31T21:54:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1488
+GET https://api.twitter.com/2/users/1237411/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T05:48:13.851Z to 2027-01-01T05:48:14.191Z, HTTP 200, SHA-256 c39933a01cc6a2be51927374ca6fab940b647c5b9c38412b9ba069249b3c2164
+Page 2: 2027-01-01T05:48:14.194Z to 2027-01-01T05:48:14.464Z, HTTP 200, SHA-256 bbe620b4aeb452a3fbfcc2878c162657bdb5e4eaf515f7247f250557a2f9ccc0
+Private snapshot SHA-256 (uncompressed): 9238e710c6648a3847fe09332482be4446147c35fb9e602068206e98f35cab46
