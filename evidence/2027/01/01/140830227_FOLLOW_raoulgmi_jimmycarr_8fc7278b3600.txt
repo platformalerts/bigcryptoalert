@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 140830227_FOLLOW_raoulgmi_jimmycarr_8fc7278b3600
+Change: FOLLOW (inferred from account IDs)
+Source: @raoulgmi (ID 2453385626) https://x.com/raoulgmi
+Target: @jimmycarr (ID 17020962) https://x.com/jimmycarr
+X account fields (JSON extract): {"id":"17020962","name":"Jimmy Carr","username":"jimmycarr"}
+Observed at (UTC): 2027-01-01T14:08:30.227Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1808
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T14:41:16.373Z to 2026-12-31T14:41:17.244Z, HTTP 200, SHA-256 db0feccd5c210d874cb91e2d9f0dc355a4478ec793be1ee0111b1ee1187f0284
+Page 2: 2026-12-31T14:41:17.248Z to 2026-12-31T14:41:17.615Z, HTTP 200, SHA-256 1afef47be179b3d5a5a7a9e8b67b48388922fd65786fc1bb8a7fe303fccb2582
+Private snapshot SHA-256 (uncompressed): 2f15a63bfdd900eb3511732b0c1ac08d770ac6dab317c89381292f658b7224c6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1810
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T14:08:29.472Z to 2027-01-01T14:08:29.866Z, HTTP 200, SHA-256 6b9860e740b6be8ff03465968d49c38f05650cf30fcded52b41553dc4fc5adfa
+Page 2: 2027-01-01T14:08:29.871Z to 2027-01-01T14:08:30.227Z, HTTP 200, SHA-256 8cc85a942be71e550bdb3341c69a9a8250491211203c33b832f9603fe0645707
+Private snapshot SHA-256 (uncompressed): e6a2d24b3136c5ddf97ec90e7cc1d88e46cf1e8ef63bd3b7bbf97962f18b851a
