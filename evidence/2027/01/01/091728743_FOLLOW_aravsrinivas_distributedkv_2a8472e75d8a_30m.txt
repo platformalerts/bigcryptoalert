@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 091728743_FOLLOW_aravsrinivas_distributedkv_2a8472e75d8a.txt
+Original SHA-256: ed39cf477d314a00f5ab1cfeb55609f41646c00860b214316d52782443fdb9dd
+Change: FOLLOW @aravsrinivas (ID 759894532649545732) -> @distributedkv (ID 1663965155091451905)
+Original observation (UTC): 2027-01-01T09:17:28.743Z
+Verified at (UTC): 2027-01-01T09:47:40.011Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T09:17:38.036Z
+Profile response SHA-256: d553fca2b074863e29ab4f0a52c3cdd065b697362e6f0e80e928273292f8e4a9
+Latest visible post (UTC): 2027-01-01T08:04:29Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1692
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T09:47:38.850Z to 2027-01-01T09:47:39.512Z, HTTP 200, SHA-256 ef9358471cf03b8d1f7eb09d6535ab802f6a94c44539b22151874b18cd86efd2
+Page 2: 2027-01-01T09:47:39.516Z to 2027-01-01T09:47:40.011Z, HTTP 200, SHA-256 3528b0c5c866c24c90259749da1f53e994e21a558a5c08f5a1e46709b31c88d3
+Private snapshot SHA-256 (uncompressed): d81947f6c3fceaa5d44b372b564b483d56c1403ec21b03c4fb52010e4bef0a32
