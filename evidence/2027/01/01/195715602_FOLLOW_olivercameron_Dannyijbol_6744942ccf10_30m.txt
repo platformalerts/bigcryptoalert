@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 195715602_FOLLOW_olivercameron_Dannyijbol_6744942ccf10.txt
+Original SHA-256: 2b4a9a92554f90145d24d288cf3e9bd0890e779a998b9dafa89817f553d01ea3
+Change: FOLLOW @olivercameron (ID 13634322) -> @Dannyijbol (ID 1973586220858089482)
+Original observation (UTC): 2027-01-01T19:57:15.602Z
+Verified at (UTC): 2027-01-01T20:27:23.171Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T19:57:19.600Z
+Profile response SHA-256: f6d2026f72a99859df9cc9b45511dff2894c28156321c1c045c15d4dd63fa030
+Latest visible post (UTC): 2027-01-01T19:50:34Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 500
+GET https://api.twitter.com/2/users/13634322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T20:27:22.849Z to 2027-01-01T20:27:23.171Z, HTTP 200, SHA-256 83f26c3aa8c8e5a5e580c775da4955e536d78c13865b06cb82a99657228cbed2
+Private snapshot SHA-256 (uncompressed): 05a3b5a139b42031ea3a7505420da697b65c7947b322566a4dda191d569fcacf
