@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 163525939_UNFOLLOW_opensea_kumar58429_b407d594a8ba.txt
+Original SHA-256: 55ace8135d9f5732e8a16d380764a28d1783d105ed22769f729ee15a0f2db68a
+Change: UNFOLLOW @opensea (ID 946213559213555712) -> @kumar58429 (ID 1780314477789093891)
+Original observation (UTC): 2027-01-01T16:35:25.939Z
+Verified at (UTC): 2027-01-01T17:05:38.242Z
+Elapsed seconds: 1813
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2027-01-01T16:35:36.297Z
+Profile response SHA-256: 834b1a4ef65b4f700dbed6759b1133557ea601b1c2f11003a7934d7e7ae38ada
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3998
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T17:05:36.247Z to 2027-01-01T17:05:36.756Z, HTTP 200, SHA-256 385a2372907a033864812cfcc818a8b66760c132f13da569b923af5e37f6702e
+Page 2: 2027-01-01T17:05:36.759Z to 2027-01-01T17:05:37.288Z, HTTP 200, SHA-256 e51a1f6e37c3497c77a1e707c010ccd18030554ec5913f44aba47dc7ff22782d
+Page 3: 2027-01-01T17:05:37.297Z to 2027-01-01T17:05:37.798Z, HTTP 200, SHA-256 59c3afab2888cd2b82fcacde5a81b1c0f1426eb47c564663fd4f6955df8a4305
+Page 4: 2027-01-01T17:05:37.805Z to 2027-01-01T17:05:38.242Z, HTTP 200, SHA-256 c1d8d25cf8103bbf729e660497924c2c80c4be4f2a02433df55f1bab5452935e
+Private snapshot SHA-256 (uncompressed): 4b4deb83dea435817152799eff7594c60de83f9c0349cdb4659a05abb9bf3705
