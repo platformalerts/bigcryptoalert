@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 010819840_UNFOLLOW_magiceden_Ryanhlx_d12260540702
+Change: UNFOLLOW (inferred from account IDs)
+Source: @magiceden (ID 1433121559057559555) https://x.com/magiceden
+Target: @Ryanhlx (ID 580351011) https://x.com/Ryanhlx
+X account fields (JSON extract): {"id":"580351011","name":"Ryan","username":"Ryanhlx"}
+Observed at (UTC): 2027-01-01T01:08:19.840Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3342
+GET https://api.twitter.com/2/users/1433121559057559555/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2026-12-31T11:32:09.281Z to 2026-12-31T11:32:09.682Z, HTTP 200, SHA-256 457809a698593a866d8858163e7ecafd8aa2268ab1491b3acceb8b2d1c444437
+Page 2: 2026-12-31T11:32:09.686Z to 2026-12-31T11:32:10.114Z, HTTP 200, SHA-256 5b51aa0feac734663c94d35940b1a2d95f238b34ed4cd38832d8ee17936b216d
+Page 3: 2026-12-31T11:32:10.119Z to 2026-12-31T11:32:10.676Z, HTTP 200, SHA-256 de4ebd7dcd2784e03a0bb0c79f6935c3ff5ba29fee8c4fea624ea3abf2e426ee
+Page 4: 2026-12-31T11:32:10.684Z to 2026-12-31T11:32:10.954Z, HTTP 200, SHA-256 40fd1d59d2494fb58dad44d1729732a141443f43633c2ed4bb571e19f06bd3c8
+Private snapshot SHA-256 (uncompressed): 72e40766727d205e1f94cd543540695924107d6c4afc2a06381136d522799133
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3340
+GET https://api.twitter.com/2/users/1433121559057559555/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T01:08:18.453Z to 2027-01-01T01:08:18.838Z, HTTP 200, SHA-256 b13e1de73c6537d35bae39d544ea174795c16a1431f156adcd4c1551697f06f3
+Page 2: 2027-01-01T01:08:18.843Z to 2027-01-01T01:08:19.213Z, HTTP 200, SHA-256 cc5a364bb42658e43a3d8a88dd46f23aadff80825d94abf1d97d4f0eb377e0bf
+Page 3: 2027-01-01T01:08:19.218Z to 2027-01-01T01:08:19.576Z, HTTP 200, SHA-256 4bb1965c0e653d9edb88e09058f0655fcd2bba0382cf6a924e458c81961baf1e
+Page 4: 2027-01-01T01:08:19.581Z to 2027-01-01T01:08:19.840Z, HTTP 200, SHA-256 54c01e16360718a6650418195b289fb9174689b3efa1a4da2bef614cb8709dc3
+Private snapshot SHA-256 (uncompressed): 5a39934823666605972f16f8e66f77b92c3a4edbd504f4486791971e116ed2e2
