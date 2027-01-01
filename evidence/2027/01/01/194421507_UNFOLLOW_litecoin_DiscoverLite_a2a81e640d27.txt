@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 194421507_UNFOLLOW_litecoin_DiscoverLite_a2a81e640d27
+Change: UNFOLLOW (inferred from account IDs)
+Source: @litecoin (ID 385562752) https://x.com/litecoin
+Target: @DiscoverLite (ID 3133922609) https://x.com/DiscoverLite
+X account fields (JSON extract): {"id":"3133922609","name":"DiscoverLitecoin📲🌏","username":"DiscoverLite"}
+Observed at (UTC): 2027-01-01T19:44:21.507Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1078
+GET https://api.twitter.com/2/users/385562752/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T06:37:36.571Z to 2027-01-01T06:37:36.968Z, HTTP 200, SHA-256 20cc2fdb64a838b694d3f8b147b9ccb07a1f7675ddc4070ad59ed91648272d0e
+Page 2: 2027-01-01T06:37:36.972Z to 2027-01-01T06:37:37.187Z, HTTP 200, SHA-256 b4b0d144ec3399bb5fbc3b4c422d145b32cdde9776ac3d79adba67aa8cd48e48
+Private snapshot SHA-256 (uncompressed): 7f11320d743f4bb3213bb7436f5626a7b3643dc89ce2f3bbe26c1da47196a903
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1077
+GET https://api.twitter.com/2/users/385562752/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T19:44:20.865Z to 2027-01-01T19:44:21.246Z, HTTP 200, SHA-256 20cc2fdb64a838b694d3f8b147b9ccb07a1f7675ddc4070ad59ed91648272d0e
+Page 2: 2027-01-01T19:44:21.255Z to 2027-01-01T19:44:21.507Z, HTTP 200, SHA-256 83f0b1995a50371909bf0a1692cb088d669127ef34687296a49e87cdb3cb85e8
+Private snapshot SHA-256 (uncompressed): 931ef50ceb61475f53d632d599f029dffe44476e914866356742cf1bd9207476
