@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 063737187_UNFOLLOW_litecoin_SamCKx_e629ae467d98.txt
+Original SHA-256: 0deff99d84aab59a93029ad1089349b313c581d49f11270c48b9a70ccede3344
+Change: UNFOLLOW @litecoin (ID 385562752) -> @SamCKx (ID 1183711703374192641)
+Original observation (UTC): 2027-01-01T06:37:37.187Z
+Verified at (UTC): 2027-01-01T07:07:45.500Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T06:37:43.781Z
+Profile response SHA-256: f07cc8f4db18864d9ef3d45d219488d08467108f961609faaad0be5a75f64b73
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1078
+GET https://api.twitter.com/2/users/385562752/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T07:07:44.874Z to 2027-01-01T07:07:45.245Z, HTTP 200, SHA-256 20cc2fdb64a838b694d3f8b147b9ccb07a1f7675ddc4070ad59ed91648272d0e
+Page 2: 2027-01-01T07:07:45.250Z to 2027-01-01T07:07:45.500Z, HTTP 200, SHA-256 b4b0d144ec3399bb5fbc3b4c422d145b32cdde9776ac3d79adba67aa8cd48e48
+Private snapshot SHA-256 (uncompressed): fb8fad947dfc16a187098bd50ad3e819b179387cbea3f511b8bfbb4a1916d3a0
