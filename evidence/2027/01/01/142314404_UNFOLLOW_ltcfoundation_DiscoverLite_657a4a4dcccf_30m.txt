@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 142314404_UNFOLLOW_ltcfoundation_DiscoverLite_657a4a4dcccf.txt
+Original SHA-256: 91d4489ba1089d694337f30716241c98366a0f99ea09b0427e033eb339466281
+Change: UNFOLLOW @ltcfoundation (ID 1656328279) -> @DiscoverLite (ID 3133922609)
+Original observation (UTC): 2027-01-01T14:23:14.404Z
+Verified at (UTC): 2027-01-01T14:53:15.109Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T14:23:18.067Z
+Profile response SHA-256: 5f7c7e3311304176cb5c5b9e73c2d8cce430a377be2370b2c0a54b2a4e4d8457
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 369
+GET https://api.twitter.com/2/users/1656328279/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T14:53:14.850Z to 2027-01-01T14:53:15.109Z, HTTP 200, SHA-256 5944c110706b2cc6b96a5d72a0884d9c42a0d760718d153e098390e174951ed0
+Private snapshot SHA-256 (uncompressed): 9d3047b0ed860ac8cb4e7b225f73df71ecd4985ea519deaf194485d478d70211
