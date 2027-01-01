@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 153021661_UNFOLLOW_cryptokitties_kumar58429_208a7c8bb7e2.txt
+Original SHA-256: 635c3626fcf4112b4b7ab1037e54d4ad06a7d1fd38abe9586e665b4ff3d57cad
+Change: UNFOLLOW @cryptokitties (ID 907638040377491457) -> @kumar58429 (ID 1780314477789093891)
+Original observation (UTC): 2027-01-01T15:30:21.661Z
+Verified at (UTC): 2027-01-01T16:00:25.308Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2027-01-01T15:30:32.028Z
+Profile response SHA-256: 834b1a4ef65b4f700dbed6759b1133557ea601b1c2f11003a7934d7e7ae38ada
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2980
+GET https://api.twitter.com/2/users/907638040377491457/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T16:00:23.854Z to 2027-01-01T16:00:24.451Z, HTTP 200, SHA-256 994fc527077dba08c31a3b0cfad996e9e0866d5914c082110975cb8c423f30e6
+Page 2: 2027-01-01T16:00:24.453Z to 2027-01-01T16:00:24.860Z, HTTP 200, SHA-256 d0edd78e8ca942da8c1faf06ac1794c498f018e304cb695c7611aac53acc68de
+Page 3: 2027-01-01T16:00:24.870Z to 2027-01-01T16:00:25.308Z, HTTP 200, SHA-256 66dba1ee15c959cd02f30f7acb4d90fb82ad50ea43258eca10a7316b3117fac8
+Private snapshot SHA-256 (uncompressed): c9b518c0a287083981463c2ba3facab3e361b9815273fa9dcc8c4b236249558a
