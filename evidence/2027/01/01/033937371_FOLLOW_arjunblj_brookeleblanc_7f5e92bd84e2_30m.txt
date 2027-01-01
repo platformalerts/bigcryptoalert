@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 033937371_FOLLOW_arjunblj_brookeleblanc_7f5e92bd84e2.txt
+Original SHA-256: 1c13b5436ac3f7132eaabdb3bc6471c6fd11d03510d4984df612c9971e852db0
+Change: FOLLOW @arjunblj (ID 25552514) -> @brookeleblanc (ID 331382754)
+Original observation (UTC): 2027-01-01T03:39:37.371Z
+Verified at (UTC): 2027-01-01T04:09:45.709Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T03:39:47.011Z
+Profile response SHA-256: 215b4b0261889af2744630658f23b07ac9c0a3c7fbfb518b70277ea5ef0871af
+Latest visible post (UTC): 2026-10-29T22:58:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4343
+GET https://api.twitter.com/2/users/25552514/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T04:09:43.837Z to 2027-01-01T04:09:44.208Z, HTTP 200, SHA-256 3b2ca3433b1e5b4273b59664994f2c1dc5f0fb81f3f327cfe214565e2cc7d3e5
+Page 2: 2027-01-01T04:09:44.211Z to 2027-01-01T04:09:44.632Z, HTTP 200, SHA-256 acb08c60691237f08fec054d559857635f971e0ee0c9591fe75c514febd0e918
+Page 3: 2027-01-01T04:09:44.639Z to 2027-01-01T04:09:45.010Z, HTTP 200, SHA-256 01a5d553cff651d1623134253c01b55659bb5ae30685792e78f26d6cb882744d
+Page 4: 2027-01-01T04:09:45.015Z to 2027-01-01T04:09:45.392Z, HTTP 200, SHA-256 d70c65d6df300b764db2c5d187cdc58768195ee96d95ce7cf7b7617113859a91
+Page 5: 2027-01-01T04:09:45.401Z to 2027-01-01T04:09:45.709Z, HTTP 200, SHA-256 9dcd478f616cbc402eaad75d38a0dc8129f258c20f724c0d1a4c5a017a9704bb
+Private snapshot SHA-256 (uncompressed): 8356934a7aa8a68bb279fdfb52037a9cea21ef26ee3d7c8660e67499439f7f2b
