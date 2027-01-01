@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173618474_UNFOLLOW_decentraland_Poppycocksnfts_9d9df9ca4135.txt
+Original SHA-256: 9ea5833318e1d3b8661132d1b63099ef560763177edb6306ed93e3f8b64a5c54
+Change: UNFOLLOW @decentraland (ID 3291830170) -> @Poppycocksnfts (ID 1794139282090991616)
+Original observation (UTC): 2027-01-01T17:36:18.474Z
+Verified at (UTC): 2027-01-01T18:06:20.391Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T17:36:29.132Z
+Profile response SHA-256: fa478bd194fac99052e45ab747e512cc0a22dc4ab78a2f3a57f8f08730797112
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3593
+GET https://api.twitter.com/2/users/3291830170/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T18:06:18.855Z to 2027-01-01T18:06:19.214Z, HTTP 200, SHA-256 cbe20ef0b31a1c9d38fdfb5e00b85e0ff904872f97e6d1eb2a45936271436a67
+Page 2: 2027-01-01T18:06:19.217Z to 2027-01-01T18:06:19.604Z, HTTP 200, SHA-256 6d532129d2dde33fcf947cf3a760fffd04a64342998e9a14a0b55a36e8aa63b4
+Page 3: 2027-01-01T18:06:19.610Z to 2027-01-01T18:06:20.078Z, HTTP 200, SHA-256 96a196f95c60997abe222a130c50f9497dd12d4eb9c976af8d65b6bc9fc1bb41
+Page 4: 2027-01-01T18:06:20.082Z to 2027-01-01T18:06:20.391Z, HTTP 200, SHA-256 f02cbded30b111f44e28cca0cb27c48860ec6b97201d04985294e60997d5b7eb
+Private snapshot SHA-256 (uncompressed): 708a63b867ff9f0cdc1401046b2baeeb820e3a45d8878d909c94e94dad2ddc7f
