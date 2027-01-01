@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 010819840_UNFOLLOW_magiceden_jaggadaku931_102dc733fa49.txt
+Original SHA-256: d5f38edd8ce015247ff862f24c60410df7c12e9d25ad128195eceb13c860e22a
+Change: UNFOLLOW @magiceden (ID 1433121559057559555) -> @jaggadaku931 (ID 1560869275220742144)
+Original observation (UTC): 2027-01-01T01:08:19.840Z
+Verified at (UTC): 2027-01-01T01:38:25.375Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2027-01-01T01:08:25.216Z
+Profile response SHA-256: 9355ef5b41ea9211194ae2ff474cafe7ebd7d8a30cc1b63e059c10fbb2c14f99
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3340
+GET https://api.twitter.com/2/users/1433121559057559555/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T01:38:23.839Z to 2027-01-01T01:38:24.232Z, HTTP 200, SHA-256 b13e1de73c6537d35bae39d544ea174795c16a1431f156adcd4c1551697f06f3
+Page 2: 2027-01-01T01:38:24.236Z to 2027-01-01T01:38:24.650Z, HTTP 200, SHA-256 cc5a364bb42658e43a3d8a88dd46f23aadff80825d94abf1d97d4f0eb377e0bf
+Page 3: 2027-01-01T01:38:24.655Z to 2027-01-01T01:38:25.103Z, HTTP 200, SHA-256 4bb1965c0e653d9edb88e09058f0655fcd2bba0382cf6a924e458c81961baf1e
+Page 4: 2027-01-01T01:38:25.108Z to 2027-01-01T01:38:25.375Z, HTTP 200, SHA-256 54c01e16360718a6650418195b289fb9174689b3efa1a4da2bef614cb8709dc3
+Private snapshot SHA-256 (uncompressed): 393dffe543543e76437b7dd55defa44f477bf523cd277bd0b97e379c038bdfb5
