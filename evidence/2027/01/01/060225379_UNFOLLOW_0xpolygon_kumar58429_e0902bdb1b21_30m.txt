@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 060225379_UNFOLLOW_0xpolygon_kumar58429_e0902bdb1b21.txt
+Original SHA-256: 05d58a5e22996502da82c5ecc0304501da758ed4659f9d0ca000e055151c4995
+Change: UNFOLLOW @0xpolygon (ID 914738730740715521) -> @kumar58429 (ID 1780314477789093891)
+Original observation (UTC): 2027-01-01T06:02:25.379Z
+Verified at (UTC): 2027-01-01T06:32:29.761Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2027-01-01T06:02:31.573Z
+Profile response SHA-256: 834b1a4ef65b4f700dbed6759b1133557ea601b1c2f11003a7934d7e7ae38ada
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2217
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T06:32:28.846Z to 2027-01-01T06:32:29.183Z, HTTP 200, SHA-256 dc7b3c8e559864d8cddd7deb41c0cf25a0238eb0858bcba302f8a3961856ee8c
+Page 2: 2027-01-01T06:32:29.185Z to 2027-01-01T06:32:29.522Z, HTTP 200, SHA-256 b5fce4d4a352ded0bc8ec8a75f50235faddd2f82f40ac94e41daf83eecda49de
+Page 3: 2027-01-01T06:32:29.536Z to 2027-01-01T06:32:29.761Z, HTTP 200, SHA-256 db6b6048bb7fe3bfe2b6ba99b025e64384603ee60c1e57a78d6a1313b9d20763
+Private snapshot SHA-256 (uncompressed): e8b67bad9ca653e627fa8c9072a176dadd643849642c50ef402edd1de83e9131
