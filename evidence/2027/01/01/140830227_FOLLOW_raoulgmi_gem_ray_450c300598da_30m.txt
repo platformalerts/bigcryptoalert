@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 140830227_FOLLOW_raoulgmi_gem_ray_450c300598da.txt
+Original SHA-256: b1da08627826847c1b9bc1db90a8787b181763d97060c205fb4cb145f8ddd585
+Change: FOLLOW @raoulgmi (ID 2453385626) -> @gem_ray (ID 35014791)
+Original observation (UTC): 2027-01-01T14:08:30.227Z
+Verified at (UTC): 2027-01-01T14:38:34.608Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T14:08:39.309Z
+Profile response SHA-256: da3d5543642ea9c91fd8d96930b9c59f0f704bfe96412e9f49770bd924d975f2
+Latest visible post (UTC): 2026-12-31T22:46:31Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1810
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T14:38:33.848Z to 2027-01-01T14:38:34.262Z, HTTP 200, SHA-256 6b9860e740b6be8ff03465968d49c38f05650cf30fcded52b41553dc4fc5adfa
+Page 2: 2027-01-01T14:38:34.266Z to 2027-01-01T14:38:34.608Z, HTTP 200, SHA-256 8cc85a942be71e550bdb3341c69a9a8250491211203c33b832f9603fe0645707
+Private snapshot SHA-256 (uncompressed): dbfdde8089e45c8369b53f1fc7da52ae88200cfbeb60ff9415a75b988bdb4c03
