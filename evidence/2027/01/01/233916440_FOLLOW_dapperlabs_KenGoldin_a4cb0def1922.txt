@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 233916440_FOLLOW_dapperlabs_KenGoldin_a4cb0def1922
+Change: FOLLOW (inferred from account IDs)
+Source: @dapperlabs (ID 974676150092947457) https://x.com/dapperlabs
+Target: @KenGoldin (ID 123097572) https://x.com/KenGoldin
+X account fields (JSON extract): {"id":"123097572","name":"Ken Goldin","username":"KenGoldin"}
+Observed at (UTC): 2027-01-01T23:39:16.440Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 520
+GET https://api.twitter.com/2/users/974676150092947457/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2026-12-31T22:03:21.982Z to 2026-12-31T22:03:22.317Z, HTTP 200, SHA-256 4fa682d43c57d440d5092ea7dc29824f36d54133345fa8202e2f81b4234c2d99
+Private snapshot SHA-256 (uncompressed): f2578ba1166a69f43b73a4c0f99afa963f450c0a0285bcbe20bd720460a6cc3d
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 521
+GET https://api.twitter.com/2/users/974676150092947457/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T23:39:16.087Z to 2027-01-01T23:39:16.440Z, HTTP 200, SHA-256 f4f379cf276857be7728090611aef512ea084596e2be8d7e5d37b3023322aab2
+Private snapshot SHA-256 (uncompressed): 71fe870b89d321486b582101a32dd2f9027d88eddf050bff59eb7f65f3d5ec51
