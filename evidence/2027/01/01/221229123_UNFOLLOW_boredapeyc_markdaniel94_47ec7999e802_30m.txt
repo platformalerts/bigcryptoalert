@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 221229123_UNFOLLOW_boredapeyc_markdaniel94_47ec7999e802.txt
+Original SHA-256: 9bc0a1f1ea21d58c2f0f2b26337967daede726db6eb9b7dbe2101c26863d36fa
+Change: UNFOLLOW @boredapeyc (ID 1381699264011771906) -> @markdaniel94 (ID 43226708)
+Original observation (UTC): 2027-01-01T22:12:29.123Z
+Verified at (UTC): 2027-01-01T22:42:38.985Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T22:12:37.496Z
+Profile response SHA-256: 01da05a043de053e9c6309a6677974b55539405a0aba13cc8aad8354c0fa13ca
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 7507
+GET https://api.twitter.com/2/users/1381699264011771906/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2027-01-01T22:42:35.860Z to 2027-01-01T22:42:36.276Z, HTTP 200, SHA-256 87de0ba112775831c6025eefa5c6cef1ea253ff27b6faf75e4c6cf4530d55d0d
+Page 2: 2027-01-01T22:42:36.279Z to 2027-01-01T22:42:36.716Z, HTTP 200, SHA-256 ac5aed1f0bcb34947cc12f0ef81f0883ed1bb89cc20e9ad84e8921476397f70c
+Page 3: 2027-01-01T22:42:36.725Z to 2027-01-01T22:42:37.098Z, HTTP 200, SHA-256 00d30fe13d4dbc9e8fbca99a7f05629303295262a99996a007d050ebabb4e295
+Page 4: 2027-01-01T22:42:37.106Z to 2027-01-01T22:42:37.478Z, HTTP 200, SHA-256 a7ac960e1840c7612199fa8ce80c1d3f4e5d599699590de8f120f167572c0f5a
+Page 5: 2027-01-01T22:42:37.487Z to 2027-01-01T22:42:37.909Z, HTTP 200, SHA-256 115ef03d0fc46c3d16765ae3ebd07b1411791c2266ab3fb8bf38bbe6ec0377ba
+Page 6: 2027-01-01T22:42:37.917Z to 2027-01-01T22:42:38.313Z, HTTP 200, SHA-256 b2a2f1159c93bf4de707c94180b51fc430794ba75534a15eee90c0bc902d261f
+Page 7: 2027-01-01T22:42:38.322Z to 2027-01-01T22:42:38.669Z, HTTP 200, SHA-256 66230afdc75f561f1240d14788f423c1582887b458829603d8a6334f9c65c850
+Page 8: 2027-01-01T22:42:38.681Z to 2027-01-01T22:42:38.985Z, HTTP 200, SHA-256 c36a456ba4a0a711488af4d1097354206dfea2e9742b42ac1ef564cce5e78142
+Private snapshot SHA-256 (uncompressed): c848d4a270c21f47d1118f6f5fb8c5de56103d61fb74d6492873d5a9de84758c
