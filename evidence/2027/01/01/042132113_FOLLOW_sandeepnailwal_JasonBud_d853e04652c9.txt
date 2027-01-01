@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 042132113_FOLLOW_sandeepnailwal_JasonBud_d853e04652c9
+Change: FOLLOW (inferred from account IDs)
+Source: @sandeepnailwal (ID 100798845) https://x.com/sandeepnailwal
+Target: @JasonBud (ID 1325862778603769856) https://x.com/JasonBud
+X account fields (JSON extract): {"id":"1325862778603769856","name":"Jason Ginsberg","username":"JasonBud"}
+Observed at (UTC): 2027-01-01T04:21:32.113Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4866
+GET https://api.twitter.com/2/users/100798845/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T13:19:10.774Z to 2026-12-31T13:19:11.195Z, HTTP 200, SHA-256 a3b23f38537b6b42d57b2806e2538cb84cac51a5af3a29dbbf3a66f442f65ed4
+Page 2: 2026-12-31T13:19:11.199Z to 2026-12-31T13:19:11.614Z, HTTP 200, SHA-256 ff518d7a9b5e9947b01409f702e653306ed611b9ea99ca8dfbbff622c7eeb2bd
+Page 3: 2026-12-31T13:19:11.618Z to 2026-12-31T13:19:11.970Z, HTTP 200, SHA-256 52d57af66fba97a0a5ec71dbf2a267dbe259aed879cca2789cd7060ca763d3df
+Page 4: 2026-12-31T13:19:11.981Z to 2026-12-31T13:19:12.405Z, HTTP 200, SHA-256 ea3ffd0b061a5c7142db2736e6daf7832f957e67d624e50c3c207bd0969c98d6
+Page 5: 2026-12-31T13:19:12.411Z to 2026-12-31T13:19:12.759Z, HTTP 200, SHA-256 a2c1dcbaf2bf005b0b1b470b4e0320ed1e349e2c344b3cb9c1a8144fcdf0b499
+Private snapshot SHA-256 (uncompressed): 725d46e5f4e67ff3aa4902be3d66c859dfbaca23b77d2c7ed48e66fbd99c2bfd
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4867
+GET https://api.twitter.com/2/users/100798845/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T04:21:29.998Z to 2027-01-01T04:21:30.415Z, HTTP 200, SHA-256 095554401374e33627f7a7edb1ec1ecf93771c352d2281f33d218670c6388bb6
+Page 2: 2027-01-01T04:21:30.421Z to 2027-01-01T04:21:30.885Z, HTTP 200, SHA-256 4c5c05f1d856ae3d1dcba038c8839956d855d7b0d44cec585a4d15f501e4f2b5
+Page 3: 2027-01-01T04:21:30.890Z to 2027-01-01T04:21:31.337Z, HTTP 200, SHA-256 23864fbc8364a4a46f84f5827dcd10646a244a3b387b2c340c313b7b6e7b84da
+Page 4: 2027-01-01T04:21:31.341Z to 2027-01-01T04:21:31.692Z, HTTP 200, SHA-256 7ceb4c42117656aa3dd21dbdcd85a19c1396a82dc4ffa6edc623a0dc74266363
+Page 5: 2027-01-01T04:21:31.698Z to 2027-01-01T04:21:32.113Z, HTTP 200, SHA-256 cbdccd70e927a519e33d73b021cd2f104fe0886649af5c73af46470d107eec93
+Private snapshot SHA-256 (uncompressed): 6fe55e2633da75a7a5a4199b2055ae71e34424be5c57b72b07f9c503aef14b44
