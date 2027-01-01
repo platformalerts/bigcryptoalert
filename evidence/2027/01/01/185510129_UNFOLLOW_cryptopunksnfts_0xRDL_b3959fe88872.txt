@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 185510129_UNFOLLOW_cryptopunksnfts_0xRDL_b3959fe88872
+Change: UNFOLLOW (inferred from account IDs)
+Source: @cryptopunksnfts (ID 62418232) https://x.com/cryptopunksnfts
+Target: @0xRDL (ID 59539742) https://x.com/0xRDL
+X account fields (JSON extract): {"id":"59539742","name":"RDL","username":"0xRDL"}
+Observed at (UTC): 2027-01-01T18:55:10.129Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 229
+GET https://api.twitter.com/2/users/62418232/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T15:07:07.450Z to 2027-01-01T15:07:07.706Z, HTTP 200, SHA-256 b2bc9f97458fb98696199f23ad3e88e7d415a2bddc60ac3f0ca93655d6f3c5ab
+Private snapshot SHA-256 (uncompressed): e05ab507e9c804a368a53c226ec104e1906d46eab4452ba44b9d8520a4aca1c1
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 228
+GET https://api.twitter.com/2/users/62418232/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T18:55:09.822Z to 2027-01-01T18:55:10.129Z, HTTP 200, SHA-256 062faaf4ed21d83da855e74cde80b21d23ad6cd188dd88caa1b3289e45017cf6
+Private snapshot SHA-256 (uncompressed): 55a390e2f150c779b41a11765165da5f057c49b34e78c15f36611d324ea24330
