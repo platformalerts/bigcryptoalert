@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 185715820_FOLLOW_nomic_ai_thrialectics_ff7d73642249
+Change: FOLLOW (inferred from account IDs)
+Source: @nomic_ai (ID 1518517971190259715) https://x.com/nomic_ai
+Target: @thrialectics (ID 1590439399002701832) https://x.com/thrialectics
+X account fields (JSON extract): {"id":"1590439399002701832","name":"Marianne","username":"thrialectics"}
+Observed at (UTC): 2027-01-01T18:57:15.820Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 281
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T11:36:11.394Z to 2027-01-01T11:36:11.642Z, HTTP 200, SHA-256 4e812d94f67e58986637bc8a4bb5bd87b39a1861f4c2fb281d1e97cbc649dffc
+Private snapshot SHA-256 (uncompressed): 347468523967f070b98f41bb22f6a3b7761e88111927221a7a398f387420de17
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 282
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T18:57:15.524Z to 2027-01-01T18:57:15.820Z, HTTP 200, SHA-256 15a204663dece1add6911433fad56e855e4590fd0fc918111c36092d7cf34c7c
+Private snapshot SHA-256 (uncompressed): 679e2f81b0123b609658e06c33629371eebc87ce8536f05251d5022cafcb3915
