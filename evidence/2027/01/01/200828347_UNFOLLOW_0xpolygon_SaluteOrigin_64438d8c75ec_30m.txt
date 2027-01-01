@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 200828347_UNFOLLOW_0xpolygon_SaluteOrigin_64438d8c75ec.txt
+Original SHA-256: 0306180f5f1915d9c8c2d1763446f06cd20527298c07fa3e7b312cbf4b8dc2bd
+Change: UNFOLLOW @0xpolygon (ID 914738730740715521) -> @SaluteOrigin (ID 380595380)
+Original observation (UTC): 2027-01-01T20:08:28.347Z
+Verified at (UTC): 2027-01-01T20:38:34.780Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T20:08:38.046Z
+Profile response SHA-256: 9a614347d831be4192f27c5c2126f0a81c0437d835552e2a339bfa6f9066c47e
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2216
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T20:38:33.596Z to 2027-01-01T20:38:34.053Z, HTTP 200, SHA-256 2efebec6f63c12f52879d946d7c0a6310e9502c3bd6aaf1af24e7613142b5c20
+Page 2: 2027-01-01T20:38:34.056Z to 2027-01-01T20:38:34.504Z, HTTP 200, SHA-256 79af82045f0fca5f3b730daf54579b82557fdc8330ae68974ea29ee47c939631
+Page 3: 2027-01-01T20:38:34.517Z to 2027-01-01T20:38:34.780Z, HTTP 200, SHA-256 b663b2d8569499678ac5fa1bea5a2489d34eaf0cc8ecc85976741cec5ce55f50
+Private snapshot SHA-256 (uncompressed): 93f0f0dfa509bac79c485ad37ec57a418b2821862cd7225a4b8b0009069b6022
