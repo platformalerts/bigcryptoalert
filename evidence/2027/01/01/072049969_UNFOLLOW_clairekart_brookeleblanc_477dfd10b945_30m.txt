@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 072049969_UNFOLLOW_clairekart_brookeleblanc_477dfd10b945.txt
+Original SHA-256: d0e3d79ea0f3a745e522a72900431f63c7a394e950b99a617f2c55a3cefe1543
+Change: UNFOLLOW @clairekart (ID 21838196) -> @brookeleblanc (ID 331382754)
+Original observation (UTC): 2027-01-01T07:20:49.969Z
+Verified at (UTC): 2027-01-01T07:50:56.809Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T07:20:57.315Z
+Profile response SHA-256: b4289473c623c8bac7d62d959f4147eb4e0c8182c8022a1e975b2a17294905ea
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4989
+GET https://api.twitter.com/2/users/21838196/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T07:50:54.851Z to 2027-01-01T07:50:55.210Z, HTTP 200, SHA-256 e7845c09705f404a2cfe9c5e0ef16d6ab07e4b28625d41d83521ce6035e91cfd
+Page 2: 2027-01-01T07:50:55.213Z to 2027-01-01T07:50:55.541Z, HTTP 200, SHA-256 e7b89701b6cbbb5059b8b8d1cd4e4103b91ba50b06273ce9381ebac9566e3ba5
+Page 3: 2027-01-01T07:50:55.546Z to 2027-01-01T07:50:55.928Z, HTTP 200, SHA-256 8eb447d0d533b5809c6642cdd5f74fa1a1c5352782f630c9871ed127b3f2bfab
+Page 4: 2027-01-01T07:50:55.934Z to 2027-01-01T07:50:56.425Z, HTTP 200, SHA-256 7d5036a186bf8e323e3f0fa35db07b1d4e7908aeab9b89c77724fe63e8a7c1bb
+Page 5: 2027-01-01T07:50:56.430Z to 2027-01-01T07:50:56.809Z, HTTP 200, SHA-256 8d5fefd276da7fee7e6cbefce9fbd621900d62528884f835743bee147822dc67
+Private snapshot SHA-256 (uncompressed): bff93b90a7ecd72731736b00a4e43db40cf9492cf9d63a91e17610b4b88d1c23
