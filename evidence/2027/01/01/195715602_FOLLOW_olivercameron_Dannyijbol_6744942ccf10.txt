@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 195715602_FOLLOW_olivercameron_Dannyijbol_6744942ccf10
+Change: FOLLOW (inferred from account IDs)
+Source: @olivercameron (ID 13634322) https://x.com/olivercameron
+Target: @Dannyijbol (ID 1973586220858089482) https://x.com/Dannyijbol
+X account fields (JSON extract): {"id":"1973586220858089482","name":"Dannyijbol","username":"Dannyijbol"}
+Observed at (UTC): 2027-01-01T19:57:15.602Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 499
+GET https://api.twitter.com/2/users/13634322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T17:48:14.685Z to 2027-01-01T17:48:15.017Z, HTTP 200, SHA-256 6722da0253a5912e08e85b0c64fb6acceffa669413c1fe01e50cf92aa85729be
+Private snapshot SHA-256 (uncompressed): 858fec651a6ce30917e343324c55c14c9ca6f67040e8c4e49d7a855ffd0a9443
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 500
+GET https://api.twitter.com/2/users/13634322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T19:57:15.296Z to 2027-01-01T19:57:15.602Z, HTTP 200, SHA-256 83f26c3aa8c8e5a5e580c775da4955e536d78c13865b06cb82a99657228cbed2
+Private snapshot SHA-256 (uncompressed): 05df9dd3ccb9b47f43c903adb9f181fc1ec5a86d03f4999e4bc9f5528bc937be
