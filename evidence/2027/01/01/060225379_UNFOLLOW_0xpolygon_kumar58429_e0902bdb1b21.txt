@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 060225379_UNFOLLOW_0xpolygon_kumar58429_e0902bdb1b21
+Change: UNFOLLOW (inferred from account IDs)
+Source: @0xpolygon (ID 914738730740715521) https://x.com/0xpolygon
+Target: @kumar58429 (ID 1780314477789093891) https://x.com/kumar58429
+X account fields (JSON extract): {"id":"1780314477789093891","name":"Knox","username":"kumar58429"}
+Observed at (UTC): 2027-01-01T06:02:25.379Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2219
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T01:03:08.653Z to 2027-01-01T01:03:09.102Z, HTTP 200, SHA-256 af27aa5d730678dcd36efb193f7ebab441027131ef6f9d1f312ebdc6561a58c0
+Page 2: 2027-01-01T01:03:09.104Z to 2027-01-01T01:03:09.493Z, HTTP 200, SHA-256 f88a04c26682d39556e33e9746315c0eea61166ccb38a65c2e8cbd368bee69bd
+Page 3: 2027-01-01T01:03:09.508Z to 2027-01-01T01:03:09.779Z, HTTP 200, SHA-256 60a383bb9bd16fe11f27b23c3162de331f1bc01eb6f347aea3a54c23166c788a
+Private snapshot SHA-256 (uncompressed): f2cd360d23600b1565d023cef5283a8caa14656d6d70b0a90132f1daa9232599
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2217
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T06:02:24.212Z to 2027-01-01T06:02:24.589Z, HTTP 200, SHA-256 dc7b3c8e559864d8cddd7deb41c0cf25a0238eb0858bcba302f8a3961856ee8c
+Page 2: 2027-01-01T06:02:24.595Z to 2027-01-01T06:02:25.028Z, HTTP 200, SHA-256 b5fce4d4a352ded0bc8ec8a75f50235faddd2f82f40ac94e41daf83eecda49de
+Page 3: 2027-01-01T06:02:25.033Z to 2027-01-01T06:02:25.379Z, HTTP 200, SHA-256 db6b6048bb7fe3bfe2b6ba99b025e64384603ee60c1e57a78d6a1313b9d20763
+Private snapshot SHA-256 (uncompressed): aabc17f34a94c18547148a74b73490d75eebbdb56d04fbf32abab9e6f75eb6dd
