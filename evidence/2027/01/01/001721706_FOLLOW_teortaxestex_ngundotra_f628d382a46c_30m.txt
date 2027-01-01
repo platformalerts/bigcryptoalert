@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 001721706_FOLLOW_teortaxestex_ngundotra_f628d382a46c.txt
+Original SHA-256: 7da1faf553dae5b19c95fe583ba8095f22fe6fdc3105a7ef29c12f90081117bd
+Change: FOLLOW @teortaxestex (ID 192201556) -> @ngundotra (ID 2316628692)
+Original observation (UTC): 2027-01-01T00:17:21.706Z
+Verified at (UTC): 2027-01-01T00:47:24.389Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T00:17:30.047Z
+Profile response SHA-256: d75af8a9b542803b14e25c283e76ea8cdb89812bb56e107301a67fc201f818b1
+Latest visible post (UTC): 2026-12-31T20:57:50Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3571
+GET https://api.twitter.com/2/users/192201556/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T00:47:22.955Z to 2027-01-01T00:47:23.407Z, HTTP 200, SHA-256 d18e31101bfad00b03e5d1ec868e438103392aaebffe0d5e01eaf3e8bd43099a
+Page 2: 2027-01-01T00:47:23.413Z to 2027-01-01T00:47:23.750Z, HTTP 200, SHA-256 76b5aba491b212dccd36488d7f937dec4073c9bbdb7e15383dffff708a75796b
+Page 3: 2027-01-01T00:47:23.756Z to 2027-01-01T00:47:24.113Z, HTTP 200, SHA-256 90af1106f4d0a46c7de14fdbba936b65d5c259f0b66613fd135da210ebe3ccbd
+Page 4: 2027-01-01T00:47:24.119Z to 2027-01-01T00:47:24.389Z, HTTP 200, SHA-256 0cf64d4e0f00ce1507e6297c10ba6ea1c088519104433d6b47553bfc8be6bc67
+Private snapshot SHA-256 (uncompressed): 4c51a8123160df7c3b438b254b2e0585daf5f3b94316f60eac18a5d86a0074f9
