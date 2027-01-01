@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173814629_FOLLOW_bremadigan_TheChrisLambert_0c3e196ed365.txt
+Original SHA-256: 9673781a365b63f6879bcf682cc59d3b51b7dc35b0dc90f8120ba589fc663196
+Change: FOLLOW @bremadigan (ID 300662719) -> @TheChrisLambert (ID 3247100168)
+Original observation (UTC): 2027-01-01T17:38:14.629Z
+Verified at (UTC): 2027-01-01T18:08:22.380Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T17:38:17.286Z
+Profile response SHA-256: f4d630537b9631bd720f4d4548ec38a64b26be7a57c007b987c2a0b058695864
+Latest visible post (UTC): 2027-01-01T16:43:03Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4674
+GET https://api.twitter.com/2/users/300662719/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T18:08:20.237Z to 2027-01-01T18:08:20.634Z, HTTP 200, SHA-256 7acab1222092422549d6f208e4fa44729453cf4930de54519da067708aa85eb6
+Page 2: 2027-01-01T18:08:20.637Z to 2027-01-01T18:08:21.059Z, HTTP 200, SHA-256 0a3297124de58e3a29358f5a7a9310e733c73b039c6ea0b0f770211283177d5b
+Page 3: 2027-01-01T18:08:21.067Z to 2027-01-01T18:08:21.589Z, HTTP 200, SHA-256 e3115b536b34859b7361aedb9ce11923f42c94168b5db758cf63d82af34d9386
+Page 4: 2027-01-01T18:08:21.596Z to 2027-01-01T18:08:22.042Z, HTTP 200, SHA-256 6bc74d8073b00f21b7fc0bca8024ba82932c68417e64204b126f9b0813b27840
+Page 5: 2027-01-01T18:08:22.045Z to 2027-01-01T18:08:22.380Z, HTTP 200, SHA-256 cfbb426bd53331729dcca0c37e139bea6c247311dba123d005258307bdd8f55d
+Private snapshot SHA-256 (uncompressed): 7140bc85be93c9d2ae5c128bd792bfbb0fd6cae1307f3a535c17d9f43abcbb7f
