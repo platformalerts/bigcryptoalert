@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022018168_UNFOLLOW_opensea_Coinmaster100x_c36da2639df1.txt
+Original SHA-256: be80a1df69471676285d3e2db22668c4cdc97e2b9be78cba8f1a5f24d7009746
+Change: UNFOLLOW @opensea (ID 946213559213555712) -> @Coinmaster100x (ID 1263353060966887424)
+Original observation (UTC): 2027-01-01T02:20:18.168Z
+Verified at (UTC): 2027-01-01T02:50:28.347Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2027-01-01T02:20:23.440Z
+Profile response SHA-256: e9c28fee2bf13e630b2c30cd69a72028612a6f47ef3b5389f5e7e92c6183a329
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3997
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T02:50:26.837Z to 2027-01-01T02:50:27.187Z, HTTP 200, SHA-256 6d408567ad7f19b7d6747515c87a32782ab367273f464446e01a5920a7ee5931
+Page 2: 2027-01-01T02:50:27.190Z to 2027-01-01T02:50:27.556Z, HTTP 200, SHA-256 e51a1f6e37c3497c77a1e707c010ccd18030554ec5913f44aba47dc7ff22782d
+Page 3: 2027-01-01T02:50:27.561Z to 2027-01-01T02:50:27.939Z, HTTP 200, SHA-256 8e6b38dffe0873ac637abaa6814819b392069c616b3b76c59c1741812d66ff7d
+Page 4: 2027-01-01T02:50:27.943Z to 2027-01-01T02:50:28.347Z, HTTP 200, SHA-256 59b2738871617179c510e7ae31166632e9823721d8f9d9f2ac0329e3fb40231f
+Private snapshot SHA-256 (uncompressed): b13b305b0a757a8f7ccf6b91028bd995c3c5969f30492c9d5f6747eea6d88316
