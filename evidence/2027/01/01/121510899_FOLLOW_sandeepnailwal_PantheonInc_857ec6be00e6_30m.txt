@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 121510899_FOLLOW_sandeepnailwal_PantheonInc_857ec6be00e6.txt
+Original SHA-256: 48a40583695f3d54b110c3af3974836a0ff19d5f7564a20a4f7dcb6dcd699f59
+Change: FOLLOW @sandeepnailwal (ID 100798845) -> @PantheonInc (ID 2034491285369982976)
+Original observation (UTC): 2027-01-01T12:15:10.899Z
+Verified at (UTC): 2027-01-01T12:45:20.849Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T12:15:12.027Z
+Profile response SHA-256: 71fe3481342640210131fda718f43593e58b9b73e31b8d937b7bca2aa5fc7c24
+Latest visible post (UTC): 2026-12-31T20:44:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4868
+GET https://api.twitter.com/2/users/100798845/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T12:45:18.855Z to 2027-01-01T12:45:19.328Z, HTTP 200, SHA-256 58032dc471d4be7f0cbea10be32aa19060ac4daf5ee7ead2c3bf931ff268ed54
+Page 2: 2027-01-01T12:45:19.332Z to 2027-01-01T12:45:19.679Z, HTTP 200, SHA-256 a78accab4d35917ebfd8bc9394fceabefd374d72b2152bb2ef626fc1b412f404
+Page 3: 2027-01-01T12:45:19.689Z to 2027-01-01T12:45:20.109Z, HTTP 200, SHA-256 76215cd2b668c7da5c36ddcd4bd11f0e5d8ceab2f781f6212e116750bcbecd58
+Page 4: 2027-01-01T12:45:20.116Z to 2027-01-01T12:45:20.520Z, HTTP 200, SHA-256 850e6510b9631833267d0439f957c0d0e6339d64ce7f4ef31f7181b44c16870c
+Page 5: 2027-01-01T12:45:20.525Z to 2027-01-01T12:45:20.849Z, HTTP 200, SHA-256 6941acc4b9ea64104b910bf44c84541a0640255fd690d327babd278b35341e72
+Private snapshot SHA-256 (uncompressed): d0c4c1e13266c69dcf22608e9d4cca76561f307dd4abf6d93babcdce9c4e2c95
