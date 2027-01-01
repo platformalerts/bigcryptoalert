@@ -1,0 +1,29 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 015748234_FOLLOW_polymarket_TayHavingFun_6fa8e4c5b778.txt
+Original SHA-256: 0fa70827e9804d3cdb46ade1482fc54dbe0b11377cbc0d7ed44d41787f4d31e8
+Change: FOLLOW @polymarket (ID 1261335549215989760) -> @TayHavingFun (ID 1349404887021457416)
+Original observation (UTC): 2027-01-01T01:57:48.234Z
+Verified at (UTC): 2027-01-01T02:27:54.169Z
+Elapsed seconds: 1806
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T01:57:59.801Z
+Profile response SHA-256: 7e8419a9543c4220f1d4e3641f2d3e114cfb4c12abf9770efb25cf2bca46fcbb
+Latest visible post (UTC): 2026-12-27T23:02:12Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 5626
+GET https://api.twitter.com/2/users/1261335549215989760/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2027-01-01T02:27:51.853Z to 2027-01-01T02:27:52.271Z, HTTP 200, SHA-256 772fe588e0712a516e0cfb5e582864c245e86e20ef4b512d4867b4d0e67fe94a
+Page 2: 2027-01-01T02:27:52.275Z to 2027-01-01T02:27:52.714Z, HTTP 200, SHA-256 98a325b189954c4f8651b2ef3d3ff5f745ba1c9a2ee2c7e714d4a9da3961d89c
+Page 3: 2027-01-01T02:27:52.718Z to 2027-01-01T02:27:53.090Z, HTTP 200, SHA-256 6c8cb15b16c81eacc8de71bbb1e6d05e3b94a437fa97d8b7723d5bb9a3994b7a
+Page 4: 2027-01-01T02:27:53.094Z to 2027-01-01T02:27:53.480Z, HTTP 200, SHA-256 25d89817b16d8d2901e21d8130b9cc3d837ab012f711fc3909e78f9189a9901f
+Page 5: 2027-01-01T02:27:53.484Z to 2027-01-01T02:27:53.893Z, HTTP 200, SHA-256 ac47370160f844ac18a6afe222985185e3db7b3a88ede7732f1e34faa2efdb07
+Page 6: 2027-01-01T02:27:53.900Z to 2027-01-01T02:27:54.169Z, HTTP 200, SHA-256 f893c4177a2a539718feb98399d14657612e0ad3f4b66205e30cc60f68489447
+Private snapshot SHA-256 (uncompressed): 41a2f8b67419d76e3f1b787c3219a70a59fc83f9a896b72cec82ec263152e4ce
