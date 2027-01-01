@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 061408413_FOLLOW_ryanfang95_0507Huihui_c37b9c7b7229.txt
+Original SHA-256: 6b1dd9de607e1973ef721fd7f3251231d9e5991afe0b1121aaadd639ffc1eb9b
+Change: FOLLOW @ryanfang95 (ID 1355618043976589312) -> @0507Huihui (ID 1420373334521368581)
+Original observation (UTC): 2027-01-01T06:14:08.413Z
+Verified at (UTC): 2027-01-01T06:44:18.880Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T06:14:10.063Z
+Profile response SHA-256: aa9c1437fa37dd6fc2a69e7c83f05c31e146174d5c7155daa6609f54fb9a293f
+Latest visible post (UTC): 2026-11-13T10:24:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4985
+GET https://api.twitter.com/2/users/1355618043976589312/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T06:44:16.857Z to 2027-01-01T06:44:17.221Z, HTTP 200, SHA-256 30fe46ceaec1da8311edd08d1eb4e36b3321741183d969f7e169f4b5add3bb78
+Page 2: 2027-01-01T06:44:17.225Z to 2027-01-01T06:44:17.668Z, HTTP 200, SHA-256 fc7f0e17eb7bccd6b4367ae7723f5d3adc1cb7c4d932bb50461ea1d3ede76afe
+Page 3: 2027-01-01T06:44:17.676Z to 2027-01-01T06:44:18.095Z, HTTP 200, SHA-256 dea0e794c59820d50e1c0eae42952919ddf6c284ddcb9852493c12da0adc2d3c
+Page 4: 2027-01-01T06:44:18.099Z to 2027-01-01T06:44:18.521Z, HTTP 200, SHA-256 d95d05e14c4443f1c9111d4da9df1b535255442076523dc7ee9e2d55115ea068
+Page 5: 2027-01-01T06:44:18.530Z to 2027-01-01T06:44:18.880Z, HTTP 200, SHA-256 6e532a7c011d3bb9bf3eaa2d2d0ee5d4381e6a10ad4d9e70388144f2847b1797
+Private snapshot SHA-256 (uncompressed): 3f40da9f91278e8323886d737280bd2e502ed06ebbb8e88b78f6ca843049c81f
