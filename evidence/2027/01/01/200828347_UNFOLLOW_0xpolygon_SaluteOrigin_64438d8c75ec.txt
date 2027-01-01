@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 200828347_UNFOLLOW_0xpolygon_SaluteOrigin_64438d8c75ec
+Change: UNFOLLOW (inferred from account IDs)
+Source: @0xpolygon (ID 914738730740715521) https://x.com/0xpolygon
+Target: @SaluteOrigin (ID 380595380) https://x.com/SaluteOrigin
+X account fields (JSON extract): {"id":"380595380","name":"ORIGIN_AWAKE","username":"SaluteOrigin"}
+Observed at (UTC): 2027-01-01T20:08:28.347Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2217
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T17:52:18.644Z to 2027-01-01T17:52:19.012Z, HTTP 200, SHA-256 dc7b3c8e559864d8cddd7deb41c0cf25a0238eb0858bcba302f8a3961856ee8c
+Page 2: 2027-01-01T17:52:19.016Z to 2027-01-01T17:52:19.499Z, HTTP 200, SHA-256 b5fce4d4a352ded0bc8ec8a75f50235faddd2f82f40ac94e41daf83eecda49de
+Page 3: 2027-01-01T17:52:19.510Z to 2027-01-01T17:52:19.798Z, HTTP 200, SHA-256 db6b6048bb7fe3bfe2b6ba99b025e64384603ee60c1e57a78d6a1313b9d20763
+Private snapshot SHA-256 (uncompressed): 294af799eac16ec705c971184251417610f29dce1cbd2ba99931c7590bd304f2
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2216
+GET https://api.twitter.com/2/users/914738730740715521/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T20:08:27.136Z to 2027-01-01T20:08:27.577Z, HTTP 200, SHA-256 2efebec6f63c12f52879d946d7c0a6310e9502c3bd6aaf1af24e7613142b5c20
+Page 2: 2027-01-01T20:08:27.582Z to 2027-01-01T20:08:28.073Z, HTTP 200, SHA-256 79af82045f0fca5f3b730daf54579b82557fdc8330ae68974ea29ee47c939631
+Page 3: 2027-01-01T20:08:28.082Z to 2027-01-01T20:08:28.347Z, HTTP 200, SHA-256 b663b2d8569499678ac5fa1bea5a2489d34eaf0cc8ecc85976741cec5ce55f50
+Private snapshot SHA-256 (uncompressed): 0d06d49ac3e3634c9df405c5315a6b9537f0c52ef94508dcda77216a3c51139d
