@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022018168_FOLLOW_opensea_mdali97982_ff84e7247b6a.txt
+Original SHA-256: 5bc1fbd88d4f0b33094edbc98864f99446789340e61a302ab00289ffd0f598a7
+Change: FOLLOW @opensea (ID 946213559213555712) -> @mdali97982 (ID 1603302127232634880)
+Original observation (UTC): 2027-01-01T02:20:18.168Z
+Verified at (UTC): 2027-01-01T02:50:28.347Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T02:20:23.049Z
+Profile response SHA-256: 5806c7c7b11933c7ac49381288ea4f25e5a1872bdd96d2fde851715d89777587
+Latest visible post (UTC): 2027-01-01T00:52:43Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3997
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T02:50:26.837Z to 2027-01-01T02:50:27.187Z, HTTP 200, SHA-256 6d408567ad7f19b7d6747515c87a32782ab367273f464446e01a5920a7ee5931
+Page 2: 2027-01-01T02:50:27.190Z to 2027-01-01T02:50:27.556Z, HTTP 200, SHA-256 e51a1f6e37c3497c77a1e707c010ccd18030554ec5913f44aba47dc7ff22782d
+Page 3: 2027-01-01T02:50:27.561Z to 2027-01-01T02:50:27.939Z, HTTP 200, SHA-256 8e6b38dffe0873ac637abaa6814819b392069c616b3b76c59c1741812d66ff7d
+Page 4: 2027-01-01T02:50:27.943Z to 2027-01-01T02:50:28.347Z, HTTP 200, SHA-256 59b2738871617179c510e7ae31166632e9823721d8f9d9f2ac0329e3fb40231f
+Private snapshot SHA-256 (uncompressed): b13b305b0a757a8f7ccf6b91028bd995c3c5969f30492c9d5f6747eea6d88316
