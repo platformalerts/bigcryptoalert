@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 061718330_FOLLOW_soumithchintala_stevenstrogatz_08cabf017380.txt
+Original SHA-256: 0d66ecc102f2ff1d0f147f8f64fb1574c21b7966832c63f000c5963a24a24f39
+Change: FOLLOW @soumithchintala (ID 70831441) -> @stevenstrogatz (ID 579299426)
+Original observation (UTC): 2027-01-01T06:17:18.330Z
+Verified at (UTC): 2027-01-01T06:47:22.547Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T06:17:27.022Z
+Profile response SHA-256: 20f5d4535f5dd9a1d276d7a16e12c50060a617514c8dff3b195b7d654d5d880d
+Latest visible post (UTC): 2026-12-28T19:17:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1413
+GET https://api.twitter.com/2/users/70831441/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T06:47:21.841Z to 2027-01-01T06:47:22.256Z, HTTP 200, SHA-256 227ed8b3049fe3ed9483adf3894d0fcbc8d7a7487621e6a762ac6177775c1428
+Page 2: 2027-01-01T06:47:22.260Z to 2027-01-01T06:47:22.547Z, HTTP 200, SHA-256 172051c92123e04af783926515d4cd9bc3cce04d814bc1ffaad3fc22cd764318
+Private snapshot SHA-256 (uncompressed): 118e887e08dd398829b5c214724a2e1126e7dc2a77163911419ed07752f1eb3e
