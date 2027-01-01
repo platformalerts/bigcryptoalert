@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 030608648_FOLLOW_cameron_brookeleblanc_20d6e19106a3.txt
+Original SHA-256: 203838318f90b97610ed6dabc5542cfcf35d8b0cd5fd7b387e4cdf8a53270c26
+Change: FOLLOW @cameron (ID 250980843) -> @brookeleblanc (ID 331382754)
+Original observation (UTC): 2027-01-01T03:06:08.648Z
+Verified at (UTC): 2027-01-01T03:36:18.199Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T03:06:19.288Z
+Profile response SHA-256: 215b4b0261889af2744630658f23b07ac9c0a3c7fbfb518b70277ea5ef0871af
+Latest visible post (UTC): 2026-10-29T22:58:51Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2892
+GET https://api.twitter.com/2/users/250980843/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T03:36:16.833Z to 2027-01-01T03:36:17.480Z, HTTP 200, SHA-256 9bf61a4886d196b8fc22a05543a22ceb6e2211ab3f5c8eb6713bd5a30e53c636
+Page 2: 2027-01-01T03:36:17.483Z to 2027-01-01T03:36:17.864Z, HTTP 200, SHA-256 307476c484c86cef86e240bb6f0e727e6634075cdd76bc25baf446cc15aa21ca
+Page 3: 2027-01-01T03:36:17.868Z to 2027-01-01T03:36:18.199Z, HTTP 200, SHA-256 1ba7c34e60aa15ffdfa2d5fcb7235af7b5899aa73cca19f844cd93f5bca69297
+Private snapshot SHA-256 (uncompressed): d00d8a4b03d9a4ec87f3766b8ac6fe8ac34c1f91e03331fbd18cdea4d50ee84d
