@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 194421507_UNFOLLOW_litecoin_DiscoverLite_a2a81e640d27.txt
+Original SHA-256: 49cecc433d12fc8d9b19c85085a53c1d90640b8604678d1f24588ef0630ae064
+Change: UNFOLLOW @litecoin (ID 385562752) -> @DiscoverLite (ID 3133922609)
+Original observation (UTC): 2027-01-01T19:44:21.507Z
+Verified at (UTC): 2027-01-01T20:14:24.530Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T19:44:23.020Z
+Profile response SHA-256: 5f7c7e3311304176cb5c5b9e73c2d8cce430a377be2370b2c0a54b2a4e4d8457
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 1077
+GET https://api.twitter.com/2/users/385562752/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T20:14:23.859Z to 2027-01-01T20:14:24.253Z, HTTP 200, SHA-256 20cc2fdb64a838b694d3f8b147b9ccb07a1f7675ddc4070ad59ed91648272d0e
+Page 2: 2027-01-01T20:14:24.256Z to 2027-01-01T20:14:24.530Z, HTTP 200, SHA-256 83f0b1995a50371909bf0a1692cb088d669127ef34687296a49e87cdb3cb85e8
+Private snapshot SHA-256 (uncompressed): 2062f88c60c083c5d9864d209d154d7818ed2ed943157e2a66b71905e6434478
