@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 233138466_FOLLOW_cdixon_stevenstrogatz_fc2417db9224.txt
+Original SHA-256: b2d440d6a50544142d455e580fcd87ab18ae9676f39ebc8857b4f7ae35a27c17
+Change: FOLLOW @cdixon (ID 2529971) -> @stevenstrogatz (ID 579299426)
+Original observation (UTC): 2026-12-31T23:31:38.466Z
+Verified at (UTC): 2027-01-01T00:01:45.528Z
+Elapsed seconds: 1807
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2026-12-31T23:31:46.037Z
+Profile response SHA-256: 20f5d4535f5dd9a1d276d7a16e12c50060a617514c8dff3b195b7d654d5d880d
+Latest visible post (UTC): 2026-12-28T19:17:14Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4854
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T00:01:43.857Z to 2027-01-01T00:01:44.194Z, HTTP 200, SHA-256 e9aae07c8aa52bbc696758ee29fb52aaa195ff1fc76b867e84d3b4adaaca709a
+Page 2: 2027-01-01T00:01:44.199Z to 2027-01-01T00:01:44.529Z, HTTP 200, SHA-256 7cf0e7efbe74593e718b7766a355125849c3b74b2fa7976fc5ea6902f46c0ad0
+Page 3: 2027-01-01T00:01:44.533Z to 2027-01-01T00:01:44.835Z, HTTP 200, SHA-256 8ae7980e3fba52a0c12f49bb600473668a1792c0c510bc793b377b989f7c859b
+Page 4: 2027-01-01T00:01:44.841Z to 2027-01-01T00:01:45.180Z, HTTP 200, SHA-256 2e4c3ff1dfee38636036054fb90368929f5d9d711bd9a0fcbca24ca85bdedbe1
+Page 5: 2027-01-01T00:01:45.183Z to 2027-01-01T00:01:45.528Z, HTTP 200, SHA-256 ffed045afaf21bdbd56287ce86f814f70bf4992c3dac167399e64f5944746547
+Private snapshot SHA-256 (uncompressed): c65b01d84f0fdd8af0a27bfb1345bbde904395ea4eddbba76b094bb9c43b5d11
