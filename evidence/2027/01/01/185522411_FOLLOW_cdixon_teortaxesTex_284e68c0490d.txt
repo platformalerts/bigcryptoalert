@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 185522411_FOLLOW_cdixon_teortaxesTex_284e68c0490d
+Change: FOLLOW (inferred from account IDs)
+Source: @cdixon (ID 2529971) https://x.com/cdixon
+Target: @teortaxesTex (ID 192201556) https://x.com/teortaxesTex
+X account fields (JSON extract): {"id":"192201556","name":"Teortaxes▶️ (DeepSeek 推特🐋铁粉 2023 – ∞)","username":"teortaxesTex"}
+Observed at (UTC): 2027-01-01T18:55:22.411Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4853
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T05:36:37.553Z to 2027-01-01T05:36:38.121Z, HTTP 200, SHA-256 c8571515567932c2561950a484173c81d9311689ecf85983d2ec331df3451391
+Page 2: 2027-01-01T05:36:38.123Z to 2027-01-01T05:36:38.630Z, HTTP 200, SHA-256 e481133089869875bc950b3ae228331ec0fa7c6766b13d9f37dca5caf86bcca4
+Page 3: 2027-01-01T05:36:38.636Z to 2027-01-01T05:36:39.007Z, HTTP 200, SHA-256 0ece8986aceab30e9fcd9f99cb4122955744ac23d3ab736a1c07eacc780ed9f2
+Page 4: 2027-01-01T05:36:39.016Z to 2027-01-01T05:36:39.367Z, HTTP 200, SHA-256 6bf24d2b87164a1c653536de57533eb3c0250fb6a182252d834701cec82d8b4e
+Page 5: 2027-01-01T05:36:39.370Z to 2027-01-01T05:36:39.742Z, HTTP 200, SHA-256 570730cd341f0c902a4cc4bd48c36a5be4d6a2c6249cd540161245e999c08d9b
+Private snapshot SHA-256 (uncompressed): 3151a2a47f99a9b2797a46477fc6eba9f092ff5f130e3d37fdc814fcbe88d1c2
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4853
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T18:55:20.425Z to 2027-01-01T18:55:20.790Z, HTTP 200, SHA-256 e03a5b1e08c40895255d8c06f076a19246b087115c347539394f70a99b3a0f0f
+Page 2: 2027-01-01T18:55:20.793Z to 2027-01-01T18:55:21.279Z, HTTP 200, SHA-256 fc5e43529491bcc8890cfc6fea328fcfad4ded654c2313c9220c1207213976fa
+Page 3: 2027-01-01T18:55:21.281Z to 2027-01-01T18:55:21.644Z, HTTP 200, SHA-256 0ece8986aceab30e9fcd9f99cb4122955744ac23d3ab736a1c07eacc780ed9f2
+Page 4: 2027-01-01T18:55:21.648Z to 2027-01-01T18:55:22.029Z, HTTP 200, SHA-256 6bf24d2b87164a1c653536de57533eb3c0250fb6a182252d834701cec82d8b4e
+Page 5: 2027-01-01T18:55:22.037Z to 2027-01-01T18:55:22.411Z, HTTP 200, SHA-256 570730cd341f0c902a4cc4bd48c36a5be4d6a2c6249cd540161245e999c08d9b
+Private snapshot SHA-256 (uncompressed): c1fa5ddc308bfca71815c1ca230748866c0983947aac4f70ddd363fbd51bd0f2
