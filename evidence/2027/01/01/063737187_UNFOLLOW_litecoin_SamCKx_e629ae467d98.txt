@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 063737187_UNFOLLOW_litecoin_SamCKx_e629ae467d98
+Change: UNFOLLOW (inferred from account IDs)
+Source: @litecoin (ID 385562752) https://x.com/litecoin
+Target: @SamCKx (ID 1183711703374192641) https://x.com/SamCKx
+X account fields (JSON extract): {"id":"1183711703374192641","name":"Sam","username":"SamCKx"}
+Observed at (UTC): 2027-01-01T06:37:37.187Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1079
+GET https://api.twitter.com/2/users/385562752/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T01:45:41.086Z to 2027-01-01T01:45:41.617Z, HTTP 200, SHA-256 c47c513bb7b9d14d4255ccc0267e9ff5db68c29df868c23f0a31e8c097a641d0
+Page 2: 2027-01-01T01:45:41.622Z to 2027-01-01T01:45:41.851Z, HTTP 200, SHA-256 952affdfd47df84990059aec89784f4f1bf03681901fb30b4d235f249359b018
+Private snapshot SHA-256 (uncompressed): d1c281f77663cd77ce9d76ebf36dd93c6ccf6b22d72f7fa5e47ed6c7a38b26b9
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1078
+GET https://api.twitter.com/2/users/385562752/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T06:37:36.571Z to 2027-01-01T06:37:36.968Z, HTTP 200, SHA-256 20cc2fdb64a838b694d3f8b147b9ccb07a1f7675ddc4070ad59ed91648272d0e
+Page 2: 2027-01-01T06:37:36.972Z to 2027-01-01T06:37:37.187Z, HTTP 200, SHA-256 b4b0d144ec3399bb5fbc3b4c422d145b32cdde9776ac3d79adba67aa8cd48e48
+Private snapshot SHA-256 (uncompressed): 7f11320d743f4bb3213bb7436f5626a7b3643dc89ce2f3bbe26c1da47196a903
