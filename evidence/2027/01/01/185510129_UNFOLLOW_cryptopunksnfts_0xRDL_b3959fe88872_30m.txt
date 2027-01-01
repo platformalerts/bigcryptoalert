@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185510129_UNFOLLOW_cryptopunksnfts_0xRDL_b3959fe88872.txt
+Original SHA-256: 90616153a7c501448a795041e7399d455fa9ec4d300578e22b00019d02cff0d2
+Change: UNFOLLOW @cryptopunksnfts (ID 62418232) -> @0xRDL (ID 59539742)
+Original observation (UTC): 2027-01-01T18:55:10.129Z
+Verified at (UTC): 2027-01-01T19:25:15.104Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T18:55:19.953Z
+Profile response SHA-256: 16d720062e916c4c52ea77f2e7e8952178e5f92eeebef2a608f74f4ee8d23407
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 228
+GET https://api.twitter.com/2/users/62418232/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T19:25:14.841Z to 2027-01-01T19:25:15.104Z, HTTP 200, SHA-256 062faaf4ed21d83da855e74cde80b21d23ad6cd188dd88caa1b3289e45017cf6
+Private snapshot SHA-256 (uncompressed): 8a8ec8cb3d935696fda06fcc3b49bed911ea00462e234e678a11f3edec56a205
