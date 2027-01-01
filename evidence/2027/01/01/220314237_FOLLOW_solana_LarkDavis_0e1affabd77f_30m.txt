@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 220314237_FOLLOW_solana_LarkDavis_0e1affabd77f.txt
+Original SHA-256: 12b20a8e156106e96f4dedda7f30d6385758227ce709b17902f20593af95dcdb
+Change: FOLLOW @solana (ID 951329744804392960) -> @LarkDavis (ID 30325257)
+Original observation (UTC): 2027-01-01T22:03:14.237Z
+Verified at (UTC): 2027-01-01T22:33:26.496Z
+Elapsed seconds: 1812
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T22:03:20.276Z
+Profile response SHA-256: 6650cfd9fe76fb47153d87ad8ee99fe55af68085d7dc408be6b583c870b08e13
+Latest visible post (UTC): 2027-01-01T21:00:31Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3798
+GET https://api.twitter.com/2/users/951329744804392960/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T22:33:24.849Z to 2027-01-01T22:33:25.216Z, HTTP 200, SHA-256 ff30a8a1534cab3f0095c87caf5f980e1c29b2fe119ed1c0d5d24893c667582c
+Page 2: 2027-01-01T22:33:25.219Z to 2027-01-01T22:33:25.605Z, HTTP 200, SHA-256 0bc0e1290307a24ebb20a970785b774b056d70ea2dd5647dbefe1f52b15b5da0
+Page 3: 2027-01-01T22:33:25.621Z to 2027-01-01T22:33:25.985Z, HTTP 200, SHA-256 3ed990e68b8849323550b6913fbd9b8082f7e97c2464643966eaf61873b0aaf6
+Page 4: 2027-01-01T22:33:25.999Z to 2027-01-01T22:33:26.496Z, HTTP 200, SHA-256 2683dfb4467ba3bc1e15a812e957424851da1ee99ec14391d60eb0f86b4122d5
+Private snapshot SHA-256 (uncompressed): 31c547acb84cbf1179b089a86b45286c1e3883b1fb7b2d7570dfb7c27354cdc9
