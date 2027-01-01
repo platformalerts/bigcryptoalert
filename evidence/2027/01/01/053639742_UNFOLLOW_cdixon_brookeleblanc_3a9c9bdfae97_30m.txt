@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 053639742_UNFOLLOW_cdixon_brookeleblanc_3a9c9bdfae97.txt
+Original SHA-256: dcad4dc916d8444eb1b3eae187a71c0a8d4362c2eda4469b9ec5711dbaf1176b
+Change: UNFOLLOW @cdixon (ID 2529971) -> @brookeleblanc (ID 331382754)
+Original observation (UTC): 2027-01-01T05:36:39.742Z
+Verified at (UTC): 2027-01-01T06:06:44.689Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T05:36:51.278Z
+Profile response SHA-256: b4289473c623c8bac7d62d959f4147eb4e0c8182c8022a1e975b2a17294905ea
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4853
+GET https://api.twitter.com/2/users/2529971/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T06:06:42.852Z to 2027-01-01T06:06:43.255Z, HTTP 200, SHA-256 c8571515567932c2561950a484173c81d9311689ecf85983d2ec331df3451391
+Page 2: 2027-01-01T06:06:43.259Z to 2027-01-01T06:06:43.612Z, HTTP 200, SHA-256 e481133089869875bc950b3ae228331ec0fa7c6766b13d9f37dca5caf86bcca4
+Page 3: 2027-01-01T06:06:43.619Z to 2027-01-01T06:06:44.011Z, HTTP 200, SHA-256 0ece8986aceab30e9fcd9f99cb4122955744ac23d3ab736a1c07eacc780ed9f2
+Page 4: 2027-01-01T06:06:44.015Z to 2027-01-01T06:06:44.363Z, HTTP 200, SHA-256 6bf24d2b87164a1c653536de57533eb3c0250fb6a182252d834701cec82d8b4e
+Page 5: 2027-01-01T06:06:44.367Z to 2027-01-01T06:06:44.689Z, HTTP 200, SHA-256 570730cd341f0c902a4cc4bd48c36a5be4d6a2c6249cd540161245e999c08d9b
+Private snapshot SHA-256 (uncompressed): fbb3d09a34ee2e3b685aabb7aba11535e73a34ae06a716b6e1e80e33f1527a29
