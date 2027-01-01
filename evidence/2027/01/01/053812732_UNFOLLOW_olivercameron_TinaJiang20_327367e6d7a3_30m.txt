@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 053812732_UNFOLLOW_olivercameron_TinaJiang20_327367e6d7a3.txt
+Original SHA-256: 1735d93e04e260be35a9f4b81ba222175e613288622d821d4e6c008382c8d306
+Change: UNFOLLOW @olivercameron (ID 13634322) -> @TinaJiang20 (ID 999445048637833216)
+Original observation (UTC): 2027-01-01T05:38:12.732Z
+Verified at (UTC): 2027-01-01T06:08:23.164Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T05:38:17.302Z
+Profile response SHA-256: 5835c59f1a20cdf9fe1fc0bbebcc323247a29fc5d4e6258155fd9e738632f395
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 499
+GET https://api.twitter.com/2/users/13634322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T06:08:22.854Z to 2027-01-01T06:08:23.164Z, HTTP 200, SHA-256 6722da0253a5912e08e85b0c64fb6acceffa669413c1fe01e50cf92aa85729be
+Private snapshot SHA-256 (uncompressed): 9f1b0ba6d52c42ec9383dd771964d83843e57491a71b879c269314f8a9ab6be2
