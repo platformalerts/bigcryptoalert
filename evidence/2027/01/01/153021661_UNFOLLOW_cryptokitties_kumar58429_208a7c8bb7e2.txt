@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 153021661_UNFOLLOW_cryptokitties_kumar58429_208a7c8bb7e2
+Change: UNFOLLOW (inferred from account IDs)
+Source: @cryptokitties (ID 907638040377491457) https://x.com/cryptokitties
+Target: @kumar58429 (ID 1780314477789093891) https://x.com/kumar58429
+X account fields (JSON extract): {"id":"1780314477789093891","name":"Knox","username":"kumar58429"}
+Observed at (UTC): 2027-01-01T15:30:21.661Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2981
+GET https://api.twitter.com/2/users/907638040377491457/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2026-12-30T22:24:11.253Z to 2026-12-30T22:24:11.678Z, HTTP 200, SHA-256 1dd583f8cdd8ce97656c854df3d5a37cd476e5892c54afdf03e433696abe35de
+Page 2: 2026-12-30T22:24:11.682Z to 2026-12-30T22:24:12.080Z, HTTP 200, SHA-256 31358f81733eddb83af5376f406975e1b00cd3ec067654caa64f93930ca3bdce
+Page 3: 2026-12-30T22:24:12.085Z to 2026-12-30T22:24:12.541Z, HTTP 200, SHA-256 8d7e3fad9354067550be3cdf6dcc7ff06db7f9eb894cf571bd6171d641b94ef1
+Private snapshot SHA-256 (uncompressed): 8d0fc55ae13b0bd585dd691f8f026717acda4b180f43ad2707ebf1c90f4b0d71
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2980
+GET https://api.twitter.com/2/users/907638040377491457/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T15:30:20.377Z to 2027-01-01T15:30:20.786Z, HTTP 200, SHA-256 994fc527077dba08c31a3b0cfad996e9e0866d5914c082110975cb8c423f30e6
+Page 2: 2027-01-01T15:30:20.792Z to 2027-01-01T15:30:21.265Z, HTTP 200, SHA-256 d0edd78e8ca942da8c1faf06ac1794c498f018e304cb695c7611aac53acc68de
+Page 3: 2027-01-01T15:30:21.274Z to 2027-01-01T15:30:21.661Z, HTTP 200, SHA-256 66dba1ee15c959cd02f30f7acb4d90fb82ad50ea43258eca10a7316b3117fac8
+Private snapshot SHA-256 (uncompressed): 470d625062b23dbb160107c9de5d5b7922cc9ca656c0d126c2e083645710df67
