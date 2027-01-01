@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 051806231_FOLLOW_davidmarcus_patcapulong_a28aca291f80
+Change: FOLLOW (inferred from account IDs)
+Source: @davidmarcus (ID 1237411) https://x.com/davidmarcus
+Target: @patcapulong (ID 20962594) https://x.com/patcapulong
+X account fields (JSON extract): {"id":"20962594","name":"Pat Capulong","username":"patcapulong"}
+Observed at (UTC): 2027-01-01T05:18:06.231Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1487
+GET https://api.twitter.com/2/users/1237411/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T20:27:15.330Z to 2026-12-31T20:27:15.755Z, HTTP 200, SHA-256 1b234281a3328348d6d917563aea3049aea6a3b3ff9f906bf555d1b49e2981a1
+Page 2: 2026-12-31T20:27:15.759Z to 2026-12-31T20:27:16.043Z, HTTP 200, SHA-256 c04defb26aeffcfa6664c7b471694a6c2179bf4e7b3ed1e231c55bd4e5f13389
+Private snapshot SHA-256 (uncompressed): 6dc86409334d6bf410bd649d59cd8060e6c4eb15317fdbfce3ca74ceb0ab7deb
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1488
+GET https://api.twitter.com/2/users/1237411/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T05:18:05.461Z to 2027-01-01T05:18:05.928Z, HTTP 200, SHA-256 c39933a01cc6a2be51927374ca6fab940b647c5b9c38412b9ba069249b3c2164
+Page 2: 2027-01-01T05:18:05.940Z to 2027-01-01T05:18:06.231Z, HTTP 200, SHA-256 bbe620b4aeb452a3fbfcc2878c162657bdb5e4eaf515f7247f250557a2f9ccc0
+Private snapshot SHA-256 (uncompressed): 618b16b562a1dd735c98b1e4ead6be8ca3c2dfefb7c64437c6ba5af4b01f80b1
