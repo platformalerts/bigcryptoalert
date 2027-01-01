@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 033937371_FOLLOW_arjunblj_brookeleblanc_7f5e92bd84e2
+Change: FOLLOW (inferred from account IDs)
+Source: @arjunblj (ID 25552514) https://x.com/arjunblj
+Target: @brookeleblanc (ID 331382754) https://x.com/brookeleblanc
+X account fields (JSON extract): {"id":"331382754","name":"Brooke LeBlanc","username":"brookeleblanc"}
+Observed at (UTC): 2027-01-01T03:39:37.371Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4340
+GET https://api.twitter.com/2/users/25552514/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2026-12-31T14:04:11.797Z to 2026-12-31T14:04:12.277Z, HTTP 200, SHA-256 d69f02e3e14dafd8d93f815c1e560a73bdb97f01cf9143496c9f4cc265c28748
+Page 2: 2026-12-31T14:04:12.279Z to 2026-12-31T14:04:12.717Z, HTTP 200, SHA-256 1716f6e2d268c928629bc99eb1575bbf0be99fbcc518dd640f4419b682767307
+Page 3: 2026-12-31T14:04:12.722Z to 2026-12-31T14:04:13.175Z, HTTP 200, SHA-256 46ac58d0323c5fd0cf8b1475909bf8113bdc43262341ab35eaa75dd0d3064044
+Page 4: 2026-12-31T14:04:13.179Z to 2026-12-31T14:04:13.534Z, HTTP 200, SHA-256 3fc9fdf9b59417ba47acf4a70b0b32d48ca42cea4a3c2d839016c34de57d5710
+Page 5: 2026-12-31T14:04:13.536Z to 2026-12-31T14:04:13.784Z, HTTP 200, SHA-256 20509c4eab40645129a37bf0289bb3480f20c450d51bb41b6df089d31e9d2919
+Private snapshot SHA-256 (uncompressed): b9a6279efc3d16f5242ad033e240155602e11f403eb091ec6e3485b568493118
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4343
+GET https://api.twitter.com/2/users/25552514/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T03:39:35.404Z to 2027-01-01T03:39:35.802Z, HTTP 200, SHA-256 3b2ca3433b1e5b4273b59664994f2c1dc5f0fb81f3f327cfe214565e2cc7d3e5
+Page 2: 2027-01-01T03:39:35.806Z to 2027-01-01T03:39:36.323Z, HTTP 200, SHA-256 acb08c60691237f08fec054d559857635f971e0ee0c9591fe75c514febd0e918
+Page 3: 2027-01-01T03:39:36.332Z to 2027-01-01T03:39:36.752Z, HTTP 200, SHA-256 01a5d553cff651d1623134253c01b55659bb5ae30685792e78f26d6cb882744d
+Page 4: 2027-01-01T03:39:36.760Z to 2027-01-01T03:39:37.124Z, HTTP 200, SHA-256 d70c65d6df300b764db2c5d187cdc58768195ee96d95ce7cf7b7617113859a91
+Page 5: 2027-01-01T03:39:37.128Z to 2027-01-01T03:39:37.371Z, HTTP 200, SHA-256 9dcd478f616cbc402eaad75d38a0dc8129f258c20f724c0d1a4c5a017a9704bb
+Private snapshot SHA-256 (uncompressed): aeb69bc6b691f4f2572d6441c2467d72f6912326e5531006c5d3ae0e0add9d35
