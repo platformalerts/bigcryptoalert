@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 091728743_FOLLOW_aravsrinivas_distributedkv_2a8472e75d8a
+Change: FOLLOW (inferred from account IDs)
+Source: @aravsrinivas (ID 759894532649545732) https://x.com/aravsrinivas
+Target: @distributedkv (ID 1663965155091451905) https://x.com/distributedkv
+X account fields (JSON extract): {"id":"1663965155091451905","name":"tenso","username":"distributedkv"}
+Observed at (UTC): 2027-01-01T09:17:28.743Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1691
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2026-12-31T22:37:09.377Z to 2026-12-31T22:37:09.733Z, HTTP 200, SHA-256 1c6c6b309dfdf6cc8d7e232c470147223dd984e5a816d69a29293cde2633f2d6
+Page 2: 2026-12-31T22:37:09.736Z to 2026-12-31T22:37:10.156Z, HTTP 200, SHA-256 2a0fb68ae282b1f6070eb4022eef114a8bb760aae849c1e427df269431233268
+Private snapshot SHA-256 (uncompressed): 70ddbdf8e2c52ba2ddacaa83300ac9f416f349efa7e1f248159eca974e814410
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1692
+GET https://api.twitter.com/2/users/759894532649545732/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T09:17:27.981Z to 2027-01-01T09:17:28.377Z, HTTP 200, SHA-256 ef9358471cf03b8d1f7eb09d6535ab802f6a94c44539b22151874b18cd86efd2
+Page 2: 2027-01-01T09:17:28.382Z to 2027-01-01T09:17:28.743Z, HTTP 200, SHA-256 63501ac32f8bea6800fee5d9f761da53ca7b1ce0dcec781b9483e301e3425f6a
+Private snapshot SHA-256 (uncompressed): 338a2eac81313c96f4280fb9f66fc16a23018177298d32007ac04ddb276b1809
