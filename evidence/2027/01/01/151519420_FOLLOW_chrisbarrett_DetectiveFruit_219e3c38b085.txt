@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 151519420_FOLLOW_chrisbarrett_DetectiveFruit_219e3c38b085
+Change: FOLLOW (inferred from account IDs)
+Source: @chrisbarrett (ID 15510786) https://x.com/chrisbarrett
+Target: @DetectiveFruit (ID 1515769730224824327) https://x.com/DetectiveFruit
+X account fields (JSON extract): {"id":"1515769730224824327","name":"Exposing Scams","username":"DetectiveFruit"}
+Observed at (UTC): 2027-01-01T15:15:19.420Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 551
+GET https://api.twitter.com/2/users/15510786/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T11:41:25.975Z to 2027-01-01T11:41:26.321Z, HTTP 200, SHA-256 f91c34ad7b17eba201e6f9abc238f9455d057f1972142ba25da94b1948b2e9a2
+Private snapshot SHA-256 (uncompressed): e9271b17b0913eb733554dad0cc73e494e8fa82170d8bba57bbbedca89fa2353
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 552
+GET https://api.twitter.com/2/users/15510786/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T15:15:19.077Z to 2027-01-01T15:15:19.420Z, HTTP 200, SHA-256 1e40d6410bf2a3588ff7339ab97c9560c59ade93bd6e8bd7ce7cca04f58ba81b
+Private snapshot SHA-256 (uncompressed): 205caf4c4527bcfe194acfff523597028374cb84d53d950824532a843537a149
