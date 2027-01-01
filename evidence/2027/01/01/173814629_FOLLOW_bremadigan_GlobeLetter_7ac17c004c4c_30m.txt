@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 173814629_FOLLOW_bremadigan_GlobeLetter_7ac17c004c4c.txt
+Original SHA-256: 6a7410d952241319cd4bba38b73ce1db80470f1f685dfe3714747b925679b1f1
+Change: FOLLOW @bremadigan (ID 300662719) -> @GlobeLetter (ID 2072672573788475392)
+Original observation (UTC): 2027-01-01T17:38:14.629Z
+Verified at (UTC): 2027-01-01T18:08:22.380Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T17:38:17.080Z
+Profile response SHA-256: d05673e20e1772e8d12cb79800ca15f77bcb171e3e62648aa786b7aae683e984
+Latest visible post (UTC): 2026-12-31T16:55:22Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4674
+GET https://api.twitter.com/2/users/300662719/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T18:08:20.237Z to 2027-01-01T18:08:20.634Z, HTTP 200, SHA-256 7acab1222092422549d6f208e4fa44729453cf4930de54519da067708aa85eb6
+Page 2: 2027-01-01T18:08:20.637Z to 2027-01-01T18:08:21.059Z, HTTP 200, SHA-256 0a3297124de58e3a29358f5a7a9310e733c73b039c6ea0b0f770211283177d5b
+Page 3: 2027-01-01T18:08:21.067Z to 2027-01-01T18:08:21.589Z, HTTP 200, SHA-256 e3115b536b34859b7361aedb9ce11923f42c94168b5db758cf63d82af34d9386
+Page 4: 2027-01-01T18:08:21.596Z to 2027-01-01T18:08:22.042Z, HTTP 200, SHA-256 6bc74d8073b00f21b7fc0bca8024ba82932c68417e64204b126f9b0813b27840
+Page 5: 2027-01-01T18:08:22.045Z to 2027-01-01T18:08:22.380Z, HTTP 200, SHA-256 cfbb426bd53331729dcca0c37e139bea6c247311dba123d005258307bdd8f55d
+Private snapshot SHA-256 (uncompressed): 7140bc85be93c9d2ae5c128bd792bfbb0fd6cae1307f3a535c17d9f43abcbb7f
