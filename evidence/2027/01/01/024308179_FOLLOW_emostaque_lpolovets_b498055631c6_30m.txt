@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024308179_FOLLOW_emostaque_lpolovets_b498055631c6.txt
+Original SHA-256: 2b04aebdb387851b0473caf037bdf191b3726306b31244f24009d9e4cb5dc605
+Change: FOLLOW @emostaque (ID 407800233) -> @lpolovets (ID 38708874)
+Original observation (UTC): 2027-01-01T02:43:08.179Z
+Verified at (UTC): 2027-01-01T03:13:09.157Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T02:43:10.347Z
+Profile response SHA-256: e1e58ac2376301f8711162bf3b5e52478c21085296fc994faac7c48da3fb6b90
+Latest visible post (UTC): 2026-12-31T23:18:47Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 571
+GET https://api.twitter.com/2/users/407800233/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T03:13:08.863Z to 2027-01-01T03:13:09.157Z, HTTP 200, SHA-256 47136af3f01e8aaec66f2a806e3748d1e88ecc5b4234bc020ed313846596a7fc
+Private snapshot SHA-256 (uncompressed): 69a8e9576914c59f16bf643465ad010fc2e3fe5281fb0eeb176389c2d05183e3
