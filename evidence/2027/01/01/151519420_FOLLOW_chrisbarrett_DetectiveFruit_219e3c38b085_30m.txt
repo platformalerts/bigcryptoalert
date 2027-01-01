@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 151519420_FOLLOW_chrisbarrett_DetectiveFruit_219e3c38b085.txt
+Original SHA-256: 88d991693757062813dc3a605466a4ecdff2205fab6bd5c82551fc62cb2191ab
+Change: FOLLOW @chrisbarrett (ID 15510786) -> @DetectiveFruit (ID 1515769730224824327)
+Original observation (UTC): 2027-01-01T15:15:19.420Z
+Verified at (UTC): 2027-01-01T15:45:23.177Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T15:15:23.269Z
+Profile response SHA-256: 6fb95dd51a22ef2e9478938045172459e90498ccd900c3007658d75561ae0880
+Latest visible post (UTC): 2026-12-31T18:25:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 552
+GET https://api.twitter.com/2/users/15510786/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T15:45:22.853Z to 2027-01-01T15:45:23.177Z, HTTP 200, SHA-256 1e40d6410bf2a3588ff7339ab97c9560c59ade93bd6e8bd7ce7cca04f58ba81b
+Private snapshot SHA-256 (uncompressed): a633abdfdb28fefa9e7fa38d360219d76310b527623f219a482b23f081d72745
