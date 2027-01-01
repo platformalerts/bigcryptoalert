@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 185715820_FOLLOW_nomic_ai_thrialectics_ff7d73642249.txt
+Original SHA-256: abb0874ceec9699722fc54326f29dafd45a433a67220084c9330c760b51e57e2
+Change: FOLLOW @nomic_ai (ID 1518517971190259715) -> @thrialectics (ID 1590439399002701832)
+Original observation (UTC): 2027-01-01T18:57:15.820Z
+Verified at (UTC): 2027-01-01T19:27:18.110Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T18:57:18.065Z
+Profile response SHA-256: 3c90f0b82a805fc127eb31c81d908a46df49245fa379809a691bd061e37bcb72
+Latest visible post (UTC): 2027-01-01T18:55:40Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 282
+GET https://api.twitter.com/2/users/1518517971190259715/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T19:27:17.853Z to 2027-01-01T19:27:18.110Z, HTTP 200, SHA-256 15a204663dece1add6911433fad56e855e4590fd0fc918111c36092d7cf34c7c
+Private snapshot SHA-256 (uncompressed): 5eb6e79511dc282ae10f6a49e69ca193eabd4abe5fcb462af9883b886a52d15c
