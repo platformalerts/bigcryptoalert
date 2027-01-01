@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 053812732_UNFOLLOW_olivercameron_brookeleblanc_53c01a03dc97
+Change: UNFOLLOW (inferred from account IDs)
+Source: @olivercameron (ID 13634322) https://x.com/olivercameron
+Target: @brookeleblanc (ID 331382754) https://x.com/brookeleblanc
+X account fields (JSON extract): {"id":"331382754","name":"Brooke LeBlanc","username":"brookeleblanc"}
+Observed at (UTC): 2027-01-01T05:38:12.732Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 501
+GET https://api.twitter.com/2/users/13634322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T01:05:45.772Z to 2027-01-01T01:05:46.114Z, HTTP 200, SHA-256 a85a9373b6f0cf9266c104649c96ea9d6450339d0da398b6d288bd0d82057ad8
+Private snapshot SHA-256 (uncompressed): c99216f8c4932e5ce2c50643563ee599fdf35f984392c732f3ebe87ea7e38f64
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 499
+GET https://api.twitter.com/2/users/13634322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T05:38:12.447Z to 2027-01-01T05:38:12.732Z, HTTP 200, SHA-256 6722da0253a5912e08e85b0c64fb6acceffa669413c1fe01e50cf92aa85729be
+Private snapshot SHA-256 (uncompressed): cdaca9616d2d2f4ac717ced4c9270b491958edc1428f80cb1e0882d198ce6cdb
