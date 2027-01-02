@@ -1,0 +1,23 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024658564_UNFOLLOW_aztecnetwork_SerPepeXBT_1770ec5da495.txt
+Original SHA-256: f4f156de6be4c1d3e9088d7ed1b61fcaf31b46592fb3b1ac20b5d43ab93cfce1
+Change: UNFOLLOW @aztecnetwork (ID 1062395740373295105) -> @SerPepeXBT (ID 1531477441084006400)
+Original observation (UTC): 2027-01-02T02:46:58.564Z
+Verified at (UTC): 2027-01-02T03:17:01.145Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T02:47:01.902Z
+Profile response SHA-256: 547c35528b09c339c70724a23181ccf05331aea8f0079c770b00ade3139af163
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 323
+GET https://api.twitter.com/2/users/1062395740373295105/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T03:17:00.841Z to 2027-01-02T03:17:01.145Z, HTTP 200, SHA-256 8abded02afb2b35ca88e67d7066d84e3cd438f5ec325849100403505e1aefd99
+Private snapshot SHA-256 (uncompressed): e9ce5d55929899fb9dadfaf6537082feceaec3f8a300592c4ec03972f0c08132
