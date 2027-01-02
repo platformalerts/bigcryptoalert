@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 130210284_UNFOLLOW_magiceden_TheBullHerdNFT_c6a8a231e844.txt
+Original SHA-256: 7b377f20ab7f3542397a8edffb5a3405b48904c0613f7fb9130764ccd8b5b44e
+Change: UNFOLLOW @magiceden (ID 1433121559057559555) -> @TheBullHerdNFT (ID 1366556761575084033)
+Original observation (UTC): 2027-01-02T13:02:10.284Z
+Verified at (UTC): 2027-01-02T13:32:21.775Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2027-01-02T13:02:18.497Z
+Profile response SHA-256: e4037cbf5f4ebeff4e772c32c71f5b7ca12975cdc07f9fe970b46f52ddc08d47
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3341
+GET https://api.twitter.com/2/users/1433121559057559555/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-02T13:32:20.043Z to 2027-01-02T13:32:20.463Z, HTTP 200, SHA-256 dcf96cddab4e963534f853e4cea5acd0c2aaf5461c0ed810a72ffc09653cc742
+Page 2: 2027-01-02T13:32:20.467Z to 2027-01-02T13:32:20.962Z, HTTP 200, SHA-256 730053c870410166942d1108bb510bdeb7ff3316adea5dcac7a6bc890f41f5f1
+Page 3: 2027-01-02T13:32:20.973Z to 2027-01-02T13:32:21.488Z, HTTP 200, SHA-256 c97c17208446b29968feb47bfaa408b2f55af8ff6902c7b2700eea1780a067bc
+Page 4: 2027-01-02T13:32:21.494Z to 2027-01-02T13:32:21.775Z, HTTP 200, SHA-256 98ce7edfb31f7601853633ce5fd1bb17d518b56d83ec7ad464d084a7dbd709f3
+Private snapshot SHA-256 (uncompressed): 17335e7cfe88f4c196cf6f45ef9ac841b1edf446159888d0bea5e52746b1fa73
