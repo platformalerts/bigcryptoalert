@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 170820119_FOLLOW_cameron_rauchg_83dce6c3a00f.txt
+Original SHA-256: 01590dc3926347cd684d0f2a84ae874e26cef72f781e0d2afe1b8ed3f10572c4
+Change: FOLLOW @cameron (ID 250980843) -> @rauchg (ID 15540222)
+Original observation (UTC): 2027-01-02T17:08:20.119Z
+Verified at (UTC): 2027-01-02T17:38:30.124Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T17:08:26.009Z
+Profile response SHA-256: 2ac65defaea59473ff58b14e47d63df97fb6ec3f4551a5ea84d70784b465c67d
+Latest visible post (UTC): 2027-01-02T06:30:48Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2895
+GET https://api.twitter.com/2/users/250980843/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T17:38:28.849Z to 2027-01-02T17:38:29.321Z, HTTP 200, SHA-256 a51473b2fe4a465ef0eca64fb75ec72fd4e96b949552f977784bc8b7098042c7
+Page 2: 2027-01-02T17:38:29.323Z to 2027-01-02T17:38:29.719Z, HTTP 200, SHA-256 427f011ff0e477d6f3ddf46d8b3fb44806196e7eb611b60f032c1596f034dff5
+Page 3: 2027-01-02T17:38:29.729Z to 2027-01-02T17:38:30.124Z, HTTP 200, SHA-256 5a33a079300e5f2099af44e584f482f066018a3f8953590a06272b18674a8964
+Private snapshot SHA-256 (uncompressed): 5ee02a10b615b740db7d2a590fdfa6a1b984b6b7ac2279fef13daf00957442c5
