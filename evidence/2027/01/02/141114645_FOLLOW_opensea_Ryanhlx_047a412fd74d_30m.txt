@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 141114645_FOLLOW_opensea_Ryanhlx_047a412fd74d.txt
+Original SHA-256: 0687db33e2b2ee3c65e9ca92a2fef1eaba0861c33e503c18d32bcda5f1f62395
+Change: FOLLOW @opensea (ID 946213559213555712) -> @Ryanhlx (ID 580351011)
+Original observation (UTC): 2027-01-02T14:11:14.645Z
+Verified at (UTC): 2027-01-02T14:41:17.524Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T14:11:25.048Z
+Profile response SHA-256: 53e5e128974b5f168a38d24023279285e482c65c1ff27e26769bc3268a68df8f
+Latest visible post (UTC): 2027-01-02T14:08:23Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4000
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-02T14:41:15.893Z to 2027-01-02T14:41:16.301Z, HTTP 200, SHA-256 78297e413c3764b0461106b85d665004b58eedd98d3f99eb4db06265b8ff6161
+Page 2: 2027-01-02T14:41:16.303Z to 2027-01-02T14:41:16.696Z, HTTP 200, SHA-256 3a781e3a5a0b95b2d50c7732f86757ab708487b5d3d31ad34aec4da16ac146b6
+Page 3: 2027-01-02T14:41:16.705Z to 2027-01-02T14:41:17.111Z, HTTP 200, SHA-256 bed54115ff8d70fa293fbba0b35c66d832a61eaea995340ca55a288c3bae96fd
+Page 4: 2027-01-02T14:41:17.119Z to 2027-01-02T14:41:17.524Z, HTTP 200, SHA-256 21e6b6c7897ab47c4e56bfa7baa40447a5d448930ccdf7aeb21b4a29b6ba57ec
+Private snapshot SHA-256 (uncompressed): 346ac828e8d4ff757016310477d30ee16c3d8d0ba6a3b118f3005c3537b4f509
