@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 023622792_UNFOLLOW_clairekart_Pigi_Pal_fa4317f43ec8
+Change: UNFOLLOW (inferred from account IDs)
+Source: @clairekart (ID 21838196) https://x.com/clairekart
+Target: @Pigi_Pal (ID 966508643364450304) https://x.com/Pigi_Pal
+X account fields (JSON extract): {"id":"966508643364450304","name":"Pigi","username":"Pigi_Pal"}
+Observed at (UTC): 2027-01-02T02:36:22.792Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 4989
+GET https://api.twitter.com/2/users/21838196/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T12:24:17.253Z to 2027-01-01T12:24:17.770Z, HTTP 200, SHA-256 e7845c09705f404a2cfe9c5e0ef16d6ab07e4b28625d41d83521ce6035e91cfd
+Page 2: 2027-01-01T12:24:17.775Z to 2027-01-01T12:24:18.148Z, HTTP 200, SHA-256 e7b89701b6cbbb5059b8b8d1cd4e4103b91ba50b06273ce9381ebac9566e3ba5
+Page 3: 2027-01-01T12:24:18.157Z to 2027-01-01T12:24:18.816Z, HTTP 200, SHA-256 8eb447d0d533b5809c6642cdd5f74fa1a1c5352782f630c9871ed127b3f2bfab
+Page 4: 2027-01-01T12:24:18.820Z to 2027-01-01T12:24:19.240Z, HTTP 200, SHA-256 e0a4b483f87f4dc68f9d4c4861d73c295d80ae28d9d3c0e0ae83f539ec17c04e
+Page 5: 2027-01-01T12:24:19.255Z to 2027-01-01T12:24:19.772Z, HTTP 200, SHA-256 8d5fefd276da7fee7e6cbefce9fbd621900d62528884f835743bee147822dc67
+Private snapshot SHA-256 (uncompressed): 33a97e264ccd804603291e123dd844f7643272d34380416b843314bbc1ab9afc
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 4988
+GET https://api.twitter.com/2/users/21838196/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T02:36:20.356Z to 2027-01-02T02:36:20.727Z, HTTP 200, SHA-256 e7845c09705f404a2cfe9c5e0ef16d6ab07e4b28625d41d83521ce6035e91cfd
+Page 2: 2027-01-02T02:36:20.732Z to 2027-01-02T02:36:21.146Z, HTTP 200, SHA-256 36133b1aeac0355e64c16e6d71e9cd58f6b14d4005891867b40166feb31cffd8
+Page 3: 2027-01-02T02:36:21.156Z to 2027-01-02T02:36:21.720Z, HTTP 200, SHA-256 d65ac2a2d6c0d870db56e47b11bae08ea2dbdd200d3e11c8fd5185126e7e289c
+Page 4: 2027-01-02T02:36:21.729Z to 2027-01-02T02:36:22.120Z, HTTP 200, SHA-256 08850cd6db39175d3d9e0ddb6671930b9375b281898cced001d104e1aff7fe60
+Page 5: 2027-01-02T02:36:22.123Z to 2027-01-02T02:36:22.792Z, HTTP 200, SHA-256 ea54896fdd7f0742f8c70f17199da4ca3fc38d8702928bcdc0cfcdf6210d7fec
+Private snapshot SHA-256 (uncompressed): f608a0ed0b5ee5491e2651e7417abb22a9f67f36640451f900c05c4f2a7ca86a
