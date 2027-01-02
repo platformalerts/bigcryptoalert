@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 080405633_FOLLOW_davidmarcus_StrickerNonpro_f5600a7597fb
+Change: FOLLOW (inferred from account IDs)
+Source: @davidmarcus (ID 1237411) https://x.com/davidmarcus
+Target: @StrickerNonpro (ID 800566654182666240) https://x.com/StrickerNonpro
+X account fields (JSON extract): {"id":"800566654182666240","name":"Andrea Stricker","username":"StrickerNonpro"}
+Observed at (UTC): 2027-01-02T08:04:05.633Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1488
+GET https://api.twitter.com/2/users/1237411/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T15:08:14.428Z to 2027-01-01T15:08:14.835Z, HTTP 200, SHA-256 c39933a01cc6a2be51927374ca6fab940b647c5b9c38412b9ba069249b3c2164
+Page 2: 2027-01-01T15:08:14.837Z to 2027-01-01T15:08:15.162Z, HTTP 200, SHA-256 bbe620b4aeb452a3fbfcc2878c162657bdb5e4eaf515f7247f250557a2f9ccc0
+Private snapshot SHA-256 (uncompressed): 421bb70bd40f2c4e9315b2d86d49d53b512fdd9b57b70634a99d4277a35f7b13
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1490
+GET https://api.twitter.com/2/users/1237411/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T08:04:04.944Z to 2027-01-02T08:04:05.275Z, HTTP 200, SHA-256 488a6241e6dc94ee94f6b9badc34922e0bbd517acb33478edfbcf0c379382186
+Page 2: 2027-01-02T08:04:05.280Z to 2027-01-02T08:04:05.633Z, HTTP 200, SHA-256 60c4a24de552be527a525444b95ca2733689b634e81eed326ab520964ebb385d
+Private snapshot SHA-256 (uncompressed): a46901766f296d45e8313fe5eb2615ccf33ffc565ab1f44bc9af5c903b9299dc
