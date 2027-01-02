@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022610524_UNFOLLOW_chrisbarrett_jellyfishbloom_0abfd2c286da.txt
+Original SHA-256: 58248b5dc49e70cd351073ba91a0c36c7c323a189faa612ad925ee4c871d09b9
+Change: UNFOLLOW @chrisbarrett (ID 15510786) -> @jellyfishbloom (ID 2448501)
+Original observation (UTC): 2027-01-02T02:26:10.524Z
+Verified at (UTC): 2027-01-02T02:56:14.685Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T02:26:13.881Z
+Profile response SHA-256: 2f6f966ff714744aa204c9a26e96eb0bf160a828b3990c1e77bd94751e963e17
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 547
+GET https://api.twitter.com/2/users/15510786/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T02:56:14.344Z to 2027-01-02T02:56:14.685Z, HTTP 200, SHA-256 8e487aa4be25521b9ae7d723afe25b11b43c46ef1dd9cad4b326f3f375d3b9e7
+Private snapshot SHA-256 (uncompressed): 81321680206bbaab9bf7e97c0bcc47aed4ffc827fd23e365b3cea875a8798b91
