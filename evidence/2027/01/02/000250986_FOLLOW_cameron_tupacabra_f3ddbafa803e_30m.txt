@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 000250986_FOLLOW_cameron_tupacabra_f3ddbafa803e.txt
+Original SHA-256: ae96664dca4713fc99278579b48ec83a8f0a4982d4e5d4bf57e5c418e67a4575
+Change: FOLLOW @cameron (ID 250980843) -> @tupacabra (ID 1363638495072321536)
+Original observation (UTC): 2027-01-02T00:02:50.986Z
+Verified at (UTC): 2027-01-02T00:33:01.067Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T00:02:51.742Z
+Profile response SHA-256: b5fbe22a2bb68aa5a6b4286a4609cca6cacf4aa6b715f16934a70ce0970a01cd
+Latest visible post (UTC): 2027-01-01T19:46:17Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 2892
+GET https://api.twitter.com/2/users/250980843/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T00:32:59.867Z to 2027-01-02T00:33:00.238Z, HTTP 200, SHA-256 3f7d86431ed8ff9d675f3a6c30cc84cb56e725732fce2893c67720f2b4b5429a
+Page 2: 2027-01-02T00:33:00.240Z to 2027-01-02T00:33:00.659Z, HTTP 200, SHA-256 307476c484c86cef86e240bb6f0e727e6634075cdd76bc25baf446cc15aa21ca
+Page 3: 2027-01-02T00:33:00.666Z to 2027-01-02T00:33:01.067Z, HTTP 200, SHA-256 1ba7c34e60aa15ffdfa2d5fcb7235af7b5899aa73cca19f844cd93f5bca69297
+Private snapshot SHA-256 (uncompressed): 6b22a2347783307212488f25b687cbfdfefff8e1c2b8b9a87a8fe1b669a45f4e
