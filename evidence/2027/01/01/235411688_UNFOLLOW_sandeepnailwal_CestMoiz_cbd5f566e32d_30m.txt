@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 235411688_UNFOLLOW_sandeepnailwal_CestMoiz_cbd5f566e32d.txt
+Original SHA-256: 9e16dd7ba885319320ac084e967a65271b5ba381ee91f0b2980eb9e2392a1abd
+Change: UNFOLLOW @sandeepnailwal (ID 100798845) -> @CestMoiz (ID 477678240)
+Original observation (UTC): 2027-01-01T23:54:11.688Z
+Verified at (UTC): 2027-01-02T00:24:20.022Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-01T23:54:16.580Z
+Profile response SHA-256: 6e3021226d9b0edd6c4aabdfb49ae0ac7b432af9ddeb252d20dec93a6d06e894
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4868
+GET https://api.twitter.com/2/users/100798845/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T00:24:17.883Z to 2027-01-02T00:24:18.263Z, HTTP 200, SHA-256 f0d971f965c2d623857bb9063b86bf629f75d04b82e8287ec2b4b5e5be40b9c0
+Page 2: 2027-01-02T00:24:18.266Z to 2027-01-02T00:24:18.620Z, HTTP 200, SHA-256 5e461b04e4b296696a4777d8510418a583c13257962edb5ff48fc1d9c361cfb2
+Page 3: 2027-01-02T00:24:18.625Z to 2027-01-02T00:24:18.991Z, HTTP 200, SHA-256 76215cd2b668c7da5c36ddcd4bd11f0e5d8ceab2f781f6212e116750bcbecd58
+Page 4: 2027-01-02T00:24:19.000Z to 2027-01-02T00:24:19.635Z, HTTP 200, SHA-256 850e6510b9631833267d0439f957c0d0e6339d64ce7f4ef31f7181b44c16870c
+Page 5: 2027-01-02T00:24:19.640Z to 2027-01-02T00:24:20.022Z, HTTP 200, SHA-256 6941acc4b9ea64104b910bf44c84541a0640255fd690d327babd278b35341e72
+Private snapshot SHA-256 (uncompressed): bde7e817a1d9b067a04e4eaf4b3e63bd14d02af3674244469d0fb770cf71f2c6
