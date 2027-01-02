@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 024658564_UNFOLLOW_aztecnetwork_SerPepeXBT_1770ec5da495
+Change: UNFOLLOW (inferred from account IDs)
+Source: @aztecnetwork (ID 1062395740373295105) https://x.com/aztecnetwork
+Target: @SerPepeXBT (ID 1531477441084006400) https://x.com/SerPepeXBT
+X account fields (JSON extract): {"id":"1531477441084006400","name":"SerPepe","username":"SerPepeXBT"}
+Observed at (UTC): 2027-01-02T02:46:58.564Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 324
+GET https://api.twitter.com/2/users/1062395740373295105/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T02:13:09.876Z to 2027-01-01T02:13:10.169Z, HTTP 200, SHA-256 2b8c1a65b5103ce30c322ea75b70cd6a5b69d812d77f46b13756a15b47f0d7e6
+Private snapshot SHA-256 (uncompressed): 03f44daf3420b25cb12834a6952a7fea04e339458a021c242b66d872a7dfe466
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 323
+GET https://api.twitter.com/2/users/1062395740373295105/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T02:46:58.294Z to 2027-01-02T02:46:58.564Z, HTTP 200, SHA-256 8abded02afb2b35ca88e67d7066d84e3cd438f5ec325849100403505e1aefd99
+Private snapshot SHA-256 (uncompressed): 55eaaed572ff817d0db3a7aa58f4ef07198e66a1e77f9b8a96878539ae322ffc
