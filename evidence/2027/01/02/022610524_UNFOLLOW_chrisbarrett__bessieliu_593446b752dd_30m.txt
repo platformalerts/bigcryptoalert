@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022610524_UNFOLLOW_chrisbarrett__bessieliu_593446b752dd.txt
+Original SHA-256: 1d5cbfb8d4446c22b35a8c5ed53673dfe5ea77a80c6f8d8b6afa62d691f4152f
+Change: UNFOLLOW @chrisbarrett (ID 15510786) -> @_bessieliu (ID 1255916853391654918)
+Original observation (UTC): 2027-01-02T02:26:10.524Z
+Verified at (UTC): 2027-01-02T02:56:14.685Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T02:26:13.281Z
+Profile response SHA-256: 5b69f8f9535f0d25e8d2dac8a535fc60ed47018c18da95983c33cbaf4ea26403
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 547
+GET https://api.twitter.com/2/users/15510786/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T02:56:14.344Z to 2027-01-02T02:56:14.685Z, HTTP 200, SHA-256 8e487aa4be25521b9ae7d723afe25b11b43c46ef1dd9cad4b326f3f375d3b9e7
+Private snapshot SHA-256 (uncompressed): 81321680206bbaab9bf7e97c0bcc47aed4ffc827fd23e365b3cea875a8798b91
