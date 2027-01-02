@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 233916440_FOLLOW_dapperlabs_KenGoldin_a4cb0def1922.txt
+Original SHA-256: fa9ed61cdf19dd9d93b41c6b245f93b70d749d3f07d5d7cb6e800ddd6bd1f1a1
+Change: FOLLOW @dapperlabs (ID 974676150092947457) -> @KenGoldin (ID 123097572)
+Original observation (UTC): 2027-01-01T23:39:16.440Z
+Verified at (UTC): 2027-01-02T00:09:17.148Z
+Elapsed seconds: 1801
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-01T23:39:27.178Z
+Profile response SHA-256: 79f934f578f5d86b0b692f1fd2a1b7a833532dba31a0309ff2293fdcaa43b683
+Latest visible post (UTC): 2027-01-01T16:39:45Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 521
+GET https://api.twitter.com/2/users/974676150092947457/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T00:09:16.846Z to 2027-01-02T00:09:17.148Z, HTTP 200, SHA-256 f4f379cf276857be7728090611aef512ea084596e2be8d7e5d37b3023322aab2
+Private snapshot SHA-256 (uncompressed): c60c748cfaf122fbff49a33a07109576a3cc3364f4f741b74cd89b08496c8fd1
