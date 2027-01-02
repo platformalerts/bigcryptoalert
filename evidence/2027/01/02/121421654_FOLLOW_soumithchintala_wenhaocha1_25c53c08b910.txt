@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 121421654_FOLLOW_soumithchintala_wenhaocha1_25c53c08b910
+Change: FOLLOW (inferred from account IDs)
+Source: @soumithchintala (ID 70831441) https://x.com/soumithchintala
+Target: @wenhaocha1 (ID 1483945570595127298) https://x.com/wenhaocha1
+X account fields (JSON extract): {"id":"1483945570595127298","name":"Wenhao Chai","username":"wenhaocha1"}
+Observed at (UTC): 2027-01-02T12:14:21.654Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1413
+GET https://api.twitter.com/2/users/70831441/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T19:04:17.998Z to 2027-01-01T19:04:18.471Z, HTTP 200, SHA-256 c504592cb1eb9183d767e55fcdcba57692ce2c4cea33fa0b5b791ddb07f1ffe5
+Page 2: 2027-01-01T19:04:18.477Z to 2027-01-01T19:04:18.763Z, HTTP 200, SHA-256 172051c92123e04af783926515d4cd9bc3cce04d814bc1ffaad3fc22cd764318
+Private snapshot SHA-256 (uncompressed): bee0228ab8e0eef6607cc31df2ce77cb559b755512de25ccb1cbd32237926c93
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1414
+GET https://api.twitter.com/2/users/70831441/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T12:14:20.964Z to 2027-01-02T12:14:21.332Z, HTTP 200, SHA-256 e78f12f8d629f2b7c49210166b9f383407d69396ae81aa82a67a35383c4a9c29
+Page 2: 2027-01-02T12:14:21.334Z to 2027-01-02T12:14:21.654Z, HTTP 200, SHA-256 0af69fdc2df0210673c9a22931a0e4f27b78e3a12f6c44387b6318cfc2fd3546
+Private snapshot SHA-256 (uncompressed): 818613b1cdf6c256f226e1710e972e7a10845c15a2e123f00c703ed7a46acecf
