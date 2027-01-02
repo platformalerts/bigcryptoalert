@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 063920717_UNFOLLOW_bittorrent_motorbabyrecs_c23f995fc1cc.txt
+Original SHA-256: d22d70c35be3a7d158e6b928652ab643ab8745f66c0685f8a2032825c3327cd8
+Change: UNFOLLOW @bittorrent (ID 36208197) -> @motorbabyrecs (ID 39875764)
+Original observation (UTC): 2027-01-02T06:39:20.717Z
+Verified at (UTC): 2027-01-02T07:09:30.149Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: suspended
+Checked at (UTC): 2027-01-02T06:39:23.028Z
+Profile response SHA-256: d14ecfd565c958de289c2efafc682f30e4254ac25cdff37e9deb2e5071b87c35
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2277
+GET https://api.twitter.com/2/users/36208197/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T07:09:28.866Z to 2027-01-02T07:09:29.345Z, HTTP 200, SHA-256 51fd8fa2667c757b9582e56f4c420a7b9e2770d91fce7bf35702820cb336cdbe
+Page 2: 2027-01-02T07:09:29.348Z to 2027-01-02T07:09:29.864Z, HTTP 200, SHA-256 d6bcefcb99910eab792db9adb6abe5106428c23ea9e013c19c5d85c892a20674
+Page 3: 2027-01-02T07:09:29.871Z to 2027-01-02T07:09:30.149Z, HTTP 200, SHA-256 92cbcb54b46fafc227630455f27d9008a854aac0864a7591fbefd0eb47d65647
+Private snapshot SHA-256 (uncompressed): c629230dcc5ec1ca395ad83498bbef713c5dc55caed4badea77a0632179ab9ea
