@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 000610919_FOLLOW_opensea_nabilasstudio_ff6dd3b10969
+Change: FOLLOW (inferred from account IDs)
+Source: @opensea (ID 946213559213555712) https://x.com/opensea
+Target: @nabilasstudio (ID 1214961058491895808) https://x.com/nabilasstudio
+X account fields (JSON extract): {"id":"1214961058491895808","name":"Nabila I","username":"nabilasstudio"}
+Observed at (UTC): 2027-01-02T00:06:10.919Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3998
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T16:35:23.998Z to 2027-01-01T16:35:24.459Z, HTTP 200, SHA-256 385a2372907a033864812cfcc818a8b66760c132f13da569b923af5e37f6702e
+Page 2: 2027-01-01T16:35:24.464Z to 2027-01-01T16:35:24.906Z, HTTP 200, SHA-256 e51a1f6e37c3497c77a1e707c010ccd18030554ec5913f44aba47dc7ff22782d
+Page 3: 2027-01-01T16:35:24.915Z to 2027-01-01T16:35:25.308Z, HTTP 200, SHA-256 59c3afab2888cd2b82fcacde5a81b1c0f1426eb47c564663fd4f6955df8a4305
+Page 4: 2027-01-01T16:35:25.311Z to 2027-01-01T16:35:25.939Z, HTTP 200, SHA-256 c1d8d25cf8103bbf729e660497924c2c80c4be4f2a02433df55f1bab5452935e
+Private snapshot SHA-256 (uncompressed): f7096a2f7ab7b9ccf3c81b14b4949046171ea4bd00c8f3a180128f804debd454
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 3999
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-02T00:06:09.168Z to 2027-01-02T00:06:09.717Z, HTTP 200, SHA-256 385a2372907a033864812cfcc818a8b66760c132f13da569b923af5e37f6702e
+Page 2: 2027-01-02T00:06:09.720Z to 2027-01-02T00:06:10.084Z, HTTP 200, SHA-256 e51a1f6e37c3497c77a1e707c010ccd18030554ec5913f44aba47dc7ff22782d
+Page 3: 2027-01-02T00:06:10.090Z to 2027-01-02T00:06:10.504Z, HTTP 200, SHA-256 ef35fdef52a2f36bc2bb2232b731867652b379c16909345d8d4dabab0e71a68c
+Page 4: 2027-01-02T00:06:10.512Z to 2027-01-02T00:06:10.919Z, HTTP 200, SHA-256 b3fcf2d740707382b4bfd2e042ced784e701a9a236ad43c19db1ec6010e00c81
+Private snapshot SHA-256 (uncompressed): 82ea3f17d0103e0c2ef5bcc230618fa590d2d71189b9c9327c2f8f2eb3631dff
