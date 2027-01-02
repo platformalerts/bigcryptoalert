@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 040905219_FOLLOW_olivercameron_FinnMurphy12_d732415958ff.txt
+Original SHA-256: 389838bf95b0ba5b3eef3c66b2478506fa52600c231324bfbb614f3b1e82bfcd
+Change: FOLLOW @olivercameron (ID 13634322) -> @FinnMurphy12 (ID 4914779008)
+Original observation (UTC): 2027-01-02T04:09:05.219Z
+Verified at (UTC): 2027-01-02T04:39:16.143Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T04:09:14.501Z
+Profile response SHA-256: fee14ba1473c100f4690874e29a49eef816fe2b8b75c434546ae0272f9981ce7
+Latest visible post (UTC): 2027-01-01T23:22:59Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 501
+GET https://api.twitter.com/2/users/13634322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T04:39:15.856Z to 2027-01-02T04:39:16.143Z, HTTP 200, SHA-256 ce7f6a4d1663c98e88547ef9c3345fd3ef03895ecc72472e790cfed1085b1b63
+Private snapshot SHA-256 (uncompressed): 7e9be552bdd0bc99241a4e8c187a09d7cefba6b266c2b94db6ea13508a64a376
