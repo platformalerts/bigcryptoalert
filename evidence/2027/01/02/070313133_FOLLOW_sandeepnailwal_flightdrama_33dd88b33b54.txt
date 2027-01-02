@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 070313133_FOLLOW_sandeepnailwal_flightdrama_33dd88b33b54
+Change: FOLLOW (inferred from account IDs)
+Source: @sandeepnailwal (ID 100798845) https://x.com/sandeepnailwal
+Target: @flightdrama (ID 1882965460636815362) https://x.com/flightdrama
+X account fields (JSON extract): {"id":"1882965460636815362","name":"Flightdrama","username":"flightdrama"}
+Observed at (UTC): 2027-01-02T07:03:13.133Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4868
+GET https://api.twitter.com/2/users/100798845/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T23:54:09.527Z to 2027-01-01T23:54:10.008Z, HTTP 200, SHA-256 f0d971f965c2d623857bb9063b86bf629f75d04b82e8287ec2b4b5e5be40b9c0
+Page 2: 2027-01-01T23:54:10.014Z to 2027-01-01T23:54:10.386Z, HTTP 200, SHA-256 5e461b04e4b296696a4777d8510418a583c13257962edb5ff48fc1d9c361cfb2
+Page 3: 2027-01-01T23:54:10.397Z to 2027-01-01T23:54:10.764Z, HTTP 200, SHA-256 76215cd2b668c7da5c36ddcd4bd11f0e5d8ceab2f781f6212e116750bcbecd58
+Page 4: 2027-01-01T23:54:10.768Z to 2027-01-01T23:54:11.173Z, HTTP 200, SHA-256 850e6510b9631833267d0439f957c0d0e6339d64ce7f4ef31f7181b44c16870c
+Page 5: 2027-01-01T23:54:11.186Z to 2027-01-01T23:54:11.688Z, HTTP 200, SHA-256 6941acc4b9ea64104b910bf44c84541a0640255fd690d327babd278b35341e72
+Private snapshot SHA-256 (uncompressed): c2ac5a91946b349e02aab59f20bc0768d3103ea45befbac737f949dbe5f38450
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4869
+GET https://api.twitter.com/2/users/100798845/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T07:03:11.113Z to 2027-01-02T07:03:11.481Z, HTTP 200, SHA-256 2eb924bb28de731ff86235da7669623adf5e02102c23821d6bde02042f7904b7
+Page 2: 2027-01-02T07:03:11.490Z to 2027-01-02T07:03:12.006Z, HTTP 200, SHA-256 8df4d0d167657cefc843391c56563da77dd5a9b5249f41979d8f70742d3b2e5a
+Page 3: 2027-01-02T07:03:12.011Z to 2027-01-02T07:03:12.382Z, HTTP 200, SHA-256 812ae7ebaa100f029fcb63b9c547a7f58e4da44db92856e421e6c387d1b5e3fe
+Page 4: 2027-01-02T07:03:12.392Z to 2027-01-02T07:03:12.752Z, HTTP 200, SHA-256 6c6fe28b9589eec6c2a197f58257a0cfa14c0abe6c98e181f0a6b6619a96d605
+Page 5: 2027-01-02T07:03:12.764Z to 2027-01-02T07:03:13.133Z, HTTP 200, SHA-256 1f5bdc907a23953d9fef413f6b5c9de2eb486fca3025e409eddf87429b156104
+Private snapshot SHA-256 (uncompressed): 9a683e009bfebfae34c5e7d89992d49729e5c042412ec2777a003c688c031f3e
