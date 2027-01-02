@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 174233598_UNFOLLOW_fehrsam_MBeallX_aa478253686a
+Change: UNFOLLOW (inferred from account IDs)
+Source: @fehrsam (ID 315991624) https://x.com/fehrsam
+Target: @MBeallX (ID 1760062631677743104) https://x.com/MBeallX
+X account fields (JSON extract): {"id":"1760062631677743104","name":"Matt Beall","username":"MBeallX"}
+Observed at (UTC): 2027-01-02T17:42:33.598Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2880
+GET https://api.twitter.com/2/users/315991624/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T11:32:10.726Z to 2027-01-02T11:32:11.119Z, HTTP 200, SHA-256 f493622638a8508c4ded0f48e273b09cea17f160183bbbd48a068d1ab779ccc3
+Page 2: 2027-01-02T11:32:11.122Z to 2027-01-02T11:32:11.597Z, HTTP 200, SHA-256 3e173a5497e1d65c85e83108cd62d8e7d998288f61def5dad4b604a894a55b8e
+Page 3: 2027-01-02T11:32:11.604Z to 2027-01-02T11:32:11.950Z, HTTP 200, SHA-256 2d5e7ab9e686c33d195bf421809d4288c4ea3fe9b3fd26aff275562e4d4195ba
+Private snapshot SHA-256 (uncompressed): 0610baea9f0d577217a5b6a8d0514effee4d13ff59bed5aeb04bd1270130e05e
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2879
+GET https://api.twitter.com/2/users/315991624/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T17:42:32.392Z to 2027-01-02T17:42:32.767Z, HTTP 200, SHA-256 0173e6fb1107c905966c359020e1cbc628410839de8ccc1a51cd762ad28c8987
+Page 2: 2027-01-02T17:42:32.770Z to 2027-01-02T17:42:33.197Z, HTTP 200, SHA-256 6085f1db1f5d8a7c4591d3a53aa77d0d3161bd418a84ce6dacd60e37a64a2b6f
+Page 3: 2027-01-02T17:42:33.205Z to 2027-01-02T17:42:33.598Z, HTTP 200, SHA-256 8b6f92a793b4e56d14f27e1dad38999d4514a45c79c67d8d6c34b435dfd2a571
+Private snapshot SHA-256 (uncompressed): b3ae12414b75c71f8058036bf8847fa0b15e9e3c8e7d0907450b25d270c5d127
