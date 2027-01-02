@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 075649059_FOLLOW_remicadene_XOS9000_e01481d70fec.txt
+Original SHA-256: ca7f93aeb37df508ee3eccb8ba255ec8ce21da93b368eb244df8ddb9fa9e6492
+Change: FOLLOW @remicadene (ID 2329475887) -> @XOS9000 (ID 1481741471938134018)
+Original observation (UTC): 2027-01-02T07:56:49.059Z
+Verified at (UTC): 2027-01-02T08:26:53.520Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T07:57:01.482Z
+Profile response SHA-256: 8524d22f26ac99d85bf1c831ac26d8ef33a7de26c963330895c9cec5af1d0613
+Latest visible post (UTC): 2027-01-01T22:17:30Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1132
+GET https://api.twitter.com/2/users/2329475887/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T08:26:52.864Z to 2027-01-02T08:26:53.261Z, HTTP 200, SHA-256 d13b4fbaa7efbf53bd0c37e6f29ed71dd55db8edffae93c8172768d97b367363
+Page 2: 2027-01-02T08:26:53.266Z to 2027-01-02T08:26:53.520Z, HTTP 200, SHA-256 45cbe816f8e8d60dd90909ad4a929702ef2d02e2d78bbf9cbe662656dbbe4fbe
+Private snapshot SHA-256 (uncompressed): 25941afa2b181979b985e7ccfd4b4dc8403bb16ec1428aa1d788326271a1ffe2
