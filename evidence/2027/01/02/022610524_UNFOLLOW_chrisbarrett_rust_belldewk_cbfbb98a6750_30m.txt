@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022610524_UNFOLLOW_chrisbarrett_rust_belldewk_cbfbb98a6750.txt
+Original SHA-256: 3138a218a8e3968651e0b5546c32ccf969d19ef391b32eba41d4518cfbde7eb8
+Change: UNFOLLOW @chrisbarrett (ID 15510786) -> @rust_belldewk (ID 1340505546718232577)
+Original observation (UTC): 2027-01-02T02:26:10.524Z
+Verified at (UTC): 2027-01-02T02:56:14.685Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T02:26:14.283Z
+Profile response SHA-256: 1586e02dc95b84a972854325ca8bec0ee7ec7cd5094917c0e5a5271f54a202f2
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 547
+GET https://api.twitter.com/2/users/15510786/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T02:56:14.344Z to 2027-01-02T02:56:14.685Z, HTTP 200, SHA-256 8e487aa4be25521b9ae7d723afe25b11b43c46ef1dd9cad4b326f3f375d3b9e7
+Private snapshot SHA-256 (uncompressed): 81321680206bbaab9bf7e97c0bcc47aed4ffc827fd23e365b3cea875a8798b91
