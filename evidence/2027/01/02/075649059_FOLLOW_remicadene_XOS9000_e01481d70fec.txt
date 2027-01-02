@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 075649059_FOLLOW_remicadene_XOS9000_e01481d70fec
+Change: FOLLOW (inferred from account IDs)
+Source: @remicadene (ID 2329475887) https://x.com/remicadene
+Target: @XOS9000 (ID 1481741471938134018) https://x.com/XOS9000
+X account fields (JSON extract): {"id":"1481741471938134018","name":"Oliver","username":"XOS9000"}
+Observed at (UTC): 2027-01-02T07:56:49.059Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1131
+GET https://api.twitter.com/2/users/2329475887/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T18:43:21.631Z to 2027-01-01T18:43:22.114Z, HTTP 200, SHA-256 b571f1847737dc80f4043bd28d052bfb4250d921d3a08f2cab1c982a6810b9b9
+Page 2: 2027-01-01T18:43:22.118Z to 2027-01-01T18:43:22.351Z, HTTP 200, SHA-256 674e8c48021766fc100a9338a3dfaa9c9dd71154a417cd9138a1d78c8c39be43
+Private snapshot SHA-256 (uncompressed): 1ddc4b658e3026d3fd40c0dec9d7802282068c3d1dcfd17d74e8e36970de6303
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1132
+GET https://api.twitter.com/2/users/2329475887/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T07:56:48.361Z to 2027-01-02T07:56:48.776Z, HTTP 200, SHA-256 d13b4fbaa7efbf53bd0c37e6f29ed71dd55db8edffae93c8172768d97b367363
+Page 2: 2027-01-02T07:56:48.781Z to 2027-01-02T07:56:49.059Z, HTTP 200, SHA-256 45cbe816f8e8d60dd90909ad4a929702ef2d02e2d78bbf9cbe662656dbbe4fbe
+Private snapshot SHA-256 (uncompressed): 62c656508aa543dbe70cf2adad0e3c130fad27cc2aac8571696fbb26b94b4eb1
