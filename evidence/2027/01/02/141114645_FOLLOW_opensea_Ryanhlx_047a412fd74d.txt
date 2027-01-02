@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 141114645_FOLLOW_opensea_Ryanhlx_047a412fd74d
+Change: FOLLOW (inferred from account IDs)
+Source: @opensea (ID 946213559213555712) https://x.com/opensea
+Target: @Ryanhlx (ID 580351011) https://x.com/Ryanhlx
+X account fields (JSON extract): {"id":"580351011","name":"Ryan","username":"Ryanhlx"}
+Observed at (UTC): 2027-01-02T14:11:14.645Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 3999
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-02T02:11:28.700Z to 2027-01-02T02:11:29.125Z, HTTP 200, SHA-256 385a2372907a033864812cfcc818a8b66760c132f13da569b923af5e37f6702e
+Page 2: 2027-01-02T02:11:29.131Z to 2027-01-02T02:11:29.536Z, HTTP 200, SHA-256 e51a1f6e37c3497c77a1e707c010ccd18030554ec5913f44aba47dc7ff22782d
+Page 3: 2027-01-02T02:11:29.545Z to 2027-01-02T02:11:29.940Z, HTTP 200, SHA-256 ef35fdef52a2f36bc2bb2232b731867652b379c16909345d8d4dabab0e71a68c
+Page 4: 2027-01-02T02:11:29.945Z to 2027-01-02T02:11:30.366Z, HTTP 200, SHA-256 b3fcf2d740707382b4bfd2e042ced784e701a9a236ad43c19db1ec6010e00c81
+Private snapshot SHA-256 (uncompressed): 30fb1a48209528857ae0c2a94dd1957273b9c18c7b3132c1256a16f4734f2db6
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4000
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-02T14:11:13.022Z to 2027-01-02T14:11:13.437Z, HTTP 200, SHA-256 78297e413c3764b0461106b85d665004b58eedd98d3f99eb4db06265b8ff6161
+Page 2: 2027-01-02T14:11:13.442Z to 2027-01-02T14:11:13.826Z, HTTP 200, SHA-256 3a781e3a5a0b95b2d50c7732f86757ab708487b5d3d31ad34aec4da16ac146b6
+Page 3: 2027-01-02T14:11:13.834Z to 2027-01-02T14:11:14.243Z, HTTP 200, SHA-256 bed54115ff8d70fa293fbba0b35c66d832a61eaea995340ca55a288c3bae96fd
+Page 4: 2027-01-02T14:11:14.246Z to 2027-01-02T14:11:14.645Z, HTTP 200, SHA-256 948eb9013c06fbf466318c20f0892d68cec2c4cd0778eac810cf6fcb338d73a1
+Private snapshot SHA-256 (uncompressed): ecac9916c9f3a11e222dca9a2cee0198f55cdbd3641e9afbd068f163449a10bc
