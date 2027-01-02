@@ -1,0 +1,30 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 113514916_UNFOLLOW_boredapeyc_knechthedots_bc8f15f9fcbf.txt
+Original SHA-256: e705ed60cb09040a6370a9a68ad0ecae1f734905e34af503d4e44069f2bddee4
+Change: UNFOLLOW @boredapeyc (ID 1381699264011771906) -> @knechthedots (ID 3167308637)
+Original observation (UTC): 2027-01-02T11:35:14.916Z
+Verified at (UTC): 2027-01-02T12:05:22.835Z
+Elapsed seconds: 1808
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T11:35:25.267Z
+Profile response SHA-256: f9566ce5da7cc4a73397c40e22dcc27bdca3282ede778012c0928b343b7b4739
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 7505
+GET https://api.twitter.com/2/users/1381699264011771906/following?max_results=1000
+Pages: 8 (no further token)
+Page 1: 2027-01-02T12:05:19.545Z to 2027-01-02T12:05:19.928Z, HTTP 200, SHA-256 cd91ed4c06cebd78495ee1d932d093b156dd87c869e1037f6aee0a723fd1689f
+Page 2: 2027-01-02T12:05:19.930Z to 2027-01-02T12:05:20.316Z, HTTP 200, SHA-256 9dd6eb59dec2585125a2e1441b61b99445987eeb53392c4031538f2c98c169c3
+Page 3: 2027-01-02T12:05:20.327Z to 2027-01-02T12:05:20.686Z, HTTP 200, SHA-256 427241ddf76740aff4617c54eeb0f44540f36e4e900a63827a331888d8adb426
+Page 4: 2027-01-02T12:05:20.695Z to 2027-01-02T12:05:21.077Z, HTTP 200, SHA-256 bdf869e4b0499ebbdee904437ded1822c590bf0b81c94d7d7b894ef55a878552
+Page 5: 2027-01-02T12:05:21.086Z to 2027-01-02T12:05:21.617Z, HTTP 200, SHA-256 432ea09b1187adc6697f1ba1c0e8171ecd61ec41340b17ae6d63d924f1f76a17
+Page 6: 2027-01-02T12:05:21.625Z to 2027-01-02T12:05:22.000Z, HTTP 200, SHA-256 494ba1fa50799daabd9f9d7c05ff3c1c051c7d2b348161db9db42857a5dfe3d7
+Page 7: 2027-01-02T12:05:22.006Z to 2027-01-02T12:05:22.535Z, HTTP 200, SHA-256 4b915b1bf4a7c32b55c6377e86cb62bf3d679f1e36e485eaeb0716fade30a0a7
+Page 8: 2027-01-02T12:05:22.546Z to 2027-01-02T12:05:22.835Z, HTTP 200, SHA-256 7fa8da36de57db8270733d451825e6815ba45913b6987aa1b3a9708671793bea
+Private snapshot SHA-256 (uncompressed): f178f8685014b426a0dacb4c9a07132d270400fe1d9b519a988b9f8590e89805
