@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 040905219_FOLLOW_olivercameron_FinnMurphy12_d732415958ff
+Change: FOLLOW (inferred from account IDs)
+Source: @olivercameron (ID 13634322) https://x.com/olivercameron
+Target: @FinnMurphy12 (ID 4914779008) https://x.com/FinnMurphy12
+X account fields (JSON extract): {"id":"4914779008","name":"Finn Murphy","username":"FinnMurphy12"}
+Observed at (UTC): 2027-01-02T04:09:05.219Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 500
+GET https://api.twitter.com/2/users/13634322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-01T19:57:15.296Z to 2027-01-01T19:57:15.602Z, HTTP 200, SHA-256 83f26c3aa8c8e5a5e580c775da4955e536d78c13865b06cb82a99657228cbed2
+Private snapshot SHA-256 (uncompressed): 05df9dd3ccb9b47f43c903adb9f181fc1ec5a86d03f4999e4bc9f5528bc937be
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 501
+GET https://api.twitter.com/2/users/13634322/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T04:09:04.927Z to 2027-01-02T04:09:05.219Z, HTTP 200, SHA-256 ce7f6a4d1663c98e88547ef9c3345fd3ef03895ecc72472e790cfed1085b1b63
+Private snapshot SHA-256 (uncompressed): 12677bb355a2ae7b4846c5056e0436e782d927d4943f34257e49a896fe146e15
