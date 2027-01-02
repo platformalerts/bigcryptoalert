@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 004101240_UNFOLLOW_raoulgmi_markdaniel94_7bf147887397
+Change: UNFOLLOW (inferred from account IDs)
+Source: @raoulgmi (ID 2453385626) https://x.com/raoulgmi
+Target: @markdaniel94 (ID 43226708) https://x.com/markdaniel94
+X account fields (JSON extract): {"id":"43226708","name":"Mark Daniel","username":"markdaniel94"}
+Observed at (UTC): 2027-01-02T00:41:01.240Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 1810
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-01T14:08:29.472Z to 2027-01-01T14:08:29.866Z, HTTP 200, SHA-256 6b9860e740b6be8ff03465968d49c38f05650cf30fcded52b41553dc4fc5adfa
+Page 2: 2027-01-01T14:08:29.871Z to 2027-01-01T14:08:30.227Z, HTTP 200, SHA-256 8cc85a942be71e550bdb3341c69a9a8250491211203c33b832f9603fe0645707
+Private snapshot SHA-256 (uncompressed): e6a2d24b3136c5ddf97ec90e7cc1d88e46cf1e8ef63bd3b7bbf97962f18b851a
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 1810
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T00:41:00.431Z to 2027-01-02T00:41:00.860Z, HTTP 200, SHA-256 84a20f05ce2686ea2bb74e20ede7b157be631028407b155c4865b7a3e2c5fea8
+Page 2: 2027-01-02T00:41:00.865Z to 2027-01-02T00:41:01.240Z, HTTP 200, SHA-256 8cc85a942be71e550bdb3341c69a9a8250491211203c33b832f9603fe0645707
+Private snapshot SHA-256 (uncompressed): 7287b24b1401f780e81bb7b235887450d0d479033e02f839cdcc39035f7a292e
