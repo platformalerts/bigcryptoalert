@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 024721466_FOLLOW_ethereumjoseph_tegmark_973e09e8b599.txt
+Original SHA-256: f217af2f8a88daa6fb7909cb032978e970ea6087a83453b0ca7637be46cee08e
+Change: FOLLOW @ethereumjoseph (ID 2362854624) -> @tegmark (ID 2530947115)
+Original observation (UTC): 2027-01-02T02:47:21.466Z
+Verified at (UTC): 2027-01-02T03:17:23.441Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T02:47:23.869Z
+Profile response SHA-256: e1cfc49c43febbeb68bbc0c654c81316ea381f5fd917fe2ff21ca273b93eb75d
+Latest visible post (UTC): 2027-01-01T20:36:54Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4168
+GET https://api.twitter.com/2/users/2362854624/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T03:17:21.672Z to 2027-01-02T03:17:22.026Z, HTTP 200, SHA-256 c7910047d494414e6bd0e17c72e7cf597206d0a00760a443d4c6b3c352bbba4a
+Page 2: 2027-01-02T03:17:22.028Z to 2027-01-02T03:17:22.404Z, HTTP 200, SHA-256 d151f6c443718e4145e33cecf26aeabb09d9030b45ba0722470311cbd850554a
+Page 3: 2027-01-02T03:17:22.408Z to 2027-01-02T03:17:22.792Z, HTTP 200, SHA-256 dc95ebcf77798ceba0328f5ee4ce16602d8621e725648857d54ae88dcbe29794
+Page 4: 2027-01-02T03:17:22.795Z to 2027-01-02T03:17:23.163Z, HTTP 200, SHA-256 656c3c86bf268f69ea53ced31fe0cd8f283186a8d6c2f8be7480ddbfd288a6be
+Page 5: 2027-01-02T03:17:23.167Z to 2027-01-02T03:17:23.441Z, HTTP 200, SHA-256 f75754f83b1fdd29adcc1a6deef92bc0351f0ee22df1d947e3435ee647ecce5a
+Private snapshot SHA-256 (uncompressed): 483289a4c3a33d1c15efd2dbe843d5dfb1b495f3541884120c50c0604bea1863
