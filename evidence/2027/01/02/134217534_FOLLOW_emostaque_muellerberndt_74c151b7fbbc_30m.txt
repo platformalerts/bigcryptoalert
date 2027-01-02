@@ -1,0 +1,24 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 134217534_FOLLOW_emostaque_muellerberndt_74c151b7fbbc.txt
+Original SHA-256: b334fd52046dd4b92a51de84776749c70569dae76dfee7e925d6fe347cebe517
+Change: FOLLOW @emostaque (ID 407800233) -> @muellerberndt (ID 326036212)
+Original observation (UTC): 2027-01-02T13:42:17.534Z
+Verified at (UTC): 2027-01-02T14:12:20.187Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T13:42:23.099Z
+Profile response SHA-256: 437a6e3105a6454e85d5fb336541ab7251546e57739445364897e106b1260e35
+Latest visible post (UTC): 2027-01-02T03:52:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 573
+GET https://api.twitter.com/2/users/407800233/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T14:12:19.850Z to 2027-01-02T14:12:20.187Z, HTTP 200, SHA-256 fb685d1472c9818b9d481b6df7a4a61fa992c89a34075f000715f44bf8aec20e
+Private snapshot SHA-256 (uncompressed): 2ef7da06b1a67bee0a03ddbaef1e6edc010a3abb4c9a04da19429d662f2004d6
