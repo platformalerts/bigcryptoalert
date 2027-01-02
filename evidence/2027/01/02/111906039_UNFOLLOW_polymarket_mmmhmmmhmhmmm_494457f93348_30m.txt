@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 111906039_UNFOLLOW_polymarket_mmmhmmmhmhmmm_494457f93348.txt
+Original SHA-256: 5b4ad047b254c549925743ce1c4a52925115f56e74a22e569325190c60c1ab75
+Change: UNFOLLOW @polymarket (ID 1261335549215989760) -> @mmmhmmmhmhmmm (ID 695414330586599425)
+Original observation (UTC): 2027-01-02T11:19:06.039Z
+Verified at (UTC): 2027-01-02T11:49:11.113Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T11:19:13.549Z
+Profile response SHA-256: 306d9d8c08ef1e7ab72af30216eaf6cfd840d3d214ceeeaee2ce3c52afe0b4c3
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 5627
+GET https://api.twitter.com/2/users/1261335549215989760/following?max_results=1000
+Pages: 6 (no further token)
+Page 1: 2027-01-02T11:49:08.841Z to 2027-01-02T11:49:09.289Z, HTTP 200, SHA-256 a33a8354ee9edde4cd395eadde01f88581d5d2ce6d8925feddaa6b2a510cc1f2
+Page 2: 2027-01-02T11:49:09.292Z to 2027-01-02T11:49:09.644Z, HTTP 200, SHA-256 17b80724a52ffdeb5155af7431b8ab0198eb084066105492b003510d03676d8b
+Page 3: 2027-01-02T11:49:09.654Z to 2027-01-02T11:49:09.996Z, HTTP 200, SHA-256 84ce7d618d1093bef7e4654f5665ab1a44be9b9cf2fe28cfaf540acb0c4b816d
+Page 4: 2027-01-02T11:49:10.005Z to 2027-01-02T11:49:10.398Z, HTTP 200, SHA-256 f14d8df036efe883870c36854a1fec1c8859e1c60970ae974cee9d7d998de41a
+Page 5: 2027-01-02T11:49:10.403Z to 2027-01-02T11:49:10.805Z, HTTP 200, SHA-256 d2ecb95715baae14e9ca1bf6872d9d38beb98de3b76e1e93aa5803e14ef131d3
+Page 6: 2027-01-02T11:49:10.812Z to 2027-01-02T11:49:11.113Z, HTTP 200, SHA-256 ca7393bc4316ef54fb170da376edd7eb70183f3fedbfd82121414e36c98d5e4d
+Private snapshot SHA-256 (uncompressed): 719db6920440c685ad267733c1a56f44c7eb9e23df54c52ef14ee923a6046c48
