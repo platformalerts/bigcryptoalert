@@ -1,0 +1,24 @@
+Platform Alerts | X following list observation
+Evidence ID: 134217534_FOLLOW_emostaque_muellerberndt_74c151b7fbbc
+Change: FOLLOW (inferred from account IDs)
+Source: @emostaque (ID 407800233) https://x.com/emostaque
+Target: @muellerberndt (ID 326036212) https://x.com/muellerberndt
+X account fields (JSON extract): {"id":"326036212","name":"Bernhard Mueller","username":"muellerberndt"}
+Observed at (UTC): 2027-01-02T13:42:17.534Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 571
+GET https://api.twitter.com/2/users/407800233/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T00:09:19.869Z to 2027-01-02T00:09:20.170Z, HTTP 200, SHA-256 47136af3f01e8aaec66f2a806e3748d1e88ecc5b4234bc020ed313846596a7fc
+Private snapshot SHA-256 (uncompressed): 4cc3470fc768d220fb95c8d9922fb1439b917673c465b4d9e2c147eb9b477b93
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 572
+GET https://api.twitter.com/2/users/407800233/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T13:42:17.216Z to 2027-01-02T13:42:17.534Z, HTTP 200, SHA-256 d0162196dd5b2c9b28b82c08a41cc78dd04c402504175cca5efe868e14511d77
+Private snapshot SHA-256 (uncompressed): 062540997be87dcf5ed0d938d7192b40208c9cbad27bbf0ee49aa8272093f6a3
