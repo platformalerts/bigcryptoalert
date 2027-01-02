@@ -1,0 +1,22 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 022610524_UNFOLLOW_chrisbarrett_bradfein_7460120e6f4d.txt
+Original SHA-256: 2b7050cdf8d08697a3d74083deda0336123b089eb6a494bbd009fa0a446eb3b6
+Change: UNFOLLOW @chrisbarrett (ID 15510786) -> @bradfein (ID 144682374)
+Original observation (UTC): 2027-01-02T02:26:10.524Z
+Verified at (UTC): 2027-01-02T02:56:14.685Z
+Elapsed seconds: 1804
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T02:26:13.499Z
+Profile response SHA-256: ee731c031fd4a41dd35975a940e2d442281f2a34ec95744ec85c041a6cd038db
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 547
+GET https://api.twitter.com/2/users/15510786/following?max_results=1000
+Pages: 1 (no further token)
+Page 1: 2027-01-02T02:56:14.344Z to 2027-01-02T02:56:14.685Z, HTTP 200, SHA-256 8e487aa4be25521b9ae7d723afe25b11b43c46ef1dd9cad4b326f3f375d3b9e7
+Private snapshot SHA-256 (uncompressed): 81321680206bbaab9bf7e97c0bcc47aed4ffc827fd23e365b3cea875a8798b91
