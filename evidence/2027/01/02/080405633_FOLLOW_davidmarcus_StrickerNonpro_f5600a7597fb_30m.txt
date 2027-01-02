@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 080405633_FOLLOW_davidmarcus_StrickerNonpro_f5600a7597fb.txt
+Original SHA-256: 2df795d9fefd2d40f144bd70567a59a54199393e5476f3c341bad7840ca9b587
+Change: FOLLOW @davidmarcus (ID 1237411) -> @StrickerNonpro (ID 800566654182666240)
+Original observation (UTC): 2027-01-02T08:04:05.633Z
+Verified at (UTC): 2027-01-02T08:34:14.862Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T08:04:15.054Z
+Profile response SHA-256: 635d60043c57eeed833a7de99fddbab2e59a4cb723346289cd1193c22a2e70c0
+Latest visible post (UTC): 2027-01-02T07:56:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1490
+GET https://api.twitter.com/2/users/1237411/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T08:34:13.843Z to 2027-01-02T08:34:14.339Z, HTTP 200, SHA-256 488a6241e6dc94ee94f6b9badc34922e0bbd517acb33478edfbcf0c379382186
+Page 2: 2027-01-02T08:34:14.342Z to 2027-01-02T08:34:14.862Z, HTTP 200, SHA-256 60c4a24de552be527a525444b95ca2733689b634e81eed326ab520964ebb385d
+Private snapshot SHA-256 (uncompressed): 240437354e1c62100caf1d2bc64d4122477357f642ca3825900a8d19f9f695d5
