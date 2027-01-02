@@ -1,0 +1,27 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 023622792_UNFOLLOW_clairekart_Pigi_Pal_fa4317f43ec8.txt
+Original SHA-256: 0327a4731c87c02705de537ac99e6d3b27d96a82da5f3879fa64bf1f32a2b5b7
+Change: UNFOLLOW @clairekart (ID 21838196) -> @Pigi_Pal (ID 966508643364450304)
+Original observation (UTC): 2027-01-02T02:36:22.792Z
+Verified at (UTC): 2027-01-02T03:06:25.880Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T02:36:31.068Z
+Profile response SHA-256: 542953f7803ab7f0606284a0196dfda98403bac94d6f20a2334e52fb85f10637
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 4988
+GET https://api.twitter.com/2/users/21838196/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T03:06:23.668Z to 2027-01-02T03:06:24.033Z, HTTP 200, SHA-256 e7845c09705f404a2cfe9c5e0ef16d6ab07e4b28625d41d83521ce6035e91cfd
+Page 2: 2027-01-02T03:06:24.036Z to 2027-01-02T03:06:24.389Z, HTTP 200, SHA-256 36133b1aeac0355e64c16e6d71e9cd58f6b14d4005891867b40166feb31cffd8
+Page 3: 2027-01-02T03:06:24.392Z to 2027-01-02T03:06:24.902Z, HTTP 200, SHA-256 d65ac2a2d6c0d870db56e47b11bae08ea2dbdd200d3e11c8fd5185126e7e289c
+Page 4: 2027-01-02T03:06:24.905Z to 2027-01-02T03:06:25.372Z, HTTP 200, SHA-256 08850cd6db39175d3d9e0ddb6671930b9375b281898cced001d104e1aff7fe60
+Page 5: 2027-01-02T03:06:25.381Z to 2027-01-02T03:06:25.880Z, HTTP 200, SHA-256 ea54896fdd7f0742f8c70f17199da4ca3fc38d8702928bcdc0cfcdf6210d7fec
+Private snapshot SHA-256 (uncompressed): 362fa5fe76647d6bd2a1dd0df92bb9852f3cf7d0a5d9a8d6f340f862e97ac25f
