@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 174233598_UNFOLLOW_fehrsam_MBeallX_aa478253686a.txt
+Original SHA-256: 9f044af39748d229dc265572b3148d1c0003aee674a6432f5ff650efa18ad340
+Change: UNFOLLOW @fehrsam (ID 315991624) -> @MBeallX (ID 1760062631677743104)
+Original observation (UTC): 2027-01-02T17:42:33.598Z
+Verified at (UTC): 2027-01-02T18:12:44.158Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T17:42:39.019Z
+Profile response SHA-256: 2743c9ec70ad39e183ca1dea665d11e2fbb7d5f21bb797c53ae451c778772623
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 2879
+GET https://api.twitter.com/2/users/315991624/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T18:12:42.840Z to 2027-01-02T18:12:43.263Z, HTTP 200, SHA-256 0173e6fb1107c905966c359020e1cbc628410839de8ccc1a51cd762ad28c8987
+Page 2: 2027-01-02T18:12:43.266Z to 2027-01-02T18:12:43.655Z, HTTP 200, SHA-256 6085f1db1f5d8a7c4591d3a53aa77d0d3161bd418a84ce6dacd60e37a64a2b6f
+Page 3: 2027-01-02T18:12:43.658Z to 2027-01-02T18:12:44.158Z, HTTP 200, SHA-256 8b6f92a793b4e56d14f27e1dad38999d4514a45c79c67d8d6c34b435dfd2a571
+Private snapshot SHA-256 (uncompressed): ce144e9c1a5dbb51470b260a3f8ad767d268f6f1e9fbd66b982166ac2864b2bc
