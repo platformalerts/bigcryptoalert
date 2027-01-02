@@ -1,0 +1,32 @@
+Platform Alerts | X following list observation
+Evidence ID: 024721466_FOLLOW_ethereumjoseph_tegmark_973e09e8b599
+Change: FOLLOW (inferred from account IDs)
+Source: @ethereumjoseph (ID 2362854624) https://x.com/ethereumjoseph
+Target: @tegmark (ID 2530947115) https://x.com/tegmark
+X account fields (JSON extract): {"id":"2530947115","name":"Max Tegmark","username":"tegmark"}
+Observed at (UTC): 2027-01-02T02:47:21.466Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 4167
+GET https://api.twitter.com/2/users/2362854624/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-01T21:29:31.531Z to 2027-01-01T21:29:31.872Z, HTTP 200, SHA-256 8eb6b20afc13559c8af78392863f7e38f0d9d84da7985ea4718920ec02f0bd0e
+Page 2: 2027-01-01T21:29:31.875Z to 2027-01-01T21:29:32.309Z, HTTP 200, SHA-256 7db2880ea3a5ac95fd84636398b5433c1fe3b7454693e43f724fedc91b200e0f
+Page 3: 2027-01-01T21:29:32.313Z to 2027-01-01T21:29:32.691Z, HTTP 200, SHA-256 88c29ac7d3a8246f71d9fee95b1f85aefdd310b18c9e817a609e60aa79ebdd90
+Page 4: 2027-01-01T21:29:32.700Z to 2027-01-01T21:29:33.191Z, HTTP 200, SHA-256 69cbdff72881a30a6ddffd9a1094763bd02e4a561cb2c7af27d723bdffc92b0e
+Page 5: 2027-01-01T21:29:33.193Z to 2027-01-01T21:29:33.467Z, HTTP 200, SHA-256 08ea808dbbe4b5b0989a00023d10ef2f5f18ddfbba29e300eae8607b4f8c0e23
+Private snapshot SHA-256 (uncompressed): 4d78f7a0fc338168f0539c569c475b95a88017eec3439db03fb3443b7b3a0a66
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 4168
+GET https://api.twitter.com/2/users/2362854624/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T02:47:19.460Z to 2027-01-02T02:47:19.949Z, HTTP 200, SHA-256 c7910047d494414e6bd0e17c72e7cf597206d0a00760a443d4c6b3c352bbba4a
+Page 2: 2027-01-02T02:47:19.954Z to 2027-01-02T02:47:20.412Z, HTTP 200, SHA-256 d151f6c443718e4145e33cecf26aeabb09d9030b45ba0722470311cbd850554a
+Page 3: 2027-01-02T02:47:20.422Z to 2027-01-02T02:47:20.867Z, HTTP 200, SHA-256 dc95ebcf77798ceba0328f5ee4ce16602d8621e725648857d54ae88dcbe29794
+Page 4: 2027-01-02T02:47:20.870Z to 2027-01-02T02:47:21.197Z, HTTP 200, SHA-256 656c3c86bf268f69ea53ced31fe0cd8f283186a8d6c2f8be7480ddbfd288a6be
+Page 5: 2027-01-02T02:47:21.201Z to 2027-01-02T02:47:21.466Z, HTTP 200, SHA-256 f75754f83b1fdd29adcc1a6deef92bc0351f0ee22df1d947e3435ee647ecce5a
+Private snapshot SHA-256 (uncompressed): 597181748799669cac1ab5ccb941669e4685bc6e3c3f574e710dab5a82a49b5d
