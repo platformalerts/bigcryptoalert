@@ -1,0 +1,26 @@
+Platform Alerts | X following list observation
+Evidence ID: 193608311_FOLLOW_candydigital_chass_dee__5c3c883b35f2
+Change: FOLLOW (inferred from account IDs)
+Source: @candydigital (ID 3752066973) https://x.com/candydigital
+Target: @chass_dee_ (ID 1072984590795620360) https://x.com/chass_dee_
+X account fields (JSON extract): {"id":"1072984590795620360","name":"Chasidy 🩵","username":"chass_dee_"}
+Observed at (UTC): 2027-01-02T19:36:08.311Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: NO
+Accounts: 1042
+GET https://api.twitter.com/2/users/3752066973/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T15:54:21.939Z to 2027-01-02T15:54:22.316Z, HTTP 200, SHA-256 57eeefa5369286ef1bf943ae225215d0ce8f92bdfe0d619f9b677813499fb310
+Page 2: 2027-01-02T15:54:22.318Z to 2027-01-02T15:54:22.534Z, HTTP 200, SHA-256 b0c7d767a4ab4fbdf517f25394eaa1f29ed455da79dbb163148ac8bf9eca06ab
+Private snapshot SHA-256 (uncompressed): 3ed782090d2922360a2e4fafff1ec7f0636301bf544eb10ab1a5e505ceb04f94
+
+CURRENT OBSERVATION
+Target present: YES
+Accounts: 1043
+GET https://api.twitter.com/2/users/3752066973/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T19:36:07.626Z to 2027-01-02T19:36:08.078Z, HTTP 200, SHA-256 28ed7cfafac42f43b614009da98b2dd569e527f35609cb7ad2fbf148aff8a48b
+Page 2: 2027-01-02T19:36:08.080Z to 2027-01-02T19:36:08.311Z, HTTP 200, SHA-256 072aec0f06916688d5ce3c458c15c5b2dc176e16721736700cf68c97fd8bb859
+Private snapshot SHA-256 (uncompressed): 1812c50e82eeace16e62937b923c7f858e64bcec46f500e0cf5c008bd81bbb78
