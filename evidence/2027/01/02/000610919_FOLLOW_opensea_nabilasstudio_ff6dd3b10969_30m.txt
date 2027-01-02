@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 000610919_FOLLOW_opensea_nabilasstudio_ff6dd3b10969.txt
+Original SHA-256: 5dc9ce7e915488541f0ccd2487d485c8b3b61ee544ad09bbd7ab808b0a100a20
+Change: FOLLOW @opensea (ID 946213559213555712) -> @nabilasstudio (ID 1214961058491895808)
+Original observation (UTC): 2027-01-02T00:06:10.919Z
+Verified at (UTC): 2027-01-02T00:36:19.611Z
+Elapsed seconds: 1809
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: reactivated?
+Checked at (UTC): 2027-01-02T00:06:11.800Z
+Profile response SHA-256: 7fad8346c6419d8e666a9b7efa995e6875762ce322bbbf1d62b9d20fe6b4164d
+Latest visible post (UTC): 2025-06-02T19:23:10Z
+Post date derived from the most recent post ID returned by X.
+Possible reactivation only. No visible post in over 180 days does not establish reactivation.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 3999
+GET https://api.twitter.com/2/users/946213559213555712/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-02T00:36:17.861Z to 2027-01-02T00:36:18.417Z, HTTP 200, SHA-256 385a2372907a033864812cfcc818a8b66760c132f13da569b923af5e37f6702e
+Page 2: 2027-01-02T00:36:18.420Z to 2027-01-02T00:36:18.780Z, HTTP 200, SHA-256 e51a1f6e37c3497c77a1e707c010ccd18030554ec5913f44aba47dc7ff22782d
+Page 3: 2027-01-02T00:36:18.788Z to 2027-01-02T00:36:19.228Z, HTTP 200, SHA-256 ef35fdef52a2f36bc2bb2232b731867652b379c16909345d8d4dabab0e71a68c
+Page 4: 2027-01-02T00:36:19.240Z to 2027-01-02T00:36:19.611Z, HTTP 200, SHA-256 b3fcf2d740707382b4bfd2e042ced784e701a9a236ad43c19db1ec6010e00c81
+Private snapshot SHA-256 (uncompressed): 6b958e643fe34028a871b67169ae12dc41a075b1ffa760916f58a706f3a84b39
