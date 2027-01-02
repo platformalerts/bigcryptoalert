@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 052106954_FOLLOW_arjunblj_rajyaatluri_93300053b742.txt
+Original SHA-256: 2a0d7088a7ca1130f40ecaf06638eb55db4610844d95a5d4ed5a52c902e46713
+Change: FOLLOW @arjunblj (ID 25552514) -> @rajyaatluri (ID 2192903628)
+Original observation (UTC): 2027-01-02T05:21:06.954Z
+Verified at (UTC): 2027-01-02T05:51:16.113Z
+Elapsed seconds: 1810
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T05:21:12.500Z
+Profile response SHA-256: 1dd9a332180c8080590610af851300494b8415c3a9f02afaafa04b0a67454be7
+Latest visible post (UTC): 2027-01-02T01:09:39Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4343
+GET https://api.twitter.com/2/users/25552514/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T05:51:13.862Z to 2027-01-02T05:51:14.266Z, HTTP 200, SHA-256 6b13477134581b52b36478abd1c823f3a233f8eae3c44f32a0b50125e20d92c4
+Page 2: 2027-01-02T05:51:14.269Z to 2027-01-02T05:51:14.706Z, HTTP 200, SHA-256 7e1e7f2d1d6b5706fc14e3ddbac1953b4b9a41ed842a9ed691abe1229548aab1
+Page 3: 2027-01-02T05:51:14.718Z to 2027-01-02T05:51:15.132Z, HTTP 200, SHA-256 bbc551611cb821e3537463a4b19a660d14a0ec86f1ec0f277bf1c594abcb931e
+Page 4: 2027-01-02T05:51:15.135Z to 2027-01-02T05:51:15.571Z, HTTP 200, SHA-256 1f1acfeee1b588d4def783b40f2bbd13bcb73bbdeb5e9e4f64c935569a0719ff
+Page 5: 2027-01-02T05:51:15.584Z to 2027-01-02T05:51:16.113Z, HTTP 200, SHA-256 5af543bfa987e5471f5c39f0114d6394e8b9a7d9e271498693a84b2ba51ceebc
+Private snapshot SHA-256 (uncompressed): 17ebedcfdfd671da7a9133e7907c033c719c8b03b63fe0fe0f7579ccb4bebdc6
