@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 004101240_FOLLOW_raoulgmi_JasonBud_acc6fd05f443.txt
+Original SHA-256: 0d227653adda78b42a46b3487bf4caa23f918dbd9f9488dd45e63e9ce4d63436
+Change: FOLLOW @raoulgmi (ID 2453385626) -> @JasonBud (ID 1325862778603769856)
+Original observation (UTC): 2027-01-02T00:41:01.240Z
+Verified at (UTC): 2027-01-02T01:11:06.592Z
+Elapsed seconds: 1805
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T00:41:08.636Z
+Profile response SHA-256: 8d126a91d27d345a0d3fcf1e0d039c638db7bf1fa0dc56385d71662d07637774
+Latest visible post (UTC): 2027-01-01T21:01:06Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1810
+GET https://api.twitter.com/2/users/2453385626/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T01:11:05.853Z to 2027-01-02T01:11:06.262Z, HTTP 200, SHA-256 84a20f05ce2686ea2bb74e20ede7b157be631028407b155c4865b7a3e2c5fea8
+Page 2: 2027-01-02T01:11:06.264Z to 2027-01-02T01:11:06.592Z, HTTP 200, SHA-256 8cc85a942be71e550bdb3341c69a9a8250491211203c33b832f9603fe0645707
+Private snapshot SHA-256 (uncompressed): a467449c452c94310df32cf15ccab1a50231fe891dbfb04593887a89c7500acf
