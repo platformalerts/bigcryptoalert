@@ -1,0 +1,25 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 121421654_FOLLOW_soumithchintala_wenhaocha1_25c53c08b910.txt
+Original SHA-256: c294d1b42381a54490614e97d5b0c151aad009fbb198dc2fa681514043bdefb9
+Change: FOLLOW @soumithchintala (ID 70831441) -> @wenhaocha1 (ID 1483945570595127298)
+Original observation (UTC): 2027-01-02T12:14:21.654Z
+Verified at (UTC): 2027-01-02T12:44:23.817Z
+Elapsed seconds: 1802
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T12:14:25.130Z
+Profile response SHA-256: 5e5d15497d336da8b3e71f423b59d057272c5b00f92d4cc157e3f9ba3e93e9da
+Latest visible post (UTC): 2027-01-02T09:23:18Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 1414
+GET https://api.twitter.com/2/users/70831441/following?max_results=1000
+Pages: 2 (no further token)
+Page 1: 2027-01-02T12:44:22.848Z to 2027-01-02T12:44:23.484Z, HTTP 200, SHA-256 e78f12f8d629f2b7c49210166b9f383407d69396ae81aa82a67a35383c4a9c29
+Page 2: 2027-01-02T12:44:23.488Z to 2027-01-02T12:44:23.817Z, HTTP 200, SHA-256 0af69fdc2df0210673c9a22931a0e4f27b78e3a12f6c44387b6318cfc2fd3546
+Private snapshot SHA-256 (uncompressed): 43e1c2675b69de0982cff7f6cfd1c0036a2f51d841b023c93a49cc45080b249d
