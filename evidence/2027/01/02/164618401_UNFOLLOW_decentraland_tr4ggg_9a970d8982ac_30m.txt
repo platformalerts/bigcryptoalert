@@ -1,0 +1,26 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 164618401_UNFOLLOW_decentraland_tr4ggg_9a970d8982ac.txt
+Original SHA-256: 8198fc23c6005b9bc5ca25ec7b8c6adbb29e2b471d306e30b32857d1382cf3b7
+Change: UNFOLLOW @decentraland (ID 3291830170) -> @tr4ggg (ID 1672572800731693057)
+Original observation (UTC): 2027-01-02T16:46:18.401Z
+Verified at (UTC): 2027-01-02T17:16:21.555Z
+Elapsed seconds: 1803
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: inactive
+Checked at (UTC): 2027-01-02T16:46:25.053Z
+Profile response SHA-256: 39001ff4eb20d6b2ba4ddf6a96ddece82452cd494e6c2e19a0f1e3114818b702
+X profile lookup: resource-unavailable. Permanent deletion is not established.
+
+FOLLOWING LIST
+Target present: NO
+Accounts: 3592
+GET https://api.twitter.com/2/users/3291830170/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-02T17:16:19.860Z to 2027-01-02T17:16:20.278Z, HTTP 200, SHA-256 b33d94a038fed72dc62e05d6f41103db61a54d0c25e395b68798228232f34fbe
+Page 2: 2027-01-02T17:16:20.281Z to 2027-01-02T17:16:20.709Z, HTTP 200, SHA-256 275e4b6972f795f0a5503a311a3339ecd5be8e054effb694fd1ed5cb10643049
+Page 3: 2027-01-02T17:16:20.715Z to 2027-01-02T17:16:21.242Z, HTTP 200, SHA-256 d34506424365233f1b375a7b179aa24b7d121ff2d574e924ca14387eb640cc73
+Page 4: 2027-01-02T17:16:21.248Z to 2027-01-02T17:16:21.555Z, HTTP 200, SHA-256 50b1bff1857a8a95d005a2c67810a31b00316a349ce37b68b35b3def0cd546d9
+Private snapshot SHA-256 (uncompressed): 46f755ebfe8ea55c1f5c08599e1a6ae7c40db78bf209ae48bd8366ceec902b92
