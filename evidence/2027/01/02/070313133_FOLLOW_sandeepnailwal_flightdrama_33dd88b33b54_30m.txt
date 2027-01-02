@@ -1,0 +1,28 @@
+Platform Alerts | X relationship verification (+30 minutes)
+Original: 070313133_FOLLOW_sandeepnailwal_flightdrama_33dd88b33b54.txt
+Original SHA-256: 246980d4305acd703ce71f61e0960bba9c57962b34fb67abe852db9c57b7a140
+Change: FOLLOW @sandeepnailwal (ID 100798845) -> @flightdrama (ID 1882965460636815362)
+Original observation (UTC): 2027-01-02T07:03:13.133Z
+Verified at (UTC): 2027-01-02T07:33:24.919Z
+Elapsed seconds: 1811
+Result: confirmed
+This compares list membership only. The cause and exact action time are unknown.
+
+PROFILE CHECK
+Profile: available
+Checked at (UTC): 2027-01-02T07:03:17.270Z
+Profile response SHA-256: 0511f24068c3cd3a007e57c183bf0e7ebd9152919eb20af570f8e8b0f2d939c2
+Latest visible post (UTC): 2027-01-02T06:10:07Z
+Post date derived from the most recent post ID returned by X.
+
+FOLLOWING LIST
+Target present: YES
+Accounts: 4869
+GET https://api.twitter.com/2/users/100798845/following?max_results=1000
+Pages: 5 (no further token)
+Page 1: 2027-01-02T07:33:22.854Z to 2027-01-02T07:33:23.295Z, HTTP 200, SHA-256 2eb924bb28de731ff86235da7669623adf5e02102c23821d6bde02042f7904b7
+Page 2: 2027-01-02T07:33:23.298Z to 2027-01-02T07:33:23.645Z, HTTP 200, SHA-256 8df4d0d167657cefc843391c56563da77dd5a9b5249f41979d8f70742d3b2e5a
+Page 3: 2027-01-02T07:33:23.653Z to 2027-01-02T07:33:24.037Z, HTTP 200, SHA-256 812ae7ebaa100f029fcb63b9c547a7f58e4da44db92856e421e6c387d1b5e3fe
+Page 4: 2027-01-02T07:33:24.041Z to 2027-01-02T07:33:24.547Z, HTTP 200, SHA-256 6c6fe28b9589eec6c2a197f58257a0cfa14c0abe6c98e181f0a6b6619a96d605
+Page 5: 2027-01-02T07:33:24.552Z to 2027-01-02T07:33:24.919Z, HTTP 200, SHA-256 1f5bdc907a23953d9fef413f6b5c9de2eb486fca3025e409eddf87429b156104
+Private snapshot SHA-256 (uncompressed): 8950b377c571e5c576dcd8a72630e2d525c3b249039916bff5d24714dd7f4367
