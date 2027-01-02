@@ -1,0 +1,28 @@
+Platform Alerts | X following list observation
+Evidence ID: 043609517_UNFOLLOW_bitwage_Iberiasport_154750a4c2f9
+Change: UNFOLLOW (inferred from account IDs)
+Source: @bitwage (ID 2368346192) https://x.com/bitwage
+Target: @Iberiasport (ID 54936336) https://x.com/Iberiasport
+X account fields (JSON extract): {"id":"54936336","name":"図書室のyasu🐈猫耳🩷","username":"Iberiasport"}
+Observed at (UTC): 2027-01-02T04:36:09.517Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 2249
+GET https://api.twitter.com/2/users/2368346192/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-01T04:58:51.722Z to 2027-01-01T04:58:52.057Z, HTTP 200, SHA-256 20b34fb75ce7192bc73eced408c87f1f992f1be4ccb37fbb99085300537b62d2
+Page 2: 2027-01-01T04:58:52.059Z to 2027-01-01T04:58:52.429Z, HTTP 200, SHA-256 85088ca90120b36d9fa47e65ab159e944554635aa2ec209dca8891e6c26e310b
+Page 3: 2027-01-01T04:58:52.432Z to 2027-01-01T04:58:52.676Z, HTTP 200, SHA-256 d232cba6d29eb01d996c346078ee322d6750d4d27fb5934349b10c7200f4d2de
+Private snapshot SHA-256 (uncompressed): 4dbe7fa7e363d22a617dfca2f9b2f335b4bf0397c543305d6180951bea96dd84
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 2248
+GET https://api.twitter.com/2/users/2368346192/following?max_results=1000
+Pages: 3 (no further token)
+Page 1: 2027-01-02T04:36:08.521Z to 2027-01-02T04:36:08.896Z, HTTP 200, SHA-256 20b34fb75ce7192bc73eced408c87f1f992f1be4ccb37fbb99085300537b62d2
+Page 2: 2027-01-02T04:36:08.899Z to 2027-01-02T04:36:09.265Z, HTTP 200, SHA-256 9587163ab2dfd704a5ee6789c513c5322f09d04a86ca77b8366819b27a9446e4
+Page 3: 2027-01-02T04:36:09.268Z to 2027-01-02T04:36:09.517Z, HTTP 200, SHA-256 9336c688564ef1e81f56df299885a17a6c6cb6f68cf4cd7f2c5411acbcdaa6f9
+Private snapshot SHA-256 (uncompressed): 55bd1831f022659a226807e0bd8bc31d19655b5f381b0cc9bc4cf11ec51fd333
