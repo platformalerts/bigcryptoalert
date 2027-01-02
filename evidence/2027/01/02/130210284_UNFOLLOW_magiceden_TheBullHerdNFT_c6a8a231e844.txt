@@ -1,0 +1,30 @@
+Platform Alerts | X following list observation
+Evidence ID: 130210284_UNFOLLOW_magiceden_TheBullHerdNFT_c6a8a231e844
+Change: UNFOLLOW (inferred from account IDs)
+Source: @magiceden (ID 1433121559057559555) https://x.com/magiceden
+Target: @TheBullHerdNFT (ID 1366556761575084033) https://x.com/TheBullHerdNFT
+X account fields (JSON extract): {"id":"1366556761575084033","name":"♪きりん︎❥","username":"TheBullHerdNFT"}
+Observed at (UTC): 2027-01-02T13:02:10.284Z
+Exact action time and cause unknown.
+
+PREVIOUS OBSERVATION
+Target present: YES
+Accounts: 3341
+GET https://api.twitter.com/2/users/1433121559057559555/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-01T18:50:10.771Z to 2027-01-01T18:50:11.253Z, HTTP 200, SHA-256 f6cd7a578acbd8251e6ed7d754e36efc6ff42653cb03d3fd84618c8fd3879457
+Page 2: 2027-01-01T18:50:11.256Z to 2027-01-01T18:50:11.644Z, HTTP 200, SHA-256 b49261d89778572e7a6bc0b022a0c8db7de3aca038bde4bb6cb14ba7df5b1e44
+Page 3: 2027-01-01T18:50:11.650Z to 2027-01-01T18:50:12.040Z, HTTP 200, SHA-256 a1c2b594414b75ae3ed24d052ac54a1e7f756f356918ef50eb71a29fe22ecaf7
+Page 4: 2027-01-01T18:50:12.050Z to 2027-01-01T18:50:12.361Z, HTTP 200, SHA-256 98ce7edfb31f7601853633ce5fd1bb17d518b56d83ec7ad464d084a7dbd709f3
+Private snapshot SHA-256 (uncompressed): 87954f45a3e922e27fdc03471a732e50c5d8a6a05addd5a02379eb4c29026484
+
+CURRENT OBSERVATION
+Target present: NO
+Accounts: 3341
+GET https://api.twitter.com/2/users/1433121559057559555/following?max_results=1000
+Pages: 4 (no further token)
+Page 1: 2027-01-02T13:02:08.763Z to 2027-01-02T13:02:09.163Z, HTTP 200, SHA-256 dcf96cddab4e963534f853e4cea5acd0c2aaf5461c0ed810a72ffc09653cc742
+Page 2: 2027-01-02T13:02:09.171Z to 2027-01-02T13:02:09.564Z, HTTP 200, SHA-256 730053c870410166942d1108bb510bdeb7ff3316adea5dcac7a6bc890f41f5f1
+Page 3: 2027-01-02T13:02:09.570Z to 2027-01-02T13:02:09.974Z, HTTP 200, SHA-256 c97c17208446b29968feb47bfaa408b2f55af8ff6902c7b2700eea1780a067bc
+Page 4: 2027-01-02T13:02:09.984Z to 2027-01-02T13:02:10.284Z, HTTP 200, SHA-256 98ce7edfb31f7601853633ce5fd1bb17d518b56d83ec7ad464d084a7dbd709f3
+Private snapshot SHA-256 (uncompressed): f957e2626e9f0ea63a2a6fe7fd4895f02aab479666981ed6a31673f7f32a4479
